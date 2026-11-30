@@ -1,0 +1,45 @@
+Test project /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes_build
+    Start  8: testGridTools
+1/4 Test  #8: testGridTools ....................   Passed    0.03 sec
+    Start  9: testHEALPix
+2/4 Test  #9: testHEALPix ......................   Passed    0.12 sec
+    Start 12: testFITS
+3/4 Test #12: testFITS .........................   Passed    0.05 sec
+    Start 13: testCosmicRays
+4/4 Test #13: testCosmicRays ...................***Failed    2.92 sec
+Running main() from /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes/lib/gtest/googletest/src/gtest_main.cc
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from CosmicRays
+[ RUN      ] CosmicRays.Dragon2D
+hermes: reading DRAGON2 file /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes_runtime/data/CosmicRays/DRAGON2/d2_base_max.fits.gz
+hermes: info: reading species with Z = 1 A = 1 at HDU = 6
+hermes: info: reading species with Z = 1 A = 1 at HDU = 7
+/home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes/test/testCosmicRays.cpp:18: Failure
+The difference between static_cast<double>(result) and static_cast<double>(2152272.6) is 36461.035823508631, which exceeds 1, where
+static_cast<double>(result) evaluates to 2115811.5641764915,
+static_cast<double>(2152272.6) evaluates to 2152272.6000000001, and
+1 evaluates to 1.
+[  FAILED  ] CosmicRays.Dragon2D (1034 ms)
+[ RUN      ] CosmicRays.Dragon3D
+hermes: info: reading species with Z = 1 A = 1 at HDU = 7
+hermes: info: reading species with Z = 1 A = 1 at HDU = 8
+[       OK ] CosmicRays.Dragon3D (1840 ms)
+[----------] 2 tests from CosmicRays (2882 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (2882 ms total)
+[  PASSED  ] 1 test.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] CosmicRays.Dragon2D
+
+ 1 FAILED TEST
+
+
+75% tests passed, 1 tests failed out of 4
+
+Total Test time (real) =   3.13 sec
+
+The following tests FAILED:
+	 13 - testCosmicRays (Failed)
+Errors while running CTest

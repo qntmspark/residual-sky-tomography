@@ -1,0 +1,112 @@
+{
+  "mask_circles": 259,
+  "sky_coverage": {
+    "inner": {
+      "retained_area_fraction": 0.5131848743502933,
+      "retained_solid_angle_sr": 0.17196563790859656
+    },
+    "outer": {
+      "retained_area_fraction": 0.7648294966090362,
+      "retained_solid_angle_sr": 0.2558871701791735
+    }
+  },
+  "models": {
+    "base_public_input": {
+      "inner": {
+        "0.0": {
+          "normalization": 3.3840482508578087,
+          "conditional_normalization_sd": 0.21504484089992718,
+          "chi2_nominal_normalization": 125.4923148517506,
+          "chi2_fitted_normalization": 2.586614509061428,
+          "nominal_dof_after_fit": 5
+        },
+        "0.5": {
+          "normalization": 3.5163236337168726,
+          "conditional_normalization_sd": 0.3044149726018521,
+          "chi2_nominal_normalization": 71.77071564207625,
+          "chi2_fitted_normalization": 3.4423591819237753,
+          "nominal_dof_after_fit": 5
+        },
+        "1.0": {
+          "normalization": 3.7723775194402895,
+          "conditional_normalization_sd": 0.32761464463832796,
+          "chi2_nominal_normalization": 77.09553364411444,
+          "chi2_fitted_normalization": 5.484799921629036,
+          "nominal_dof_after_fit": 5
+        }
+      },
+      "outer": {
+        "0.0": {
+          "normalization": 3.1444946873485056,
+          "conditional_normalization_sd": 0.4212507072484816,
+          "chi2_nominal_normalization": 26.03742304273098,
+          "chi2_fitted_normalization": 0.12138174665967846,
+          "nominal_dof_after_fit": 3
+        },
+        "0.5": {
+          "normalization": 3.1253359673139447,
+          "conditional_normalization_sd": 0.48152001951776724,
+          "chi2_nominal_normalization": 19.631266769526277,
+          "chi2_fitted_normalization": 0.14958306971649296,
+          "nominal_dof_after_fit": 3
+        },
+        "1.0": {
+          "normalization": 3.103490611500701,
+          "conditional_normalization_sd": 0.5162976193466885,
+          "chi2_nominal_normalization": 16.807445150442486,
+          "chi2_fitted_normalization": 0.20848390684320992,
+          "nominal_dof_after_fit": 3
+        }
+      }
+    },
+    "radial_published_parameters": {
+      "inner": {
+        "0.0": {
+          "normalization": 5.403341293664037,
+          "conditional_normalization_sd": 0.34459323745784903,
+          "chi2_nominal_normalization": 167.63691562928992,
+          "chi2_fitted_normalization": 4.350071501662103,
+          "nominal_dof_after_fit": 5
+        },
+        "0.5": {
+          "normalization": 5.520252225611738,
+          "conditional_normalization_sd": 0.48299016914778564,
+          "chi2_nominal_normalization": 93.8292921543834,
+          "chi2_fitted_normalization": 6.240456113649156,
+          "nominal_dof_after_fit": 5
+        },
+        "1.0": {
+          "normalization": 5.831477517894567,
+          "conditional_normalization_sd": 0.5185453016240478,
+          "chi2_nominal_normalization": 98.41706834177815,
+          "chi2_fitted_normalization": 11.603717654115762,
+          "nominal_dof_after_fit": 5
+        }
+      },
+      "outer": {
+        "0.0": {
+          "normalization": 8.000106957493399,
+          "conditional_normalization_sd": 1.071918344798236,
+          "chi2_nominal_normalization": 42.78766476596912,
+          "chi2_fitted_normalization": 0.14091433662396766,
+          "nominal_dof_after_fit": 3
+        },
+        "0.5": {
+          "normalization": 7.9126386394543955,
+          "conditional_normalization_sd": 1.2191614530705805,
+          "chi2_nominal_normalization": 32.30273666372731,
+          "chi2_fitted_normalization": 0.1538999086655395,
+          "nominal_dof_after_fit": 3
+        },
+        "1.0": {
+          "normalization": 7.821014772052506,
+          "conditional_normalization_sd": 1.3007245091725081,
+          "chi2_nominal_normalization": 27.686927698644705,
+          "chi2_fitted_normalization": 0.18726715472666258,
+          "nominal_dof_after_fit": 3
+        }
+      }
+    }
+  },
+  "qualification": "Original attenuated hadronic intensity only, evaluated at WCDA effective energies above 1 TeV. Geometric masks on NSIDE 16 models, no WCDA exposure weighting, energy migration, source-population component or collaboration covariance."
+}

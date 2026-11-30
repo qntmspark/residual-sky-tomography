@@ -1,0 +1,245 @@
+{
+  "evidence_type": "public DR2 detector-response and conditional RA score calibration",
+  "true_neutrino_energy_GeV": [
+    10000.0,
+    100000.0
+  ],
+  "binned_grid": [
+    24,
+    3,
+    3,
+    72
+  ],
+  "seasons": 14,
+  "included_events": 1643355,
+  "response": {
+    "IC40": {
+      "proposal_draws": 700000,
+      "unsupported_draws": 4,
+      "importance_ess": {
+        "pi0": 143661.68758401292,
+        "nfw": 593583.7468583654,
+        "isotropic": 697277.2574316056,
+        "kra5": 36748.64934296712,
+        "kra50": 34477.24095004082,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          0.9999999999999999,
+          -0.010480353361663062,
+          -0.12253081812620782
+        ],
+        [
+          -0.010480353361663062,
+          0.9999999999999998,
+          0.3458714667957632
+        ],
+        [
+          -0.12253081812620782,
+          0.34587146679576314,
+          0.9999999999999998
+        ]
+      ]
+    },
+    "IC59": {
+      "proposal_draws": 700000,
+      "unsupported_draws": 9,
+      "importance_ess": {
+        "pi0": 137300.28463978108,
+        "nfw": 586418.7167498958,
+        "isotropic": 697334.2149322286,
+        "kra5": 31903.979102136014,
+        "kra50": 29854.895719413962,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          0.07749646747685097,
+          -0.05302698818171791
+        ],
+        [
+          0.07749646747685097,
+          1.0,
+          0.3829094127069028
+        ],
+        [
+          -0.053026988181717916,
+          0.3829094127069028,
+          1.0
+        ]
+      ]
+    },
+    "IC79": {
+      "proposal_draws": 700000,
+      "unsupported_draws": 1,
+      "importance_ess": {
+        "pi0": 138394.79770416763,
+        "nfw": 587883.1594931124,
+        "isotropic": 697378.7161712474,
+        "kra5": 32147.22241896955,
+        "kra50": 30124.041751868088,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          -0.05306846465528992,
+          -0.04006691294412907
+        ],
+        [
+          -0.05306846465528992,
+          1.0,
+          0.038567322145065135
+        ],
+        [
+          -0.04006691294412907,
+          0.038567322145065135,
+          1.0
+        ]
+      ]
+    },
+    "IC86": {
+      "proposal_draws": 700000,
+      "unsupported_draws": 0,
+      "importance_ess": {
+        "pi0": 139813.31378428623,
+        "nfw": 588300.4241435012,
+        "isotropic": 697361.8270624237,
+        "kra5": 32486.61103485754,
+        "kra50": 30133.52104408065,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          -0.04547259742818786,
+          -0.12806048191076658
+        ],
+        [
+          -0.04547259742818785,
+          1.0,
+          0.4339490309995182
+        ],
+        [
+          -0.12806048191076658,
+          0.4339490309995182,
+          1.0
+        ]
+      ]
+    }
+  },
+  "template_metrics": {
+    "pi0": {
+      "effective_information_per_added_event_squared": 1.1486222628293264e-05,
+      "ra_identifiable_fraction_reco": 0.718475574307078,
+      "ra_identifiable_fraction_true_direction": 0.726515756441146,
+      "expected_events_for_local_unit_signal_to_noise": 295.06071141308416,
+      "observed_unadjusted_score_as_local_z": -0.27675249034500826,
+      "holdout_null_rejection_fraction": 0.05714285714285714,
+      "conditional_250_event_injection_rejection_fraction": 0.21142857142857144
+    },
+    "kra5": {
+      "effective_information_per_added_event_squared": 3.620639903298792e-05,
+      "ra_identifiable_fraction_reco": 0.8960610031926584,
+      "ra_identifiable_fraction_true_direction": 0.9006659289188378,
+      "expected_events_for_local_unit_signal_to_noise": 166.19093578598384,
+      "observed_unadjusted_score_as_local_z": -0.44923491369702084,
+      "holdout_null_rejection_fraction": 0.07428571428571429,
+      "conditional_250_event_injection_rejection_fraction": 0.49714285714285716
+    },
+    "kra50": {
+      "effective_information_per_added_event_squared": 3.878108043961321e-05,
+      "ra_identifiable_fraction_reco": 0.9000767088638443,
+      "ra_identifiable_fraction_true_direction": 0.9047629118182835,
+      "expected_events_for_local_unit_signal_to_noise": 160.5794802260073,
+      "observed_unadjusted_score_as_local_z": -0.48852778548894304
+    },
+    "nfw": {
+      "effective_information_per_added_event_squared": 5.946241289477122e-07,
+      "ra_identifiable_fraction_reco": 0.12879981445213123,
+      "ra_identifiable_fraction_true_direction": 0.12889008889847672,
+      "expected_events_for_local_unit_signal_to_noise": 1296.8171219117671,
+      "observed_unadjusted_score_as_local_z": -1.7315838548395388,
+      "holdout_null_rejection_fraction": 0.06857142857142857,
+      "conditional_250_event_injection_rejection_fraction": 0.06857142857142857
+    },
+    "isotropic": {
+      "effective_information_per_added_event_squared": 0.0,
+      "ra_identifiable_fraction_reco": 0.0,
+      "ra_identifiable_fraction_true_direction": 0.0,
+      "expected_events_for_local_unit_signal_to_noise": null,
+      "observed_unadjusted_score_as_local_z": null
+    },
+    "ngc1068_point": {
+      "effective_information_per_added_event_squared": 0.001138696107511582,
+      "ra_identifiable_fraction_reco": 0.9839814480299574,
+      "ra_identifiable_fraction_true_direction": 0.9861111111111113,
+      "expected_events_for_local_unit_signal_to_noise": 29.634396134285165,
+      "observed_unadjusted_score_as_local_z": 1.13586211802242
+    },
+    "ngc1068_narrow": {
+      "effective_information_per_added_event_squared": 0.0011347982277898254,
+      "ra_identifiable_fraction_reco": 0.9839127167600012,
+      "ra_identifiable_fraction_true_direction": 0.9861111111111113,
+      "expected_events_for_local_unit_signal_to_noise": 29.685247592921503,
+      "observed_unadjusted_score_as_local_z": 1.131990885190716
+    },
+    "ngc1068_extended": {
+      "effective_information_per_added_event_squared": 0.0004168085408647658,
+      "ra_identifiable_fraction_reco": 0.9664936247539901,
+      "ra_identifiable_fraction_true_direction": 0.9673228850963422,
+      "expected_events_for_local_unit_signal_to_noise": 48.981456519561476,
+      "observed_unadjusted_score_as_local_z": 0.5243900654260872
+    }
+  },
+  "projected_cosines": {
+    "labels": [
+      "pi0",
+      "kra5",
+      "kra50",
+      "nfw"
+    ],
+    "matrix": [
+      [
+        1.0000000000000002,
+        0.8749809843130373,
+        0.866122726066255,
+        0.18284395521757546
+      ],
+      [
+        0.8749809843130373,
+        1.0000000000000007,
+        0.9992750663741515,
+        0.24536256231728557
+      ],
+      [
+        0.866122726066255,
+        0.9992750663741515,
+        0.9999999999999988,
+        0.24534103344736913
+      ],
+      [
+        0.18284395521757546,
+        0.24536256231728557,
+        0.24534103344736913,
+        0.9999999999999994
+      ]
+    ]
+  },
+  "gaussian_extended_validation": {
+    "l1_point_vs_0p08deg": 0.01292912786487242,
+    "l1_point_vs_3deg": 0.9280000555680799,
+    "qualification": "Common local declination-selected response draws, uniform position angle, 5-degree RA bins. This is a shape check; the public NGC 1068 unbinned likelihood is validated separately."
+  },
+  "limitations": "Binned conditional signal-score benchmark. Empirical group totals fix the RA-invariant background. Azimuth symmetry and piecewise response interpolation are assumptions. Finite response Monte Carlo, resolution and conditional-injection clipping limit diffuse flux inference."
+}

@@ -1,0 +1,215 @@
+{
+  "training_alternatives": [
+    "trial_base_halo_low",
+    "trial_radial_diffusion_low"
+  ],
+  "held_out_alternatives": [
+    "trial_base_lorimer",
+    "trial_radial_slope_high"
+  ],
+  "null_calibration_realizations": 400,
+  "realizations_per_test_family": 480,
+  "evidence_type": "Conditional simulation with physically propagated and LAT-folded hadronic alternatives",
+  "qualification": "Fixed training and held-out DRAGON2 variants. Each replicate varies foreground scales and slopes and draws new counts. Hadronic template normalizations match the fitted baseline; nonhadronic components share the same baseline. Model-level generalization is limited by the number of configurations.",
+  "methods": {
+    "matched": {
+      "score_limit": 2.135253285640806,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.04583333333333333
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.8833333333333333,
+          "correct_characterization_fraction": 0.2
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "angular": {
+      "score_limit": 2.157391351812682,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.035416666666666666
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.8354166666666667,
+          "correct_characterization_fraction": 0.19166666666666668
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "joint_gas": {
+      "score_limit": 2.1267831572325937,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.052083333333333336
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.8833333333333333,
+          "correct_characterization_fraction": 0.19583333333333333
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "shift_+137": {
+      "score_limit": 2.116791421551021,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.04791666666666667
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.875,
+          "correct_characterization_fraction": 0.2
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "shift_+33": {
+      "score_limit": 2.105581876532076,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.052083333333333336
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.89375,
+          "correct_characterization_fraction": 0.19791666666666666
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "shift_+55": {
+      "score_limit": 2.144327236078983,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.041666666666666664
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.8854166666666666,
+          "correct_characterization_fraction": 0.18541666666666667
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "shift_+91": {
+      "score_limit": 2.137233101746697,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.05
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.875,
+          "correct_characterization_fraction": 0.20208333333333334
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "shift_-133": {
+      "score_limit": 2.0694117783207178,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.05416666666666667
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.8854166666666666,
+          "correct_characterization_fraction": 0.19791666666666666
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "shift_-29": {
+      "score_limit": 2.064452030123726,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.058333333333333334
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.8958333333333334,
+          "correct_characterization_fraction": 0.19791666666666666
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "shift_-51": {
+      "score_limit": 2.1324639863736534,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.05
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.88125,
+          "correct_characterization_fraction": 0.18958333333333333
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    },
+    "shift_-87": {
+      "score_limit": 2.13092775266913,
+      "test_sets": {
+        "null": {
+          "rejection_fraction": 0.04583333333333333
+        },
+        "trial_base_lorimer": {
+          "rejection_fraction": 0.8770833333333333,
+          "correct_characterization_fraction": 0.19375
+        },
+        "trial_radial_slope_high": {
+          "rejection_fraction": 1.0,
+          "correct_characterization_fraction": 1.0
+        }
+      }
+    }
+  },
+  "paired_joint_gas_minus_matched": {
+    "null": {
+      "difference": 0.00625,
+      "interval95": [
+        -0.0008077601318925483,
+        0.013307760131892549
+      ]
+    },
+    "trial_base_lorimer": {
+      "difference": 0.0,
+      "interval95": [
+        -0.0057807301130759145,
+        0.0057807301130759145
+      ]
+    },
+    "trial_radial_slope_high": {
+      "difference": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

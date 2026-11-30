@@ -1,0 +1,27 @@
+{
+  "tile_center_galactic_deg": [
+    60,
+    0
+  ],
+  "tile_size_deg": [
+    24,
+    24
+  ],
+  "trim_each_side_pixels": 4,
+  "observed_counts_match_exactly": true,
+  "components": {
+    "base_min_hadronic_hi": {
+      "relative_count_difference": -0.000272234552445183,
+      "max_absolute_relative_difference_in_any_energy_bin": 0.003894871749150264,
+      "sum_absolute_count_difference_fraction": 0.0007710025654361824,
+      "counts_in_small_interior": 341.54816722776013
+    },
+    "catalog_extended": {
+      "relative_count_difference": 0.14205220398885876,
+      "max_absolute_relative_difference_in_any_energy_bin": 0.14595542981225873,
+      "sum_absolute_count_difference_fraction": 0.14256134824010683,
+      "counts_in_small_interior": 0.013700007685790676
+    }
+  },
+  "qualification": "Comparison at one sky position only; tests projection and finite model boundaries."
+}

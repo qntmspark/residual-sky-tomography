@@ -1,0 +1,81 @@
+\documentclass[fleqn,usenatbib]{mnras}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\hypersetup{hypertexnames=false}
+\graphicspath{{../results/cycle2/}}
+\title[Foreground robustness of residual-sky tomography]{Residual-sky tomography of the Milky Way: foreground robustness and identifiability in Galactic emission}
+\author[Research working draft]{Author list and affiliations pending}
+\date{Working draft, 30 November 2026}
+\pubyear{2026}
+\begin{document}
+\maketitle
+\input{cycle2_results}
+\begin{abstract}
+We test physically informed graph statistics on Galactic gamma-ray counts and on stochastic simulations of competing emission mechanisms. The study uses separate astronomical gas tracers, public detector responses, and a profiled Poisson analysis of Fermi Large Area Telescope (LAT) observations. \CycleTwoAbstract{} An explicit detector-space construction identifies a limit to the interpretation of either graph or likelihood detection when physical alternatives give identical count distributions. We use the public IceTracks joint smearing matrices to quantify conditional anisotropic information after right-ascension background estimation. This working draft records the scope of the response checks, the model assumptions, and the outstanding requirements for a joint physical inference.
+\end{abstract}
+\begin{keywords}
+Galaxy: general -- gamma-rays: diffuse background -- neutrinos -- methods: data analysis
+\end{keywords}
+
+\section{Introduction}
+The Galactic plane is detected in high-energy neutrinos and its diffuse gamma-ray spectrum extends into the very-high-energy regime \citep{IceCube2023,LHAASO2025}. Hadronic interactions in the interstellar medium, variations in cosmic-ray transport, and unresolved accelerators can all produce structured emission. An excess over a baseline foreground is insufficient to assign a physical origin. Different transport realizations and nuisance models can be compared through their predicted detector counts, with graph operators used to diagnose where the residual spatial structure departs from a foreground model.
+
+\section{Observations and response}
+We select Pass 8 LAT events using SOURCE class 128, FRONT and BACK event type mask 3, a zenith limit of $90^\circ$, and good-time intervals with positive data quality and nominal configuration. The Galactic analysis window covers $|l|<90^\circ$ and $|b|<12^\circ$ on a one-degree Galactic CAR grid. The archival analysis uses 16 logarithmic energy bins over $3.16$--$316$ GeV. Exposure and point-spread-function folding use the P8R3 SOURCE V3 calibration; the astrophysical components include numerical energy migration with two padded bins. The matched isotropic response uses the tabulated LAT isotropic spectrum, with migration disabled for this component.
+
+The two baseline families use released Base Min and Gamma-Optimized Min calculations \citep{HERMES,DelaTorre}. We carry distinct H~\textsc{i}- and H$_2$-related hadronic templates, inverse Compton, and bremsstrahlung. The source model uses the 4FGL-DR4 XML and its matched extended-source products. Spectral shapes are held fixed within each catalog group and the likelihood fits group normalizations. A broad bipolar nuisance basis represents uncertainty in emission associated with the inner Galactic lobes. Its geometry, spectrum and fitted amplitude are model-dependent. Rebinning and positivity checks are performed in count space and the baseline amplitudes are fit directly to the ungrouped count cube. Source-selection sensitivity is tested using a fixed catalog-dominance mask.
+
+Original conventional and radial-diffusion maps come from propagated cylindrical DRAGON2 grids and HERMES line-of-sight calculations \citep{Evoli,Dundovic}. We use contemporaneously pinned source and runtime versions. The two particle-production channels share the proton and helium grids, atomic and molecular gas rings, and AAfrag interaction family. The gamma-ray model adds inverse Compton on the microwave and interstellar radiation fields and electron bremsstrahlung. Photons in the high-energy calculation include pair-production attenuation. The propagated lepton spectra, gas-ring conversion and spatial sampling introduce uncertainties relevant to the interpretation of individual fitted components.
+
+Working response validation includes an independent numerical integration of exposure times isotropic intensity times solid angle. A separate wide-to-tile comparison tests spatial coordinates, count conservation and one structured diffuse prediction. Historical calibration checks retain the released blazar result and explicitly track the mismatch between the model in the tutorial console and the downloadable fitted XML.
+
+\section{Likelihood, graph and identifiability}
+For independent count bins, the model is $n_i\sim\mathrm{Poisson}(\mu_i)$ with mean $\mu_i=\sum_j a_jt_{ij}$ and $a_j\geq0$. At an interior optimum, a whitened local signal derivative $s$ can only be measured in the complement of the whitened foreground tangent space with basis matrix $X$. Define
+\begin{equation}
+P=I-XX^+,\qquad I_{\mathrm{eff}}=s^\mathsf{T}Ps .
+\end{equation}
+The singular-value decomposition constructs an orthonormal basis for the range of $X$ without materializing $P$. Boundary constraints and spatially dependent response uncertainties complicate this local approximation.
+
+Writing $r=m+\epsilon$ with $\epsilon$ a centred Gaussian vector of covariance $C$, Wick's identity gives
+\begin{align}
+\mathbb{E}(r^\mathsf{T}Lr)&=\mathrm{tr}(LC)+m^\mathsf{T}Lm,\\
+\mathrm{var}(r^\mathsf{T}Lr)&=2\mathrm{tr}(LCLC)+4m^\mathsf{T}LCLm .
+\end{align}
+The cross covariance between the centred quadratic and linear terms vanishes because all odd centred Gaussian moments are zero. A mean shift of size $a$ contributes at order $a^2$ to this quadratic diagnostic. A fixed matched linear score has a mean shift of order $a$. Smoothing and foreground profiling can reduce either response. Our low-count calibration draws Poisson counts on the detector grid.
+
+The graph comparison includes the original family of quadratic roughness diagnostics, multiscale diffusion-polynomial energies, a graph-regularized score bank, localized nuisance-orthogonal graph energy, and cross-split bilinear forms. For independent centred split errors, $\mathbb{E}(r_1^\mathsf{T}Lr_2)=m_1^\mathsf{T}Lm_2$. Shared foreground errors or fitted quantities add $\mathrm{tr}(L\,\mathrm{Cov}(r_2,r_1))$. The calibration therefore preserves foreground draws shared by both simulated splits.
+
+A detector-space limit follows directly from the Poisson law. For positive means,
+\begin{equation}
+D_{\mathrm{KL}}(\mu_1\Vert\mu_2)=\sum_i\left[
+\mu_{1i}\ln\frac{\mu_{1i}}{\mu_{2i}}+\mu_{2i}-\mu_{1i}\right] .
+\end{equation}
+If the means agree bin by bin, the probability laws agree and the likelihood ratio is one for every observation in their common support. The same condition gives zero information for all functions of these data, including external-graph statistics evaluated on the counts. An additional independent data channel adds its own KL term and can lift this degeneracy only if the two physical predictions differ in that channel after nuisance treatment.
+
+\section{Archival and held-out results}
+\CycleTwoResults{}
+
+\CycleTwoFigures{}
+
+\section{Scope}
+The Fermi comparisons are conditioned on the diffuse families and catalog spectral shapes. Foreground flexibility and extended sources must be propagated to any physical attribution. In the IceTracks analysis we sample the joint reconstructed energy, opening angle and angular uncertainty cells, correlate those draws through season-dependent acceptance, and assess anisotropy in reconstructed space. The conditional limits concern anisotropic shape sensitivity. The cascade and track products are evaluated separately because their statistical independence has yet to be established. A joint Galactic source-population or dark-matter inference remains outside the evidence of this draft.
+
+\section*{Data availability}
+Source archives and checksum manifests are identified in the research repository. Derived FITS products and numerical comparison outputs are included where authorized. The working benchmark and current scientific acceptance gates are maintained in the accompanying research status report.
+
+\begin{thebibliography}{}
+\bibitem[Abbasi et al.(2023)]{IceCube2023}
+Abbasi R. et al., 2023, Science, 380, 1338. \href{https://doi.org/10.1126/science.adc9818}{doi:10.1126/science.adc9818}
+\bibitem[Aharonian et al.(2025)]{LHAASO2025}
+Aharonian F. et al., 2025, Phys. Rev. Lett., 134, 081002. \href{https://doi.org/10.1103/PhysRevLett.134.081002}{doi:10.1103/PhysRevLett.134.081002}
+\bibitem[De la Torre Luque et al.(2023)]{HERMES}
+De la Torre Luque P. et al., 2023, A\&A, 672, A58. \href{https://doi.org/10.1051/0004-6361/202243714}{doi:10.1051/0004-6361/202243714}
+\bibitem[De la Torre Luque et al.(2025)]{DelaTorre}
+De la Torre Luque P., Gaggero D., Grasso D., Marinelli A., Rocamora M., 2025, JCAP, 12, 041. \href{https://doi.org/10.1088/1475-7516/2025/12/041}{doi:10.1088/1475-7516/2025/12/041}
+\bibitem[Dundovic et al.(2021)]{Dundovic}
+Dundovi\'c A. et al., 2021, A\&A, 653, A18. \href{https://doi.org/10.1051/0004-6361/202140801}{doi:10.1051/0004-6361/202140801}
+\bibitem[Evoli et al.(2017)]{Evoli}
+Evoli C. et al., 2017, JCAP, 02, 015. \href{https://arxiv.org/abs/1607.07886}{arXiv:1607.07886}
+\end{thebibliography}
+\bsp
+\label{lastpage}
+\end{document}

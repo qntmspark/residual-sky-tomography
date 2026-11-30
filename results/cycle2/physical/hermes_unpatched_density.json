@@ -1,0 +1,587 @@
+{
+  "path_basename": "model.fits.gz",
+  "flux_units": "GeV^-1 m^-2 s^-1 sr^-1",
+  "density_conversion": "J_n = c (GeV in joules) n_J/(4 pi), where J_n is per GeV",
+  "max_relative_error": 1.5442802871121968,
+  "median_relative_error": 0.33623242377203494,
+  "meets_tolerance": false,
+  "required_relative_tolerance": 2e-06,
+  "comparison": [
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 253.1948938369751,
+      "hermes_density_reconverted_to_flux": 15.095607563070036,
+      "fractional_difference": -0.9403794944901627
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 251.71711349487305,
+      "hermes_density_reconverted_to_flux": 123.0826855577668,
+      "fractional_difference": -0.5110277412255733
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 534.3817337354025,
+      "hermes_density_reconverted_to_flux": 450.4349546289574,
+      "fractional_difference": -0.15709140827034898
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 601.0163050333659,
+      "hermes_density_reconverted_to_flux": 604.5188621765492,
+      "fractional_difference": 0.005827723996587423
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 293.014989121755,
+      "hermes_density_reconverted_to_flux": 327.7414502121941,
+      "fractional_difference": 0.11851428213458867
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 31.57575809955597,
+      "hermes_density_reconverted_to_flux": 71.55437804130071,
+      "fractional_difference": 1.266117501144238
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 248.93167121201355,
+      "hermes_density_reconverted_to_flux": 15.515291601081245,
+      "fractional_difference": -0.9376724884963836
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 247.52292329808046,
+      "hermes_density_reconverted_to_flux": 125.21348403359563,
+      "fractional_difference": -0.49413378621580517
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 525.1274284533312,
+      "hermes_density_reconverted_to_flux": 457.70151957105907,
+      "fractional_difference": -0.12839913748337817
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 588.4562882391754,
+      "hermes_density_reconverted_to_flux": 618.4120914782364,
+      "fractional_difference": 0.05090574072833373
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 288.39546555046286,
+      "hermes_density_reconverted_to_flux": 333.14649408932115,
+      "fractional_difference": 0.15517244161048657
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 30.73609491567201,
+      "hermes_density_reconverted_to_flux": 73.02185098497222,
+      "fractional_difference": 1.3757686584882045
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 221.45664163648993,
+      "hermes_density_reconverted_to_flux": 13.843643453369609,
+      "fractional_difference": -0.9374882444208051
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 220.55208123137658,
+      "hermes_density_reconverted_to_flux": 115.66789351308603,
+      "fractional_difference": -0.4755529266951634
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 466.02704910351065,
+      "hermes_density_reconverted_to_flux": 424.6472952754361,
+      "fractional_difference": -0.08879260100390352
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 512.9392429036277,
+      "hermes_density_reconverted_to_flux": 559.3702369830708,
+      "fractional_difference": 0.09051948105317148
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 259.44879749245194,
+      "hermes_density_reconverted_to_flux": 309.36357541873303,
+      "fractional_difference": 0.19238777904813084
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 3.081404314917272,
+      "fits_flux": 26.26979120188624,
+      "hermes_density_reconverted_to_flux": 66.81270738981091,
+      "fractional_difference": 1.5433284519221298
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 24.590432584285736,
+      "hermes_density_reconverted_to_flux": 1.4661577925458689,
+      "fractional_difference": -0.9403769011577778
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 24.449644684791565,
+      "hermes_density_reconverted_to_flux": 11.949455165502274,
+      "fractional_difference": -0.5112626248947002
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 51.969719795386,
+      "hermes_density_reconverted_to_flux": 43.75865520486738,
+      "fractional_difference": -0.1579970918228352
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 58.70011124610901,
+      "hermes_density_reconverted_to_flux": 58.95543895269549,
+      "fractional_difference": 0.00434969714990791
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 28.53565303683281,
+      "hermes_density_reconverted_to_flux": 31.91756207929693,
+      "fractional_difference": 0.11851521456680425
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 3.0688535422086716,
+      "hermes_density_reconverted_to_flux": 6.945629801839337,
+      "fractional_difference": 1.263265322476265
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 24.17108931752229,
+      "hermes_density_reconverted_to_flux": 1.5075453121472158,
+      "fractional_difference": -0.9376302287272442
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 24.036892091537126,
+      "hermes_density_reconverted_to_flux": 12.159070321415276,
+      "fractional_difference": -0.49414964816952256
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 51.055718807662814,
+      "hermes_density_reconverted_to_flux": 44.47567217181601,
+      "fractional_difference": -0.12887971787519373
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 57.44250094631984,
+      "hermes_density_reconverted_to_flux": 60.34017954361468,
+      "fractional_difference": 0.05044485441194021
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 28.072846281679038,
+      "hermes_density_reconverted_to_flux": 32.46084469304567,
+      "fractional_difference": 0.15630757092950492
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 2.986057337888283,
+      "hermes_density_reconverted_to_flux": 7.090672361849371,
+      "fractional_difference": 1.3745935055834664
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 21.470222555776232,
+      "hermes_density_reconverted_to_flux": 1.342775044738162,
+      "fractional_difference": -0.9374587272558612
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 21.38449153157967,
+      "hermes_density_reconverted_to_flux": 11.22051869124479,
+      "fractional_difference": -0.47529644674156385
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 45.22669574264963,
+      "hermes_density_reconverted_to_flux": 41.21740371633672,
+      "fractional_difference": -0.08864879382581281
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 49.912199986199454,
+      "hermes_density_reconverted_to_flux": 54.466493875192825,
+      "fractional_difference": 0.09124610596713062
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 25.186092763755394,
+      "hermes_density_reconverted_to_flux": 30.079123468468193,
+      "fractional_difference": 0.1942751005727345
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9.201023981873934,
+      "fits_flux": 2.5459341583289152,
+      "hermes_density_reconverted_to_flux": 6.477570091321842,
+      "fractional_difference": 1.5442802871121968
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.03959595423657447,
+      "hermes_density_reconverted_to_flux": 0.0023701223754859515,
+      "fractional_difference": -0.940142309456033
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.03937647060956806,
+      "hermes_density_reconverted_to_flux": 0.019234026567879637,
+      "fractional_difference": -0.5115350291652098
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.08384682921653924,
+      "hermes_density_reconverted_to_flux": 0.07050663642458299,
+      "fractional_difference": -0.1591019352384148
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.09538380725619694,
+      "hermes_density_reconverted_to_flux": 0.09555747269709364,
+      "fractional_difference": 0.0018207014994719114
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.04629304962678968,
+      "hermes_density_reconverted_to_flux": 0.051781206892072565,
+      "fractional_difference": 0.11855251078785924
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.004964184277923778,
+      "hermes_density_reconverted_to_flux": 0.011212545675449308,
+      "fractional_difference": 1.2586884466220596
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.03891209913033682,
+      "hermes_density_reconverted_to_flux": 0.0024380031428158384,
+      "fractional_difference": -0.937345884768393
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.038702963048939554,
+      "hermes_density_reconverted_to_flux": 0.019575917452998987,
+      "fractional_difference": -0.49420106599472985
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.08234723669327987,
+      "hermes_density_reconverted_to_flux": 0.0716815498811382,
+      "fractional_difference": -0.12952088303665038
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.09327456721505073,
+      "hermes_density_reconverted_to_flux": 0.09786196423742868,
+      "fractional_difference": 0.04918164896762699
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.0455141755313344,
+      "hermes_density_reconverted_to_flux": 0.05270036921409532,
+      "fractional_difference": 0.15788913231688803
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.004828408706743328,
+      "hermes_density_reconverted_to_flux": 0.011451215516022076,
+      "fractional_difference": 1.3716334327765944
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.034514406609991055,
+      "hermes_density_reconverted_to_flux": 0.0021680313455601824,
+      "fractional_difference": -0.9371847423002604
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.03438174142701175,
+      "hermes_density_reconverted_to_flux": 0.01804688891326282,
+      "fractional_difference": -0.47510253511811884
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.07280902585484975,
+      "hermes_density_reconverted_to_flux": 0.06635261738169541,
+      "fractional_difference": -0.0886759353988016
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.08073417617212439,
+      "hermes_density_reconverted_to_flux": 0.08811861575138395,
+      "fractional_difference": 0.09146609192513488
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.04069383810992745,
+      "hermes_density_reconverted_to_flux": 0.04869568736112461,
+      "fractional_difference": 0.19663540287307207
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 98.44470485904041,
+      "fits_flux": 0.00410767864944212,
+      "hermes_density_reconverted_to_flux": 0.0104441116699777,
+      "fractional_difference": 1.542582456248411
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.0458088789698792e-07,
+      "hermes_density_reconverted_to_flux": 1.247538761154491e-08,
+      "fractional_difference": -0.9390197797077379
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.0343165529901341e-07,
+      "hermes_density_reconverted_to_flux": 9.931305577343334e-08,
+      "fractional_difference": -0.5118111995527032
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 4.337223674118669e-07,
+      "hermes_density_reconverted_to_flux": 3.64319908260366e-07,
+      "fractional_difference": -0.1600158635249624
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 4.953798688589473e-07,
+      "hermes_density_reconverted_to_flux": 4.951945667891282e-07,
+      "fractional_difference": -0.000374060557296977
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.4050726964800855e-07,
+      "hermes_density_reconverted_to_flux": 2.688515647181802e-07,
+      "fractional_difference": 0.1178521344142928
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.0,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.615139062939198e-08,
+      "hermes_density_reconverted_to_flux": 5.82658814073527e-08,
+      "fractional_difference": 1.2280222965224157
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.009707698519674e-07,
+      "hermes_density_reconverted_to_flux": 1.2839319308962802e-08,
+      "fractional_difference": -0.9361134989012577
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 1.9988346597765764e-07,
+      "hermes_density_reconverted_to_flux": 1.0111807539389874e-07,
+      "fractional_difference": -0.4941148588788159
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 4.257724910801546e-07,
+      "hermes_density_reconverted_to_flux": 3.7054039903034363e-07,
+      "fractional_difference": -0.1297220774167233
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 4.840512241995077e-07,
+      "hermes_density_reconverted_to_flux": 5.0752370597198e-07,
+      "fractional_difference": 0.04849173103794847
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.3631801564850723e-07,
+      "hermes_density_reconverted_to_flux": 2.7380961148761596e-07,
+      "fractional_difference": 0.15864891102874135
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.12,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.5423511164666794e-08,
+      "hermes_density_reconverted_to_flux": 5.9537348098186005e-08,
+      "fractional_difference": 1.3418224065340785
+    },
+    {
+      "r_kpc": 0.0,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 1.7807234533057773e-07,
+      "hermes_density_reconverted_to_flux": 1.140382010363118e-08,
+      "fractional_difference": -0.9359596231382203
+    },
+    {
+      "r_kpc": 0.35294117647058826,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 1.7740431309654033e-07,
+      "hermes_density_reconverted_to_flux": 9.311629746746847e-08,
+      "fractional_difference": -0.4751181871390229
+    },
+    {
+      "r_kpc": 1.7,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 3.7594002495667114e-07,
+      "hermes_density_reconverted_to_flux": 3.425816067388243e-07,
+      "fractional_difference": -0.08873335107559122
+    },
+    {
+      "r_kpc": 4.4,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 4.1789866638310637e-07,
+      "hermes_density_reconverted_to_flux": 4.559433184939211e-07,
+      "fractional_difference": 0.09103798401677005
+    },
+    {
+      "r_kpc": 8.3,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.108472663442896e-07,
+      "hermes_density_reconverted_to_flux": 2.52460570398689e-07,
+      "fractional_difference": 0.19736231242595106
+    },
+    {
+      "r_kpc": 11.647058823529413,
+      "z_kpc": 0.75,
+      "kinetic_energy_GeV_per_nucleon": 9391.252392194443,
+      "fits_flux": 2.1613140568642895e-08,
+      "hermes_density_reconverted_to_flux": 5.422220279716972e-08,
+      "fractional_difference": 1.5087609375861462
+    }
+  ]
+}

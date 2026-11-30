@@ -1,0 +1,10 @@
+--- a/src/cosmicrays/Dragon2D.cpp
++++ b/src/cosmicrays/Dragon2D.cpp
+@@ -89,3 +89,4 @@
+-	// Vector3d origin(-1*rmax.getValue(), -1*rmax.getValue(),
+-	// zmin.getValue());
+-	Vector3d origin(-1 * static_cast<double>(rmax), static_cast<double>(zmin), 0);
++	// Grid2D interprets its origin as the lower cell edge.
++	// DRAGON2 stores its first radius and height nodes at the FITS limits.
++	Vector3d origin(static_cast<double>(rmin - deltar / 2),
++	                static_cast<double>(zmin - deltaz / 2), 0);

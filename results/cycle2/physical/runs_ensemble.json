@@ -1,0 +1,2349 @@
+[
+  {
+    "case": "base_public_input",
+    "parameters_relative_to_released_base": {},
+    "xml_sha256": "9313d1a4d2f2e1b865303455349c4820ccefe18c5e2ee58f0e1bfe1bb2d4499f",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "8beda0910aa1e13cd7028dc7138e84a3c681b11da1c522ea104ab692a0635abe",
+    "shape_z_r_energy": [
+      41,
+      61,
+      133
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ],
+      [
+        3,
+        6,
+        0
+      ],
+      [
+        3,
+        7,
+        0
+      ],
+      [
+        3,
+        8,
+        0
+      ],
+      [
+        3,
+        9,
+        0
+      ],
+      [
+        4,
+        7,
+        0
+      ],
+      [
+        4,
+        9,
+        0
+      ],
+      [
+        4,
+        10,
+        0
+      ],
+      [
+        5,
+        10,
+        0
+      ],
+      [
+        5,
+        11,
+        0
+      ],
+      [
+        5,
+        12,
+        0
+      ],
+      [
+        5,
+        13,
+        0
+      ],
+      [
+        5,
+        14,
+        0
+      ],
+      [
+        6,
+        10,
+        0
+      ],
+      [
+        6,
+        11,
+        0
+      ],
+      [
+        6,
+        12,
+        0
+      ],
+      [
+        6,
+        13,
+        0
+      ],
+      [
+        6,
+        15,
+        0
+      ],
+      [
+        6,
+        16,
+        0
+      ],
+      [
+        7,
+        14,
+        0
+      ],
+      [
+        6,
+        14,
+        0
+      ],
+      [
+        7,
+        15,
+        0
+      ],
+      [
+        8,
+        16,
+        0
+      ],
+      [
+        8,
+        17,
+        0
+      ],
+      [
+        8,
+        18,
+        0
+      ],
+      [
+        9,
+        18,
+        0
+      ],
+      [
+        9,
+        19,
+        0
+      ],
+      [
+        10,
+        20,
+        0
+      ],
+      [
+        10,
+        21,
+        0
+      ],
+      [
+        10,
+        22,
+        0
+      ],
+      [
+        11,
+        22,
+        0
+      ],
+      [
+        11,
+        23,
+        0
+      ],
+      [
+        12,
+        24,
+        0
+      ],
+      [
+        12,
+        25,
+        0
+      ],
+      [
+        12,
+        26,
+        0
+      ],
+      [
+        13,
+        26,
+        0
+      ],
+      [
+        13,
+        26,
+        0
+      ],
+      [
+        13,
+        27,
+        0
+      ],
+      [
+        14,
+        28,
+        0
+      ],
+      [
+        14,
+        29,
+        0
+      ],
+      [
+        14,
+        30,
+        0
+      ],
+      [
+        14,
+        32,
+        0
+      ]
+    ],
+    "wall_seconds": 642.5058246209956
+  },
+  {
+    "case": "radial_published_parameters",
+    "parameters_relative_to_released_base": {
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11
+    },
+    "xml_sha256": "9c2fd3f5d179e936e652af09f90ebda5d0caad048df023983caa4fa7704dac47",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "2f66782f76109d1f20a29931ca2e1bf0881bc17408232f49525728b9e185905a",
+    "shape_z_r_energy": [
+      41,
+      61,
+      133
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ],
+      [
+        3,
+        6,
+        0
+      ],
+      [
+        3,
+        7,
+        0
+      ],
+      [
+        3,
+        8,
+        0
+      ],
+      [
+        3,
+        9,
+        0
+      ],
+      [
+        4,
+        7,
+        0
+      ],
+      [
+        4,
+        9,
+        0
+      ],
+      [
+        4,
+        10,
+        0
+      ],
+      [
+        5,
+        10,
+        0
+      ],
+      [
+        5,
+        11,
+        0
+      ],
+      [
+        5,
+        12,
+        0
+      ],
+      [
+        5,
+        13,
+        0
+      ],
+      [
+        5,
+        14,
+        0
+      ],
+      [
+        6,
+        10,
+        0
+      ],
+      [
+        6,
+        11,
+        0
+      ],
+      [
+        6,
+        12,
+        0
+      ],
+      [
+        6,
+        13,
+        0
+      ],
+      [
+        6,
+        15,
+        0
+      ],
+      [
+        6,
+        16,
+        0
+      ],
+      [
+        7,
+        14,
+        0
+      ],
+      [
+        6,
+        14,
+        0
+      ],
+      [
+        7,
+        15,
+        0
+      ],
+      [
+        8,
+        16,
+        0
+      ],
+      [
+        8,
+        17,
+        0
+      ],
+      [
+        8,
+        18,
+        0
+      ],
+      [
+        9,
+        18,
+        0
+      ],
+      [
+        9,
+        19,
+        0
+      ],
+      [
+        10,
+        20,
+        0
+      ],
+      [
+        10,
+        21,
+        0
+      ],
+      [
+        10,
+        22,
+        0
+      ],
+      [
+        11,
+        22,
+        0
+      ],
+      [
+        11,
+        23,
+        0
+      ],
+      [
+        12,
+        24,
+        0
+      ],
+      [
+        12,
+        25,
+        0
+      ],
+      [
+        12,
+        26,
+        0
+      ],
+      [
+        13,
+        26,
+        0
+      ],
+      [
+        13,
+        26,
+        0
+      ],
+      [
+        13,
+        27,
+        0
+      ],
+      [
+        14,
+        28,
+        0
+      ],
+      [
+        14,
+        29,
+        0
+      ],
+      [
+        14,
+        30,
+        0
+      ],
+      [
+        14,
+        32,
+        0
+      ]
+    ],
+    "wall_seconds": 636.5632405360084
+  },
+  {
+    "case": "trial_base",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14
+    },
+    "xml_sha256": "5461308e2c0b947ee90d2c6a7a13eb593826186213ba283cf819fb814e60a8ad",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "35decd22dc4fdab8a986e959f321e9c4eafc1cf0dbb5d285f18b0c5287291393",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 34.197330723007326
+  },
+  {
+    "case": "trial_radial",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11
+    },
+    "xml_sha256": "e83264bcff4109493fb554f46432b71b68abdd8c6d1e225d1322f1aa05e5e5d0",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "4ab00fadd5d81b42ce0c3852b8a3ddc83c337ed4dfa7f0e461dabb32f6d8592a",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 33.71812726400094
+  },
+  {
+    "case": "trial_base_fine_space",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 57,
+      "Grid/DimZ": 55,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14
+    },
+    "xml_sha256": "97f2bfb70919dad47b92bbb37b20ad492b92e5d333bcc92b113ee7edf4aab20b",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "a2a35f84de0513a6e108c6bf7695f98dcdbbc0ba786b5e923cc372a69a157509",
+    "shape_z_r_energy": [
+      55,
+      57,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 162.57961922899995
+  },
+  {
+    "case": "trial_radial_fine_space",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 57,
+      "Grid/DimZ": 55,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11
+    },
+    "xml_sha256": "2b1912026bc24dee4d388ca8dee79731d27906f807463d3864a0287109557724",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "a9f050c826ac263c6efad6e0b812ee94495928bb98d0a491da15d56c4e163a9d",
+    "shape_z_r_energy": [
+      55,
+      57,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 161.50282028500806
+  },
+  {
+    "case": "trial_base_fine_energy",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Grid/Ekfactor": 1.12
+    },
+    "xml_sha256": "03b1ca74721bc6851911cbedda40765f5e2445df8ab729bed87ef092eae09801",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "65d1d4090082b6f70c5b3bb67d8c74f09b7116edebf97708cb8c2aea6805bf66",
+    "shape_z_r_energy": [
+      35,
+      35,
+      144
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 92.3050188490015
+  },
+  {
+    "case": "trial_radial_fine_energy",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11,
+      "Grid/Ekfactor": 1.12
+    },
+    "xml_sha256": "79f7d3ef9c45c7fddd35f15101a6408b2e1b1eacfb24de18cad7fe8e33ff4070",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "7ae93e3ed59ef29d7a6dcad0754cf77320c4c9d6c18dc2887a58d796e34da9da",
+    "shape_z_r_energy": [
+      35,
+      35,
+      144
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 82.83997361001093
+  },
+  {
+    "case": "trial_base_long_integration",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 28
+    },
+    "xml_sha256": "b17498ae86ed60bddcd872ef7b496f69042ad8b49649705fe3d4e11a23708cd7",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "2cffd8b20cf9c8a4f0111e472ba297e7d76f67df1a402e5bfbbc76338879c29e",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 99.32364724999934
+  },
+  {
+    "case": "trial_radial_long_integration",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 28,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11
+    },
+    "xml_sha256": "4d0181bdfa8fd74ac2d3870aa2a0777b5d431bc00704df7254d89c774d09f9d1",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "973cf22e0947e2a52ccc1406e91d00c6059698d871cf1550e0cd27a617f849d8",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 94.71582081099041
+  },
+  {
+    "case": "trial_base_halo_low",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Grid/L": 5.8,
+      "Galaxy/Diffusion/D0_1e28": 5.3
+    },
+    "xml_sha256": "b28cc8af8e3788f241f79d54a918e391a69e50de3ae1b64c2da88c4f41f4b97b",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "3710f81506c5fb30e2290974554f00e47d69e47ed86a33eb67aa393b0d2ad5e6",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 32.010497035997105
+  },
+  {
+    "case": "trial_base_halo_high",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Grid/L": 7.6,
+      "Galaxy/Diffusion/D0_1e28": 6.94
+    },
+    "xml_sha256": "95b1da292741ace3f982f3d2b89df95274055e58dec7ef5184a6876818b4634a",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "7bae9a4315797cd12a3064544c24ad4b2b1af661fd18287ee33878238e012da6",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 36.0163041689957
+  },
+  {
+    "case": "trial_base_radius_large",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 51,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Grid/Rmax": 18
+    },
+    "xml_sha256": "ff750191b7794c35007e4e1f4d5ec46c10271459e56ed7ddd0c6257824db62fe",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "5ac0c5c2fdbca4e7b228da6cf92fc7184c435020cd7b82aabd582f7ec3017ef3",
+    "shape_z_r_energy": [
+      35,
+      51,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 38.48430334001023
+  },
+  {
+    "case": "trial_base_diffusion_low",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/D0_1e28": 5.55
+    },
+    "xml_sha256": "d6d813fdda1706a2b20c731426dd33391ec63c3407971529bd692a1ca9593501",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "1a2a09b22666307f5748ef38ca267580f008d6900e6159eeb0590465cae8256e",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 27.473894270005985
+  },
+  {
+    "case": "trial_base_diffusion_high",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/D0_1e28": 6.75
+    },
+    "xml_sha256": "487f6941e3a7bd851095d476439fe7beb3968c66d0317b1af5327645a43e9fe3",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "3d630957dfd118d0981f9631c7f6c6fd5062a20f113f192fc168d309637ed30b",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 34.023811698003556
+  },
+  {
+    "case": "trial_base_lorimer",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/SNR/@type": "Lorimer",
+      "Galaxy/SNR_Extra/@type": "Lorimer"
+    },
+    "xml_sha256": "4538f2dda457b3fffcf73ad14c2245159b49dd8cf2906a96596586aa7cc98f56",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "10980e8645db6079e9681dfa0e728543a4cbb2785dc083bf07dbf588b4cb2710",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 37.15820361301303
+  },
+  {
+    "case": "trial_base_electron_hard",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "CR/InjectionIndexElectrons/alpha_3": 2.64
+    },
+    "xml_sha256": "7532e5c0f81af0d36f63293d60b5000f55c54b4adf04e358ee055345a4b9aa8b",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "5937cac8a6c69d02e10beea142b2b7de896759e2cdfc816c3decfe353732f461",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 28.875016937003238
+  },
+  {
+    "case": "trial_radial_halo_low",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11,
+      "Grid/L": 5.8,
+      "Galaxy/Diffusion/D0_1e28": 5.3
+    },
+    "xml_sha256": "80ba4c9a145e7c1a8f54c6d4bfda839f4037b7e19434b5174045b12902825786",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "845ac5342153ee5226d007b316a64b5c28686cc2aa1f6be3bfbc9b1afcbcc17d",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 24.028948052000487
+  },
+  {
+    "case": "trial_radial_halo_high",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11,
+      "Grid/L": 7.6,
+      "Galaxy/Diffusion/D0_1e28": 6.94
+    },
+    "xml_sha256": "38379cb1e344b0d812069add51ab274a33ee9c393f2d2b2b9d980cd5ae23fb11",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "19ff83c9014b30d45cabb5d3c5a63333aafdb521784caac03e8c7aa5a68ed8e9",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 19.67659727499995
+  },
+  {
+    "case": "trial_radial_radius_large",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 51,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11,
+      "Grid/Rmax": 18
+    },
+    "xml_sha256": "b2a65fd4bc353f882ae65d8c0b9256ec0b10b4ab83259ca9b3dfdeeb8c5c0254",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "ba504771fc87939bb9f537c3cee99a0951183f4ef1860a9a5655cbda121fd9f5",
+    "shape_z_r_energy": [
+      35,
+      51,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 38.190591869002674
+  },
+  {
+    "case": "trial_radial_diffusion_low",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11,
+      "Galaxy/Diffusion/D0_1e28": 5.55
+    },
+    "xml_sha256": "b92104aef40e795f903fcff37d1511d9c33c31846e65ad607f7cf841f7c3575a",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "cc6ee8ce35968d2f71340e44c75a8d0743b0034080be5f4633db51a0df38b83f",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 23.086587755999062
+  },
+  {
+    "case": "trial_radial_diffusion_high",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11,
+      "Galaxy/Diffusion/D0_1e28": 6.75
+    },
+    "xml_sha256": "b2da69add7e3d68a4545b4641ab9050ee13a15ca645ef2e2c7d875e9518b04a9",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "3fa6847cfe7605f1830d1dfff1b0ec59d53b8d7968abf0a6b10d1cd2ce3cab90",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 16.59646172700741
+  },
+  {
+    "case": "trial_radial_lorimer",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11,
+      "Galaxy/SNR/@type": "Lorimer",
+      "Galaxy/SNR_Extra/@type": "Lorimer"
+    },
+    "xml_sha256": "70cb22a88e928a60a190a99c576defb64079df2f445119f73ccb720c4a02a711",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "28af596bdd8ea766d442313143349b72746a6d507618760f40d2d759ad47663f",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 17.01895972600323
+  },
+  {
+    "case": "trial_radial_electron_hard",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.04,
+      "Galaxy/Diffusion/deltaB": 0.17,
+      "Galaxy/Diffusion/DiffusionThreshold": 11,
+      "CR/InjectionIndexElectrons/alpha_3": 2.64
+    },
+    "xml_sha256": "250b503f5db49690299d0b482edeaf66eb858a618c88c104b0d1eded6d657ec9",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "60b3e159ca9a798081d6918e8c9d827356d69849cd9d97249c8704137eb22751",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 18.8440509189968
+  },
+  {
+    "case": "trial_radial_slope_low",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.032,
+      "Galaxy/Diffusion/deltaB": 0.2032,
+      "Galaxy/Diffusion/DiffusionThreshold": 11
+    },
+    "xml_sha256": "9ddcd3beff5b9a22ec2a24703302089d757c6ddff876f1a8871d4818384221de",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "a2374f7ae55b0185c958b97ff15edf75ec316e447fcbc385ba14344b9bca9d8e",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 19.31262435899407
+  },
+  {
+    "case": "trial_radial_slope_high",
+    "parameters_relative_to_released_base": {
+      "Grid/DimR": 35,
+      "Grid/DimZ": 35,
+      "Grid/Ekmax": 2000000.0,
+      "Grid/NuclearChain/Zmax": 2,
+      "Output/feedback": 0,
+      "Algorithm/OpSplit/Nrept": 14,
+      "Galaxy/Diffusion/VariableDelta": 1,
+      "Galaxy/Diffusion/deltaA": 0.048,
+      "Galaxy/Diffusion/deltaB": 0.1368,
+      "Galaxy/Diffusion/DiffusionThreshold": 11
+    },
+    "xml_sha256": "cc07f4c9975929d0cefabb55d0910dec364aa6ba793237e5388b3950b4619b64",
+    "density_file": "output/model.fits.gz",
+    "output_sha256": "b60b1d314ad64a09f7ada611445554e684afef49a8f5bb9b834a783856c7503e",
+    "shape_z_r_energy": [
+      35,
+      35,
+      90
+    ],
+    "species": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "wall_seconds": 15.466915694996715
+  }
+]

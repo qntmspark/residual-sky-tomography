@@ -1,0 +1,25 @@
+Test project /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes_build
+    Start  8: testGridTools
+1/3 Test  #8: testGridTools ....................   Passed    0.02 sec
+    Start  9: testHEALPix
+2/3 Test  #9: testHEALPix ......................   Passed    0.08 sec
+    Start 12: testFITS
+3/3 Test #12: testFITS .........................   Passed    0.03 sec
+
+100% tests passed, 0 tests failed out of 3
+
+Total Test time (real) =   0.15 sec
+Running main() from /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes/lib/gtest/googletest/src/gtest_main.cc
+Note: Google Test filter = CosmicRays.Dragon3D
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CosmicRays
+[ RUN      ] CosmicRays.Dragon3D
+hermes: info: reading species with Z = 1 A = 1 at HDU = 7
+hermes: info: reading species with Z = 1 A = 1 at HDU = 8
+[       OK ] CosmicRays.Dragon3D (1531 ms)
+[----------] 1 test from CosmicRays (1531 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1531 ms total)
+[  PASSED  ] 1 test.

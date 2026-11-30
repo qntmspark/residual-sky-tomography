@@ -1,0 +1,31 @@
+\newcommand{\CycleTwoAbstract}{The fitted LAT sample includes 390,096 selected photons. Held-out transport detection was 90.2\% for graph-regularized scores and 89.8\% for an independent conventional template bank. Combined graph and template classification reached 55.8\% balanced accuracy. Twenty-six DRAGON2 runs and physically normalized gamma-ray and neutrino maps test sensitivity to the propagation inputs. }
+\newcommand{\CycleTwoResults}{The fitted LAT sample has 390,096 photons across 607.6 days of selected good time. The Gamma-Optimized design lowers the fitted deviance by 1038.6 relative to Base Min when both use the same likelihood and source grouping. The families are nonnested, and this count-space difference is conditional on both template sets. Fig.~\ref{fig:lat} shows the signed Galactic atlas.
+
+In the independently generated held-out skies, balanced accuracy was 47.2\% for conventional template-bank features, 52.3\% for graph features, and 55.8\% for the combined classifier. The alternate foreground and transport classes overlap substantially. The selection-conditioned operating characteristics are tabulated separately.
+
+The reconstructed IceTracks response retains 12.9 percent of local information for the NFW morphology after the conditional right-ascension projection. The two reconstructed KRA templates have projected cosine 0.99928. These results use aggregate reconstructed bins and the public response tables.
+
+The DRAGON2 and HERMES interface was checked against independent bilinear interpolation of the released grid convention. The corrected reader gave a maximum fractional difference of 9.2e-08 across the check coordinates. Median deviations from the conventional release were 0.13\% for protons and 0.17\% for helium over the checked local energy range. The original radial prescription kept the conventional source input, and the corresponding local spectra differ from the radial release. Fig.~\ref{fig:emission} shows the original photon and neutrino predictions.
+
+Original conventional and radial maps yield fitted deviances of 72,697.1 and 75,515.9 on the same two-year observations. This comparison uses the same exposure, energy bins, fitted sky, and grouped source components. The ordering reverses relative to the released baselines. Using the published radial CO conversion gives 69,744.8 and 72,314.8. The diffuse resolution test shows substantial molecular-emission morphology sensitivity. These comparisons depend on the gas, lepton and resolution assumptions.
+
+The two original HERMES neutrino morphologies have a reconstructed projected cosine of 0.93268 over 10--100~TeV. Their normalization and the flavor conversion are left outside this conditional shape test.
+}
+\newcommand{\CycleTwoFigures}{
+\begin{figure*}
+\includegraphics[width=\textwidth]{lat104/lat_residual_atlas.pdf}
+\caption{LAT residual atlas. Each row combines four reconstructed-energy bins. The response-folded Base Min family is shown. Exposure is evaluated at channel centres.}\label{fig:lat}
+\end{figure*}
+\begin{figure*}
+\includegraphics[width=\textwidth]{simulations/held_out_classification.pdf}
+\caption{Confusion matrices for separate held-out emission families, including inconclusive assignments.}\label{fig:classification}
+\end{figure*}
+\begin{figure*}
+\includegraphics[width=\textwidth]{neutrinos/physical_template_response.pdf}
+\caption{Binned IceTracks response information and projected shape correlations. The point-source tutorial remains a separate benchmark.}\label{fig:tracks}
+\end{figure*}
+\begin{figure*}
+\includegraphics[width=\textwidth]{physical/emission_maps.pdf}
+\caption{Original Galactic emission predictions from the conventional and radial-diffusion calculations. The plotted intensity is $E^2 I$ in GeV m$^{-2}$ s$^{-1}$ sr$^{-1}$. The 30 TeV photons include pair-production absorption. The neutrino maps use the interaction-table production convention.}\label{fig:emission}
+\end{figure*}
+}

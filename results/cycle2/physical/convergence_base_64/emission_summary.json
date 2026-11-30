@@ -1,0 +1,62 @@
+{
+  "input_density_sha256": "35decd22dc4fdab8a986e959f321e9c4eafc1cf0dbb5d285f18b0c5287291393",
+  "nside": 64,
+  "energy_GeV": [
+    10.0,
+    100.0
+  ],
+  "cross_section": "aafrag",
+  "observer_radius_kpc": 8.3,
+  "attenuate_hadronic_gamma": false,
+  "cache_grid": [
+    48,
+    48,
+    24
+  ],
+  "hadronic_brems_los_steps": 360,
+  "requested_channels": [
+    "hadronic_hi",
+    "hadronic_h2"
+  ],
+  "runtime_seconds": 484.1507829159964,
+  "channels": {
+    "hadronic_hi": {
+      "file": "hadronic_hi_energy_cube.fits",
+      "sha256": "e915b250dc62dd0773b3f72af8967c3911529b9948bae015c544e909e6470718",
+      "spectral_layers": [
+        {
+          "energy_GeV": 10.0,
+          "mean": 4.491037171834115e-05,
+          "maximum": 0.0017007171409204602,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 100.0,
+          "mean": 9.251269284568219e-08,
+          "maximum": 3.5032294363190886e-06,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        }
+      ]
+    },
+    "hadronic_h2": {
+      "file": "hadronic_h2_energy_cube.fits",
+      "sha256": "9a40bfa91dac8e80d84937e2237c5129b25a8f1fd18fc23c9140eb8f9c35df29",
+      "spectral_layers": [
+        {
+          "energy_GeV": 10.0,
+          "mean": 1.0946076456793472e-05,
+          "maximum": 0.01052882056683302,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 100.0,
+          "mean": 2.2533340418152445e-08,
+          "maximum": 2.1576379367616028e-05,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        }
+      ]
+    }
+  },
+  "hermes_version": "-128-NOTFOUND",
+  "neutrino_convention": "Production summed according to selected interaction table; flavor-specific Earth flux is not inferred here."
+}

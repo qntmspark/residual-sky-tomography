@@ -1,0 +1,12 @@
+{
+  "version": "cycle2-1",
+  "source_graph": "joint_gas",
+  "ridge_strength": 0.7,
+  "spectral_steps": [3, 12],
+  "simulation_roi_stride": 2,
+  "nominal_signal_fraction": 0.055,
+  "max_background_false_positive": 0.05,
+  "development": {"seed": 20261211, "n_per_class": 160},
+  "validation": {"seed": 20261259, "n_per_class": 200},
+  "held_out": {"seed": 20261331, "n_per_class": 480}
+}

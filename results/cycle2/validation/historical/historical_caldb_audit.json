@@ -1,0 +1,91 @@
+{
+  "event_cut_classes": 128,
+  "event_cut_types": 3,
+  "archive_counts_sha256": "19908af2d4ef6068ffd09d4f991518b7615bb80bff05acec223021e698f77fd3",
+  "xml_sha256": "45f77d9bc3d658f0be87947f9c0ed4d1c31e439a89f907aa4445b3a09169c06b",
+  "caldb_resolved_by_Cuts_for_archive": "P8R3_SOURCE_V3",
+  "response_functions_test_energy_MeV": [
+    100,
+    316,
+    1000,
+    10000,
+    100000,
+    500000
+  ],
+  "response_functions_test_angles_deg": [
+    0,
+    30,
+    55,
+    65
+  ],
+  "response_columns": [
+    "Aeff_cm2",
+    "PSF containment within 1 deg",
+    "Edisp response density at Erec=1.05 Etrue"
+  ],
+  "max_absolute_diff_caldb_v2_vs_v3": {
+    "FRONT": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "BACK": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "package_builds": [
+    "fermitools-2.5.1-py311h5b46470_0",
+    "fermitools-data-0.19-0"
+  ],
+  "controlled_spectral_refits_same_maps_and_irf": {
+    "V2": {
+      "sha256_iso_file": "db12b756f33d84153e3a3084d9833dafa68f51dbd3c2685c60c5bc9b129fa095",
+      "converged": true,
+      "negative_log_likelihood": 73014.14235,
+      "fitted_anchor_values_at_1e_minus_5_tolerance": {
+        "4FGL J1229.0+0202": {
+          "norm": 7.95180894e-10,
+          "alpha": 2.533232558,
+          "beta": 0.09576949398
+        },
+        "4FGL J1256.1-0547": {
+          "norm": 2.298785473e-10,
+          "alpha": 2.283624874,
+          "beta": 0.05843329787
+        },
+        "gll_iem_v07": {
+          "Prefactor": 0.9000368163
+        },
+        "iso_P8R3_SOURCE_V2_v1": {
+          "Normalization": 1.136846013
+        }
+      }
+    },
+    "V3": {
+      "sha256_iso_file": "db12b756f33d84153e3a3084d9833dafa68f51dbd3c2685c60c5bc9b129fa095",
+      "converged": true,
+      "negative_log_likelihood": 73014.14235,
+      "fitted_anchor_values_at_1e_minus_5_tolerance": {
+        "4FGL J1229.0+0202": {
+          "norm": 7.95180894e-10,
+          "alpha": 2.533232558,
+          "beta": 0.09576949398
+        },
+        "4FGL J1256.1-0547": {
+          "norm": 2.298785473e-10,
+          "alpha": 2.283624874,
+          "beta": 0.05843329787
+        },
+        "gll_iem_v07": {
+          "Prefactor": 0.9000368163
+        },
+        "iso_P8R3_SOURCE_V2_v1": {
+          "Normalization": 1.136846013
+        }
+      }
+    }
+  },
+  "qualification": "Brackets file/config sensitivity for the V2 downloadable fit. The historical exact software and source map versions remain unknown; the published tutorial console uses a different 3C 279 spectrum."
+}

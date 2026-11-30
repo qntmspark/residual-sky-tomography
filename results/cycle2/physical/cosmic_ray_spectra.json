@@ -1,0 +1,1648 @@
+{
+  "published_density_comparison": {
+    "base_public_input": {
+      "protons": {
+        "median_fractional_error": 0.0013091700629430103,
+        "max_fractional_error": 0.0020894983973334114
+      },
+      "helium": {
+        "median_fractional_error": 0.0017122072091546592,
+        "max_fractional_error": 0.01354183896637573
+      },
+      "electrons": {
+        "median_fractional_error": 0.016308749292592795,
+        "max_fractional_error": 0.5346985900333614
+      },
+      "positrons": {
+        "median_fractional_error": 0.25436253080425003,
+        "max_fractional_error": 0.5427708720758642
+      }
+    },
+    "radial_published_parameters": {
+      "protons": {
+        "median_fractional_error": 0.33153370867883075,
+        "max_fractional_error": 0.6225709497888017
+      },
+      "helium": {
+        "median_fractional_error": 0.39890696573171364,
+        "max_fractional_error": 0.6582452397232812
+      },
+      "electrons": {
+        "median_fractional_error": 0.6672354264467099,
+        "max_fractional_error": 0.9928979937096177
+      },
+      "positrons": {
+        "median_fractional_error": 113.61678465656678,
+        "max_fractional_error": 7941.143922140676
+      }
+    },
+    "trial_base": {
+      "protons": {
+        "median_fractional_error": 0.0010584114240228537,
+        "max_fractional_error": 0.0028476565159060163
+      },
+      "helium": {
+        "median_fractional_error": 0.0019290556023570105,
+        "max_fractional_error": 0.007180783930955226
+      },
+      "electrons": {
+        "median_fractional_error": 0.017555013705931155,
+        "max_fractional_error": 0.5914423322067694
+      },
+      "positrons": {
+        "median_fractional_error": 0.25760920984236474,
+        "max_fractional_error": 0.5990106207127308
+      }
+    },
+    "trial_base_diffusion_high": {
+      "protons": {
+        "median_fractional_error": 0.0018712698850232856,
+        "max_fractional_error": 0.005552367533957381
+      },
+      "helium": {
+        "median_fractional_error": 0.00398558853360842,
+        "max_fractional_error": 0.02410179718863681
+      },
+      "electrons": {
+        "median_fractional_error": 0.010421156613356297,
+        "max_fractional_error": 0.5916217110805257
+      },
+      "positrons": {
+        "median_fractional_error": 0.2837318413651539,
+        "max_fractional_error": 0.599149782455544
+      }
+    },
+    "trial_base_diffusion_low": {
+      "protons": {
+        "median_fractional_error": 0.002111478423162727,
+        "max_fractional_error": 0.003843566189765779
+      },
+      "helium": {
+        "median_fractional_error": 0.0021456754494280084,
+        "max_fractional_error": 0.012250221894971158
+      },
+      "electrons": {
+        "median_fractional_error": 0.02893860333803444,
+        "max_fractional_error": 0.5910837664854075
+      },
+      "positrons": {
+        "median_fractional_error": 0.22811880877262003,
+        "max_fractional_error": 0.5986998448858311
+      }
+    },
+    "trial_base_electron_hard": {
+      "protons": {
+        "median_fractional_error": 0.0010584114240228537,
+        "max_fractional_error": 0.0028476565159060163
+      },
+      "helium": {
+        "median_fractional_error": 0.0019290556023570105,
+        "max_fractional_error": 0.007180783930955226
+      },
+      "electrons": {
+        "median_fractional_error": 0.18802868950148033,
+        "max_fractional_error": 0.5914423322067694
+      },
+      "positrons": {
+        "median_fractional_error": 0.25760920984236474,
+        "max_fractional_error": 0.5990106207127308
+      }
+    },
+    "trial_base_fine_energy": {
+      "protons": {
+        "median_fractional_error": 0.0018876740288946703,
+        "max_fractional_error": 0.008075176222545055
+      },
+      "helium": {
+        "median_fractional_error": 0.0019474481104121422,
+        "max_fractional_error": 0.009700027400710187
+      },
+      "electrons": {
+        "median_fractional_error": 0.04717940823454386,
+        "max_fractional_error": 0.6173488607155089
+      },
+      "positrons": {
+        "median_fractional_error": 0.29529493890623,
+        "max_fractional_error": 0.6220992477149752
+      }
+    },
+    "trial_base_fine_space": {
+      "protons": {
+        "median_fractional_error": 0.0008837613506408881,
+        "max_fractional_error": 0.0021031816674422776
+      },
+      "helium": {
+        "median_fractional_error": 0.002256589499256889,
+        "max_fractional_error": 0.007394703899897381
+      },
+      "electrons": {
+        "median_fractional_error": 0.03245463077087035,
+        "max_fractional_error": 0.4457777629474917
+      },
+      "positrons": {
+        "median_fractional_error": 0.24282971333409703,
+        "max_fractional_error": 0.45583179604875257
+      }
+    },
+    "trial_base_halo_high": {
+      "protons": {
+        "median_fractional_error": 0.0019424727430884525,
+        "max_fractional_error": 0.005392543426755547
+      },
+      "helium": {
+        "median_fractional_error": 0.004064263739025575,
+        "max_fractional_error": 0.023886169022935277
+      },
+      "electrons": {
+        "median_fractional_error": 0.013445119798387695,
+        "max_fractional_error": 0.6273476272066132
+      },
+      "positrons": {
+        "median_fractional_error": 0.29824084447502974,
+        "max_fractional_error": 0.6342424629001691
+      }
+    },
+    "trial_base_halo_low": {
+      "protons": {
+        "median_fractional_error": 0.001989615339224926,
+        "max_fractional_error": 0.0036445710092083416
+      },
+      "helium": {
+        "median_fractional_error": 0.0020635873679865635,
+        "max_fractional_error": 0.010941584911681956
+      },
+      "electrons": {
+        "median_fractional_error": 0.034745029709806585,
+        "max_fractional_error": 0.5489341224893471
+      },
+      "positrons": {
+        "median_fractional_error": 0.21198731795672798,
+        "max_fractional_error": 0.5573081860869804
+      }
+    },
+    "trial_base_long_integration": {
+      "protons": {
+        "median_fractional_error": 0.0013867152286821116,
+        "max_fractional_error": 0.0024337296231164984
+      },
+      "helium": {
+        "median_fractional_error": 0.0011684442676635487,
+        "max_fractional_error": 0.010059711237749402
+      },
+      "electrons": {
+        "median_fractional_error": 0.01508204044495054,
+        "max_fractional_error": 0.5912628180478909
+      },
+      "positrons": {
+        "median_fractional_error": 0.2634323934975652,
+        "max_fractional_error": 0.598849958226852
+      }
+    },
+    "trial_base_lorimer": {
+      "protons": {
+        "median_fractional_error": 0.0016639878870671199,
+        "max_fractional_error": 0.004934526427120778
+      },
+      "helium": {
+        "median_fractional_error": 0.00270855876296483,
+        "max_fractional_error": 0.004911765818172764
+      },
+      "electrons": {
+        "median_fractional_error": 0.014494770066039386,
+        "max_fractional_error": 0.5898074036059539
+      },
+      "positrons": {
+        "median_fractional_error": 0.25514433108801693,
+        "max_fractional_error": 0.59734735084171
+      }
+    },
+    "trial_base_radius_large": {
+      "protons": {
+        "median_fractional_error": 0.004215940140559815,
+        "max_fractional_error": 0.006360589291843688
+      },
+      "helium": {
+        "median_fractional_error": 0.004110029144480554,
+        "max_fractional_error": 0.02772761573915361
+      },
+      "electrons": {
+        "median_fractional_error": 0.037535274274188624,
+        "max_fractional_error": 0.5914781015939861
+      },
+      "positrons": {
+        "median_fractional_error": 0.25363266794636036,
+        "max_fractional_error": 0.5991271836788328
+      }
+    },
+    "trial_radial": {
+      "protons": {
+        "median_fractional_error": 0.33229872715934533,
+        "max_fractional_error": 0.6250714121619492
+      },
+      "helium": {
+        "median_fractional_error": 0.3977060055466648,
+        "max_fractional_error": 0.6547359417125321
+      },
+      "electrons": {
+        "median_fractional_error": 0.5597114194630851,
+        "max_fractional_error": 0.9931536006731436
+      },
+      "positrons": {
+        "median_fractional_error": 113.36443361175498,
+        "max_fractional_error": 8032.77514161776
+      }
+    },
+    "trial_radial_diffusion_high": {
+      "protons": {
+        "median_fractional_error": 0.3315472079762034,
+        "max_fractional_error": 0.62489610693926
+      },
+      "helium": {
+        "median_fractional_error": 0.39975134182236904,
+        "max_fractional_error": 0.6742767499103468
+      },
+      "electrons": {
+        "median_fractional_error": 0.5666888968449935,
+        "max_fractional_error": 0.9932795902865738
+      },
+      "positrons": {
+        "median_fractional_error": 109.2502416806127,
+        "max_fractional_error": 7674.102705869365
+      }
+    },
+    "trial_radial_diffusion_low": {
+      "protons": {
+        "median_fractional_error": 0.3314734656215645,
+        "max_fractional_error": 0.6251593023250803
+      },
+      "helium": {
+        "median_fractional_error": 0.391776602296037,
+        "max_fractional_error": 0.6553251472809074
+      },
+      "electrons": {
+        "median_fractional_error": 0.5535459582390008,
+        "max_fractional_error": 0.9930110114835162
+      },
+      "positrons": {
+        "median_fractional_error": 118.05111123988839,
+        "max_fractional_error": 8440.357898969974
+      }
+    },
+    "trial_radial_electron_hard": {
+      "protons": {
+        "median_fractional_error": 0.33229872715934533,
+        "max_fractional_error": 0.6250714121619492
+      },
+      "helium": {
+        "median_fractional_error": 0.3977060055466648,
+        "max_fractional_error": 0.6547359417125321
+      },
+      "electrons": {
+        "median_fractional_error": 0.5153041307364643,
+        "max_fractional_error": 0.9928708370840574
+      },
+      "positrons": {
+        "median_fractional_error": 113.36443361175498,
+        "max_fractional_error": 8032.77514161776
+      }
+    },
+    "trial_radial_fine_energy": {
+      "protons": {
+        "median_fractional_error": 0.3303470311053206,
+        "max_fractional_error": 0.6251002659407245
+      },
+      "helium": {
+        "median_fractional_error": 0.3975711192926552,
+        "max_fractional_error": 0.6547307694344822
+      },
+      "electrons": {
+        "median_fractional_error": 0.533333346163902,
+        "max_fractional_error": 0.9936447261271801
+      },
+      "positrons": {
+        "median_fractional_error": 107.40556806905511,
+        "max_fractional_error": 7600.697598388926
+      }
+    },
+    "trial_radial_fine_space": {
+      "protons": {
+        "median_fractional_error": 0.33338722789794156,
+        "max_fractional_error": 0.624488619215955
+      },
+      "helium": {
+        "median_fractional_error": 0.3985839875604628,
+        "max_fractional_error": 0.6538909618492676
+      },
+      "electrons": {
+        "median_fractional_error": 0.6710363640202504,
+        "max_fractional_error": 1.3659865601275185
+      },
+      "positrons": {
+        "median_fractional_error": 114.63162120437968,
+        "max_fractional_error": 8052.639838861355
+      }
+    },
+    "trial_radial_halo_high": {
+      "protons": {
+        "median_fractional_error": 0.3372227150090401,
+        "max_fractional_error": 0.630280668413012
+      },
+      "helium": {
+        "median_fractional_error": 0.4038738282446797,
+        "max_fractional_error": 0.685326191921438
+      },
+      "electrons": {
+        "median_fractional_error": 0.5237659893828579,
+        "max_fractional_error": 0.9935678021664709
+      },
+      "positrons": {
+        "median_fractional_error": 106.39379376133226,
+        "max_fractional_error": 7586.224642669094
+      }
+    },
+    "trial_radial_halo_low": {
+      "protons": {
+        "median_fractional_error": 0.32538106678945095,
+        "max_fractional_error": 0.6170953135909159
+      },
+      "helium": {
+        "median_fractional_error": 0.38588092897271226,
+        "max_fractional_error": 0.6478454407614211
+      },
+      "electrons": {
+        "median_fractional_error": 0.6568303267678,
+        "max_fractional_error": 0.9926526765880777
+      },
+      "positrons": {
+        "median_fractional_error": 121.91381629035394,
+        "max_fractional_error": 8553.116492273888
+      }
+    },
+    "trial_radial_long_integration": {
+      "protons": {
+        "median_fractional_error": 0.3295692335330239,
+        "max_fractional_error": 0.6222551820975892
+      },
+      "helium": {
+        "median_fractional_error": 0.3964702986905521,
+        "max_fractional_error": 0.6517991281468567
+      },
+      "electrons": {
+        "median_fractional_error": 0.5674627389931052,
+        "max_fractional_error": 0.993101835354926
+      },
+      "positrons": {
+        "median_fractional_error": 113.11769482163837,
+        "max_fractional_error": 7941.523131707521
+      }
+    },
+    "trial_radial_lorimer": {
+      "protons": {
+        "median_fractional_error": 0.33050719219427294,
+        "max_fractional_error": 0.621722938825803
+      },
+      "helium": {
+        "median_fractional_error": 0.393284659897454,
+        "max_fractional_error": 0.6513455570794457
+      },
+      "electrons": {
+        "median_fractional_error": 0.5695772586762783,
+        "max_fractional_error": 0.9930413391350636
+      },
+      "positrons": {
+        "median_fractional_error": 114.35614090390374,
+        "max_fractional_error": 8111.054087377576
+      }
+    },
+    "trial_radial_radius_large": {
+      "protons": {
+        "median_fractional_error": 0.3382321256762554,
+        "max_fractional_error": 0.6387971928463795
+      },
+      "helium": {
+        "median_fractional_error": 0.3954199235485542,
+        "max_fractional_error": 0.6681120363054771
+      },
+      "electrons": {
+        "median_fractional_error": 0.5385282192862789,
+        "max_fractional_error": 0.9934271791859143
+      },
+      "positrons": {
+        "median_fractional_error": 110.74586686189474,
+        "max_fractional_error": 8311.34463307556
+      }
+    },
+    "trial_radial_slope_high": {
+      "protons": {
+        "median_fractional_error": 0.40826038221908567,
+        "max_fractional_error": 0.7096747318504377
+      },
+      "helium": {
+        "median_fractional_error": 0.47321194278408435,
+        "max_fractional_error": 0.7898130904258789
+      },
+      "electrons": {
+        "median_fractional_error": 0.5640247377727645,
+        "max_fractional_error": 0.9948488481699516
+      },
+      "positrons": {
+        "median_fractional_error": 89.02339503647866,
+        "max_fractional_error": 8160.043402972671
+      }
+    },
+    "trial_radial_slope_low": {
+      "protons": {
+        "median_fractional_error": 0.2497978778896287,
+        "max_fractional_error": 0.5153327084068415
+      },
+      "helium": {
+        "median_fractional_error": 0.315305908815886,
+        "max_fractional_error": 0.5455442196360436
+      },
+      "electrons": {
+        "median_fractional_error": 0.6575939798451027,
+        "max_fractional_error": 1.0850085597597423
+      },
+      "positrons": {
+        "median_fractional_error": 144.46900494583696,
+        "max_fractional_error": 7923.042730127341
+      }
+    }
+  },
+  "new_grid_comparison": {
+    "base_fine_space": {
+      "protons": {
+        "median_fractional_error": 0.00028431508751125545,
+        "max_fractional_error": 0.0015514829421099385
+      },
+      "helium": {
+        "median_fractional_error": 0.00021382795382252073,
+        "max_fractional_error": 0.0013177300132449776
+      },
+      "electrons": {
+        "median_fractional_error": 0.013310482532061685,
+        "max_fractional_error": 0.4146415386243738
+      },
+      "positrons": {
+        "median_fractional_error": 0.019909275072613863,
+        "max_fractional_error": 0.4107100343864214
+      }
+    },
+    "base_fine_energy": {
+      "protons": {
+        "median_fractional_error": 0.0009024198476766943,
+        "max_fractional_error": 0.006646834388601697
+      },
+      "helium": {
+        "median_fractional_error": 2.5480920776477234e-05,
+        "max_fractional_error": 0.005471556069014838
+      },
+      "electrons": {
+        "median_fractional_error": 0.022698942525218535,
+        "max_fractional_error": 0.08922624677486557
+      },
+      "positrons": {
+        "median_fractional_error": 0.04902596278035848,
+        "max_fractional_error": 0.08414965237495065
+      }
+    },
+    "base_long_integration": {
+      "protons": {
+        "median_fractional_error": 0.0014401113821286282,
+        "max_fractional_error": 0.00325620227689416
+      },
+      "helium": {
+        "median_fractional_error": 0.0013384413219238445,
+        "max_fractional_error": 0.002858401741500538
+      },
+      "electrons": {
+        "median_fractional_error": 0.0006683221852656351,
+        "max_fractional_error": 0.004271243164740923
+      },
+      "positrons": {
+        "median_fractional_error": 0.007843722485299132,
+        "max_fractional_error": 0.010796343138391173
+      }
+    },
+    "base_radius_large": {
+      "protons": {
+        "median_fractional_error": 0.004246553251663232,
+        "max_fractional_error": 0.007844297575059223
+      },
+      "helium": {
+        "median_fractional_error": 0.004071019547648769,
+        "max_fractional_error": 0.034659517166187204
+      },
+      "electrons": {
+        "median_fractional_error": 0.008422882699661849,
+        "max_fractional_error": 0.0508388694993942
+      },
+      "positrons": {
+        "median_fractional_error": 0.0053562478952255965,
+        "max_fractional_error": 0.05386849251482939
+      }
+    },
+    "radial_fine_space": {
+      "protons": {
+        "median_fractional_error": 0.00066694299906217,
+        "max_fractional_error": 0.0023884368974302905
+      },
+      "helium": {
+        "median_fractional_error": 0.0006849740505891488,
+        "max_fractional_error": 0.0024473438314305263
+      },
+      "electrons": {
+        "median_fractional_error": 0.009980525776291604,
+        "max_fractional_error": 0.49565787744631984
+      },
+      "positrons": {
+        "median_fractional_error": 0.011097373320257065,
+        "max_fractional_error": 0.5069175487947581
+      }
+    },
+    "radial_fine_energy": {
+      "protons": {
+        "median_fractional_error": 0.0006051148511581617,
+        "max_fractional_error": 0.006763872566430518
+      },
+      "helium": {
+        "median_fractional_error": 2.193464936972589e-05,
+        "max_fractional_error": 0.005427578593554916
+      },
+      "electrons": {
+        "median_fractional_error": 0.01999558460421319,
+        "max_fractional_error": 0.09192094140404539
+      },
+      "positrons": {
+        "median_fractional_error": 0.05289309213840365,
+        "max_fractional_error": 0.06847179543858939
+      }
+    },
+    "radial_long_integration": {
+      "protons": {
+        "median_fractional_error": 0.002587164308177514,
+        "max_fractional_error": 0.007511377248129225
+      },
+      "helium": {
+        "median_fractional_error": 0.0014718183083307634,
+        "max_fractional_error": 0.008505992718275346
+      },
+      "electrons": {
+        "median_fractional_error": 0.0032777238342530657,
+        "max_fractional_error": 0.010656401009022654
+      },
+      "positrons": {
+        "median_fractional_error": 0.007430629236686581,
+        "max_fractional_error": 0.011358546673471248
+      }
+    },
+    "radial_radius_large": {
+      "protons": {
+        "median_fractional_error": 0.006319440736857973,
+        "max_fractional_error": 0.03660905337621023
+      },
+      "helium": {
+        "median_fractional_error": 0.012183611641853553,
+        "max_fractional_error": 0.038741636355927755
+      },
+      "electrons": {
+        "median_fractional_error": 0.027761758832073047,
+        "max_fractional_error": 0.05885846697627051
+      },
+      "positrons": {
+        "median_fractional_error": 0.026543570549127038,
+        "max_fractional_error": 0.059992891273107696
+      }
+    }
+  },
+  "ams02": {
+    "base_public_input": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.006953371695091,
+        "median_percent_absolute_difference": 0.6953371695091026,
+        "shape_rms_log_ratio": 0.03551548213764669
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9892628815009978,
+        "median_percent_absolute_difference": 1.1439233093175516,
+        "shape_rms_log_ratio": 0.03882803175237238
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9466619954596438,
+        "median_percent_absolute_difference": 15.096200149527455,
+        "shape_rms_log_ratio": 0.5096977735351671
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.17433697170891024,
+        "median_percent_absolute_difference": 82.56630282910898,
+        "shape_rms_log_ratio": 0.29182257526107663
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 29,
+        "median_predicted_to_measured_ratio": 1.008541734040572,
+        "median_percent_absolute_difference": 2.563641384625104,
+        "shape_rms_log_ratio": 0.04995340326586327
+      }
+    },
+    "radial_published_parameters": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9554633346663551,
+        "median_percent_absolute_difference": 7.3330623282436,
+        "shape_rms_log_ratio": 0.09353211550720664
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.959326856223083,
+        "median_percent_absolute_difference": 8.68756355339676,
+        "shape_rms_log_ratio": 0.12339098120743619
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9035808542473394,
+        "median_percent_absolute_difference": 15.430914072029967,
+        "shape_rms_log_ratio": 0.5431222248748612
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.10243931017485154,
+        "median_percent_absolute_difference": 89.75606898251485,
+        "shape_rms_log_ratio": 0.45310802401671146
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 29,
+        "median_predicted_to_measured_ratio": 0.7700720177693732,
+        "median_percent_absolute_difference": 22.99279822306268,
+        "shape_rms_log_ratio": 0.08188827875014683
+      }
+    },
+    "trial_base": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.006704933196954,
+        "median_percent_absolute_difference": 0.6704933196953866,
+        "shape_rms_log_ratio": 0.036427011369881114
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9863404221075773,
+        "median_percent_absolute_difference": 1.468088067172113,
+        "shape_rms_log_ratio": 0.039473792513249936
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9477105350671834,
+        "median_percent_absolute_difference": 15.053384803928349,
+        "shape_rms_log_ratio": 0.5105750947357233
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.17575145577560675,
+        "median_percent_absolute_difference": 82.42485442243932,
+        "shape_rms_log_ratio": 0.29471339952670156
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_diffusion_high": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.0052625349936746,
+        "median_percent_absolute_difference": 0.5479085911888171,
+        "shape_rms_log_ratio": 0.03639833029704833
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9934756548861957,
+        "median_percent_absolute_difference": 0.779679903565067,
+        "shape_rms_log_ratio": 0.03833320594172931
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9498606221685152,
+        "median_percent_absolute_difference": 14.91855476639729,
+        "shape_rms_log_ratio": 0.5073006515007882
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.168496616731323,
+        "median_percent_absolute_difference": 83.1503383268677,
+        "shape_rms_log_ratio": 0.29298835426323205
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_diffusion_low": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.0085726570475377,
+        "median_percent_absolute_difference": 0.8572657047537624,
+        "shape_rms_log_ratio": 0.03627133507272555
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9765051622818296,
+        "median_percent_absolute_difference": 2.38442052025325,
+        "shape_rms_log_ratio": 0.040876653982165514
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.945411248602354,
+        "median_percent_absolute_difference": 15.200427521330306,
+        "shape_rms_log_ratio": 0.5142268026185081
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.18402950215211367,
+        "median_percent_absolute_difference": 81.59704978478864,
+        "shape_rms_log_ratio": 0.2965798344957235
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_electron_hard": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.006704933196954,
+        "median_percent_absolute_difference": 0.6704933196953866,
+        "shape_rms_log_ratio": 0.036427011369881114
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9863404221075773,
+        "median_percent_absolute_difference": 1.468088067172113,
+        "shape_rms_log_ratio": 0.039473792513249936
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 1.0200749085117473,
+        "median_percent_absolute_difference": 14.115193288269356,
+        "shape_rms_log_ratio": 0.44448314068464345
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.17575145577560675,
+        "median_percent_absolute_difference": 82.42485442243932,
+        "shape_rms_log_ratio": 0.29471339952670156
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_fine_energy": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.0052217878843384,
+        "median_percent_absolute_difference": 0.5505871422433251,
+        "shape_rms_log_ratio": 0.03677799829658856
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9863924079243659,
+        "median_percent_absolute_difference": 1.4609769928620064,
+        "shape_rms_log_ratio": 0.03953157235334272
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9439141901296315,
+        "median_percent_absolute_difference": 15.240689952279475,
+        "shape_rms_log_ratio": 0.5206712973983552
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.16780886228583472,
+        "median_percent_absolute_difference": 83.21911377141653,
+        "shape_rms_log_ratio": 0.29546565804171065
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_fine_space": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.0070498415389864,
+        "median_percent_absolute_difference": 0.7049841538986357,
+        "shape_rms_log_ratio": 0.036365974419672514
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9865588378451075,
+        "median_percent_absolute_difference": 1.4553376497156933,
+        "shape_rms_log_ratio": 0.039343205765948956
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9428207929013799,
+        "median_percent_absolute_difference": 15.302612032836048,
+        "shape_rms_log_ratio": 0.514464226642437
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.1760498822413367,
+        "median_percent_absolute_difference": 82.39501177586634,
+        "shape_rms_log_ratio": 0.29136176682961135
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_halo_high": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.0050698482450569,
+        "median_percent_absolute_difference": 0.5256219831915987,
+        "shape_rms_log_ratio": 0.03637013592263734
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9932779804880766,
+        "median_percent_absolute_difference": 0.8154468949561955,
+        "shape_rms_log_ratio": 0.038483392955583035
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9513743853419534,
+        "median_percent_absolute_difference": 14.83971836000042,
+        "shape_rms_log_ratio": 0.5077821367483831
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.1662802931758263,
+        "median_percent_absolute_difference": 83.37197068241737,
+        "shape_rms_log_ratio": 0.2942662635627232
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_halo_low": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.008655172756479,
+        "median_percent_absolute_difference": 0.8655172756478979,
+        "shape_rms_log_ratio": 0.03632801734488558
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9772802404118037,
+        "median_percent_absolute_difference": 2.318020986354008,
+        "shape_rms_log_ratio": 0.04065255971304537
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9429087561647763,
+        "median_percent_absolute_difference": 15.331470586859181,
+        "shape_rms_log_ratio": 0.515631451681509
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.18663585256055548,
+        "median_percent_absolute_difference": 81.33641474394445,
+        "shape_rms_log_ratio": 0.2954636398636075
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_long_integration": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.006899665277598,
+        "median_percent_absolute_difference": 0.689966527759811,
+        "shape_rms_log_ratio": 0.03554180989816974
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9876402356311905,
+        "median_percent_absolute_difference": 1.3364345714737547,
+        "shape_rms_log_ratio": 0.03900472680954335
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9481105760540645,
+        "median_percent_absolute_difference": 15.026638234203372,
+        "shape_rms_log_ratio": 0.5097774025667257
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.17402654691543154,
+        "median_percent_absolute_difference": 82.59734530845685,
+        "shape_rms_log_ratio": 0.29408589907032173
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_lorimer": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.0070973295266423,
+        "median_percent_absolute_difference": 0.7097329526642326,
+        "shape_rms_log_ratio": 0.03707137247341837
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9845407225739033,
+        "median_percent_absolute_difference": 1.641037090602493,
+        "shape_rms_log_ratio": 0.039631073232409636
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9527085085309872,
+        "median_percent_absolute_difference": 14.764887636607643,
+        "shape_rms_log_ratio": 0.5005290764350567
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.17657076197331892,
+        "median_percent_absolute_difference": 82.34292380266811,
+        "shape_rms_log_ratio": 0.2956495649407104
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_base_radius_large": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 1.009615680780187,
+        "median_percent_absolute_difference": 0.9615680780187152,
+        "shape_rms_log_ratio": 0.036314954232108926
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9691206930335289,
+        "median_percent_absolute_difference": 3.1058623918662764,
+        "shape_rms_log_ratio": 0.04227615881042962
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9391429155986561,
+        "median_percent_absolute_difference": 15.405666136246076,
+        "shape_rms_log_ratio": 0.513945093892703
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.17825466368249682,
+        "median_percent_absolute_difference": 82.17453363175031,
+        "shape_rms_log_ratio": 0.2993203356511304
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9557281192549134,
+        "median_percent_absolute_difference": 7.331967151122326,
+        "shape_rms_log_ratio": 0.09332226330022082
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9579491262528779,
+        "median_percent_absolute_difference": 8.62627984768447,
+        "shape_rms_log_ratio": 0.1224694176748742
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9039172519988852,
+        "median_percent_absolute_difference": 15.422892761344114,
+        "shape_rms_log_ratio": 0.5436892299477404
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.10325291490519012,
+        "median_percent_absolute_difference": 89.67470850948098,
+        "shape_rms_log_ratio": 0.45590014392573347
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_diffusion_high": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9548869453171844,
+        "median_percent_absolute_difference": 7.294228443433126,
+        "shape_rms_log_ratio": 0.09340801312593552
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9621305095145061,
+        "median_percent_absolute_difference": 8.439464968991139,
+        "shape_rms_log_ratio": 0.12456493004339766
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9055509126254528,
+        "median_percent_absolute_difference": 15.319533658842188,
+        "shape_rms_log_ratio": 0.5406326924548788
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.09919879406388458,
+        "median_percent_absolute_difference": 90.08012059361154,
+        "shape_rms_log_ratio": 0.4547344406497934
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_diffusion_low": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9568873979416295,
+        "median_percent_absolute_difference": 7.3137232695183405,
+        "shape_rms_log_ratio": 0.0933077878649999
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9529371303080199,
+        "median_percent_absolute_difference": 8.586995367244121,
+        "shape_rms_log_ratio": 0.12002862095009892
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9021496672790137,
+        "median_percent_absolute_difference": 15.535860567705583,
+        "shape_rms_log_ratio": 0.5470496858202462
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.10788701822511224,
+        "median_percent_absolute_difference": 89.21129817748877,
+        "shape_rms_log_ratio": 0.4570898593437806
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_electron_hard": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9557281192549134,
+        "median_percent_absolute_difference": 7.331967151122326,
+        "shape_rms_log_ratio": 0.09332226330022082
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9579491262528779,
+        "median_percent_absolute_difference": 8.62627984768447,
+        "shape_rms_log_ratio": 0.1224694176748742
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9735194284462642,
+        "median_percent_absolute_difference": 13.052614526128053,
+        "shape_rms_log_ratio": 0.47404578135273745
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.10325291490519012,
+        "median_percent_absolute_difference": 89.67470850948098,
+        "shape_rms_log_ratio": 0.45590014392573347
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_fine_energy": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9546553041020882,
+        "median_percent_absolute_difference": 7.2831491234644385,
+        "shape_rms_log_ratio": 0.09301952789912757
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9580151335617035,
+        "median_percent_absolute_difference": 8.640770359703698,
+        "shape_rms_log_ratio": 0.12254322263485198
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9011393415869791,
+        "median_percent_absolute_difference": 15.559259213934867,
+        "shape_rms_log_ratio": 0.5520695712786877
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.09810572775481002,
+        "median_percent_absolute_difference": 90.189427224519,
+        "shape_rms_log_ratio": 0.4559611240559103
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_fine_space": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9558090178418254,
+        "median_percent_absolute_difference": 7.346306980603723,
+        "shape_rms_log_ratio": 0.09369728692102479
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9581388513651475,
+        "median_percent_absolute_difference": 8.697850147482388,
+        "shape_rms_log_ratio": 0.12298070457518703
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9008267723585965,
+        "median_percent_absolute_difference": 15.580752716323698,
+        "shape_rms_log_ratio": 0.5473341347576952
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.10327338611017221,
+        "median_percent_absolute_difference": 89.67266138898277,
+        "shape_rms_log_ratio": 0.4536485394749046
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_halo_high": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9538140232206158,
+        "median_percent_absolute_difference": 7.449835042603881,
+        "shape_rms_log_ratio": 0.09546288201399526
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9627680673316483,
+        "median_percent_absolute_difference": 8.665430834020892,
+        "shape_rms_log_ratio": 0.1267584445742877
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9064013418157756,
+        "median_percent_absolute_difference": 15.2683781236715,
+        "shape_rms_log_ratio": 0.5400515521365215
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.09739879581111627,
+        "median_percent_absolute_difference": 90.26012041888838,
+        "shape_rms_log_ratio": 0.45725271874829615
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_halo_low": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9581935380454887,
+        "median_percent_absolute_difference": 7.0998232221554325,
+        "shape_rms_log_ratio": 0.09038825443888418
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9522094312060718,
+        "median_percent_absolute_difference": 8.174565875392336,
+        "shape_rms_log_ratio": 0.11708850704331361
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9005898804252854,
+        "median_percent_absolute_difference": 15.625843306550308,
+        "shape_rms_log_ratio": 0.5489565905888826
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.11026520625720783,
+        "median_percent_absolute_difference": 88.97347937427922,
+        "shape_rms_log_ratio": 0.4537780398653383
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_long_integration": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.95568501412824,
+        "median_percent_absolute_difference": 7.288610847297244,
+        "shape_rms_log_ratio": 0.09293598367162936
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.957872743498597,
+        "median_percent_absolute_difference": 8.603966402009288,
+        "shape_rms_log_ratio": 0.12228853093132061
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9043554238579609,
+        "median_percent_absolute_difference": 15.393490621026745,
+        "shape_rms_log_ratio": 0.5426273067559549
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.1025440153723345,
+        "median_percent_absolute_difference": 89.74559846276655,
+        "shape_rms_log_ratio": 0.4542699893259184
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_lorimer": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9571334197835442,
+        "median_percent_absolute_difference": 7.219041397039633,
+        "shape_rms_log_ratio": 0.0920394932188618
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9574607076816687,
+        "median_percent_absolute_difference": 8.517651682249038,
+        "shape_rms_log_ratio": 0.12064281941796184
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9062364939873688,
+        "median_percent_absolute_difference": 15.289605542942242,
+        "shape_rms_log_ratio": 0.5367708144348156
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.10423070564636658,
+        "median_percent_absolute_difference": 89.57692943536334,
+        "shape_rms_log_ratio": 0.4562950965752618
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_radius_large": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9559752712854948,
+        "median_percent_absolute_difference": 7.44274069233371,
+        "shape_rms_log_ratio": 0.09588218674143845
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9515506695209647,
+        "median_percent_absolute_difference": 8.393524162472744,
+        "shape_rms_log_ratio": 0.12074237867504098
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.8935638851567871,
+        "median_percent_absolute_difference": 15.643394147268975,
+        "shape_rms_log_ratio": 0.5513004093534108
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.10292078048392882,
+        "median_percent_absolute_difference": 89.70792195160712,
+        "shape_rms_log_ratio": 0.4641902769610315
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_slope_high": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9425439719614245,
+        "median_percent_absolute_difference": 9.418239479941054,
+        "shape_rms_log_ratio": 0.12612174408689802
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9507728210222202,
+        "median_percent_absolute_difference": 10.709909772535454,
+        "shape_rms_log_ratio": 0.1589612529902439
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.8920619281900426,
+        "median_percent_absolute_difference": 15.564936067682778,
+        "shape_rms_log_ratio": 0.5526598677784336
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.09065682325347933,
+        "median_percent_absolute_difference": 90.93431767465206,
+        "shape_rms_log_ratio": 0.4985523689882816
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    },
+    "trial_radial_slope_low": {
+      "proton": {
+        "count_ams_bins_above_50_GV": 30,
+        "median_predicted_to_measured_ratio": 0.9688163375548575,
+        "median_percent_absolute_difference": 5.224396533347997,
+        "shape_rms_log_ratio": 0.06154587390814376
+      },
+      "helium": {
+        "count_ams_bins_above_50_GV": 31,
+        "median_predicted_to_measured_ratio": 0.9647402793035763,
+        "median_percent_absolute_difference": 6.518506933297341,
+        "shape_rms_log_ratio": 0.08747205760706261
+      },
+      "electron": {
+        "count_ams_bins_above_30_GeV": 32,
+        "median_predicted_to_measured_ratio": 0.9154218468969817,
+        "median_percent_absolute_difference": 14.907780055494225,
+        "shape_rms_log_ratio": 0.5350444562335128
+      },
+      "positron": {
+        "count_ams_bins_above_30_GeV": 31,
+        "median_predicted_to_measured_ratio": 0.11787631331846689,
+        "median_percent_absolute_difference": 88.2123686681533,
+        "shape_rms_log_ratio": 0.413757041706004
+      },
+      "boron_to_carbon": {
+        "count_ams_bins_above_25_GeV_per_nucleon": 0
+      }
+    }
+  },
+  "voyager": {
+    "base_public_input": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.7452255355546262
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.1208462684454488
+      }
+    },
+    "radial_published_parameters": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.2786960363668096
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.8397058554858459
+      }
+    },
+    "trial_base": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.7504687980962824
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.1192355733917565
+      }
+    },
+    "trial_base_diffusion_high": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.799664732347195
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.175554158445609
+      }
+    },
+    "trial_base_diffusion_low": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.6975272563424818
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.055407732691232
+      }
+    },
+    "trial_base_electron_hard": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.7504687980962824
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.1192355733917565
+      }
+    },
+    "trial_base_fine_energy": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.6949790910208826
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.0903510901538163
+      }
+    },
+    "trial_base_fine_space": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.7470180702559165
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.1204782050135
+      }
+    },
+    "trial_base_halo_high": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.7978323687919605
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.1705869144468997
+      }
+    },
+    "trial_base_halo_low": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.6988413385163227
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.0634166881931668
+      }
+    },
+    "trial_base_long_integration": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.7486116189858893
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.1190920437244831
+      }
+    },
+    "trial_base_lorimer": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.7444178740713432
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.1067037680135012
+      }
+    },
+    "trial_base_radius_large": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 0.6559608418654691
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.0036395266633351
+      }
+    },
+    "trial_radial": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.2898076784071215
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.8366655308850945
+      }
+    },
+    "trial_radial_diffusion_high": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.3776819886749194
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.9220814877659678
+      }
+    },
+    "trial_radial_diffusion_low": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.1958062027857213
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.7293446062161444
+      }
+    },
+    "trial_radial_electron_hard": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.2898076784071215
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.8366655308850945
+      }
+    },
+    "trial_radial_fine_energy": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.1947964214833704
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.7882063424039663
+      }
+    },
+    "trial_radial_fine_space": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.2845843022702266
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.8425103301919596
+      }
+    },
+    "trial_radial_halo_high": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.3855278031722986
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.9324855914700858
+      }
+    },
+    "trial_radial_halo_low": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.185801289013816
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.7243155326476352
+      }
+    },
+    "trial_radial_long_integration": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.2830936414884644
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.8309173793423956
+      }
+    },
+    "trial_radial_lorimer": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.2728718842416191
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.8074704767378396
+      }
+    },
+    "trial_radial_radius_large": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.1211240701430243
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.640897944654976
+      }
+    },
+    "trial_radial_slope_high": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.4775890944179653
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 2.0841411387868423
+      }
+    },
+    "trial_radial_slope_low": {
+      "proton": {
+        "overlapping_bins": 3,
+        "median_model_to_measured_ratio": 1.1252749278222058
+      },
+      "helium": {
+        "overlapping_bins": 5,
+        "median_model_to_measured_ratio": 1.6194500239848966
+      }
+    }
+  },
+  "input_hashes": {
+    "base": "78df424a5703432e3e74a9bf34fcda767c0ad3a5e148fca32aa1a0d17861f261",
+    "gamma_optimized": "bf1ad7f956e86cac2d152707e1c8f86754da611f441f2b4fcb48846fa8b20c83"
+  },
+  "spectrum_normalization": "Differential flux per GeV per nucleon; AMS p/He geometric bin centers converted from rigidity with dT/dR above 50 GV; leptons use measured characteristic energies above 30 GeV; B/C uses kinetic energy per nucleon above 25 GeV.",
+  "run_count": 26
+}

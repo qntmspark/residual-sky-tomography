@@ -1,0 +1,1534 @@
+{
+  "verification": {
+    "atlas_files": 10,
+    "emission_runs": 45,
+    "emission_cubes": 154
+  },
+  "products": [
+    {
+      "file": "manuscript/cycle2.pdf",
+      "bytes": 343545,
+      "sha256": "26e2dc8b1019e33bfc059df0c16825c8384c258ba388e079c656a1c92e11c1a2"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/cross_instrument_identifiability.json",
+      "bytes": 17150,
+      "sha256": "933b8a35f5bc8f35c3133b8f9305e97dbb2556b95ffc21d624b6ee21a7ee88f5"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/cross_instrument_identifiability.pdf",
+      "bytes": 21634,
+      "sha256": "e53dc9c8b5e0354468cbf23aaf25b0872f4a1081554013bd5d29a4f303ef8375"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/lhaaso_original_models.csv",
+      "bytes": 1177,
+      "sha256": "cdd44a7d8da8f060ea2544bdf996f61ecdc8b5e34f33130161f41c8e382c5915"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/lhaaso_original_models.json",
+      "bytes": 4259,
+      "sha256": "d0a06859a3c236615dec15f00d6b5b6262fd0eae5e45314c58df07d33fe2543f"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/lhaaso_original_models.pdf",
+      "bytes": 19599,
+      "sha256": "450a688381a5a043df9e4cc3cc56d6950e430f8971756e3dce4f3471d641c055"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/original/cross_instrument_identifiability.json",
+      "bytes": 17194,
+      "sha256": "aa609a948137a4a9910acff1b1b4a2d87114cee09d6dff2ae3088419ad049adc"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/original/cross_instrument_identifiability.pdf",
+      "bytes": 20069,
+      "sha256": "e3dec0a39b535a63b027e61e5193e012c4e478b7f4c03dc261f861bbecf72854"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/original_xco/cross_instrument_identifiability.json",
+      "bytes": 17224,
+      "sha256": "33316cab209d0eaaabc3fa2aafc1008beb46238bfa67a1520f222f036a640e7d"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/original_xco/cross_instrument_identifiability.pdf",
+      "bytes": 20393,
+      "sha256": "0b7c2624a45aa5977bbf29ad9476ce206bf7583029f4922bfe10be25485b4366"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/wcda_xco/lhaaso_original_models.csv",
+      "bytes": 1175,
+      "sha256": "a0453abb160c2a6619c02f3d75f2bee1e727bdbc8cc27216926cd6ef7803fab0"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/wcda_xco/lhaaso_original_models.json",
+      "bytes": 4264,
+      "sha256": "de4e41638167d5ba0fdc424f2b8be9d9a562e0e4284e2baf45d3b90314e7f0a2"
+    },
+    {
+      "file": "results/cycle2/cross_instrument/wcda_xco/lhaaso_original_models.pdf",
+      "bytes": 19627,
+      "sha256": "f7a2509a1ebf5c2eb185ab285b424feb59c5146a90f4fed2dd3686a3f171dd29"
+    },
+    {
+      "file": "results/cycle2/graphs/gas_graph_topology.pdf",
+      "bytes": 231407,
+      "sha256": "881528fb39e7cff7823af47014020d51cbb1d1cf2ff041d9538e747271933d90"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_angular.npz",
+      "bytes": 122647,
+      "sha256": "6b6af8e223f5c0ed40bd570a198490b2f819c1509093f3cd036bd271ba565fda"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_atomic.npz",
+      "bytes": 353614,
+      "sha256": "aae8e893dccb7b39bb06a0a8058c5a1082b22c5a19c7f7854de0669a5422bc8d"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_burkert.npz",
+      "bytes": 231694,
+      "sha256": "e96c2704cf9ffdb948773208521b4fe0aa0a13d7edad30f4d69bba8bd0f63e8e"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_catalog_density.npz",
+      "bytes": 354415,
+      "sha256": "d9bb702eef5fe0a018be5b86ee70629bde37b3e316253b44beb2add23d25bbc2"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_covariates.npz",
+      "bytes": 411896,
+      "sha256": "280f6aeea14cde38a54d9b4f26371504cd99efc289a7d08a0467a2382cde6009"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_dust.npz",
+      "bytes": 352373,
+      "sha256": "dde6dea7343905d0a1c41bf13797d6c349d144a714c591b57baada57848c055f"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_effective_total.npz",
+      "bytes": 353549,
+      "sha256": "4515d8775cd58e1825f8ab64cfb539a93fb095d33c7a1bd02ea354ab657a4176"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_einasto.npz",
+      "bytes": 240926,
+      "sha256": "a94b2127d09ef51b095d401c21c3a85633ea0c878bf55e67ed55064798e1cfb3"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_geometry.json",
+      "bytes": 8191,
+      "sha256": "ba98d933868a1a5a3fbf380a4d024e36fb7af3c1a67c650061a9dccc1105075c"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_high_xco.npz",
+      "bytes": 353980,
+      "sha256": "fe642c1fb70353a39dfc888931d552d67b46d4cdd63527e478302df71e12e1f8"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_joint_gas.npz",
+      "bytes": 354323,
+      "sha256": "bce0d35566c036177abb968531d8ba7d721bfffdabc463f2995678882350a71b"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_molecular.npz",
+      "bytes": 346938,
+      "sha256": "9e77d59de4e3456d67889d844e16a5450880b229dc710f59844cb6280260aee3"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_nfw.npz",
+      "bytes": 240406,
+      "sha256": "4e56e11dc28882c515f8384525b2f39f96c8c3a6b51c6c873bbb5e3f7d74c5f7"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_shift_+137.npz",
+      "bytes": 354401,
+      "sha256": "ca7b0691067bf06a59a908a7a1030b7535681963ca58033e334a2042a4941b96"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_shift_+33.npz",
+      "bytes": 354378,
+      "sha256": "c228800cddb078dac30ff8ff0993dde8102edc8d37606713cf45dba5c76c4bff"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_shift_+55.npz",
+      "bytes": 354383,
+      "sha256": "b4b41f2bfdedfe9690e3023067047c7506c04ec4ea8494d17c7b9a5988b0bb7e"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_shift_+91.npz",
+      "bytes": 354361,
+      "sha256": "6dbc7cf64f021782ee02ac08b19baf9f7ed480012addfcda059853d9255a34fa"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_shift_-133.npz",
+      "bytes": 354364,
+      "sha256": "0b3e65c14fc651c0b14e1ed4989c17285a9e498761d37a12e32021a84ad06497"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_shift_-29.npz",
+      "bytes": 354461,
+      "sha256": "cf7b884dfdcba5a20a226db14434d57b2bc371c095fd97ecc58b6ce41e277001"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_shift_-51.npz",
+      "bytes": 354390,
+      "sha256": "569eb918453fae09b93f17b4895dc7b5d3d44172e1a1307a108662e93a87c90e"
+    },
+    {
+      "file": "results/cycle2/graphs/graph_shift_-87.npz",
+      "bytes": 354365,
+      "sha256": "367463d374f74742c879aab76b2de06b3e208938db544c427e5cc2363e348158"
+    },
+    {
+      "file": "results/cycle2/lat04/base_min_residual.fits",
+      "bytes": 3994560,
+      "sha256": "d15670d538b12a355ad68d5c74742aa58670818bdf6da077a92f61c537bf2ab2"
+    },
+    {
+      "file": "results/cycle2/lat04/gamma_optimized_min_residual.fits",
+      "bytes": 3994560,
+      "sha256": "fa3341cddb5d87945f162903989bc9eab474a893126ba7fc23605e7f52700b9a"
+    },
+    {
+      "file": "results/cycle2/lat04/lat_fit.json",
+      "bytes": 16838,
+      "sha256": "e2eec6a5ca74707f115c910d88ad9a2d53fcde566dc6000d29a5e2642c2adebe"
+    },
+    {
+      "file": "results/cycle2/lat04/lat_foreground_components.pdf",
+      "bytes": 56424,
+      "sha256": "ee54fa16c1a9b237b4825c83aa5416278a97850cb5b9195d4361b4e592abe012"
+    },
+    {
+      "file": "results/cycle2/lat04/lat_residual_atlas.pdf",
+      "bytes": 102864,
+      "sha256": "c26d6b5ca2727a6677378c1bd5f0abf408200f6ca47a89d1e89bd471e8769a3d"
+    },
+    {
+      "file": "results/cycle2/lat104/base_min_residual.fits",
+      "bytes": 4170240,
+      "sha256": "a136aa4f5b988d80414c5e934bf49ccd0981ffb2c5168dc29b5b26f612e3bff2"
+    },
+    {
+      "file": "results/cycle2/lat104/gamma_optimized_min_residual.fits",
+      "bytes": 4170240,
+      "sha256": "850c31cff66e061d0854f61329b7e95587533cd86e4e15acdffca755836e1a5d"
+    },
+    {
+      "file": "results/cycle2/lat104/lat_fit.json",
+      "bytes": 17017,
+      "sha256": "e850e21928b398011b9c3c223a0b6fa5a690e9e97e7ebf0d86e17996034d3e8b"
+    },
+    {
+      "file": "results/cycle2/lat104/lat_foreground_components.pdf",
+      "bytes": 55619,
+      "sha256": "404e1f6b48fd75034fa269bbad93a230776d16e0cf9e066266cb3abe47451a8a"
+    },
+    {
+      "file": "results/cycle2/lat104/lat_residual_atlas.pdf",
+      "bytes": 120885,
+      "sha256": "58bb9521c5491744e0968dc762b48e7948ffa5fc16540c84456721161a7dc8dd"
+    },
+    {
+      "file": "results/cycle2/lat104/observed_graphs.json",
+      "bytes": 42362,
+      "sha256": "d878d91b13c6cd737a47e2db369bc2feba1c49634c85f01bc9c4a9c5a87dcd1d"
+    },
+    {
+      "file": "results/cycle2/lat104/observed_graphs.pdf",
+      "bytes": 17885,
+      "sha256": "40de28dac2efe2101b53335765d6aed65bbf5c4069f14c9e052118515c49c2ea"
+    },
+    {
+      "file": "results/cycle2/lat104_original/lat_fit.json",
+      "bytes": 16715,
+      "sha256": "33a1a828cd2a9d5b91396ead7fee1b6d9ce03d440677ec7dcac878d699d29826"
+    },
+    {
+      "file": "results/cycle2/lat104_original/lat_foreground_components.pdf",
+      "bytes": 53193,
+      "sha256": "55a43a4c8b26d88bdf216dbbcc68f41981e3fdaf7f94766d6d7ce7b20255058f"
+    },
+    {
+      "file": "results/cycle2/lat104_original/lat_residual_atlas.pdf",
+      "bytes": 120497,
+      "sha256": "d038c87abe38d5760cd6eb20aa680c8c559a3d733c05276055c4d79f1ffc36df"
+    },
+    {
+      "file": "results/cycle2/lat104_original/observed_graphs.json",
+      "bytes": 42409,
+      "sha256": "e4b30b99670c510119e3873e388a21b0dd90164b06f20b81506a75b76e48c17e"
+    },
+    {
+      "file": "results/cycle2/lat104_original/observed_graphs.pdf",
+      "bytes": 17128,
+      "sha256": "40f82ca33af2eb401d5b5dfdc02ff81fc96381e4194e1a833f6586efbbb05bf9"
+    },
+    {
+      "file": "results/cycle2/lat104_original/trial_base_residual.fits",
+      "bytes": 4170240,
+      "sha256": "0c947a608449b19031a0192668e5b86b70207afef9731d1bda6b37734e2657a1"
+    },
+    {
+      "file": "results/cycle2/lat104_original/trial_radial_residual.fits",
+      "bytes": 4170240,
+      "sha256": "53a890acfa82755112df4556a1f58a4428eae17c04d9f73fe155ec0800381a06"
+    },
+    {
+      "file": "results/cycle2/lat104_xco/lat_fit.json",
+      "bytes": 17022,
+      "sha256": "3ba052ce155f09c7123e41f9ddcbca326cbe2154a63aab2244ab89cc156834ae"
+    },
+    {
+      "file": "results/cycle2/lat104_xco/lat_foreground_components.pdf",
+      "bytes": 55457,
+      "sha256": "ddbf922b821dd5176ef17fcc4b3e23693ba52f16bf44df8dd1196d91356596a8"
+    },
+    {
+      "file": "results/cycle2/lat104_xco/lat_residual_atlas.pdf",
+      "bytes": 120811,
+      "sha256": "38eadbf1b3fe555a8a0c551778930cf87045c768b6a45200c0d1118cf43be4a6"
+    },
+    {
+      "file": "results/cycle2/lat104_xco/trial_base_xco_residual.fits",
+      "bytes": 4170240,
+      "sha256": "3945cb793ccd45ec92fdfede88fe789046079e718b5447d3bd2ebe9fae15e1d7"
+    },
+    {
+      "file": "results/cycle2/lat104_xco/trial_radial_xco_residual.fits",
+      "bytes": 4170240,
+      "sha256": "f2d491ecd3d0fb3bdd0a42e4af6f55b2c9155e1985cdf72ec85651e019ad397d"
+    },
+    {
+      "file": "results/cycle2/lat52/base_min_residual.fits",
+      "bytes": 4075200,
+      "sha256": "c48243fac5d99f73947fd0db2e3d4f735f7d1a5515503f7c208b7fc1a0f213ec"
+    },
+    {
+      "file": "results/cycle2/lat52/gamma_optimized_min_residual.fits",
+      "bytes": 4075200,
+      "sha256": "7f89e9d40a5b4dc92b1c530bfb173f5e9ae76559b3130d1ee91a20b591e88687"
+    },
+    {
+      "file": "results/cycle2/lat52/lat_fit.json",
+      "bytes": 16998,
+      "sha256": "d863c5aad97c19dc2bdc62202a8e9a9135f1e906911fc0f760b78780ef97eb2f"
+    },
+    {
+      "file": "results/cycle2/lat52/lat_foreground_components.pdf",
+      "bytes": 55912,
+      "sha256": "0acb310f728837bd139d13a067c1302a39aa835e26bf4bdb12fea21b4f35701e"
+    },
+    {
+      "file": "results/cycle2/lat52/lat_residual_atlas.pdf",
+      "bytes": 117887,
+      "sha256": "71350e173017dce0f19f16ac06756bee1ea7aee4e83a509619d677a86f6a800a"
+    },
+    {
+      "file": "results/cycle2/lat52/observed_graphs.json",
+      "bytes": 42317,
+      "sha256": "c7e26da89cb39ab3886361ae5738b1447b354d4de50659dde7c1629e460c631e"
+    },
+    {
+      "file": "results/cycle2/lat52/observed_graphs.pdf",
+      "bytes": 18265,
+      "sha256": "7f1929eb6fbd7befc038546d3821be13a0bbdf3040fcb5ed195b217cd6033bd5"
+    },
+    {
+      "file": "results/cycle2/neutrinos/dr2_reconstructed_response.json",
+      "bytes": 7946,
+      "sha256": "263f126258618bd815e58470d68f24792b8a0ed881cd9ea0881dbdb0775295a5"
+    },
+    {
+      "file": "results/cycle2/neutrinos/dr2_reconstructed_response.pdf",
+      "bytes": 16991,
+      "sha256": "17c24122d13b4b925c6fb1c459e2b12250bf9297a8f255c7d974a05ddaef16cb"
+    },
+    {
+      "file": "results/cycle2/neutrinos/physical_template_response.json",
+      "bytes": 9991,
+      "sha256": "1ea6b6190c112031f5c2bf3c581b5d6aa1aa4289cd3dd79a769da59de9c553ee"
+    },
+    {
+      "file": "results/cycle2/neutrinos/physical_template_response.pdf",
+      "bytes": 18272,
+      "sha256": "fe8f55ea2a06780a4e8ea53b420c0f2ae845cc4248faaa875bdde83015d916f9"
+    },
+    {
+      "file": "results/cycle2/physical/base_public_input_high/emission_summary.json",
+      "bytes": 5168,
+      "sha256": "d959d7ca05fabb76b2b5f5fbd7b6aeee72a3c1ec61e5457cad9f0cbfb937efe9"
+    },
+    {
+      "file": "results/cycle2/physical/base_public_input_high/hadronic_h2_energy_cube.fits",
+      "bytes": 89280,
+      "sha256": "30ada2b145e9347c4ae062e4eb2dba70701ec2b4a8ad1e2558b2908f1c43fb27"
+    },
+    {
+      "file": "results/cycle2/physical/base_public_input_high/hadronic_hi_energy_cube.fits",
+      "bytes": 89280,
+      "sha256": "9177c513d588da026ddedd604ad4d72c0da24c0d9c7544bbe934b070dd7e22e6"
+    },
+    {
+      "file": "results/cycle2/physical/base_public_input_high/neutrino_h2_energy_cube.fits",
+      "bytes": 89280,
+      "sha256": "2050688cd920bfe0d7915baed4e3ff6f627db5fab3b575a4a06619fd353fc615"
+    },
+    {
+      "file": "results/cycle2/physical/base_public_input_high/neutrino_hi_energy_cube.fits",
+      "bytes": 89280,
+      "sha256": "ee1702a0aadf89b0decb0737e792e8687fa57dfebd50494c91d13d2d6f20962b"
+    },
+    {
+      "file": "results/cycle2/physical/base_public_input_high_gamma.fits",
+      "bytes": 89280,
+      "sha256": "8df67cc08ec208aca9363d7bc7063316c3adfff2193c87857eb0fdc930410e50"
+    },
+    {
+      "file": "results/cycle2/physical/base_public_input_high_neutrino.fits",
+      "bytes": 89280,
+      "sha256": "f843cfa87ef4ff97fa89cf852dcf3d87ed3baa323e8db19841b7009340f5b8e8"
+    },
+    {
+      "file": "results/cycle2/physical/convergence_base_32/emission_summary.json",
+      "bytes": 1741,
+      "sha256": "1556b6f99482a01b39b63b12b45cd77ca73da6625e8dcef93ebb9ecb64d85d19"
+    },
+    {
+      "file": "results/cycle2/physical/convergence_base_32/hadronic_h2_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "206f446f0d6ef13085374ba0db490c152a20f12847357ece7cd7d2f4c2b061f9"
+    },
+    {
+      "file": "results/cycle2/physical/convergence_base_32/hadronic_hi_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "48e44538edb4e22ff06737a73e03627e81e47565918aefe9886b6293e4630835"
+    },
+    {
+      "file": "results/cycle2/physical/convergence_base_64/emission_summary.json",
+      "bytes": 1741,
+      "sha256": "b0088faca94d3d2d0f6baaf68265b8af2d888410f9f84d3eb1241040f840184e"
+    },
+    {
+      "file": "results/cycle2/physical/convergence_base_64/hadronic_h2_energy_cube.fits",
+      "bytes": 406080,
+      "sha256": "9a40bfa91dac8e80d84937e2237c5129b25a8f1fd18fc23c9140eb8f9c35df29"
+    },
+    {
+      "file": "results/cycle2/physical/convergence_base_64/hadronic_hi_energy_cube.fits",
+      "bytes": 406080,
+      "sha256": "e915b250dc62dd0773b3f72af8967c3911529b9948bae015c544e909e6470718"
+    },
+    {
+      "file": "results/cycle2/physical/cosmic_ray_spatial.json",
+      "bytes": 2297,
+      "sha256": "f1409f73d3e39104fddfd51fa82a15d63efc3bf5bed610efe1d263e0446051eb"
+    },
+    {
+      "file": "results/cycle2/physical/cosmic_ray_spatial.pdf",
+      "bytes": 122775,
+      "sha256": "2eb68b398b2cf2131129be744461188824e65fffee97d615f5feb3117d0ae39c"
+    },
+    {
+      "file": "results/cycle2/physical/cosmic_ray_spectra.json",
+      "bytes": 57526,
+      "sha256": "c61d49a2e7479c0bc61f2f00c7afe6c7653f7adc36b2c0637d85a3dc81ec9170"
+    },
+    {
+      "file": "results/cycle2/physical/cosmic_ray_spectra.pdf",
+      "bytes": 51417,
+      "sha256": "3c97d5ab98d0f1aae03fdc5d612ef52c9fb6af3a55821450a771d2386425a440"
+    },
+    {
+      "file": "results/cycle2/physical/emission_maps.pdf",
+      "bytes": 97305,
+      "sha256": "1b84ffbf72526d72c6059e66526cca38cb5d1d7e99149d04f5084d73d08d56fc"
+    },
+    {
+      "file": "results/cycle2/physical/emission_profiles.pdf",
+      "bytes": 63693,
+      "sha256": "da8ccd6aa7acb185a50d87d4a28de51a544dc53a03ae422f3b670038dcee5090"
+    },
+    {
+      "file": "results/cycle2/physical/emission_validation.json",
+      "bytes": 15555,
+      "sha256": "01997872cf2201171921e975a9650c7d9949d5a6e0919c9c3661303191f0cd21"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/base_public_input/emission_summary.json",
+      "bytes": 5131,
+      "sha256": "6cf4a205647266905b818d3d5202f0629751e88d872541d14e570d5e8c0c55a1"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/base_public_input/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "f6eefbce145c10ecb4778668b5792662a94b18fbad7f6c0513c38f7707fdb2d8"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/base_public_input/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "4c35f05ec437d43083e2c58cda4e329cf93643ab42e28f3913c1541347377305"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/base_public_input/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "dee7bfeb230d640e9b7aeacc0f5fbb4f7406bb58346addb73012fc4cd754d3be"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/base_public_input/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "02f2ddcec4059c7e12a716a6a181494f260cad9c35ddd1260495092c2bb1852a"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/radial_published_parameters/emission_summary.json",
+      "bytes": 5130,
+      "sha256": "e02d748030216fbc9a97ecc30760788ea596c0fa16d46f966925b1b0c1bfe9f8"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/radial_published_parameters/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "5fb76bab1e2c6ed3d917ae8235ac4dd914c0d00415e09437a65614d2486f2f93"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/radial_published_parameters/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "f2fc8ad47ccf9d15aee464eae7d7a0a61fe92286f25852ecca004e139123d1d8"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/radial_published_parameters/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "91a094e1a2f3a6dcef7aa08fb12d26d2f09402fdf870ce27c85e6897fb627bec"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/radial_published_parameters/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "c88a1d219ca4eb2c096a9abf2356f1270f67636c92cadc658a19dc5e36fc7589"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base/emission_summary.json",
+      "bytes": 5127,
+      "sha256": "9d4f82eb88bb613b41a60b068e0f418b49ddc21b1dd71971b46e1fc0a4450e81"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "002e224d35c14243c9e80d5aabb3b05eda668b10f879aec754c55e2aae568801"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "898c77cb4c999535ee7da77f2f85c2a80bbf08eecd7bc322edc83745139dddd0"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "10fee9b9163bf6523d1e8482fc8be4210896b4a218bf3eac34e8ea3cd7511034"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "ba117d127b8ce781eebce4b2a77e27c913ee4fd13e47f752f4129e834727b18f"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_high/emission_summary.json",
+      "bytes": 5130,
+      "sha256": "3411955aada406fc89194646b51d2c5034ef8cd8b1c0554a102163b10f306804"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_high/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "949382f98e2d6403c52380057b1708072dc9f919139b5192cd8f38dc13c51c0c"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_high/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "69a989d17729ab6329bf8ac18ef8c2819ed2a66829494211ee757afaccba4a7f"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_high/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "1d9d53a595ee34a5d7fa84b32eb3a0d7ef904a9265c9a069cce70e094ab53d20"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_high/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "9d0ac8dc28529a97adfe6665bdaad324a012708d5a24a61cd4aa83ff09216a70"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_low/emission_summary.json",
+      "bytes": 5129,
+      "sha256": "0d586fa93557dc4106c7388c281a6fd2a7179ea5baa539336fbb83d946ef6b70"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_low/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "2482cee6f934489dbdc24fd6f4b1496f09d63be4539daa09d6adda535d7d4909"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_low/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "6613a84289257ea1881f1175508fc8f21ede8cd99ad8365268d0c9dfab683c74"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_low/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "0211a3ee6ea1cff45c3dc9b64641f5b1b2d4d6964593eb2d682e2aabee86ac6d"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_diffusion_low/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "f3259eef687a33beffe50e82f8f377b769cf4039e146199058d59fbbf9a82155"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_electron_hard/emission_summary.json",
+      "bytes": 5127,
+      "sha256": "33ba1cc426b8509f5ab876d5f62e67b572388532fdc1b9592e9acea8fc5a2013"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_electron_hard/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "393ab7af9a4d9758aab7907be551c673e05c4519f79d96674b065ed21269e205"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_electron_hard/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "efdb3d1d0297cbfcc8c9760a4e88347340063c8e6f3be5cbb4c2261bf995363a"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_electron_hard/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "0ec635763c9292ffad3b21f9f9646a16df9aea2fcc3673b0b68701ca92795b9a"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_electron_hard/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "838830403652638f661170f2d586813c0ae1463b3510afce8859fa3077d48326"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_energy/emission_summary.json",
+      "bytes": 5130,
+      "sha256": "b8c33875a41322adb12209e20174320e2f117884b9406c2d9b2341e403123044"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_energy/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "3b50717f8ded915ef2a4fb4ff187880da2943e4c052d331e6719eca6d3fe7ac0"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_energy/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "6663587fec6f8c53825bb5a68547ec9722e58180a8739dfd0bb4386f16c46615"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_energy/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "8b5a891bedd9270e3a67031df69f06753a9f5b02d9a67fe1d1d4eafc90b1d29d"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_energy/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "70cee19a3504494cb3e9e58e77efe62c259f29ae09787d338a34816b479bf0d9"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_space/emission_summary.json",
+      "bytes": 5130,
+      "sha256": "b60d91b12a82998bf6ecb25ed7010023cefb1b089f225a75571a044eb0a7d75b"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_space/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "5671a6eba2c75e60f8a3dd367184e5ce00b0c82088905bed27ec5ce68c0783e0"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_space/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "72eff08fc14ccc6b172c553f3134c42797981a437ae375b05d341e4a878080db"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_space/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "3b3bf89d533106eece96313270e42449248e92e89b61808c1c79262507e11e26"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_fine_space/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "222b381053ed083422dd538fef686c1e56e42cda6b173330383228f2ce3dab46"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_high/emission_summary.json",
+      "bytes": 5128,
+      "sha256": "1d1ba881ab676ba310fb9682c1c37a310dc7c86fcd573fc07bbfe93c24a631f6"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_high/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "92d29322407799544f74323d2fe1a68cf6ab9736df05478273f41fdc155cdc22"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_high/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "3566a0b03d0da10582e1f6304801be1130437d47d16d7a4386c16edc70985643"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_high/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "054dccf23046f1ab1983c06de3261e0c5e20308cec89013d761c4ef1d25f7b01"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_high/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "d75b29415721f08febf34d2015a28a15300a356eeabe62b9a5037a4100c84590"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_low/emission_summary.json",
+      "bytes": 5132,
+      "sha256": "2289204198b67a8bc606976c0b1f7b036594e9ba0553eb2fef6f87e288249298"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_low/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "5bbc10cfcdbd68e868a4b893d569b7991016dd6992e9897f0aaf071fce854043"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_low/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "62dd64d9ffc17f01452131379e5e543ee1e4244fe8c3b274a1a2d35aac39d807"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_low/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "6d833a9356171f732cfbe7dfca883a4399aafc0839f0d7a0983092c2ae16dbae"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_halo_low/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "cc3e3b333433810db54f2600f704290ae1f1a56405bb6a3f3871c6ef47a7e48e"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_long_integration/emission_summary.json",
+      "bytes": 5130,
+      "sha256": "08ca2f3fbc94823ce145ea782701a8904a86ca0ad3abfb8c8a92503b10015faf"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_long_integration/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "7c1f9dfbe18020facac49537d0144cd38f7b795b399693049f01ae0a94157701"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_long_integration/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "ded690cc3ac02129ed4ea7ee5220da62382d74610380e487549f5e1412f466b5"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_long_integration/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "faa551a873cee34b05692844ac511de5774e3c039f9700a0aca311eed5bf6ded"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_long_integration/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "03242d475d14528794e1253941b81be35aedf5ce1019a65cd1e1dc903b43e528"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_lorimer/emission_summary.json",
+      "bytes": 5131,
+      "sha256": "a3a97b42c32b99ad7d8c438dbcf11900cb0b835da676054f99f12607e42accec"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_lorimer/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "edd74d9ff3bc92dfe77534e79ad0e70d566e7c6c72a7ce9570a6619544dc568a"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_lorimer/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "8c9ac1e3a3390726d78bf7cf576a20d117ed956a42a0d6d3bbf7f2847c7ebcea"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_lorimer/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "e99c6605cdffcac8de099fd0480862298a33682be6565bb4ca4eb5eb806e3f95"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_lorimer/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "1d420c1a94e252aa6bcec817ce7c693284c394e33dedc3e156d646224cb997c8"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_radius_large/emission_summary.json",
+      "bytes": 5138,
+      "sha256": "edf55c08a84c0e3a71bdc259bf5f7997c7be42a6323fe51e7e3b9bf7afb2eb64"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_radius_large/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "58511f4bc4b8fed397b23982c52df0f70935bb329c7a1e546859447d6248a7ed"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_radius_large/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "14dfbb35d9a7be2e4bf74813aba1ef9ac1765376085e914dca7df0808927936b"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_radius_large/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "36601ae3c80d6134231e89aa2ea9ebed2aaa2f0d33f58ed582e7b7ff6066e9b9"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_base_radius_large/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "255d9aa78a10c29597f3e8c5826e5991f9681e4432d4aff1924316e1a7982bc1"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial/emission_summary.json",
+      "bytes": 5133,
+      "sha256": "6ff6c3c4548288d22b2db23509a87af776094808e0ac2d0a02f988f5b6d53537"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "e9bd9721ba8bcadb3489d00be9b18b62c1b57d7d66345d47d2cdf7e458bc5c92"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "2d5edd25d0da013c9d988622c3cf80a9a8fb26545ef66e3bcfa04af6fecd5f83"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "f16b31bfb18cd6e5d3aaac388066affda4aebcc66b09adea04b0cda36a9bf5ca"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "205f7fe416b6e3d11b798a4b48d66a25e2c62f88d9d3ae1318a29f3f2b9f70f1"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_high/emission_summary.json",
+      "bytes": 5129,
+      "sha256": "3991383c77695fba50974e2dee9defee53be53e685bf9bcc83d5c51e2c1eef33"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_high/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "95f703fd4d46dbadae1a1ff39d42d3ed6270eee4cfeb97f7c39bb531a67541ee"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_high/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "dfdcead64a4ac424fdf9615eb24665b06f5d5bbc3107a978bdb6075123df5f27"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_high/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "cc3ff26befdf99273b9b1089a5aed6c39f4e8acafe8d984336d69d190e01388d"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_high/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "6f7996a8f30ca2cc48f637df692f4e1fbe8115466e7358570f44413930ac9e44"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_low/emission_summary.json",
+      "bytes": 5128,
+      "sha256": "ce9505a8d97a260adca77dbc2ee9ae8f9ef1a2ee884b85bb265f9c2e7ae97359"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_low/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "339f0c65c5afb769e86d4a61f2e29781f935115204766217905b26c609774ae7"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_low/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "b962d96ca70eb6c7568fe6255863e05765681819055c0db97d7990bb00196221"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_low/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "fee7f15df56cb576b38f0b367ce243c4df05546398b4423521d607d19cc61b9a"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_diffusion_low/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "e3fa6c4baed2ab2e62789f28fff2661672ab4717c35c285c477024b71ff1ebfa"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_electron_hard/emission_summary.json",
+      "bytes": 5132,
+      "sha256": "6b86e0096d58bbab26ce5389e55a8034f449c9364d5e6c9586f9afe3adef6acb"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_electron_hard/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "48338a2ecedd57adcb27bc2456fe11fff4dedac2faade32a19b2d587b9aba734"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_electron_hard/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "6ad52adf8cd19a020494c02d0efc658ecef66da101363f66f688adc4226ae5e0"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_electron_hard/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "5c4b6c9878efa2b9a1563d506ab56dd4776213143a0086546733d3ce95582d61"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_electron_hard/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "a713a82dd0bae7fd7bba16fba20204c7059f574ca422e29f6203388184dd8cc5"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_energy/emission_summary.json",
+      "bytes": 5132,
+      "sha256": "38b07a56db35cbe57f8e745de052ed3ee8dbbc135915383476a69daafa5cf3f2"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_energy/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "351da7201eb293203c92b1e18b4b8341e5c2222abddf3516a4497cbb36d93cd5"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_energy/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "b94e8e4c439143785d1f68af3b46a46c9d1456dac075f6e923b727521c06a400"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_energy/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "a07ce0b5c8288378847147cd55cd71111c214b2b4e0222c656e07706098f0eaf"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_energy/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "4fba42bb23e1d2348d9811c797c6de4529ff9bb76fe7f1526574246b931ae883"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_space/emission_summary.json",
+      "bytes": 5128,
+      "sha256": "784cc868dcb5f84c44347171e6d21e8bbe752dcbc8b4dec95c2bb2bde3775034"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_space/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "b200b0d8b8c45e5283e07e302a1bf71ba646cb6f2ffd6c8d2bcc3fbf9f49c029"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_space/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "48e35c01022359d8cd90d0f0a89e527a28e98a1cd3af7d1d0da1aa28b80a770f"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_space/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "9363d02b7c3b5e93fd39fed49ba5d87d67aa9bc459e80ff4a6bb29afc713c0e4"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_fine_space/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "8a93c20cbf8d0b61e1fb852566fa468acb10dbee6cefd2e9ccd62ad2b7f80a5b"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_high/emission_summary.json",
+      "bytes": 5134,
+      "sha256": "1a0c88b7dd9bc5a338fb1b441b975fce4c155a376048f85b1f7061c4510d058b"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_high/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "673345ec3aa0319d74197cb93c3e39a7adf43b63afa7f965b0aef37ea3d22844"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_high/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "ee5a5e173085a06853dde229bbafb356ec8b84c5f40764e6b287ec017fa8ede9"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_high/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "b91efd1ab3724d6f65da47a5cd7dc505d57b7022e56d72b9835b548465db7676"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_high/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "595dbb4a5d01bb31a5b18a8db0a111d6c239f0e31deef69dd01768b4d25dda8f"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_low/emission_summary.json",
+      "bytes": 5129,
+      "sha256": "ad0857b52c1912236441a57c34536cbeb151ae72a98bc16e5b5b63f2ba516b65"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_low/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "bb769a40916f67583a048439ae88249f1ff804fe03b72ef8bfd87ba7f1791b06"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_low/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "98844a901c20fa6e116ae5cd11552e3839c5fe3607936d90fca31ffb88c5a5ff"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_low/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "e1267f7988e335a0b6214bf96a72225ae421585f2808f8b8eed143a50cdffde3"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_halo_low/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "35f818e36a9b10f087edb2a1fa7dc05c816ea6058b2155323551972eaef14144"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_long_integration/emission_summary.json",
+      "bytes": 5127,
+      "sha256": "68bab5849aa244fc3c7babfe8e936aa418e467c8bd55168306a8999cf4aaa188"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_long_integration/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "f43076dc313ff06c6fda95d628f4b53edfd26f5b7ceaaa28a4da3461c860c480"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_long_integration/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "885401647b9e5d4d9976ad6accc22b0e77a51111a982c31e6c124a3062629ca8"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_long_integration/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "2ca018ee776b46ef47ce490d68dd113fe9ab6afb33628a66c48d4deadad02c2d"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_long_integration/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "b24c4c5f6b1510095d0c78efaeca3097534823ded9514a65720aa8108039b621"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_lorimer/emission_summary.json",
+      "bytes": 5126,
+      "sha256": "0de82242bdd7723e1334c8e8fb2a3fafb23efa131095dcc7af00200bebf98836"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_lorimer/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "17cd601d8f2d1e815bff53901328da77dfbdbc67f4ff9a9435e8a0c701c0c880"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_lorimer/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "eb187171879a0365d183dbb8df678f6502927c93c5e7d1c96adc0e28ca043f0a"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_lorimer/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "3ff62a81c11c21c46a5df306e8b145c0cf139fc05db4876b08df9b822b3f9b58"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_lorimer/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "2e08793d029a554c0fec2c97055e3244dac1a9c31751c9782ef6010e4f7248f7"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_radius_large/emission_summary.json",
+      "bytes": 5131,
+      "sha256": "c598228ef8415263fd605afa36670daf3f8de87fcb00634228633576304b6436"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_radius_large/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "e74f22f39646c753ebc7127c70062a3115a7bf981d9b58965bcddf3fd01bd390"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_radius_large/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "84c3202332053d9717c63d8ceefb87e7ca5240c98d49e61ce6ecf33763fa9e98"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_radius_large/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "8f1aaa804accb4363f0414e45b638f3ae26e4296d4fdd6a10861f458e61a5358"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_radius_large/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "45ce8bd943a1727d9ca0331249dcd45a3b57d208da4bf0c150ad708c6bf10ff3"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_high/emission_summary.json",
+      "bytes": 5129,
+      "sha256": "9cb425072aef9c6ad5ffcefb6d2d019daa9b41d2837b9ae3b1af9925d139e48f"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_high/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "0d563bd42acd1ec0bb1494d2a4b8688ad7e96f2c64cd9ce6e96d33f938b3bd30"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_high/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "8c39f877291d68548054c9ef5a8232a9edc63bbec5de3fa31b218d4221732cc0"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_high/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "6104f7ec044f2c708582882a0d04509b6d017627f65fc293e14ae1ccd8167774"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_high/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "53fea3aa4f14ddddcf307da7d7c08512582e10722d30f7e69c5e6867175718d8"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_low/emission_summary.json",
+      "bytes": 5128,
+      "sha256": "e72fd125760a6600e14edab470b00bcc2d6da33dee7f288b979135dc3907caed"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_low/hadronic_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "552554a41db3457653c6151ba7636f2b19391d8916917bf3ec8c841b5e1646f5"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_low/hadronic_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "9541f9483dc27a6261a2fcf87efc2263b891ba29d5b33b2603402de9127f940c"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_low/neutrino_h2_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "30de430396d4526539945c87fb1f1393a4338aa58a176be63157074fc8638459"
+    },
+    {
+      "file": "results/cycle2/physical/ensemble/trial_radial_slope_low/neutrino_hi_energy_cube.fits",
+      "bytes": 46080,
+      "sha256": "06a855fed82b03b9f14deddc7a2d80cbbf20a511a18b417f8dd756e9bc6f5dc7"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_base_halo_low/emission_summary.json",
+      "bytes": 6021,
+      "sha256": "05489042bf2edccfb2eb4a14fc3b746e9922307db2b07f46bb13f5acedd70c9c"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_base_halo_low/hadronic_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "0af4d4c7ae3302722b6cbfb2eaeffad543b5da423ad3eb13b7801feebd01635f"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_base_halo_low/hadronic_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "4530481ed5866f6b7ec353bc534b6d41c41713178d96b381e51321d27e99eaf4"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_base_lorimer/emission_summary.json",
+      "bytes": 6028,
+      "sha256": "0562272890cdb34f59029c04069121534d46fcb499076b9c9df02ac1bb53e2a3"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_base_lorimer/hadronic_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "1271fc7d4707584d6d61e2ae079aeb2297b4f4e0be503c1459180ab63190a317"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_base_lorimer/hadronic_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "15e55d17c8570c9fa7e4ed84e9a39a38a8f5763256f9aec992668ba220c13fe0"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_radial_diffusion_low/emission_summary.json",
+      "bytes": 6006,
+      "sha256": "b9433298410d9d1cc3a3ff5ecd4204f5143a02e15a643f9b562f05d380a5456f"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_radial_diffusion_low/hadronic_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "4ae2e5255aa521ef732a4119ace9c076bff18949d445b5b938efa6df5db740fb"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_radial_diffusion_low/hadronic_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "7e0086856ad978e276edb2f419cb3b3f9daced9a5b22964598c64925562ad111"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_radial_slope_high/emission_summary.json",
+      "bytes": 6017,
+      "sha256": "812cb22efe8b274d6aaa95812034c28859d71beaf94f0d5d80e4000006886cc4"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_radial_slope_high/hadronic_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "7af9db40e453178535c9daa5e64c91ef47fe5f5089bbd5c35dc4edc28b00f04b"
+    },
+    {
+      "file": "results/cycle2/physical/graph_alternatives/trial_radial_slope_high/hadronic_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "305a17b8109da1e0a74a565f5f02936efafa4da795ae97f5d9fc1423991bb525"
+    },
+    {
+      "file": "results/cycle2/physical/hermes_corrected_ctest.txt",
+      "bytes": 1137,
+      "sha256": "5e182af250a7aec9191d88fbb3fbcbd2512bb3c1c58b83e43830599ff61c545c"
+    },
+    {
+      "file": "results/cycle2/physical/hermes_corrected_density.json",
+      "bytes": 20183,
+      "sha256": "64a80a6440179f72552dd9bdfd4ddd546b4798780d47ea6eaa10d4f20cdd50ba"
+    },
+    {
+      "file": "results/cycle2/physical/hermes_legacy_anchor_check.txt",
+      "bytes": 2096,
+      "sha256": "6b1af557939fbf1ac35368a7aeb2dc123f653e658169a3a41292fce87c380df0"
+    },
+    {
+      "file": "results/cycle2/physical/hermes_published_grid_density.json",
+      "bytes": 19828,
+      "sha256": "61d7bc5bfffe763025719950bfec3732d877119c6825d7a7c9af5e72a12baf00"
+    },
+    {
+      "file": "results/cycle2/physical/hermes_unpatched_density.json",
+      "bytes": 20041,
+      "sha256": "9fe28e5b1a76de179cea74288053a7ef0fb9f7a35df31d3fb553b6bd53ec651e"
+    },
+    {
+      "file": "results/cycle2/physical/hermes_upstream_ctest.txt",
+      "bytes": 3593,
+      "sha256": "5978fc7cd2ceab3a2cf6be63400c9404b6580d18d8d51aa0e96883bd6b6fbd70"
+    },
+    {
+      "file": "results/cycle2/physical/high_energy_xco/base_public_input_high_gamma.fits",
+      "bytes": 89280,
+      "sha256": "1e2c7b319d43ba2b38be5a2a32c4f85eb26f12a8b8dde64a30a4b3c42d3ce70a"
+    },
+    {
+      "file": "results/cycle2/physical/high_energy_xco/base_public_input_high_neutrino.fits",
+      "bytes": 89280,
+      "sha256": "65e4a58d0c11bfbc84021feb10263f0f6179f3046469a90afbcb0fe127cef618"
+    },
+    {
+      "file": "results/cycle2/physical/high_energy_xco/radial_published_parameters_high_gamma.fits",
+      "bytes": 89280,
+      "sha256": "f0ee8ba75d0f8fff459c9bd5a464463378e85ae2c15345a6879ba27c14eac363"
+    },
+    {
+      "file": "results/cycle2/physical/high_energy_xco/radial_published_parameters_high_neutrino.fits",
+      "bytes": 89280,
+      "sha256": "558cba44cbfdd79d74a206cc1f899d7ae43e4988502d3542b0a4c461a69d7f09"
+    },
+    {
+      "file": "results/cycle2/physical/high_proton_only/emission_summary.json",
+      "bytes": 2959,
+      "sha256": "72d106bcbda145d6b6b8bdbb0685e5482c0b09e3a8329749083a80f59a1307d7"
+    },
+    {
+      "file": "results/cycle2/physical/high_proton_only/hadronic_h2_energy_cube.fits",
+      "bytes": 37440,
+      "sha256": "c26a99e8c5f5fbd744192bd4abb5387c7ab23cc5cb83e601c8847ef80c844649"
+    },
+    {
+      "file": "results/cycle2/physical/high_proton_only/hadronic_hi_energy_cube.fits",
+      "bytes": 37440,
+      "sha256": "a452555a2d801490f396740dd7ca1470c769cf8821f87b08ec62a643c99414fb"
+    },
+    {
+      "file": "results/cycle2/physical/high_proton_only/neutrino_h2_energy_cube.fits",
+      "bytes": 37440,
+      "sha256": "98ebeeb5667c756f011375e00f5e40533f268145a59d6f04a8592db162090103"
+    },
+    {
+      "file": "results/cycle2/physical/high_proton_only/neutrino_hi_energy_cube.fits",
+      "bytes": 37440,
+      "sha256": "9cc0954217b4da1d95607e7b89545b95cd54c381e86d4328c34bcac15bbbccc8"
+    },
+    {
+      "file": "results/cycle2/physical/high_unattenuated/emission_summary.json",
+      "bytes": 1764,
+      "sha256": "90a0b4f1bb15dc2b233444f318c497bcf9595b217d3696d9c79f14ca7fdc5593"
+    },
+    {
+      "file": "results/cycle2/physical/high_unattenuated/hadronic_h2_energy_cube.fits",
+      "bytes": 37440,
+      "sha256": "88d4899135f45f1a90d00f2447dc8776eb866bfd7c70eb8245720ab308292fd1"
+    },
+    {
+      "file": "results/cycle2/physical/high_unattenuated/hadronic_hi_energy_cube.fits",
+      "bytes": 37440,
+      "sha256": "8088a45e077cb2a17855bdd83f5d1fc70dfd7c2b30b3b5bf4ff6f04710d09e5d"
+    },
+    {
+      "file": "results/cycle2/physical/original_lat_model_projection.json",
+      "bytes": 1235,
+      "sha256": "e64efbb6be26fe082ae6fff41752940f3c34357e45df7181e4409f3c4f9ab0bb"
+    },
+    {
+      "file": "results/cycle2/physical/radial_published_parameters_high/emission_summary.json",
+      "bytes": 5160,
+      "sha256": "48f4891030a5b6dc3e14ba01b8e5cb21ab131c9f7fc7e085c9b23a309059efab"
+    },
+    {
+      "file": "results/cycle2/physical/radial_published_parameters_high/hadronic_h2_energy_cube.fits",
+      "bytes": 89280,
+      "sha256": "af429c3d4a9b4497d37f37843bd0c0eb5864794e4e0a1107dab5b661f7b5b4fa"
+    },
+    {
+      "file": "results/cycle2/physical/radial_published_parameters_high/hadronic_hi_energy_cube.fits",
+      "bytes": 89280,
+      "sha256": "9e208f5cd769a686c62203649b2a328559353d6409c7d201130a5a4557ece26d"
+    },
+    {
+      "file": "results/cycle2/physical/radial_published_parameters_high/neutrino_h2_energy_cube.fits",
+      "bytes": 89280,
+      "sha256": "44449efd0a66d4b7d62e1a619719c2532be4a12f4739282d28ba75d4b43eef56"
+    },
+    {
+      "file": "results/cycle2/physical/radial_published_parameters_high/neutrino_hi_energy_cube.fits",
+      "bytes": 89280,
+      "sha256": "aa9c131fedcfae49558238c88a47eccc00f081f7e729ad407bf1811e66d765bd"
+    },
+    {
+      "file": "results/cycle2/physical/radial_published_parameters_high_gamma.fits",
+      "bytes": 89280,
+      "sha256": "880c650b8a80bfef8c4983a6dd8aaeb70cd8f986c3310979b2d8ef00d938d321"
+    },
+    {
+      "file": "results/cycle2/physical/radial_published_parameters_high_neutrino.fits",
+      "bytes": 89280,
+      "sha256": "0990bf2156f48f358c6c0845bdd148f92d55cd9bae35a09a47453408a5d45308"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_BASE/emission_summary.json",
+      "bytes": 1739,
+      "sha256": "0b83eef165e3c5f5066a4c4c45d7230512c063b48a959d8cbfb2cfd1af1e2955"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_BASE/hadronic_h2_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "eb1febc797d2b9d3d7664d044d772d1e9c2d61a97dba77d592fa44dd18001ffc"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_BASE/hadronic_hi_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "665493c89d1410642e34115f69e797e878c7f7c34994a1075e7612f20e10c9e7"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_BASE_xco/emission_summary.json",
+      "bytes": 1354,
+      "sha256": "6575e1df6b01cc88bd693f6e990bd5bbbd497ee008592f897510bae95a1d9b02"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_BASE_xco/hadronic_h2_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "11ec3b2276c97707c0722c94d526e23baf2f611537d19b65bdfd73e213a2a653"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_RADIAL/emission_summary.json",
+      "bytes": 1741,
+      "sha256": "b6f4bc97c2892824f5318bb2bea7f43962c96198b97c65d2906a827db478fe75"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_RADIAL/hadronic_h2_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "944f5248130e26ef79662d241e1a84b4361d97c04163a2934fb972a400395c94"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_RADIAL/hadronic_hi_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "9ce15de71b2fb0bdaf1567b6ca9fbdf9486c6b15f331706a50236145dc249232"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_RADIAL_xco/emission_summary.json",
+      "bytes": 1354,
+      "sha256": "78c331e120af91916f96d8fe94c946d38100b27eb92523a4daec2a139a8ac186"
+    },
+    {
+      "file": "results/cycle2/physical/released_grid_RADIAL_xco/hadronic_h2_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "e872495a3a9c881db9e41ba255bf11f531234379f2caab69d734a821cbe1e002"
+    },
+    {
+      "file": "results/cycle2/physical/runs_ensemble.json",
+      "bytes": 35818,
+      "sha256": "6ae14967492e537b56b8004d90a8c4919749febaee3d64cdd591c3b5f8e61bff"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base/brems_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "416dc6c7a2a1a2dd95432a43e680c7bb1434486f8226041837f835a15110df2b"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base/brems_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "ffa7832ed1c4031c5bf0dc425c28abf39d86bf3fea09fa3c506a96eb427a2cc3"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base/emission_summary.json",
+      "bytes": 16574,
+      "sha256": "9f8761421c45363145e24d9994494be065d50efc52db0fee40e0021800b7c21c"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base/hadronic_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "bb0be0f0b8fd01a86a535d394a79463f16ac611775d641d30785459bbbdc1238"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base/hadronic_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "fa4beb2e1ffee759af4d41b32cbcb56a2ccfb939e8b8c2ff318bd690dfcef762"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base/inverse_compton_cmb_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "f4c2d99f0a750bbfb6f64869b8ec066a3c73d8eb0782f15962a0e6707ba7e83d"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base/inverse_compton_isrf_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "3761af1155abe45ab4f82153c2cf55734327e5202e3986a88160d2c7776163f0"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base_combined_gamma.fits",
+      "bytes": 714240,
+      "sha256": "74958bd01f9f2b557441dc0468ffa6b502edb0e916e54082996274084f174385"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base_kamae/emission_summary.json",
+      "bytes": 1737,
+      "sha256": "6463519c62c99e9afc58a7d9f401528a4553679d2acabf0bd4edb930f86d48dd"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base_kamae/hadronic_h2_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "f43bc9ffef7c8c25cd5b6f374fb114a7e24271fb5a675d70b59ec132dbe6658e"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base_kamae/hadronic_hi_energy_cube.fits",
+      "bytes": 112320,
+      "sha256": "b186e1a586dfa19924e845d8cc5282f54a07704077051956c5b1513ad0c3ca9d"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base_xco/brems_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "251f8e62e05803ce7ab03403cc2372aeb06827d544a539f0e4261c15e5225228"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base_xco/brems_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "ffa7832ed1c4031c5bf0dc425c28abf39d86bf3fea09fa3c506a96eb427a2cc3"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base_xco/emission_summary.json",
+      "bytes": 6197,
+      "sha256": "0fc66e36201dba200147b0075a9127a0231d3f4a60e04b9adba26d00ae324a8e"
+    },
+    {
+      "file": "results/cycle2/physical/trial_base_xco/hadronic_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "a7045e9cad05a5b4ff358109e5b75abd090e4c12cdf5a6ce37375ac103b38604"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial/brems_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "4fdf7667ec995e62d991fb39cfaf8b840dcab121883f95cd0ecba74524e082ea"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial/brems_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "67b351e156ffca0efa46e07696a66afcd673ce9d1ef702c5e3a6a70b9dc46869"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial/emission_summary.json",
+      "bytes": 16580,
+      "sha256": "a67a4314ef63d8bc396da8ad23fff0793b0494c3a22729141263af4cd98e8410"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial/hadronic_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "6f2da00ff1c3d1136e08556d62815901ff0b849ed9808e51055efdec89fc11e8"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial/hadronic_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "99f4146e240449a7dd7460517fda61b762ae24243b3b096c0bdd140cc4eddce1"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial/inverse_compton_cmb_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "380faf9bbeb96017a95d91bcfd92b6a4556c3d775cf01796d1ae41921cd82f69"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial/inverse_compton_isrf_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "eaacfc572f601dd69506d48af6ebd1c8d7e6792e71d58836fa8a8d6f113cb5c3"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial_combined_gamma.fits",
+      "bytes": 714240,
+      "sha256": "6c5c1e303b4270f2fb04834015e174e31a6059856b566c5c8eebc59f0884fe94"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial_xco/brems_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "de4396885495962a7fb9a6524714d5bb8d9f7c4311e7d864dd5aca541cea8c12"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial_xco/brems_hi_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "67b351e156ffca0efa46e07696a66afcd673ce9d1ef702c5e3a6a70b9dc46869"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial_xco/emission_summary.json",
+      "bytes": 6206,
+      "sha256": "84077c023f7d48b43da5a7817c2493e5817a56500cb089f612af8d022331da9e"
+    },
+    {
+      "file": "results/cycle2/physical/trial_radial_xco/hadronic_h2_energy_cube.fits",
+      "bytes": 714240,
+      "sha256": "c52ab46b0fde74380b8319b1157a3bb3f98deb8c8b7be942c3d19f59e1389d27"
+    },
+    {
+      "file": "results/cycle2/simulations/graph_cycle2.json",
+      "bytes": 21892,
+      "sha256": "9ca5376f585b42f43c31722909faa7831c997052e4771c993c0c19fd54677df7"
+    },
+    {
+      "file": "results/cycle2/simulations/held_out_classification.pdf",
+      "bytes": 22886,
+      "sha256": "67fa78902fe9683cb23cbc4a89db83870446e356bde66a61737694bb2fa2fe37"
+    },
+    {
+      "file": "results/cycle2/simulations/held_out_detection.pdf",
+      "bytes": 22984,
+      "sha256": "9d31f726b982c74b48e5f395612fbce06b4d6566d00111cebe633eda0f55c68f"
+    },
+    {
+      "file": "results/cycle2/transport_graph/transport_graph_challenge.json",
+      "bytes": 6255,
+      "sha256": "d00c20ac41f47ac51eae1de53b55b509607d25067ada4c075bf2cbdbb3e08009"
+    },
+    {
+      "file": "results/cycle2/transport_graph/transport_graph_challenge.pdf",
+      "bytes": 13056,
+      "sha256": "8b61d31c9b69b6f298afc4e3aada0db2bdcc2e8c239146483db2545790c17a56"
+    },
+    {
+      "file": "results/cycle2/validation/historical/historical_caldb_audit.json",
+      "bytes": 2497,
+      "sha256": "96dfc902498bc5be783cf5e0addd941c96a1163658659799ccfb33362c8ad763"
+    },
+    {
+      "file": "results/cycle2/validation/lat_archive_integrity.json",
+      "bytes": 194,
+      "sha256": "db8dee60dfbf0d5736d40bb464fac2acd81865262a2d087dc0d1b330d5d94568"
+    },
+    {
+      "file": "results/cycle2/validation/lat_v3_isotropic.json",
+      "bytes": 1996,
+      "sha256": "a71ebd7edc3ecdd44da9f454eeba0975e6114d318408599b0396adccde351867"
+    },
+    {
+      "file": "results/cycle2/validation/lat_wide_tile_check.json",
+      "bytes": 888,
+      "sha256": "212c9143caa8e04e338c104548af5164f43131ac5cd37157005ce195ec0f3a43"
+    }
+  ]
+}

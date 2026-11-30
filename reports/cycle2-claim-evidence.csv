@@ -1,0 +1,11 @@
+claim,evidence_kind,source,qualification
+The two-year LAT atlas contains 390096 selected photons,archival observation,results/cycle2/lat104/lat_fit.json,Weeks 010–113 and 3.16–316 GeV
+Released Gamma-Optimized Min has the lower deviance in the common LAT fit,archival likelihood,results/cycle2/lat104/lat_fit.json,Conditional comparison of nonnested templates
+Original conventional models give the lower LAT deviance with both CO conversions,archival likelihood,results/cycle2/lat104_xco/lat_fit.json,The regenerated radial inputs and angular sampling differ from the archive
+Corrected cylindrical interpolation agrees with an independent FITS calculation,numerical regression,results/cycle2/physical/hermes_corrected_density.json,72 points in each of two independent grids
+Original conventional local nuclear fluxes agree at the percent scale with selected AMS bins,transport benchmark,results/cycle2/physical/cosmic_ray_spectra.json,Selection above 50 GV and no solar modulation fit
+Held-out graph regularization shows no reliable transport-detection gain,paired simulation,results/cycle2/simulations/graph_cycle2.json,The paired interval includes zero
+Gas-graph alignment is unexceptional among longitude shifts in the released two-year atlas,archival residual diagnostic,results/cycle2/lat104/observed_graphs.json,Poisson rejection under the fitted baselines and matched longitude weights
+Physically generated held-out LAT alternatives give the same detection rates for gas graph and conventional bank,response-folded simulation,results/cycle2/transport_graph/transport_graph_challenge.json,Two held-out physical configurations; Poisson and foreground-scale resampling
+The reconstructed KRA pair is almost degenerate after RA projection,public track response calculation,results/cycle2/neutrinos/dr2_reconstructed_response.json,Binned shape diagnostic in the selected true-energy band
+An extra channel adds Poisson KL divergence only when its predicted count means differ,mathematical derivation,manuscript/cycle2.tex,Independent channels with fixed mean vectors

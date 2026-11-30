@@ -76,3 +76,10 @@ The [manifest](data_manifest.yaml) records the releases and links to
 per-file provenance. The [claim ledger](claim_evidence_matrix.csv) ties
 numerical statements to outputs. Use the dated [limitations](reports/limitations.md)
 and [decision log](reports/decision_log.md) when interpreting them.
+
+## Cycle 2
+
+The [Cycle 2 research record](reports/cycle2.md) describes the production
+LAT fits, DRAGON2–HERMES model generation, held-out graph experiments
+and reconstructed neutrino response. The [Cycle 2 reproduction guide](reports/cycle2-reproduction.md)
+documents the environments, workflow and original foreground calculations.

@@ -1,0 +1,42 @@
+{
+  "trial_base": {
+    "hadronic_hi": {
+      "largest_all_sky_projection_difference": 0.0007431042361483176
+    },
+    "hadronic_h2": {
+      "largest_all_sky_projection_difference": 0.009820682466114894
+    },
+    "inverse_compton_cmb": {
+      "largest_all_sky_projection_difference": 2.8813232384905518e-05
+    },
+    "inverse_compton_isrf": {
+      "largest_all_sky_projection_difference": 2.1871156875352682e-05
+    },
+    "brems_hi": {
+      "largest_all_sky_projection_difference": 0.0006538129017189531
+    },
+    "brems_h2": {
+      "largest_all_sky_projection_difference": 0.008709549068872668
+    }
+  },
+  "trial_radial": {
+    "hadronic_hi": {
+      "largest_all_sky_projection_difference": 0.0014187915252141803
+    },
+    "hadronic_h2": {
+      "largest_all_sky_projection_difference": 0.014091397930398264
+    },
+    "inverse_compton_cmb": {
+      "largest_all_sky_projection_difference": 1.9639044529951022e-05
+    },
+    "inverse_compton_isrf": {
+      "largest_all_sky_projection_difference": 1.4691713923875582e-05
+    },
+    "brems_hi": {
+      "largest_all_sky_projection_difference": 0.0006454581298690476
+    },
+    "brems_h2": {
+      "largest_all_sky_projection_difference": 0.008641670165907778
+    }
+  }
+}

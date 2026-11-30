@@ -1,0 +1,430 @@
+{
+  "gamma_component_comparison": {
+    "trial_base": {
+      "hadronic_hi": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.8502621339870189,
+          "intensity_weighted_relative_l1": 0.1530353592515632,
+          "unit_integral_shape_l1": 0.0688217688652835
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.8378151199978584,
+          "intensity_weighted_relative_l1": 0.16453910734843022,
+          "unit_integral_shape_l1": 0.0688671609573693
+        },
+        "rerendering_released_density": {
+          "10.0": {
+            "physical_integrated_new_to_reference": 0.8736313621955185,
+            "intensity_weighted_relative_l1": 0.1338660098202565,
+            "unit_integral_shape_l1": 0.07295735058621966
+          },
+          "100.0": {
+            "physical_integrated_new_to_reference": 0.8602555663486016,
+            "intensity_weighted_relative_l1": 0.14527162367848492,
+            "unit_integral_shape_l1": 0.07303026988772873
+          }
+        }
+      },
+      "hadronic_h2": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.20976194403875048,
+          "intensity_weighted_relative_l1": 0.7948177159857478,
+          "unit_integral_shape_l1": 0.4914170001360705
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.20648018103039548,
+          "intensity_weighted_relative_l1": 0.7978898115671377,
+          "unit_integral_shape_l1": 0.49123933474255427
+        },
+        "rerendering_released_density": {
+          "10.0": {
+            "physical_integrated_new_to_reference": 0.22982166244045696,
+            "intensity_weighted_relative_l1": 0.7797253467624649,
+            "unit_integral_shape_l1": 0.5311747450804551
+          },
+          "100.0": {
+            "physical_integrated_new_to_reference": 0.22606147309318295,
+            "intensity_weighted_relative_l1": 0.7829658047376723,
+            "unit_integral_shape_l1": 0.5309757598395655
+          }
+        },
+        "published_xco_with_released_density": {
+          "10.0": {
+            "physical_integrated_new_to_reference": 0.9421576195313495,
+            "intensity_weighted_relative_l1": 0.3549353129794686,
+            "unit_integral_shape_l1": 0.35993803515470046
+          },
+          "100.0": {
+            "physical_integrated_new_to_reference": 0.9275365345582216,
+            "intensity_weighted_relative_l1": 0.35453633900011,
+            "unit_integral_shape_l1": 0.35993234028806387
+          }
+        },
+        "published_xco_with_new_density": {
+          "10.0": {
+            "physical_integrated_new_to_reference": 0.8911258724819404,
+            "intensity_weighted_relative_l1": 0.3446044931324227,
+            "unit_integral_shape_l1": 0.34802072231632786
+          },
+          "100.0": {
+            "physical_integrated_new_to_reference": 0.877920162834986,
+            "intensity_weighted_relative_l1": 0.34602789343567314,
+            "unit_integral_shape_l1": 0.34802538532054783
+          }
+        }
+      },
+      "inverse_compton": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 1.121707733812791,
+          "intensity_weighted_relative_l1": 0.1573808276470238,
+          "unit_integral_shape_l1": 0.11176987462311828
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 1.1197314884054144,
+          "intensity_weighted_relative_l1": 0.15541338491180626,
+          "unit_integral_shape_l1": 0.12051522934874573
+        }
+      },
+      "bremsstrahlung": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.4200831433531798,
+          "intensity_weighted_relative_l1": 0.5811525797411057,
+          "unit_integral_shape_l1": 0.3687109142964485
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.3861222935513404,
+          "intensity_weighted_relative_l1": 0.6141149845111301,
+          "unit_integral_shape_l1": 0.3730880449891031
+        }
+      },
+      "total": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.48498089747687656,
+          "intensity_weighted_relative_l1": 0.5187698349392169,
+          "unit_integral_shape_l1": 0.3741556360310738
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.4572151731322614,
+          "intensity_weighted_relative_l1": 0.5450329171080995,
+          "unit_integral_shape_l1": 0.3691120950826484
+        }
+      },
+      "total_FITS_sha256": "74958bd01f9f2b557441dc0468ffa6b502edb0e916e54082996274084f174385"
+    },
+    "trial_radial": {
+      "hadronic_hi": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.9462448673671486,
+          "intensity_weighted_relative_l1": 0.11439019234443688,
+          "unit_integral_shape_l1": 0.11117601508264506
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.6804613775467585,
+          "intensity_weighted_relative_l1": 0.3205506002270293,
+          "unit_integral_shape_l1": 0.12425246067707521
+        },
+        "rerendering_released_density": {
+          "10.0": {
+            "physical_integrated_new_to_reference": 0.8930880781072699,
+            "intensity_weighted_relative_l1": 0.1250022535884696,
+            "unit_integral_shape_l1": 0.08493402623640763
+          },
+          "100.0": {
+            "physical_integrated_new_to_reference": 0.869839451636023,
+            "intensity_weighted_relative_l1": 0.1442771613716776,
+            "unit_integral_shape_l1": 0.08860576424875902
+          }
+        }
+      },
+      "hadronic_h2": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.261544033679586,
+          "intensity_weighted_relative_l1": 0.7598273004445966,
+          "unit_integral_shape_l1": 0.5598135455508637
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.20651643910755565,
+          "intensity_weighted_relative_l1": 0.8064203901938648,
+          "unit_integral_shape_l1": 0.5779914106935053
+        },
+        "rerendering_released_density": {
+          "10.0": {
+            "physical_integrated_new_to_reference": 0.23277440852011863,
+            "intensity_weighted_relative_l1": 0.7851929545216904,
+            "unit_integral_shape_l1": 0.5655874895904034
+          },
+          "100.0": {
+            "physical_integrated_new_to_reference": 0.2418686857195493,
+            "intensity_weighted_relative_l1": 0.7791703051866435,
+            "unit_integral_shape_l1": 0.5736995235971122
+          }
+        },
+        "published_xco_with_released_density": {
+          "10.0": {
+            "physical_integrated_new_to_reference": 0.9209379751360307,
+            "intensity_weighted_relative_l1": 0.42679800062223533,
+            "unit_integral_shape_l1": 0.4320524105442244
+          },
+          "100.0": {
+            "physical_integrated_new_to_reference": 0.9063434397265069,
+            "intensity_weighted_relative_l1": 0.43034479774992535,
+            "unit_integral_shape_l1": 0.4354578623659349
+          }
+        },
+        "published_xco_with_new_density": {
+          "10.0": {
+            "physical_integrated_new_to_reference": 1.0326397148931556,
+            "intensity_weighted_relative_l1": 0.4378893687996332,
+            "unit_integral_shape_l1": 0.4320496543970694
+          },
+          "100.0": {
+            "physical_integrated_new_to_reference": 0.7628288939310329,
+            "intensity_weighted_relative_l1": 0.44875314019899026,
+            "unit_integral_shape_l1": 0.43869427554094464
+          }
+        }
+      },
+      "inverse_compton": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 1.2571027789825513,
+          "intensity_weighted_relative_l1": 0.28060685520293854,
+          "unit_integral_shape_l1": 0.13804338282962816
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 1.231081248693246,
+          "intensity_weighted_relative_l1": 0.25798500430389626,
+          "unit_integral_shape_l1": 0.1546257333133444
+        }
+      },
+      "bremsstrahlung": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.44691581686699455,
+          "intensity_weighted_relative_l1": 0.5583934275777895,
+          "unit_integral_shape_l1": 0.41889963568827343
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.38474449406294636,
+          "intensity_weighted_relative_l1": 0.6163941600669095,
+          "unit_integral_shape_l1": 0.42127770025569755
+        }
+      },
+      "total": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.5474530186075068,
+          "intensity_weighted_relative_l1": 0.48171304500965817,
+          "unit_integral_shape_l1": 0.4177608298420866
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.3947374355175992,
+          "intensity_weighted_relative_l1": 0.6118352985408828,
+          "unit_integral_shape_l1": 0.4253236051527557
+        }
+      },
+      "total_FITS_sha256": "6c5c1e303b4270f2fb04834015e174e31a6059856b566c5c8eebc59f0884fe94"
+    }
+  },
+  "high_energy_models": {
+    "base_public_input": {
+      "energy_GeV": [
+        1000,
+        10000,
+        30000,
+        100000,
+        300000
+      ],
+      "gamma": {
+        "allsky_mean_intensity": [
+          3.1321962892614734e-10,
+          5.965376156241236e-13,
+          2.629301761359245e-14,
+          8.362487212578856e-16,
+          3.0894204975860557e-17
+        ],
+        "total_FITS_sha256": "8df67cc08ec208aca9363d7bc7063316c3adfff2193c87857eb0fdc930410e50"
+      },
+      "neutrino": {
+        "allsky_mean_intensity": [
+          2.977362794471874e-10,
+          5.12192827259647e-13,
+          2.2413057370785418e-14,
+          6.869063336231113e-16,
+          2.4108081994814193e-17
+        ],
+        "total_FITS_sha256": "f843cfa87ef4ff97fa89cf852dcf3d87ed3baa323e8db19841b7009340f5b8e8"
+      }
+    },
+    "radial_published_parameters": {
+      "energy_GeV": [
+        1000,
+        10000,
+        30000,
+        100000,
+        300000
+      ],
+      "gamma": {
+        "allsky_mean_intensity": [
+          2.4123886295395505e-10,
+          3.9551169362715915e-13,
+          1.6302813623184716e-14,
+          4.875704066676192e-16,
+          1.682312340986846e-17
+        ],
+        "total_FITS_sha256": "880c650b8a80bfef8c4983a6dd8aaeb70cd8f986c3310979b2d8ef00d938d321"
+      },
+      "neutrino": {
+        "allsky_mean_intensity": [
+          2.2098183454770558e-10,
+          3.286868227684259e-13,
+          1.351114435064936e-14,
+          3.9214554444658975e-16,
+          1.3278952086674585e-17
+        ],
+        "total_FITS_sha256": "0990bf2156f48f358c6c0845bdd148f92d55cd9bae35a09a47453408a5d45308"
+      }
+    }
+  },
+  "map_convergence": {
+    "hadronic_hi": {
+      "dense_cache_los": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 1.0210062461701783,
+          "intensity_weighted_relative_l1": 0.021006246170177264,
+          "unit_integral_shape_l1": 0.004963663398605026
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 1.0213129383903568,
+          "intensity_weighted_relative_l1": 0.02131293839035684,
+          "unit_integral_shape_l1": 0.005024437872397329
+        }
+      },
+      "nside64": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 1.0150145842120348,
+          "intensity_weighted_relative_l1": 0.15311515081312424,
+          "unit_integral_shape_l1": 0.15132209804259075
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 1.0153389100379953,
+          "intensity_weighted_relative_l1": 0.15310058520116498,
+          "unit_integral_shape_l1": 0.1512598700616923
+        }
+      }
+    },
+    "hadronic_h2": {
+      "dense_cache_los": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 1.006271838931587,
+          "intensity_weighted_relative_l1": 0.03987441536899062,
+          "unit_integral_shape_l1": 0.03597822505261764
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 1.0066747109994212,
+          "intensity_weighted_relative_l1": 0.040159292503955175,
+          "unit_integral_shape_l1": 0.036003822850767024
+        }
+      },
+      "nside64": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.9099336027561084,
+          "intensity_weighted_relative_l1": 0.5673044826871578,
+          "unit_integral_shape_l1": 0.5916443832306099
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.9106403950971778,
+          "intensity_weighted_relative_l1": 0.5672206261194419,
+          "unit_integral_shape_l1": 0.5913778893790027
+        }
+      }
+    }
+  },
+  "interaction_and_attenuation_checks": {
+    "attenuated_to_intrinsic_gamma": {
+      "energy_GeV": [
+        100000.0,
+        300000.0
+      ],
+      "full_sky_mean_intensity_ratio": [
+        0.9999535327011876,
+        0.9535345009996061
+      ],
+      "lat_region": {
+        "100000.0": {
+          "physical_integrated_new_to_reference": 0.9999275292370733,
+          "intensity_weighted_relative_l1": 7.247076292640344e-05,
+          "unit_integral_shape_l1": 2.9028849097919895e-05
+        },
+        "300000.0": {
+          "physical_integrated_new_to_reference": 0.9279234741135655,
+          "intensity_weighted_relative_l1": 0.0720765258864346,
+          "unit_integral_shape_l1": 0.03042506989095716
+        }
+      }
+    },
+    "proton_only_to_proton_and_helium_gamma": {
+      "energy_GeV": [
+        100000.0,
+        300000.0
+      ],
+      "full_sky_mean_intensity_ratio": [
+        0.6533208883781181,
+        0.6437666563014383
+      ],
+      "lat_region": {
+        "100000.0": {
+          "physical_integrated_new_to_reference": 0.6533575395753836,
+          "intensity_weighted_relative_l1": 0.34664246042461727,
+          "unit_integral_shape_l1": 4.139090335167393e-05
+        },
+        "300000.0": {
+          "physical_integrated_new_to_reference": 0.6438124453922586,
+          "intensity_weighted_relative_l1": 0.3561875546077423,
+          "unit_integral_shape_l1": 4.419548358322877e-05
+        }
+      }
+    },
+    "proton_only_to_proton_and_helium_neutrino": {
+      "energy_GeV": [
+        100000.0,
+        300000.0
+      ],
+      "full_sky_mean_intensity_ratio": [
+        0.6482334840497159,
+        0.6473171856547872
+      ],
+      "lat_region": {
+        "100000.0": {
+          "physical_integrated_new_to_reference": 0.6482742370644556,
+          "intensity_weighted_relative_l1": 0.35172576293554547,
+          "unit_integral_shape_l1": 4.202413009854433e-05
+        },
+        "300000.0": {
+          "physical_integrated_new_to_reference": 0.6473677611480555,
+          "intensity_weighted_relative_l1": 0.3526322388519442,
+          "unit_integral_shape_l1": 5.124840456158567e-05
+        }
+      }
+    },
+    "kamae_to_aafrag_gamma": {
+      "energy_GeV": [
+        10.0,
+        100.0
+      ],
+      "full_sky_mean_intensity_ratio": [
+        0.9993415536555746,
+        0.9910381415764714
+      ],
+      "lat_region": {
+        "10.0": {
+          "physical_integrated_new_to_reference": 0.9993255793259989,
+          "intensity_weighted_relative_l1": 0.0006744206740006217,
+          "unit_integral_shape_l1": 4.8432634761114696e-05
+        },
+        "100.0": {
+          "physical_integrated_new_to_reference": 0.9910348415056093,
+          "intensity_weighted_relative_l1": 0.008965158494390715,
+          "unit_integral_shape_l1": 6.652598877237598e-06
+        }
+      }
+    }
+  }
+}

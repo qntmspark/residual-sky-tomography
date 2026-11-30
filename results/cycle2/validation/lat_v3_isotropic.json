@@ -1,0 +1,48 @@
+{
+  "evidence_type": "independent response and known-amplitude likelihood validation",
+  "configuration": "P8R3_SOURCE_V3 FRONT+BACK; tabulated matching isotropic spectrum; edisp disabled only for the isotropic component",
+  "independent_method": "Exposure times differential intensity times exact CAR pixel solid angle, integrated with numerical quadrature",
+  "fermitools_total": 534.7230994447164,
+  "independent_total": 529.9264850341206,
+  "fractional_error_by_energy": [
+    0.009941260293669887,
+    0.010939263613695946,
+    0.003566370756417888,
+    0.008591577856973084,
+    0.004867038279067392,
+    0.01034861241054412,
+    0.012415821798665669,
+    0.011896930451826795,
+    0.011750402917323518,
+    0.00955140516469746,
+    0.018037656611042552,
+    0.021589161032995265,
+    0.014477598366698093,
+    0.012306020585594244,
+    0.008823195506160737,
+    0.0042595558922959315
+  ],
+  "measures": {
+    "total_fractional_count_error": 0.008970277168831586,
+    "max_band_fractional_count_error": 0.021589161032995265,
+    "median_pixel_fractional_error": 0.010525062238378206,
+    "amplitude_relative_error": 0.0,
+    "delta_nll_relative_error": 2.886579864025407e-15
+  },
+  "acceptance_criteria": {
+    "total_fractional_count_error": 0.012,
+    "max_band_fractional_count_error": 0.022,
+    "median_pixel_fractional_error": 0.025,
+    "amplitude_relative_error": 5e-06,
+    "delta_nll_relative_error": 1e-08
+  },
+  "passes": {
+    "total_fractional_count_error": true,
+    "max_band_fractional_count_error": true,
+    "median_pixel_fractional_error": true,
+    "amplitude_relative_error": true,
+    "delta_nll_relative_error": true
+  },
+  "qualification": "This replacement validates numerical response and likelihood contractions for a controlled isotropic component. It does not recreate the historical blazar spectral fit, or independently validate a structured template PSF.",
+  "isotropic_spectrum_sha256": "db12b756f33d84153e3a3084d9833dafa68f51dbd3c2685c60c5bc9b129fa095"
+}
