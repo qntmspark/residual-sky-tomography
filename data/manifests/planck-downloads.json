@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://irsa.ipac.caltech.edu/data/Planck/release_2/all-sky-maps/maps/component-maps/foregrounds/COM_CompMap_CO-commander_0256_R2.00.fits",
+    "file": "COM_CompMap_CO-commander_0256_R2.00.fits",
+    "bytes": 28333440,
+    "sha256": "6f552afc2bf1ec582676eaf4b132239cf81fb7f918c0383560db71ed1ec01082",
+    "md5": "3a481db8de0b216f56790f59b7c5f591"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/data/Planck/release_2/all-sky-maps/maps/component-maps/foregrounds/COM_CompMap_dust-commander_0256_R2.00.fits",
+    "file": "COM_CompMap_dust-commander_0256_R2.00.fits",
+    "bytes": 28324800,
+    "sha256": "710ddec54b3e867e9138d6687170dfc431a9080ba693b7dbb41a3bc7f66d08c1",
+    "md5": "84913c676f5ce834fb54fa353bdaecaa"
+  }
+]

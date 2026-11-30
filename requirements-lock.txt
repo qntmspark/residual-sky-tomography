@@ -1,0 +1,8 @@
+# Direct requirements tested on Windows CPython 3.12.10
+astropy==8.0.3
+astropy-healpix==2.0.1
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.1
+pytest==9.2.0
+scipy==1.17.1

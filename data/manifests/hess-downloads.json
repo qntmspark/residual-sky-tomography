@@ -1,0 +1,79 @@
+[
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_significance_0.1deg_v1.fits.gz",
+    "file": "hgps_map_significance_0.1deg_v1.fits.gz",
+    "bytes": 11172899,
+    "sha256": "e3311db600a0d73f1834ea041880b8ed1e04683e3d564065f823f68a304a5ac2",
+    "md5": "955e1be333cf27262082eb78874c7cea"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_significance_0.2deg_v1.fits.gz",
+    "file": "hgps_map_significance_0.2deg_v1.fits.gz",
+    "bytes": 12540070,
+    "sha256": "f72a9cf5b4ae4d1e04cafa774b4f89dadc7669b6728ef59c817c1ba0e74eb97e",
+    "md5": "ec16438d3705fff30b5659a86fa2c108"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_flux_0.1deg_v1.fits.gz",
+    "file": "hgps_map_flux_0.1deg_v1.fits.gz",
+    "bytes": 13083694,
+    "sha256": "316fde52e1f14dc9722f797706bfa5860137e5a1fa7ae71c5fe237be82da8079",
+    "md5": "312fafa1d731d149867fe8219bf7404c"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_flux_0.2deg_v1.fits.gz",
+    "file": "hgps_map_flux_0.2deg_v1.fits.gz",
+    "bytes": 13404683,
+    "sha256": "4039cd3e5249422cba41d404ecd948be079da2311bfcab0844372fd2dd74b7c7",
+    "md5": "a802464297aa83840c6ebd3feef99794"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_flux_err_0.1deg_v1.fits.gz",
+    "file": "hgps_map_flux_err_0.1deg_v1.fits.gz",
+    "bytes": 12055837,
+    "sha256": "3873753249e6e86d436b22cf8a653bf6e8dd72c1260692bf3dbf21687b1f6a24",
+    "md5": "bb053228da1b67419145dcb15747656b"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_flux_err_0.2deg_v1.fits.gz",
+    "file": "hgps_map_flux_err_0.2deg_v1.fits.gz",
+    "bytes": 12057769,
+    "sha256": "55449f6fe43de95558b15ebd74c6fa572df1d00f704a1eaa8fb876ff2e11354d",
+    "md5": "1f913011bf1a47d2e2b20b865333277a"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_flux_ul_0.1deg_v1.fits.gz",
+    "file": "hgps_map_flux_ul_0.1deg_v1.fits.gz",
+    "bytes": 12247704,
+    "sha256": "02e763cf16110d44748f65199ab921f3c415d8bed536c8a83b809fd6ad711e0c",
+    "md5": "7c73f2194484fb3707e5b4755e47e3cd"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_flux_ul_0.2deg_v1.fits.gz",
+    "file": "hgps_map_flux_ul_0.2deg_v1.fits.gz",
+    "bytes": 12237230,
+    "sha256": "ba97afd79d5890f8f7d8061128b40651516f0243f0fde9883c6f3b55cf56e926",
+    "md5": "ed2b61468e1e50daaafcf6b2b3e608f4"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_sensitivity_0.1deg_v1.fits.gz",
+    "file": "hgps_map_sensitivity_0.1deg_v1.fits.gz",
+    "bytes": 12063686,
+    "sha256": "d39cd21cf8d00537193b19da8adab226079410d501f10110b295e062e01c1e26",
+    "md5": "a47d23c84602b7a069b1b773ce98ee18"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_map_sensitivity_0.2deg_v1.fits.gz",
+    "file": "hgps_map_sensitivity_0.2deg_v1.fits.gz",
+    "bytes": 12097314,
+    "sha256": "48b1b17efa3315d4e431a7e17f3b61150895322865a8b6de0547b28bf55c2411",
+    "md5": "5edc6485d51a4a711ad60e759845ad56"
+  },
+  {
+    "url": "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data/hgps_catalog_v1.fits.gz",
+    "file": "hgps_catalog_v1.fits.gz",
+    "bytes": 49518,
+    "sha256": "ab4cc48c3f293e9e60f0729763d98208ca7f667ad4e31868bb68d94bba191e6d",
+    "md5": "be68a10cfcf1fa64f7488da957475b0f"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "url": "https://lambda.gsfc.nasa.gov/data/foregrounds/HI4PI/NHI_HPX.fits",
+    "file": "NHI_HPX.fits",
+    "bytes": 603993600,
+    "sha256": "628e6ec67ba6aa9a5f900e5f80c083c3474367241c28843aef33399fe374daf0",
+    "md5": "4f5a95e53768b1402b7b45d200ef3e0b"
+  }
+]

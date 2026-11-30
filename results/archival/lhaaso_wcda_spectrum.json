@@ -1,0 +1,73 @@
+{
+  "evidence_type": "observational published-measurement fit",
+  "source": {
+    "url": "https://arxiv.org/html/2411.16021v2",
+    "file": "wcda-v2.html",
+    "bytes": 340641,
+    "sha256": "2921057503c55806f11182fa4fac4087415df32f38b34914c65efd790d483812",
+    "md5": "0e245b3625c37baad3f0f931a88bc60c"
+  },
+  "source_doi": "10.1103/PhysRevLett.134.081002",
+  "differential_flux_unit": "TeV^-1 cm^-2 s^-1 sr^-1",
+  "pivot_TeV": 5.0,
+  "regions": {
+    "inner": {
+      "points": 6,
+      "fits_by_systematic_correlation": {
+        "0.0": {
+          "index": 2.712212051385085,
+          "index_curvature_error": 0.08129037404894779,
+          "differential_flux_at_pivot": 5.616247036217503e-12,
+          "relative_flux_curvature_error": 0.06720268073053859,
+          "chi2": 2.576640664766083,
+          "nominal_dof": 4
+        },
+        "0.5": {
+          "index": 2.704528397789515,
+          "index_curvature_error": 0.06615006139843674,
+          "differential_flux_at_pivot": 5.882018980007893e-12,
+          "relative_flux_curvature_error": 0.08910350695619042,
+          "chi2": 3.2877894809746335,
+          "nominal_dof": 4
+        },
+        "1.0": {
+          "index": 2.6931194342241875,
+          "index_curvature_error": 0.04696896811181856,
+          "differential_flux_at_pivot": 6.359860979182505e-12,
+          "relative_flux_curvature_error": 0.087260960194965,
+          "chi2": 4.746150486135279,
+          "nominal_dof": 4
+        }
+      }
+    },
+    "outer": {
+      "points": 4,
+      "fits_by_systematic_correlation": {
+        "0.0": {
+          "index": 2.814880823620294,
+          "index_curvature_error": 0.26553908471277277,
+          "differential_flux_at_pivot": 2.4693044916816316e-12,
+          "relative_flux_curvature_error": 0.14644413172874884,
+          "chi2": 0.02310809939266796,
+          "nominal_dof": 2
+        },
+        "0.5": {
+          "index": 2.8186441852556023,
+          "index_curvature_error": 0.23310457553228373,
+          "differential_flux_at_pivot": 2.459888639507689e-12,
+          "relative_flux_curvature_error": 0.1597796856807364,
+          "chi2": 0.023432593316497257,
+          "nominal_dof": 2
+        },
+        "1.0": {
+          "index": 2.822413688169606,
+          "index_curvature_error": 0.1887056718862811,
+          "differential_flux_at_pivot": 2.4500968613550322e-12,
+          "relative_flux_curvature_error": 0.16818963654369073,
+          "chi2": 0.023765653116120083,
+          "nominal_dof": 2
+        }
+      }
+    }
+  }
+}

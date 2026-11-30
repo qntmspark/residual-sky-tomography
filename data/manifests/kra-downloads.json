@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://zenodo.org/api/records/7070823/files/KRA-gamma_5PeV_maps_energies.tuple.npy/content?download=1",
+    "file": "KRA-gamma_5PeV_maps_energies.tuple.npy",
+    "bytes": 806880982,
+    "sha256": "36e8cfbc8a969146757460cb46f1a95892c2d571a21b1e3b0f62bd4c098adf5b",
+    "md5": "4789fc0eb36cac5d664a1b1ef281af77"
+  },
+  {
+    "url": "https://zenodo.org/api/records/7070823/files/KRA-gamma_50PeV_maps_energies.tuple.npy/content?download=1",
+    "file": "KRA-gamma_50PeV_maps_energies.tuple.npy",
+    "bytes": 806880982,
+    "sha256": "2f425ce47143cc281bf0c834711f60ab88f6eb9fa7f36de4e28d5f784b927fd4",
+    "md5": "eeed75b8ed7cfae43cbd55ec7c6ee1a1"
+  }
+]

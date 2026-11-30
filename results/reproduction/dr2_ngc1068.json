@@ -1,0 +1,17 @@
+{
+  "evidence_type": "public point-source benchmark reproduction",
+  "source": "NGC 1068",
+  "data_version": "IceTracks-DR2 v3.0, with v2.0 response bin corrections",
+  "skyllh_version": "26.1.0",
+  "ts": 28.76715848663821,
+  "n_s": 79.54729205987094,
+  "gamma": 3.2015511052898007,
+  "fit_warnflag": 0,
+  "reference": {
+    "n_s": 79.55,
+    "gamma": 3.2,
+    "ts": 28.767
+  },
+  "seed": 1,
+  "within_tolerance": true
+}

@@ -1,0 +1,100 @@
+file,bytes,sha256,rows,columns_or_code_cells,header_or_imports
+Digitized Tables/Table_1.csv,918,552e50bc3ad606ad3a8cd3809177901f310d606129fa8f253c8486ac19f98516,14,4,
+Digitized Tables/Table_S1.csv,272,a7d7513104c5e6e152371df624abbd6c49c1f02ba4847786fefecbd07a9fc57f,3,7,
+Digitized Tables/Table_S3.csv,351,368c04d1a7d7ca0fd7a85b5ad8e06d8e81f226145b865b20872b2c5fa68d2e14,4,8,Catalog | Sensitivity $\Phi$ | n$_s$ | $\gamma$ | p-value | Signficance ($\sigma$) | Flux $\Phi$ | UL $\Phi$
+Digitized Tables/Table_S4.csv,1455,20256220d8235268511328f6ddd1baae782cc977d426abd16150d888716b7276,37,4,Catalog | Source | $\alpha$ [$^\circ$] | $\delta$ [$^\circ$]
+Digitized Tables/Table_S5.csv,9436,dfea07b6d570aed3fb2be1bf3825b45c5b14c10d3b31a1e223c7ed33c27df615,110,9,Source Number | Source Name | RA | Dec | ns | gamma | pvalue$_{pre}$ | $\Phi_2$ | $\Phi_3$
+Fig2/effa_cascades_bins.csv,1250,927759712626d46719492995c7428bb9076a24783a3593ff507f2bd1dd362a94,50,1,
+Fig2/effa_cascades_values.csv,1225,796d46d3245181828a07e857f671a3f70aeb7584c5d195e5ef600fe20dae1906,49,1,
+Fig2/effa_this_work_bins.csv,1250,927759712626d46719492995c7428bb9076a24783a3593ff507f2bd1dd362a94,50,1,
+Fig2/effa_this_work_values.csv,1225,e5ea7207b9f51aa25b1642767a65efb0e0f93942766e3f4cbed3dc61767ddbc5,49,1,
+Fig2/effa_tracks_bins.csv,1250,927759712626d46719492995c7428bb9076a24783a3593ff507f2bd1dd362a94,50,1,
+Fig2/effa_tracks_values.csv,1225,aaf47c9bf36c0a4f7a1a80e2c306bbfbd9a16763fb4daf996afddd5695124e46,49,1,
+Fig2/Fig_2.ipynb,36719,a68f04ab28021cef9120fc811ef7ffdbe7fd611b16e3204e7b4b1438df9ace54,4,4,import numpy as np | import matplotlib as mpl | import matplotlib.pyplot as plt
+Fig2/nevents_cascades_bins.csv,1025,e43330e4445dd4a104b02364b7ff5c06b4396f344e47f071ec6942cdd3aa0bbf,41,1,
+Fig2/nevents_cascades_values.csv,1000,79033f13e3f8d8c012441650a96455cff2823fefb9debb8d3149c748b34377fe,40,1,
+Fig2/nevents_this_work_bins.csv,1025,e43330e4445dd4a104b02364b7ff5c06b4396f344e47f071ec6942cdd3aa0bbf,41,1,
+Fig2/nevents_this_work_values.csv,1000,b288c072408f7db2a5a9fd6c45b5a266d53bf54c4f2b616e8ac9774537ecbd0b,40,1,
+Fig2/nevents_tracks_bins.csv,1025,e43330e4445dd4a104b02364b7ff5c06b4396f344e47f071ec6942cdd3aa0bbf,41,1,
+Fig2/nevents_tracks_values.csv,1000,66a6a407519b6fd12b0b5cd75c825e9dbde5719de389b73b5ce208c911c16abf,40,1,
+Fig3/contribution_map.csv,7801245,85c18c0bbc13b9e9e3e3aba999ac0fc0490cb92d1dd5ab380a00cecb6d6164f7,49153,9,ipix | dec | ra | pi0 | kra5 | kra50 | bkg_trial_pi0 | bkg_trial_kra5 | bkg_trial_kra50
+Fig3/Fig3.ipynb,782752,8b1994e05ed285f34e764915e3b6234eb0d644e3367765569679f97c7d42878b,7,4,import pandas as pd | import healpy as hp
+Fig4/Fig4.ipynb,374687,6b082e1138d15afc7c3ee4b19ab24da7e0364b2e4dabe4e29ef8ce74d03786d8,11,10,import numpy as np | import healpy as hp | import matplotlib.pyplot as plt | import matplotlib as mpl
+Fig4/ss_results.csv,17689250,6857a142b8a1644a00c5d4aaa1d8d80d8be5987bf8e981b7157349209cc09791,196609,6, | RA(radians) | dec(radians) | -log10p-value | N_Sigma | Gamma
+FigS1/astro_nue_bins.csv,619,c4bf132e142f6debdb8f7c57d1983ca29e3a696af67e0e96300b5f655c504b8b,1,35,
+FigS1/astro_nue_values.csv,556,e1a9b7c8b2174dc054789f421b04dc74adbb2307331819ad5e82e66dd789c743,1,34,
+FigS1/astro_numu_bins.csv,619,c4bf132e142f6debdb8f7c57d1983ca29e3a696af67e0e96300b5f655c504b8b,1,35,
+FigS1/astro_numu_values.csv,555,a65d68e0c32693e4f2742d2fe9f904ea5479f9ed6212ffb6f88c2fa769ada53f,1,34,
+FigS1/astro_nutau_bins.csv,619,c4bf132e142f6debdb8f7c57d1983ca29e3a696af67e0e96300b5f655c504b8b,1,35,
+FigS1/astro_nutau_values.csv,555,6c39bbcd19bbd8a2b31df3021a65a2d12d66df52eff94cabb99643978b5a765c,1,34,
+FigS1/astro_tot_bins.csv,619,c4bf132e142f6debdb8f7c57d1983ca29e3a696af67e0e96300b5f655c504b8b,1,35,
+FigS1/astro_tot_values.csv,553,769699f0ae3d3f64618ab74d60d0f582934256095995ecbbc6ca8c6570c5b8c4,1,34,
+FigS1/atmo_nue_bins.csv,619,c4bf132e142f6debdb8f7c57d1983ca29e3a696af67e0e96300b5f655c504b8b,1,35,
+FigS1/atmo_nue_values.csv,562,9ef93db5e880659fe97ed497f58be7ab377bc7001e9b636d0dd304ca76d296ab,1,34,
+FigS1/atmo_numu_bins.csv,619,c4bf132e142f6debdb8f7c57d1983ca29e3a696af67e0e96300b5f655c504b8b,1,35,
+FigS1/atmo_numu_values.csv,558,844803617730bc255275b1d0944c11066a7acc7c5dd7928bda7a8c30980306d2,1,34,
+FigS1/atmo_nutau_bins.csv,619,c4bf132e142f6debdb8f7c57d1983ca29e3a696af67e0e96300b5f655c504b8b,1,35,
+FigS1/atmo_nutau_values.csv,572,d4d5b50ab2864cfb6bdcce7928a111032e9caf352b080b2162a4024ca1b59e11,1,34,
+FigS1/atmo_tot_bins.csv,619,c4bf132e142f6debdb8f7c57d1983ca29e3a696af67e0e96300b5f655c504b8b,1,35,
+FigS1/atmo_tot_values.csv,554,09c8c6c2d06d36022c7a033fdaab9c5d89f56038469a17a5122cb3e23830b7e0,1,34,
+FigS1/FigS1.ipynb,32145,209cb149d443728964a6990a556b58380d906a632873c7a02125a744d01d699f,7,7,import matplotlib.pyplot as plt | import numpy as np | import matplotlib as mpl
+FigS12/DP_4sigma_E2.csv,1777,c6eef69e407442e14a67e16762caa5a73b06d0ca6b151714d8868dfe6d0b9862,1,80,
+FigS12/DP_4sigma_E3.csv,1810,fb76ddc194914f7a3ddc7861e8641f76d7d40c5428c40dd39d1f1c03c39fd856,1,80,
+FigS12/E2_sindec.csv,1575,0f81535efca8f034a7f82ebe85cd7be55705efdf94ae62ce9ab7ead19d3f0f1d,1,80,
+FigS12/E2_sindec_dp.csv,1575,0f81535efca8f034a7f82ebe85cd7be55705efdf94ae62ce9ab7ead19d3f0f1d,1,80,
+FigS12/E3_sindec.csv,1575,0f81535efca8f034a7f82ebe85cd7be55705efdf94ae62ce9ab7ead19d3f0f1d,1,80,
+FigS12/E3_sindec_dp.csv,1575,0f81535efca8f034a7f82ebe85cd7be55705efdf94ae62ce9ab7ead19d3f0f1d,1,80,
+FigS12/FigS12.ipynb,53801,462719a0f7040bf7cb1fcd77485a987d9a0419659248745a7134ab060beef853,8,8,import matplotlib.pyplot as plt | import matplotlib as mpl | import numpy as np
+FigS12/Sensitvity_E2.csv,1808,9a28badeadd764d2bfa51ea155c105d67047bf0fe10245f36fbadd841d636db7,1,80,
+FigS12/Sensitvity_E3.csv,1755,679227ef0626a384f71020ee0d79c68b726aaa603743b668f57656cf212148a0,1,80,
+FigS12/source_list_ULS.csv,7400,e86237e1d368fe8b59728c4b4902a496c2ae7988fc0a24a68228af5e046dcbac,110,4, | E2_UL | E3_UL | sindec
+FigS2/angerr_plot/astro_nu_bins.csv,587,80e3277869869092e11dc2a4c3023329332741014b4ee48d88542fdce390772f,1,36,
+FigS2/angerr_plot/astro_nu_values.csv,624,125d37499bb99111ff663dca14087959639c0b973cb1136a33e7328c890d3c59,1,35,
+FigS2/angerr_plot/atmo_nu_bins.csv,587,80e3277869869092e11dc2a4c3023329332741014b4ee48d88542fdce390772f,1,36,
+FigS2/angerr_plot/atmo_nu_values.csv,636,9ad6d8877fd0157c1bf4bec149698fc82c1c29de4f05f5bc9c3f471f8fd9b872,1,35,
+FigS2/angerr_plot/data_bins.csv,587,80e3277869869092e11dc2a4c3023329332741014b4ee48d88542fdce390772f,1,36,
+FigS2/angerr_plot/data_errors.csv,621,86ecc46cc70f6bded037085018b5e88e6334371b7fd85a76f1172c59ba94336b,1,35,
+FigS2/angerr_plot/data_values.csv,234,63ff1919c30e2e648d34617bf2beb78a8daa7b3a875e20a6ce8f4fdf5331b0f7,1,35,
+FigS2/angerr_plot/mu_bins.csv,587,80e3277869869092e11dc2a4c3023329332741014b4ee48d88542fdce390772f,1,36,
+FigS2/angerr_plot/mu_values.csv,629,64d543d4e0c3ed9a34fcaff8da10329b161ce81ddc317794886cd272bb8f184d,1,35,
+FigS2/angerr_plot/sim_tot_bins.csv,587,80e3277869869092e11dc2a4c3023329332741014b4ee48d88542fdce390772f,1,36,
+FigS2/angerr_plot/sim_tot_errors.csv,621,77379c7fdd5c1f02d5d042c89208d7507006bb7788288ace75acb7f4043e0149,1,35,
+FigS2/angerr_plot/sim_tot_values.csv,626,609a31cba9272eb6e714a8bd82fb7fb52bf739df8ef68a2638bf6ebf576e6c89,1,35,
+FigS2/FigS2.ipynb,58382,8e9930a8f2854c9b0defead9b6b01385b3b015fd8b9ab4911616593049663028,9,9,import numpy as np | import matplotlib.pyplot as plt | import matplotlib as mpl
+FigS2/sindec_plot/astro_nu_bins.csv,680,b5472db5ea9c124371c1ebf04945077081b3445e9aa54c4e0f6ea6605eae7788,1,36,
+FigS2/sindec_plot/astro_nu_values.csv,649,bcfa85fba8d00b8a7305884a3b5e2c254cee92647404fbc1aa952f327c2df080,1,35,
+FigS2/sindec_plot/atmo_nu_bins.csv,680,b5472db5ea9c124371c1ebf04945077081b3445e9aa54c4e0f6ea6605eae7788,1,36,
+FigS2/sindec_plot/atmo_nu_values.csv,646,d24ec178f99847d900c844aa89f0eb3eb377267467a7ac79e02f8d6f59d8bf4b,1,35,
+FigS2/sindec_plot/data_bins.csv,680,b5472db5ea9c124371c1ebf04945077081b3445e9aa54c4e0f6ea6605eae7788,1,36,
+FigS2/sindec_plot/data_errors.csv,641,03df6731d8ed06dca29a06e80fe22da94f5f3c6a3d0d7c61ef48cd0bba13b4fa,1,35,
+FigS2/sindec_plot/data_values.csv,236,606d8982b02c8fd1b2ecfcc1d749033761197fe495518c039bd1928854bfe2a2,1,35,
+FigS2/sindec_plot/mu_bins.csv,680,b5472db5ea9c124371c1ebf04945077081b3445e9aa54c4e0f6ea6605eae7788,1,36,
+FigS2/sindec_plot/mu_values.csv,646,d269cfaf6255ab2cb8668468476fc86ab7a06b4ff4d0108eaf0069d7b9614a48,1,35,
+FigS2/sindec_plot/sim_tot_bins.csv,680,b5472db5ea9c124371c1ebf04945077081b3445e9aa54c4e0f6ea6605eae7788,1,36,
+FigS2/sindec_plot/sim_tot_errors.csv,632,a480e9762057a71130fb8fb96e2582ed62248735f9cbc1a3ee11225a01236530,1,35,
+FigS2/sindec_plot/sim_tot_values.csv,643,b2f403d73f39fd22bc64f2031128a1be44edcdb6b08d523ce65e2bb99211dc34,1,35,
+FigS9/FigS9.ipynb,1260674,14d8cb673d82b7e2cd47e59004a0fbd8fc0d257104a562d846d45a0eba09237f,9,4,import pandas as pd | import healpy as hp
+FigS9/templates.csv,20625095,ebb3ba9ad33e9fc6b69a7de356c886ad23882f52fe24a87b5f00ed45bbb3a864,196609,9,pi0_0deg | pi0_7deg | pi0_15deg | kra5_0deg | kra5_7deg | kra5_15deg | kra50_0deg | kra50_7deg | kra50_15deg
+MainResult/bkg_trials_binning.csv,46360,4b40718c99367bc45212f3faae950b13340468db12b039b41dc36dc5e1924f4e,1002,4,index | pi0 | kra5 | kra50
+MainResult/bkg_trials_values.csv,21702,e043f19a07beb25e0cb81d10aadeaf6207f4ee28721a95afef40a6470c22ca41,1001,4,index | pi0 | kra5 | kra50
+MainResult/effa_bins_energy.csv,3025,bda6113bd01fcccc8e7fbeec3ad2efd033ea7b503261e4d8de632f4a474eebf3,121,1,
+MainResult/effa_bins_sindec.csv,153,95a0e995b1e5f407ca2de66f7fc9e44933f3150b0c5fcc86e06c6a88ca56effd,6,1,
+MainResult/effa_values.csv,15000,673510c13c2f7862b7499786ebb7dbc9470a4785ee7dde058b36b1c55e5117f0,5,120,
+MainResult/event_contributions_gp.csv,12259761,294658010b01f833346bee9e16390c05beceb28e5efd54f75dd729b7b526d356,59593,12,index | pi0_SoB_space | pi0_SoB_space_ss | pi0_SoB_energy | kra5_SoB_space | kra5_SoB_space_ss | kra5_SoB_energy | kra50_SoB_space | kra50_SoB_space_ss | kra50_SoB_energy | energy | distance_hull
+MainResult/Fermi-LAT_pi0_map.npy,1572944,ba67278719538b555da8af033813b5e39dad2cde6c0d98f1a4586e89f3122e26,,,
+MainResult/GPFluxMeasurement.ipynb,123531,c3d584a2fcd4a1277f31179c8547e4c771c37bdd68ffcac9164f9daccd1fade3,47,20,"import os | import numpy as np | import pandas as pd | import matplotlib | from matplotlib import pyplot as plt | from scipy import stats, optimize | from scipy.interpolate import UnivariateSpline | import healpy as hp"
+MainResult/ns_bias_kra5.csv,17622,3527230e29a66a78d02775a5262e52e3d0285ed3fbd5e27f8bebe5b4cc4990d3,801,2,n_inj | median_ns
+MainResult/ns_bias_kra50.csv,17640,a58b671ad1f2db90310d54d33bb3e0c801c29498d3345a6aa19103873f22b475,801,2,n_inj | median_ns
+MainResult/ns_bias_pi0.csv,41051,c15d9d85f28888abbb2d7cfdef5203c6b598436c0b6b0079132bc317de4590a7,1801,2,n_inj | median_ns
+README,8995,8090a7f514fef4e96318cd083ef8aedbb8b6ac52fa746ba563020c8db5697af6,,,
+ReconstructionResolution/angular_resolution.csv,9290,b6a9b77524f297ace8b922a41c54471bf73aa3bb25531306806ff40d6f637eda,70,10,energy | this_work_20p | this_work_50p | this_work_80p | this_work_contained_20p | this_work_contained_50p | this_work_contained_80p | prev_work_20p | prev_work_50p | prev_work_80p
+ReconstructionResolution/coverage.csv,4096,db72b5fefd71df756496d3881dd8700d9c137f14c46c365abf4a881a60357a36,31,7,quantiles | cov_base_1TeV | cov_base_10TeV | cov_base_500TeV | cov_sys_1TeV | cov_sys_10TeV | cov_sys_500TeV
+ReconstructionResolution/EnergyResS6a_hist.csv,21025,7f01a74693a2d1452609b8f24ed34c20b4b05860e2bd377424916ce2c93b01bb,29,29,
+ReconstructionResolution/EnergyResS6a_resolution.csv,2070,48049808f6d38d0440f8cf22750b41de9c2cb97f922dc06581b3078dbf106502,56,2,energies | resolution
+ReconstructionResolution/EnergyResS6a_x_edges.csv,750,484da4c7e28096b071aaa5c7b593e0ba50c112abe2e8cca8eeab945021974e60,30,1,
+ReconstructionResolution/EnergyResS6a_y_edges.csv,750,484da4c7e28096b071aaa5c7b593e0ba50c112abe2e8cca8eeab945021974e60,30,1,
+ReconstructionResolution/EnergyResS6b_hist.csv,21025,d9bec5b622e6d496d0720c7f4820b80fac53ab861d524f2256ef66f793ca3046,29,29,
+ReconstructionResolution/EnergyResS6b_resolution.csv,2110,47a1acdd2b9d2134d1fb8ed6cf09c955c2baa78d8b0e192c005400cb15a3e5c1,56,2,energies | resolution
+ReconstructionResolution/EnergyResS6b_x_edges.csv,750,484da4c7e28096b071aaa5c7b593e0ba50c112abe2e8cca8eeab945021974e60,30,1,
+ReconstructionResolution/EnergyResS6b_y_edges.csv,750,484da4c7e28096b071aaa5c7b593e0ba50c112abe2e8cca8eeab945021974e60,30,1,
+ReconstructionResolution/ReconstructionResolution.ipynb,161679,61a1ad0b470ae714b0c3c2d4cfd7a8cdeae3f1ee417c70a3c356751158a5d6dc,16,7,import numpy as np | import pandas as pd | import matplotlib | from matplotlib import pyplot as plt

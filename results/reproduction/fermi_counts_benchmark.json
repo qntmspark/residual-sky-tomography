@@ -1,0 +1,16 @@
+{
+  "shape": [
+    37,
+    100,
+    100
+  ],
+  "reference_counts": 207751,
+  "reproduced_counts": 207751,
+  "differing_bins": 0,
+  "max_absolute_bin_difference": 0,
+  "reference_epoch": [
+    "2008-08-04T15:43:36.0000",
+    "2010-08-04T00:00:00.0000"
+  ],
+  "reference_source_map_extensions": []
+}

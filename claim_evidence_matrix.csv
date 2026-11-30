@@ -1,0 +1,16 @@
+claim,evidence_type,evidence,qualification
+IceCube 2023 pure-template fits reproduced,reproduction,results/reproduction/icecube2023_fits.json,Published table and released notebook; marginal p-values
+Observed-event mixture gives a TS gain of 0.373,conditional likelihood,results/reproduction/icecube2023_fits.json,No paired null or flux calibration
+2023 cascade TS fields have verified native HEALPix ordering,reproduction,results/reproduction/icecube2023_diagnostics.json,Template-conditioned field and one scramble
+SkyLLH NGC 1068 public benchmarks reproduced,reproduction,results/reproduction/dr2_ngc1068.json,Corrected DR2 with point-source interpretation
+All supported DR2 joint smearing groups normalized,reproduction,results/reproduction/dr2_inventory.json,Zero-mass placeholders excluded from supported groups
+Ideal RA projection strongly attenuates an NFW profile,model response diagnostic,results/forecasts/dr2_ra_transfer.json,Uses true directions only; no sensitivity or flux inference
+Fermi tutorial official count cube reproduced exactly,reproduction,results/reproduction/fermi_counts_benchmark.json,Source and likelihood benchmarks separate
+Galactic pilot yields 2692 selected LAT events,observation,results/archival/fermi_lat_observed_counts.fits,Four weeks; no physical foreground subtraction
+KM2A spectral indices are near 3 across uncertainty models,published-measurement fit,results/archival/lhaaso_km2a_spectrum.json,Unknown covariance tested by scenarios
+WCDA inner-plane index is near 2.7,published-measurement fit,results/archival/lhaaso_wcda_spectrum.json,No joint cross-release test
+Base Min and Gamma-Optimized Min have similar scaled WCDA shape fits,published-measurement fit,results/archival/lhaaso_hermes_comparison.json,Equal-solid-angle projection through v4 mask and conditional covariance assumptions
+Atomic and CO graph operators are connected,archival tracer geometry,results/archival/tracer_graph/tracer_graph_geometry.json,Uses projected tracers and has varying effective angular scale
+Graph scan has low power for matched transport at the pilot signal level,synthetic validation,results/synthetic/graph_pilot.json,Fixed single band and one background amplitude
+Transport and its exact foreground twin have the same detector mean,synthetic identifiability construction,results/synthetic/graph_pilot.json,Equality holds for the constructed scenarios
+Graph power across signal and angular response is tabulated,synthetic validation,results/synthetic/graph_sweep.json,One family of sky and response assumptions

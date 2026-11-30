@@ -1,0 +1,51 @@
+[
+  {
+    "url": "https://zenodo.org/api/records/12802088/files/BaseModel_All.zip/content?download=1",
+    "file": "BaseModel_All.zip",
+    "bytes": 117316504,
+    "sha256": "78df424a5703432e3e74a9bf34fcda767c0ad3a5e148fca32aa1a0d17861f261",
+    "md5": "e3274ecd212a1f0808e9d212448fc6f5"
+  },
+  {
+    "url": "https://zenodo.org/api/records/12802088/files/VariableMin-Abs_H2_nside512.fits.gz/content?download=1",
+    "file": "VariableMin-Abs_H2_nside512.fits.gz",
+    "bytes": 89139152,
+    "sha256": "cc1d7a61cba8dcf8ee277ef31db27560ffde7b4fb178f3270a7aa1a9f725b717",
+    "md5": "a70207688a562c2bf7a451cb7b16e0e9"
+  },
+  {
+    "url": "https://zenodo.org/api/records/12802088/files/VariableMin-Abs_HI_nside512.fits.gz/content?download=1",
+    "file": "VariableMin-Abs_HI_nside512.fits.gz",
+    "bytes": 556168677,
+    "sha256": "66098cacc3e75c6ee04f1a9bc32bbf08fcd435eb03dcbf4fbb707ae3f19e3a82",
+    "md5": "4bdb4f0877b776a5a0545901394016df"
+  },
+  {
+    "url": "https://zenodo.org/api/records/12802088/files/VariableMin-BremsH2_nside512.fits.gz/content?download=1",
+    "file": "VariableMin-BremsH2_nside512.fits.gz",
+    "bytes": 543404702,
+    "sha256": "b56c49c4107a50340dbad53b3d97460938d51eb301b4c675ffb28f775b177576",
+    "md5": "8903eda94a9168b5e5b438caabb06b48"
+  },
+  {
+    "url": "https://zenodo.org/api/records/12802088/files/VariableMin-BremsHI_nside512.fits.gz/content?download=1",
+    "file": "VariableMin-BremsHI_nside512.fits.gz",
+    "bytes": 87869470,
+    "sha256": "117d44de867d6ff8b4d4fd62d007a091d1b441b3e5ce62a11ec04ff0895cf224",
+    "md5": "6da32bd9421961821206e631994b3831"
+  },
+  {
+    "url": "https://zenodo.org/api/records/12802088/files/VariableMin-IC_cmb_nside512.fits.gz/content?download=1",
+    "file": "VariableMin-IC_cmb_nside512.fits.gz",
+    "bytes": 426545775,
+    "sha256": "c4bcecaa4d076538bc55396155e885e21cee67731e7be1ed1b39e559d14bddca",
+    "md5": "4ffc99a541ff1758ec5e7009544c0f40"
+  },
+  {
+    "url": "https://zenodo.org/api/records/12802088/files/VariableMin-IC_isrf_nside512.fits.gz/content?download=1",
+    "file": "VariableMin-IC_isrf_nside512.fits.gz",
+    "bytes": 438850886,
+    "sha256": "79153932d1c017503815f59b4f524ef526aaa3e290e7fcb66711f2d3e86b8e56",
+    "md5": "08077725daff4969186ec1d662d93ad9"
+  }
+]

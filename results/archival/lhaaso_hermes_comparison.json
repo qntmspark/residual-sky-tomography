@@ -1,0 +1,135 @@
+{
+  "evidence_type": "archival published WCDA flux fit",
+  "HERMES_release_doi": "10.5281/zenodo.12802088",
+  "WCDA_mask_archive": {
+    "url": "https://arxiv.org/src/2411.16021v4",
+    "file": "wcda-source",
+    "bytes": 1102285,
+    "sha256": "04c9548d7486ec7072827ff5a4026f758ed3364a675e87a066223da0f98860a8",
+    "md5": "268dd9d2360324f86df8cb5110705ab1"
+  },
+  "mask_circles": 259,
+  "approximation": "Equal-solid-angle projection at published effective energy, matched by region and mask; selection weighting and covariance may differ from collaboration likelihood.",
+  "models": {
+    "base_min": {
+      "mask_coverage": {
+        "inner": {
+          "retained_area_fraction": 0.5103893920103774,
+          "retained_solid_angle_sr": 0.1697525510427407
+        },
+        "outer": {
+          "retained_area_fraction": 0.7640638522934897,
+          "retained_solid_angle_sr": 0.253921757294695
+        }
+      },
+      "regions": {
+        "inner": {
+          "0.0": {
+            "normalization": 1.2457266179281161,
+            "conditional_normalization_sd": 0.07907024348619451,
+            "chi2_nominal_normalization": 11.671097154734449,
+            "chi2_fitted_normalization": 2.013296116058604,
+            "nominal_dof_after_fit": 5
+          },
+          "0.5": {
+            "normalization": 1.2862967568858186,
+            "conditional_normalization_sd": 0.11104017810692196,
+            "chi2_nominal_normalization": 9.327086353839524,
+            "chi2_fitted_normalization": 2.679368823493911,
+            "nominal_dof_after_fit": 5
+          },
+          "1.0": {
+            "normalization": 1.3607417175910492,
+            "conditional_normalization_sd": 0.11760681546303216,
+            "chi2_nominal_normalization": 13.610323042928924,
+            "chi2_fitted_normalization": 4.201663433415297,
+            "nominal_dof_after_fit": 5
+          }
+        },
+        "outer": {
+          "0.0": {
+            "normalization": 1.1877514187417701,
+            "conditional_normalization_sd": 0.15907909467624176,
+            "chi2_nominal_normalization": 1.488109204422695,
+            "chi2_fitted_normalization": 0.09514411134600513,
+            "nominal_dof_after_fit": 3
+          },
+          "0.5": {
+            "normalization": 1.1796983246157302,
+            "conditional_normalization_sd": 0.1816801594367532,
+            "chi2_nominal_normalization": 1.0927368993895685,
+            "chi2_fitted_normalization": 0.11443465142906933,
+            "nominal_dof_after_fit": 3
+          },
+          "1.0": {
+            "normalization": 1.1711852532341338,
+            "conditional_normalization_sd": 0.19470023335532569,
+            "chi2_nominal_normalization": 0.9300982665868477,
+            "chi2_fitted_normalization": 0.15706220277789734,
+            "nominal_dof_after_fit": 3
+          }
+        }
+      }
+    },
+    "gamma_optimized_min": {
+      "mask_coverage": {
+        "inner": {
+          "retained_area_fraction": 0.5103893920103774,
+          "retained_solid_angle_sr": 0.1697525510427407
+        },
+        "outer": {
+          "retained_area_fraction": 0.7640638522934897,
+          "retained_solid_angle_sr": 0.253921757294695
+        }
+      },
+      "regions": {
+        "inner": {
+          "0.0": {
+            "normalization": 1.1275502767991055,
+            "conditional_normalization_sd": 0.07156813390857357,
+            "chi2_nominal_normalization": 5.182118013949746,
+            "chi2_fitted_normalization": 2.0058040491875526,
+            "nominal_dof_after_fit": 5
+          },
+          "0.5": {
+            "normalization": 1.165877281019461,
+            "conditional_normalization_sd": 0.1006310147450912,
+            "chi2_nominal_normalization": 5.359436767313238,
+            "chi2_fitted_normalization": 2.6423086797235507,
+            "nominal_dof_after_fit": 5
+          },
+          "1.0": {
+            "normalization": 1.2337864384631156,
+            "conditional_normalization_sd": 0.10658314258181613,
+            "chi2_nominal_normalization": 8.884499269526636,
+            "chi2_fitted_normalization": 4.073208685600449,
+            "nominal_dof_after_fit": 5
+          }
+        },
+        "outer": {
+          "0.0": {
+            "normalization": 1.0491560667847213,
+            "conditional_normalization_sd": 0.14051139611414842,
+            "chi2_nominal_normalization": 0.2133964301846745,
+            "chi2_fitted_normalization": 0.09101059572444663,
+            "nominal_dof_after_fit": 3
+          },
+          "0.5": {
+            "normalization": 1.042231288110153,
+            "conditional_normalization_sd": 0.16050007433710126,
+            "chi2_nominal_normalization": 0.1787347065610483,
+            "chi2_fitted_normalization": 0.10950090473960396,
+            "nominal_dof_after_fit": 3
+          },
+          "1.0": {
+            "normalization": 1.0349153946832388,
+            "conditional_normalization_sd": 0.17203035430685648,
+            "chi2_nominal_normalization": 0.1914825738621673,
+            "chi2_fitted_normalization": 0.15028954333262717,
+            "nominal_dof_after_fit": 3
+          }
+        }
+      }
+    }
+  }
+}

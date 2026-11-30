@@ -1,0 +1,34 @@
+{
+  "evidence_type": "graphs built from archived gas tracers",
+  "nside": 64,
+  "ordering": "NESTED",
+  "nodes": 4972,
+  "candidate_edges": 37806,
+  "weights": {
+    "angular": {
+      "numerical_components": 1,
+      "weight_mean_separation_deg": 1.3338577724762943,
+      "effective_edges": 33070.35124506461
+    },
+    "atomic": {
+      "numerical_components": 1,
+      "weight_mean_separation_deg": 1.294870978843504,
+      "effective_edges": 29916.241013670475
+    },
+    "molecular": {
+      "numerical_components": 1,
+      "weight_mean_separation_deg": 1.3020955023751195,
+      "effective_edges": 28430.414432142927
+    },
+    "joint": {
+      "numerical_components": 1,
+      "weight_mean_separation_deg": 1.2766607894428053,
+      "effective_edges": 26458.922810598946
+    },
+    "latitude_shuffled_joint": {
+      "numerical_components": 1,
+      "weight_mean_separation_deg": 1.3129588163977564,
+      "effective_edges": 20178.66431724159
+    }
+  }
+}

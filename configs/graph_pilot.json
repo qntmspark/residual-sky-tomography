@@ -1,0 +1,18 @@
+{
+  "nside": 32,
+  "roi_longitude_degrees": 90,
+  "roi_latitude_degrees": 12,
+  "central_mask_degrees": 2,
+  "psf_degrees": 2.1,
+  "edge_radius_degrees": 4.1,
+  "edge_sigma_degrees": 2.5,
+  "gas_log_sigma": 0.42,
+  "graph_seed": 20261130,
+  "simulation_seed": 20261131,
+  "expected_baseline_counts": 12000,
+  "signal_fraction_of_baseline": 0.035,
+  "training_trials": 1500,
+  "calibration_trials": 2500,
+  "test_trials_per_scenario": 3000,
+  "alpha": 0.05
+}

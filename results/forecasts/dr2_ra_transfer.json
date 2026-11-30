@@ -1,0 +1,55 @@
+{
+  "evidence_type": "true-direction response model diagnostic",
+  "true_neutrino_energy_GeV": [
+    10000.0,
+    100000.0
+  ],
+  "nside": 128,
+  "detectors": [
+    "IC40",
+    "IC59",
+    "IC79",
+    "IC86"
+  ],
+  "metric": "squared norm fraction retained after exact equal-area RA-ring projection",
+  "fraction_retained": {
+    "pi0_fixed_gamma_2p7": 0.7952255577244047,
+    "nfw_fixed_gamma_2p7": 0.13527991315976415,
+    "isotropic_fixed_gamma_2p7": 4.2277132021141727e-29,
+    "kra5": 0.9441431649731669,
+    "kra50": 0.9457674944014544
+  },
+  "projected_cosine_order": [
+    "pi0_fixed_gamma_2p7",
+    "nfw_fixed_gamma_2p7",
+    "kra5",
+    "kra50"
+  ],
+  "projected_cosine": [
+    [
+      0.9999999999999997,
+      0.18294268015643464,
+      0.883694641700851,
+      0.8792719040384934
+    ],
+    [
+      0.18294268015643464,
+      1.0000000000000004,
+      0.20266783512608016,
+      0.202375198610905
+    ],
+    [
+      0.883694641700851,
+      0.20266783512608016,
+      1.0000000000000018,
+      0.999903141487507
+    ],
+    [
+      0.8792719040384934,
+      0.202375198610905,
+      0.999903141487507,
+      1.0000000000000002
+    ]
+  ],
+  "limitations": "Effective area and measured livetime only; reconstructed direction, smearing, energy proxy and empirical noise excluded."
+}

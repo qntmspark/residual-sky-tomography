@@ -1,0 +1,106 @@
+{
+  "evidence_type": "public collaboration reproduction",
+  "release_doi": "10.21234/8v5d-rn16",
+  "events": 59592,
+  "observed_event_contrast_correlation": [
+    [
+      1.0,
+      0.8470219997719874,
+      0.8191502241199793
+    ],
+    [
+      0.8470219997719874,
+      1.0,
+      0.9715043581373078
+    ],
+    [
+      0.8191502241199793,
+      0.971504358137308,
+      0.9999999999999999
+    ]
+  ],
+  "conditional_mixture": {
+    "amplitudes_in_event_count_units": {
+      "pi0": 587.7770742474049,
+      "kra5": 73.70757223537457,
+      "kra50": 5.3981841427293796e-12
+    },
+    "ts_relative_to_shared_null": 22.561273418813837,
+    "minimum_evaluated_event_density_relative_to_null": 0.8024541526252866,
+    "status": "conditional observed-data fit; no joint trials calibration"
+  },
+  "fits": {
+    "pi0": {
+      "n_s": 748.0433961026525,
+      "ts": 22.188694265767978,
+      "independent_optimizer_n_s": 748.0433981972269,
+      "bias_corrected_n_s": 671.1356474105768,
+      "pure_limit_ts_abs_difference": 0.0,
+      "flux": 2.1679756733756913e-11,
+      "flux_alternative_quadrature": 2.1717445112686862e-11,
+      "nominal_expected_events": 309.5678866015923,
+      "flux_unit": "TeV cm^-2 s^-1 at 100 TeV, per flavor",
+      "reference_n_s": 748.0,
+      "reference_ts": 22.19,
+      "published_p": 1.26e-06,
+      "published_flux": 2.18e-11,
+      "histogram_p": 1.2593266628923142e-06,
+      "histogram_p_95pct_mc_interval": [
+        1.1672338800636017e-06,
+        1.3567540159300143e-06
+      ],
+      "histogram_trials": 549499999,
+      "tail_trials": 692,
+      "one_sided_sigma": 4.706613863524505,
+      "next_lower_edge_p": 1.281164697508944e-06
+    },
+    "kra5": {
+      "n_s": 275.6456168317808,
+      "ts": 19.05600193776352,
+      "independent_optimizer_n_s": 275.64561684861536,
+      "bias_corrected_n_s": 242.89973533758948,
+      "pure_limit_ts_abs_difference": 0.0,
+      "flux": 0.5452813788132066,
+      "flux_alternative_quadrature": 0.5452726237745419,
+      "nominal_expected_events": 445.4576018463268,
+      "flux_unit": "model flux multiplier",
+      "reference_n_s": 275.6,
+      "reference_ts": 19.06,
+      "published_p": 6.13e-06,
+      "published_flux": 0.55,
+      "histogram_p": 6.126666666666667e-06,
+      "histogram_p_95pct_mc_interval": [
+        5.849746607563931e-06,
+        6.413310233944152e-06
+      ],
+      "histogram_trials": 300000000,
+      "tail_trials": 1838,
+      "one_sided_sigma": 4.373030970009999,
+      "next_lower_edge_p": 6.226666666666667e-06
+    },
+    "kra50": {
+      "n_s": 211.1358626995134,
+      "ts": 15.562466855466388,
+      "independent_optimizer_n_s": 211.13586297609353,
+      "bias_corrected_n_s": 184.79353713187598,
+      "pure_limit_ts_abs_difference": 0.0,
+      "flux": 0.36823875267341827,
+      "flux_alternative_quadrature": 0.3682331138761772,
+      "nominal_expected_events": 501.83077090684355,
+      "flux_unit": "model flux multiplier",
+      "reference_n_s": 211.1,
+      "reference_ts": 15.56,
+      "published_p": 3.72e-05,
+      "published_flux": 0.37,
+      "histogram_p": 3.722333333333333e-05,
+      "histogram_p_95pct_mc_interval": [
+        3.6536117449929885e-05,
+        3.792022705399762e-05
+      ],
+      "histogram_trials": 300000000,
+      "tail_trials": 11167,
+      "one_sided_sigma": 3.9616080881336617,
+      "next_lower_edge_p": 3.796e-05
+    }
+  }
+}

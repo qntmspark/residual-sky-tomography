@@ -1,0 +1,119 @@
+{
+  "response": {
+    "this_work": {
+      "area_bins": 49,
+      "effective_area_m2_bin_containing_100_TeV": 32.33807658320585,
+      "that_bin_edges_GeV": [
+        79432.82347242854,
+        100000.00000000061
+      ],
+      "sum_expected_annual_events_over_released_bins": 156.66883086525814,
+      "opening_angle_quantiles_at_tabulated_energy_nearest_100_TeV_deg": [
+        3.5549999999999997,
+        7.946999999999999,
+        19.232999999999997
+      ]
+    },
+    "cascades": {
+      "area_bins": 49,
+      "effective_area_m2_bin_containing_100_TeV": 8.77991862706311,
+      "that_bin_edges_GeV": [
+        79432.82347242854,
+        100000.00000000061
+      ],
+      "sum_expected_annual_events_over_released_bins": 21.485718788652058
+    },
+    "tracks": {
+      "area_bins": 49,
+      "effective_area_m2_bin_containing_100_TeV": 4.284398665618346,
+      "that_bin_edges_GeV": [
+        79432.82347242854,
+        100000.00000000061
+      ],
+      "sum_expected_annual_events_over_released_bins": 8.073125628105107
+    },
+    "this_work_contained": {
+      "opening_angle_quantiles_at_tabulated_energy_nearest_100_TeV_deg": [
+        3.069,
+        6.488999999999999,
+        13.671
+      ]
+    },
+    "prev_work": {
+      "opening_angle_quantiles_at_tabulated_energy_nearest_100_TeV_deg": [
+        4.023,
+        8.055,
+        16.173
+      ]
+    },
+    "coverage_1_TeV": {
+      "largest_absolute_baseline_deviation": 0.13671092684697184,
+      "largest_absolute_varied_systematic_deviation": 0.09653843338077112
+    },
+    "coverage_10_TeV": {
+      "largest_absolute_baseline_deviation": 0.12584990280989877,
+      "largest_absolute_varied_systematic_deviation": 0.09323551107811867
+    },
+    "coverage_500_TeV": {
+      "largest_absolute_baseline_deviation": 0.14177069321122632,
+      "largest_absolute_varied_systematic_deviation": 0.04857084688466928
+    },
+    "EnergyResS6a": {
+      "shape": [
+        29,
+        29
+      ],
+      "nonempty_true_energy_bins": 29,
+      "max_nonempty_normalization_error": 2.220446049250313e-16
+    },
+    "EnergyResS6b": {
+      "shape": [
+        29,
+        29
+      ],
+      "nonempty_true_energy_bins": 29,
+      "max_nonempty_normalization_error": 2.220446049250313e-16
+    }
+  },
+  "contribution_map": {
+    "nside": 64,
+    "ordering": "RING",
+    "solid_angle_sr": 0.00025566346464760684,
+    "max_coordinate_separation_arcsec": 2.2803051626059643e-10,
+    "fields": {
+      "pi0": {
+        "integral_ts": 22.142815407423235,
+        "min_ts_per_sr": -107.04615108817408,
+        "max_ts_per_sr": 376.33379196416456,
+        "difference_from_fit_ts": -0.04587885834474292
+      },
+      "bkg_trial_pi0": {
+        "integral_ts": 0.5619972873167708,
+        "min_ts_per_sr": -16.33541333461743,
+        "max_ts_per_sr": 52.79469255349273
+      },
+      "kra5": {
+        "integral_ts": 19.00572461799772,
+        "min_ts_per_sr": -70.46093328557525,
+        "max_ts_per_sr": 407.56520168889364,
+        "difference_from_fit_ts": -0.0502773197657973
+      },
+      "bkg_trial_kra5": {
+        "integral_ts": 0.21949834023095352,
+        "min_ts_per_sr": -7.3746972334871135,
+        "max_ts_per_sr": 43.770591026889925
+      },
+      "kra50": {
+        "integral_ts": 15.518428584508223,
+        "min_ts_per_sr": -65.64577575982634,
+        "max_ts_per_sr": 365.1500157682298,
+        "difference_from_fit_ts": -0.044038270958164816
+      },
+      "bkg_trial_kra50": {
+        "integral_ts": 0.23788089279085528,
+        "min_ts_per_sr": -7.240559264704993,
+        "max_ts_per_sr": 42.117637986795586
+      }
+    }
+  }
+}

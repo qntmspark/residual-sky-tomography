@@ -1,0 +1,65 @@
+{
+  "evidence_type": "observed selected photon counts and calculated exposure",
+  "epoch": [
+    "2008-08-07T03:35:43.9999",
+    "2008-09-04T00:48:44.9999"
+  ],
+  "weekly": [
+    {
+      "mission_week": 10,
+      "counts_by_energy": [
+        527,
+        101
+      ],
+      "good_time_s": 503098.4281743467
+    },
+    {
+      "mission_week": 11,
+      "counts_by_energy": [
+        572,
+        102
+      ],
+      "good_time_s": 496986.01044252515
+    },
+    {
+      "mission_week": 12,
+      "counts_by_energy": [
+        594,
+        93
+      ],
+      "good_time_s": 507722.60353061557
+    },
+    {
+      "mission_week": 13,
+      "counts_by_energy": [
+        586,
+        117
+      ],
+      "good_time_s": 509660.2590531707
+    }
+  ],
+  "bounds_GeV": [
+    [
+      10.0,
+      31.62277603149414
+    ],
+    [
+      31.62277603149414,
+      100.0
+    ]
+  ],
+  "total_counts_by_energy": [
+    2279,
+    413
+  ],
+  "exposure_min_cm2_s_by_sampling_energy": [
+    2489493952.0,
+    2544142208.0,
+    2559746880.0
+  ],
+  "exposure_max_cm2_s_by_sampling_energy": [
+    4442193152.0,
+    4542823168.0,
+    4561248320.0
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "evidence_type": "synthetic single-band pilot",
+  "config": {
+    "nside": 32,
+    "roi_longitude_degrees": 90,
+    "roi_latitude_degrees": 12,
+    "central_mask_degrees": 2,
+    "psf_degrees": 2.1,
+    "edge_radius_degrees": 4.1,
+    "edge_sigma_degrees": 2.5,
+    "gas_log_sigma": 0.42,
+    "graph_seed": 20261130,
+    "simulation_seed": 20261131,
+    "expected_baseline_counts": 12000,
+    "signal_fraction_of_baseline": 0.035,
+    "training_trials": 1500,
+    "calibration_trials": 2500,
+    "test_trials_per_scenario": 3000,
+    "alpha": 0.05
+  },
+  "geometry": {
+    "nodes": 1202,
+    "candidate_edges": 8616,
+    "edge_radius_degrees": 4.1,
+    "unweighted_degree_range": [
+      6,
+      16
+    ]
+  },
+  "methods": [
+    "angular",
+    "physical_graphs",
+    "matched_templates"
+  ],
+  "calibrated_thresholds": [
+    1.676123684705574,
+    2.3646917259566846,
+    2.1767033909581617
+  ],
+  "training_graph_contrast_means": [
+    0.0007444846026717053,
+    -0.00047026745936177764,
+    -6.182809700597902e-05
+  ],
+  "training_graph_contrast_sd": [
+    0.042796293609117506,
+    0.008759864173331142,
+    0.0036287553858759614
+  ],
+  "null_energy_traces": {
+    "angular": 0.999994838404786,
+    "gas": 0.9999984855497183,
+    "shuffled_gas": 0.9999977604856566,
+    "halo": 0.999994721946144
+  },
+  "transport_foreground_twin_max_probability_delta": 0.0,
+  "held_out": {
+    "baseline": {
+      "injected_fraction": 0,
+      "rejections": [
+        139,
+        164,
+        150
+      ],
+      "fraction_rejected": [
+        0.04633333333333333,
+        0.05466666666666667,
+        0.05
+      ],
+      "wilson_interval_95pct": [
+        [
+          0.03937397396973145,
+          0.054453034773714305
+        ],
+        [
+          0.047086765023045096,
+          0.06338559624164523
+        ],
+        [
+          0.04276033676455916,
+          0.05839062708823421
+        ]
+      ]
+    },
+    "source": {
+      "injected_fraction": 0.035,
+      "rejections": [
+        182,
+        192,
+        3000
+      ],
+      "fraction_rejected": [
+        0.06066666666666667,
+        0.064,
+        1.0
+      ],
+      "wilson_interval_95pct": [
+        [
+          0.052673250511886385,
+          0.06978376456810004
+        ],
+        [
+          0.055787227577051686,
+          0.07332792851143254
+        ],
+        [
+          0.9987211512746742,
+          1
+        ]
+      ],
+      "auc_against_matched_baseline": [
+        0.5367066666666667,
+        0.522405,
+        0.9999975555555556
+      ]
+    },
+    "transport": {
+      "injected_fraction": 0.035,
+      "rejections": [
+        111,
+        145,
+        2262
+      ],
+      "fraction_rejected": [
+        0.037,
+        0.04833333333333333,
+        0.754
+      ],
+      "wilson_interval_95pct": [
+        [
+          0.030815880164332454,
+          0.044368333755319386
+        ],
+        [
+          0.041219579683999655,
+          0.056602313664544796
+        ],
+        [
+          0.7382702547049788,
+          0.7690800901425557
+        ]
+      ],
+      "auc_against_matched_baseline": [
+        0.4670858888888889,
+        0.497612,
+        0.9427713333333333
+      ]
+    },
+    "halo": {
+      "injected_fraction": 0.035,
+      "rejections": [
+        159,
+        174,
+        2963
+      ],
+      "fraction_rejected": [
+        0.053,
+        0.058,
+        0.9876666666666667
+      ],
+      "wilson_interval_95pct": [
+        [
+          0.04553961731667641,
+          0.061603673443764995
+        ],
+        [
+          0.05018726284558232,
+          0.06694323942760584
+        ],
+        [
+          0.9830471566412514,
+          0.9910388729019807
+        ]
+      ],
+      "auc_against_matched_baseline": [
+        0.4955285555555556,
+        0.5014141111111111,
+        0.9969868888888889
+      ]
+    },
+    "leptonic": {
+      "injected_fraction": 0.035,
+      "rejections": [
+        154,
+        147,
+        569
+      ],
+      "fraction_rejected": [
+        0.051333333333333335,
+        0.049,
+        0.18966666666666668
+      ],
+      "wilson_interval_95pct": [
+        [
+          0.043994659229371014,
+          0.05981956102682148
+        ],
+        [
+          0.041835590014624356,
+          0.05731793153561967
+        ],
+        [
+          0.17603827717478085,
+          0.20408879493407148
+        ]
+      ],
+      "auc_against_matched_baseline": [
+        0.5047774444444444,
+        0.49962355555555554,
+        0.6816318888888889
+      ]
+    },
+    "foreground_twin": {
+      "injected_fraction": 0.035,
+      "rejections": [
+        103,
+        151,
+        2294
+      ],
+      "fraction_rejected": [
+        0.034333333333333334,
+        0.050333333333333334,
+        0.7646666666666667
+      ],
+      "wilson_interval_95pct": [
+        [
+          0.02839017317686661,
+          0.04146752793598697
+        ],
+        [
+          0.04306877699858018,
+          0.05874800095506297
+        ],
+        [
+          0.7491543594176977,
+          0.7795020366570298
+        ]
+      ],
+      "auc_against_matched_baseline": [
+        0.4764951111111111,
+        0.5047765555555556,
+        0.9464883333333334
+      ]
+    },
+    "foreground_out_of_model": {
+      "injected_fraction": 0.035,
+      "rejections": [
+        134,
+        148,
+        288
+      ],
+      "fraction_rejected": [
+        0.04466666666666667,
+        0.04933333333333333,
+        0.096
+      ],
+      "wilson_interval_95pct": [
+        [
+          0.03783887191533797,
+          0.052659066323858875
+        ],
+        [
+          0.04214374236315084,
+          0.05767559328794296
+        ],
+        [
+          0.08596911772942444,
+          0.10706419204063893
+        ]
+      ],
+      "auc_against_matched_baseline": [
+        0.4826192222222222,
+        0.503853,
+        0.5493475555555556
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood/3C279_binned_gti.fits",
+    "file": "3C279_binned_gti.fits",
+    "bytes": 32886720,
+    "sha256": "9fae2448559323e4ff542db78812666503acb2a103470f4cc1b2b791b36593cc",
+    "md5": "2599d2233bd0f5142c0b7f6578a52c54"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood/L181126210218F4F0ED2738_SC00.fits",
+    "file": "L181126210218F4F0ED2738_SC00.fits",
+    "bytes": 268153920,
+    "sha256": "f79629779629e63ebb4ede56d8055b5ef79201afbd855a0a0260f4beb0254158",
+    "md5": "aaa7416f7783ca2dfcc36a7f24a969c4"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood/3C279_binned_ccube.fits",
+    "file": "3C279_binned_ccube.fits",
+    "bytes": 1690560,
+    "sha256": "19908af2d4ef6068ffd09d4f991518b7615bb80bff05acec223021e698f77fd3",
+    "md5": "ac32340ac5233649b327210fcaa30800"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood/3C279_binned_ltcube.fits",
+    "file": "3C279_binned_ltcube.fits",
+    "bytes": 16729920,
+    "sha256": "5363b3fca5262367119ca7a1cd82a97bd64acc3023862cb30ddae96bb56afd57",
+    "md5": "063767032a477e32db2848ece96e04fa"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood/3C279_binned_allsky_expcube.fits",
+    "file": "3C279_binned_allsky_expcube.fits",
+    "bytes": 246438720,
+    "sha256": "28012bb6b9c813d106642693a15ec4b8e4c0be4ccef7c2425c25a1391f2c1db6",
+    "md5": "236dcc9ceb2b52f767e9a7ee886f96e4"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood/3C279_binned_srcmaps.fits",
+    "file": "3C279_binned_srcmaps.fits",
+    "bytes": 1681920,
+    "sha256": "1ccf382c4b0a74811b5f0684c7f75dfd48126ea564182186761e6f18f3eacf48",
+    "md5": "c1957763452c5560bec45934e9393ada"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood/3C279_output_model.xml",
+    "file": "3C279_output_model.xml",
+    "bytes": 1825,
+    "sha256": "331dcec03c3a263eb44603f6d49b1d8f7b28ba783e6550f81736c90f85f083cc",
+    "md5": "5a24effac47e315da8aee49f9051ea5f"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood/3C279_binned_output.xml",
+    "file": "3C279_binned_output.xml",
+    "bytes": 146097,
+    "sha256": "45f77d9bc3d658f0be87947f9c0ed4d1c31e439a89f907aa4445b3a09169c06b",
+    "md5": "bcd81dac9a61c63a24745fe01bc69add"
+  }
+]

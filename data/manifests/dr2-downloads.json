@@ -1,0 +1,378 @@
+[
+  {
+    "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/3.0?persistentId=doi:10.7910/DVN/MMIIZA",
+    "file": "dr2-v3.json",
+    "bytes": 42031,
+    "sha256": "a89b84843a13346206c8345931171340b988082111ee1cb8bdb719a1bd01882f",
+    "md5": "b9b4fca5b46f697899c4247f0ad1704b"
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14312614",
+    "file": "DR2_readme.txt",
+    "bytes": 10585,
+    "sha256": "6ec44268ffa124f16ef7da701e03df71de4d38f7d4b39c36e27f8b55cfba5880",
+    "md5": "0a4d91d71e6db54d3038c1d686f16d8f",
+    "directory": "",
+    "dataverse_file_id": 14312614
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14153499",
+    "file": "IC40_effectiveArea.png",
+    "bytes": 44899,
+    "sha256": "0d8a96633877f715e3b25c9dbea81fbc4a8d6cf6b71796d676e19938325dbf60",
+    "md5": "84d40b279729d33508a2ed69f08e16ac",
+    "directory": "irfs",
+    "dataverse_file_id": 14153499
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597947?format=original",
+    "file": "IC40_effectiveArea.csv",
+    "bytes": 148112,
+    "sha256": "08738151de05613083d410f36e8696238ba01298d0c66a2622ea949cc9fe9bc7",
+    "md5": "c2467bd682c4729dd9790e36433b47b0",
+    "directory": "irfs",
+    "dataverse_file_id": 13597947
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597946?format=original",
+    "file": "IC40_exp.csv",
+    "bytes": 4834042,
+    "sha256": "41524be76468a445266c295494d2fcc48319b0c7d75cf3ef959d49f25e716cf0",
+    "md5": "ee0fb33fe22a5dad4961dc9dc4021a1f",
+    "directory": "events",
+    "dataverse_file_id": 13597946
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597968?format=original",
+    "file": "IC40_exp.csv",
+    "bytes": 49735,
+    "sha256": "370654c0f8148b9c04f2359f707f5bb73779dac910979ace51d84beaaa34c23d",
+    "md5": "c163898dd48f91e05598c158b5822c72",
+    "directory": "uptime",
+    "dataverse_file_id": 13597968
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597933",
+    "file": "IC40_smearing.csv",
+    "bytes": 598080195,
+    "sha256": "36e2c8a67ace195c7b9ad8881f6e7b1dd5a951e34d628ce9825fcb8694bd2bab",
+    "md5": "474d8d75d288440208855a24149d4594",
+    "directory": "irfs",
+    "dataverse_file_id": 13597933
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14153500",
+    "file": "IC59_effectiveArea.png",
+    "bytes": 44998,
+    "sha256": "2bd558d4b5f45d6d268c87bce63125506827075e024231179e861dea10342d61",
+    "md5": "6b8fb1673cc34011f94e7d3b009e9e41",
+    "directory": "irfs",
+    "dataverse_file_id": 14153500
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597959?format=original",
+    "file": "IC59_effectiveArea.csv",
+    "bytes": 148101,
+    "sha256": "bc7b4d3141ba7e372afa2e1a187c87a5282fc988c7c30bbd03f7d399340701bf",
+    "md5": "61859bbb0515d3fc36ab97fd10bab9a0",
+    "directory": "irfs",
+    "dataverse_file_id": 13597959
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597981?format=original",
+    "file": "IC59_exp.csv",
+    "bytes": 14018583,
+    "sha256": "37c0075aca5b8f280184058b9fb5b63764c6e15ca746915f064f3714cec0f05b",
+    "md5": "a098081987f7f9b34cc84a2db8023140",
+    "directory": "events",
+    "dataverse_file_id": 13597981
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597925?format=original",
+    "file": "IC59_exp.csv",
+    "bytes": 43365,
+    "sha256": "4e42ddc9c85cfa56878fff01358f065c4906ddf6a641ce8ed46d5604bf969dc4",
+    "md5": "f0ca408dfdd202d1c03ca3400b30cd54",
+    "directory": "uptime",
+    "dataverse_file_id": 13597925
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14153511",
+    "file": "IC59_smearing.csv",
+    "bytes": 1036672195,
+    "sha256": "4c6bfe3717942a9965a35935e411ca1e0147018ebc37087ceadaebbcdda2dbdb",
+    "md5": "828e994693faa0744a3be51a0a8d4de8",
+    "directory": "irfs",
+    "dataverse_file_id": 14153511
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14153504",
+    "file": "IC79_effectiveArea.png",
+    "bytes": 44327,
+    "sha256": "2bc726aeddfd2f6e12d515018a3b2314191801fc521b303692be0d8e2140c248",
+    "md5": "3390d82020feca9b7bae62c8350b40d2",
+    "directory": "irfs",
+    "dataverse_file_id": 14153504
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597939?format=original",
+    "file": "IC79_effectiveArea.csv",
+    "bytes": 148103,
+    "sha256": "c2eb192ae52303e81b046731cf51ace1b7b22da10f15fc51767cfae587028aff",
+    "md5": "7e3b7e26602bfadf6f533076e40dab1a",
+    "directory": "irfs",
+    "dataverse_file_id": 13597939
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597928?format=original",
+    "file": "IC79_exp.csv",
+    "bytes": 13356378,
+    "sha256": "7c4d8cbd0418575453bad56df9ac0321bf93994b8153405afd80489cc3fbeb5a",
+    "md5": "8854e0196d7f44ba54ada1b1ff96a84a",
+    "directory": "events",
+    "dataverse_file_id": 13597928
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597921?format=original",
+    "file": "IC79_exp.csv",
+    "bytes": 64750,
+    "sha256": "90e1180aa3440d123f4948cca953eeb6df3437599231baf7e71ee26f49759020",
+    "md5": "1bfee363a0b1482732d22e084d2bff01",
+    "directory": "uptime",
+    "dataverse_file_id": 13597921
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14153512",
+    "file": "IC79_smearing.csv",
+    "bytes": 976864195,
+    "sha256": "12965d20ee81668d2f0c0801668541ee59bb53c9d176385957bacf950c32151a",
+    "md5": "4c6dd940f3942d4034d863b8db39457d",
+    "directory": "irfs",
+    "dataverse_file_id": 14153512
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14153505",
+    "file": "IC86_effectiveArea.png",
+    "bytes": 43828,
+    "sha256": "39c56aeab6e533424775f38c641c882d18f15aa3ffca7be1a8d5f67dd5b3d439",
+    "md5": "5f527c960b8c426d5279abaff2a05c41",
+    "directory": "irfs",
+    "dataverse_file_id": 14153505
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14153506?format=original",
+    "file": "IC86_effectiveArea.csv",
+    "bytes": 125914,
+    "sha256": "d4eb0489931f0644889a9c16bd6fcd8d7789d778b813940b5972a9c0bdb8fd0a",
+    "md5": "780664d6f775be6b6e3e0c7833aafbf4",
+    "directory": "irfs",
+    "dataverse_file_id": 14153506
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597938?format=original",
+    "file": "IC86_I_exp.csv",
+    "bytes": 69755,
+    "sha256": "9cd1efb06ba1a150ba5b6ba1571f934d44982070384bc908bd2995826ffca4fe",
+    "md5": "83c4a341bd0575943b16868eb4872815",
+    "directory": "uptime",
+    "dataverse_file_id": 13597938
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597936?format=original",
+    "file": "IC86_I_exp.csv",
+    "bytes": 15559536,
+    "sha256": "4b57a19db4dad7c725391f2e6e6c742b5f2b40e13c156881cb6a7649c2eb823e",
+    "md5": "cf52949f2325988d645d70409644af23",
+    "directory": "events",
+    "dataverse_file_id": 13597936
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597919?format=original",
+    "file": "IC86_II_exp.csv",
+    "bytes": 15283781,
+    "sha256": "ec88b8d3c749dd8b3ef5296fcfc8500f0d85c84f15f453d6ed19a53c1251c398",
+    "md5": "1aba0aabd9aed7dd6bc6edf30c776fdf",
+    "directory": "events",
+    "dataverse_file_id": 13597919
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597944?format=original",
+    "file": "IC86_II_exp.csv",
+    "bytes": 138425,
+    "sha256": "bd685a6cc297f09ac52171f6cee195739c89823e9b3c1712b2b076ce41e5cd48",
+    "md5": "d0764f5c17eb20f3134c8729492f5fda",
+    "directory": "uptime",
+    "dataverse_file_id": 13597944
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597956?format=original",
+    "file": "IC86_III_exp.csv",
+    "bytes": 78855,
+    "sha256": "e879c4643aa4eb0b3292349c199770a62674fac27ec06a9258f6c977a72c27e7",
+    "md5": "320f2349f28a76b078c76d270a801c6a",
+    "directory": "uptime",
+    "dataverse_file_id": 13597956
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597943?format=original",
+    "file": "IC86_III_exp.csv",
+    "bytes": 16576227,
+    "sha256": "1a39d47d62f2fcee66345d46a6bd86bf121e0a63d8ee369f00e43ca52616bcdb",
+    "md5": "b5f20f29eb64f816fce52040740c21a3",
+    "directory": "events",
+    "dataverse_file_id": 13597943
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597923?format=original",
+    "file": "IC86_IV_exp.csv",
+    "bytes": 16967262,
+    "sha256": "e4ea3efc74ad8fd64a9377affc24776a06ca1a590e1f321e89a018c3fb8350c6",
+    "md5": "8c9e667bc4dbfa1e656b833c2cd95bb7",
+    "directory": "events",
+    "dataverse_file_id": 13597923
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597964?format=original",
+    "file": "IC86_IV_exp.csv",
+    "bytes": 49455,
+    "sha256": "b22b55e9e22fcb94d8f6bd4f097280b0ed5f99e1f1f283704a22b0926a0ade55",
+    "md5": "356c48825db0ba5a1a38b82112b65f92",
+    "directory": "uptime",
+    "dataverse_file_id": 13597964
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597940?format=original",
+    "file": "IC86_IX_exp.csv",
+    "bytes": 39130,
+    "sha256": "934d7f7822af088919847f253ee20837ae9a9732148a820eeee7ebb5b48f1e34",
+    "md5": "d36972d77487ccca4a156ef8a039b669",
+    "directory": "uptime",
+    "dataverse_file_id": 13597940
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597930?format=original",
+    "file": "IC86_IX_exp.csv",
+    "bytes": 14780872,
+    "sha256": "cb29bc7f82e5e056f8b150fa5f53fe8436acc7b68ead49f8ed67b4fc3e46bfd3",
+    "md5": "df3761cb63ee051a2969080090ed66c8",
+    "directory": "events",
+    "dataverse_file_id": 13597930
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14153513",
+    "file": "IC86_smearing.csv",
+    "bytes": 817376195,
+    "sha256": "ba0ca39de734f2a561da0a5357c0370146ebe21ac59486d9995cdfd16f08d90d",
+    "md5": "ce7467a16a7ee77314df90245f9f76b9",
+    "directory": "irfs",
+    "dataverse_file_id": 14153513
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597955?format=original",
+    "file": "IC86_V_exp.csv",
+    "bytes": 47145,
+    "sha256": "329123557f158407b7640b9bc4fef155c93771d49a433b6cac52c1180bdeb4c7",
+    "md5": "610ecf3c85fc2aaff6b864d9f89495e3",
+    "directory": "uptime",
+    "dataverse_file_id": 13597955
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597957?format=original",
+    "file": "IC86_V_exp.csv",
+    "bytes": 17081101,
+    "sha256": "f7a38ea05c5aba77b02b3fe2d8b5cd404c74afc703aa465e5653bf76bdfc3e61",
+    "md5": "0404b1f8d6da20cd64052b7baa44b4f7",
+    "directory": "events",
+    "dataverse_file_id": 13597957
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597954?format=original",
+    "file": "IC86_VI_exp.csv",
+    "bytes": 43750,
+    "sha256": "01fa2be27ecfed9f811ee2666ac4973aa76e996e6a032c6bf5a0e980ae0b11f1",
+    "md5": "7314aaf0c9c22822adc8fc1b95620c7a",
+    "directory": "uptime",
+    "dataverse_file_id": 13597954
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597970?format=original",
+    "file": "IC86_VI_exp.csv",
+    "bytes": 16540202,
+    "sha256": "37cf9e40fd68082ad2fdb094fa1011ce8a503f0e52ba5a350eea305cff147db7",
+    "md5": "8efa6de1ab3cadba8a08dbd30e147f43",
+    "directory": "events",
+    "dataverse_file_id": 13597970
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597975?format=original",
+    "file": "IC86_VII_exp.csv",
+    "bytes": 50645,
+    "sha256": "e261fff2f6d0886a8305a948ba30931f7b9b3fba63dd7384acfe0e8c55f414d0",
+    "md5": "82519eda4ecaca1bf065e6497457deb3",
+    "directory": "uptime",
+    "dataverse_file_id": 13597975
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597929?format=original",
+    "file": "IC86_VII_exp.csv",
+    "bytes": 19317402,
+    "sha256": "8cb60ad7dfdb2529c988e99eef439a379172caf9ecbe29d6c791b9b56bb59665",
+    "md5": "0c0ec587630f075076fd0a32186c13a4",
+    "directory": "events",
+    "dataverse_file_id": 13597929
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597916?format=original",
+    "file": "IC86_VIII_exp.csv",
+    "bytes": 17228738,
+    "sha256": "680cad97a342e77173e108bdda3aa29570c0e61c29bc3fda4bc1c8cd66eb2183",
+    "md5": "f8c416b8a1418c4e3a3f77a502c4dfa9",
+    "directory": "events",
+    "dataverse_file_id": 13597916
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597932?format=original",
+    "file": "IC86_VIII_exp.csv",
+    "bytes": 45675,
+    "sha256": "daa1bc6e55b8cc11626ca10e3ee0797962378fdf182c4f3d9accc96dd859399a",
+    "md5": "b14e46eebd083630480ac90853d96313",
+    "directory": "uptime",
+    "dataverse_file_id": 13597932
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597971?format=original",
+    "file": "IC86_X_exp.csv",
+    "bytes": 17009182,
+    "sha256": "6f837dcfaf4d51a7de48802009bbb270cf4be69f0f598905dd31885b22eb933c",
+    "md5": "babe5a8631be360992e826a0a5e9da39",
+    "directory": "events",
+    "dataverse_file_id": 13597971
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597976?format=original",
+    "file": "IC86_X_exp.csv",
+    "bytes": 41160,
+    "sha256": "1363e6967a97e13f68f0d1f38117dc192bcbf5eba2bc3e6423e260589f364c78",
+    "md5": "d210c3bd84a17d93f28a8b0c42728860",
+    "directory": "uptime",
+    "dataverse_file_id": 13597976
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597941?format=original",
+    "file": "IC86_XI_exp.csv",
+    "bytes": 42665,
+    "sha256": "f56317ad87b4c40ed277ede2c5b7281ec830a76a740a418b309a328b2f506285",
+    "md5": "7649906f52c77e506e264d2ff54f2216",
+    "directory": "uptime",
+    "dataverse_file_id": 13597941
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13597931?format=original",
+    "file": "IC86_XI_exp.csv",
+    "bytes": 16728187,
+    "sha256": "bbe3c017d5ff45233583319aacce601dd7f3b63bccac33437560e4c18c8c933f",
+    "md5": "6f2eda7bae191d56cc4de01d33ba7b63",
+    "directory": "events",
+    "dataverse_file_id": 13597931
+  }
+]

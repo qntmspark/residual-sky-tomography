@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: Residual-Sky Tomography
+message: Cite the archived release of this research software and the primary articles and collaboration datasets listed in the corresponding result.
+type: software
+version: 0.1.0
+authors:
+  - name: Residual-Sky Tomography project
+repository-code: https://github.com/qntmspark/residual-sky-tomography

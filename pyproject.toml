@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "residual-sky-tomography"
+version = "0.1.0"
+description = "Public-data benchmarks for Galactic residual-sky tomography"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib", "astropy", "astropy-healpix"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+rst-cascade = "residual_sky.instruments.icecube_cascade:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

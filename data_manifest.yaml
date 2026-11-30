@@ -1,0 +1,146 @@
+retrieval_date: '2026-11-30'
+checksum_algorithm: SHA-256
+per_file_records: data/manifests/
+raw_storage: External cache configured by RST_CACHE
+collections:
+  icecube_cascade_2023:
+    name: Observation of high-energy neutrinos from the Galactic plane public data release
+    version: 2023 collaboration ZIP
+    doi: 10.21234/8v5d-rn16
+    source: https://icecube.wisc.edu/data-releases/2023/06/observation-of-high-energy-neutrinos-from-the-galactic-plane/
+    file_index: data/manifests/cascade-downloads.json
+    member_index: results/reproduction/icecube2023_inventory.csv
+    period: Ten years of cascade selection, nominal livetime 304047105.0735066 s
+    format: ZIP containing CSV, NumPy and notebooks
+    geometry: Equatorial HEALPix RING NSIDE 64 for released sky fields; event rows have no sky coordinates
+    units: Event likelihood ratios dimensionless; event energy GeV; effective area cm2 or m2; sky test-statistic density per steradian
+    response: Released binned cascade effective area and resolution diagnostics with sky templates
+    coverage: All-sky summary products with declination-dependent acceptance
+    usage: Fixed-template likelihood reproduction and conditional shared-event interpolation
+    redistribution: Cite official release; archive license unverified; raw files remain in external cache
+  icetracks_dr2:
+    version: Harvard Dataverse 3.0 with corrected 2.0 response bins
+    doi: 10.7910/DVN/MMIIZA
+    source: https://doi.org/10.7910/DVN/MMIIZA
+    file_index: data/manifests/dr2-downloads.json
+    period: April 2008 to May 2022
+    format: Original whitespace-delimited CSV, README and PNG response illustrations
+    geometry: Equatorial J2000, local detector angles and MJD UTC
+    units: True and reconstructed energy columns log10(E/GeV), angular fields deg, areas cm2, uptime MJD days
+    response: IC40, IC59, IC79 and shared IC86 effective areas and joint energy-angle-error smearing
+    coverage: All sky with declination-dependent response and season uptime
+    usage: Point-source likelihood; fixed-shape extended work requires a validated signal-contamination model
+    redistribution: CC0 1.0 with data citation
+  kra_templates:
+    version: Zenodo 7070823 v1
+    doi: 10.5281/zenodo.7070823
+    source: https://zenodo.org/records/7070823
+    file_index: data/manifests/kra-downloads.json
+    period: Model product
+    format: NumPy object archives, official digests verified before loading
+    geometry: Equatorial HEALPix RING NSIDE 128 for IceCube flux reproduction
+    units: GeV^-1 cm^-2 s^-1 sr^-1 with energy-bin left edges GeV
+    response: None; project separately through each IceCube acceptance
+    coverage: All sky
+    usage: Model prediction; cascade release notebook documents the all-flavor plus antiflavor interpretation
+    redistribution: Source license and attribution apply; no model archive redistributed
+  fermi_lat_pilot:
+    version: Pass 8 P305 photons, P310 spacecraft, 4FGL-DR4 revision 35
+    source: https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/
+    file_index: data/manifests/fermi-downloads.json
+    period: Mission weeks 010 to 013 in August and September 2008
+    format: FITS photon, spacecraft and catalog tables
+    geometry: Equatorial and Galactic angles, derived Galactic CAR counts
+    units: Reconstructed photon energy MeV, pointing deg, MET s, derived exposure cm2 s
+    response: P8R3_SOURCE_V3, Front plus Back, event class 128, event type 3
+    coverage: All-sky weekly data; pilot ROI at absolute longitude below 90 deg and absolute latitude below 12 deg
+    usage: Event and count likelihood after valid source, background, PSF and energy-dispersion modelling
+    redistribution: Cite Fermi and HEASARC; archive data kept in external cache
+  fssc_3c279_tutorial:
+    version: FSSC binned-likelihood example
+    source: https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/binned_likelihood_tutorial.html
+    file_index: data/manifests/benchmark-downloads.json
+    period: 2008-08-04 to 2010-08-04
+    format: FITS and XML
+    geometry: Equatorial AIT counts, 100 by 100, 0.2 deg cells
+    units: Photon counts, EBOUNDS keV, exposure cm2 s
+    response: Fermi Pass 8 diffuse/point-source tutorial with archived XML specifying SOURCE V2 isotropic model
+    coverage: Counts cube around 3C 279, 37 logarithmic bins from 100 MeV to 500 GeV
+    usage: Official reproducibility benchmark. Archived source-map FITS contains no source extensions.
+    redistribution: NASA public tutorial products; archive files retained externally
+  lhaaso_km2a:
+    version: 2305.05372v2 Tables S2 and S3
+    doi: 10.1103/PhysRevLett.131.151001
+    source: https://arxiv.org/html/2305.05372v2#Sx1.SS4
+    file_index: results/archival/lhaaso_km2a_spectrum.json
+    period: 2019-12-26 to 2022-09-30, partial and complete array
+    format: Published numerical HTML tables
+    geometry: Galactic longitude 15–125 and 125–235 deg; absolute latitude below 5 deg; collaboration source mask
+    units: TeV^-1 cm^-2 s^-1 sr^-1 at tabulated mean energy
+    response: Collaboration measurement-level flux; statistical and systematic marginal uncertainties with unavailable covariance
+    usage: Measurement-level GLS sensitivity analysis using three prespecified within-region covariance scenarios
+    redistribution: Cite APS article and table source; keep downloaded HTML external
+  lhaaso_wcda:
+    version: 2411.16021v2 Tables S2 and S3, v4 public ancillary mask
+    doi: 10.1103/PhysRevLett.134.081002
+    source: https://arxiv.org/html/2411.16021v2
+    file_index: results/archival/lhaaso_wcda_spectrum.json
+    period: WCDA data in published collaboration analysis
+    format: HTML measurement tables and arXiv source archive with RA, Dec and radius mask
+    geometry: Galactic longitude 15–125 and 125–235 deg; absolute latitude below 5 deg; source exclusions
+    units: TeV^-1 cm^-2 s^-1 sr^-1
+    response: Published 1–25 TeV flux estimators; covariance and full mask-dependent response are unavailable
+    usage: Fit WCDA rows only. The same supplement includes a distinct updated KM2A selection.
+    redistribution: Cite APS article and arXiv ancillary source
+  hess_hgps:
+    version: HGPS map and catalog v1
+    doi: 10.1051/0004-6361/201732098
+    source: https://www.mpi-hd.mpg.de/hfm/HESS/hgps/
+    file_index: data/manifests/hess-downloads.json
+    period: HGPS observation campaign, 2004–2013
+    format: Gzipped FITS maps and catalog
+    geometry: Galactic CAR, overlapping 0.1 and 0.2 degree apertures
+    units: Integrated flux cm^-2 s^-1; significance dimensionless
+    response: HGPS aperture and survey background filter; full response and raw on-off products are absent from these files
+    coverage: HGPS Galactic plane footprint
+    usage: Source-population and morphology validation with correlated aperture bins
+    redistribution: Cite H.E.S.S. collaboration and obey archive terms
+  hawc_3hwc:
+    version: 3HWC 1523-Day Survey point-source map
+    source: https://data.hawc-observatory.org/datasets/3hwc-survey/fitsmaps.php
+    file_index: data/manifests/hawc-downloads.json
+    period: 1523 days in full-array 3HWC analysis
+    format: Gzipped HEALPix FITS
+    geometry: Equatorial RING NSIDE 1024
+    units: Significance and flux estimate/brackets conditional on point source and index -2.5
+    response: Collaboration aperture and assumed-spectrum response
+    coverage: HAWC field of view within released survey
+    usage: Source and morphology context; no independent sky-pixel likelihood
+    redistribution: Cite official release; archive file retained externally
+  galactic_tracers:
+    version: HI4PI full NHI plus Planck PR2 Commander maps at NSIDE 256
+    doi: 10.1051/0004-6361/201629178
+    source: https://lambda.gsfc.nasa.gov/product/foreground/fg_hi4pi_get.html
+    planck_source: https://irsa.ipac.caltech.edu/data/Planck/release_2/all-sky-maps/foregrounds.html
+    file_index: [data/manifests/gas-downloads.json, data/manifests/planck-downloads.json]
+    period: Combined EBHIS/GASS survey and Planck mission observations
+    format: FITS
+    geometry: Galactic HEALPix HI RING 1024, CO and dust NESTED 256
+    units: Atomic column cm^-2; CO integrated line brightness K_RJ km/s; Commander dust intensity uK_RJ
+    response: HI4PI beam about 16.2 arcmin; Planck Commander reconstruction valid at its effective beam
+    coverage: All sky; remove invalid pixels in graph construction
+    usage: External graph covariates; not 3D density or independently measured CR emissivity
+    redistribution: Cite original survey and archive
+  hermes_templates:
+    version: Zenodo 12802088 v2, Base and Gamma-Optimized Min components
+    doi: 10.5281/zenodo.12802088
+    source: https://zenodo.org/records/12802088
+    file_index: data/manifests/hermes-downloads.json
+    period: Model products
+    format: ZIP and gzipped FITS
+    geometry: Galactic HEALPix RING NSIDE 64 and 512
+    units: Photon intensity GeV^-1 m^-2 s^-1 sr^-1; native spectral plane energies specified in J
+    response: None; apply instrument-specific measurement projection
+    coverage: All sky
+    usage: Component predictions for hadronic H I/H2, IC CMB/ISRF and bremsstrahlung H I/H2
+    redistribution: Cite published model and Zenodo; raw templates retained externally

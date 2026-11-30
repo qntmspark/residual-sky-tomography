@@ -1,0 +1,175 @@
+{
+  "release": "IceTracks-DR2 v3.0",
+  "seasons": {
+    "IC40_exp": {
+      "events": 36900,
+      "uptime_rows": 1420,
+      "live_days_sum": 376.3603109101532,
+      "first_event_mjd_utc": 54562.37911273,
+      "last_event_mjd_utc": 54971.13279145,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC59_exp": {
+      "events": 107011,
+      "uptime_rows": 1238,
+      "live_days_sum": 353.57758241001284,
+      "first_event_mjd_utc": 54971.15869961,
+      "last_event_mjd_utc": 55347.27512234,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC79_exp": {
+      "events": 101956,
+      "uptime_rows": 1849,
+      "live_days_sum": 312.80637202993967,
+      "first_event_mjd_utc": 55348.83684958,
+      "last_event_mjd_utc": 55694.40713396,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_I_exp": {
+      "events": 118774,
+      "uptime_rows": 1992,
+      "live_days_sum": 339.0383982000567,
+      "first_event_mjd_utc": 55694.41990176,
+      "last_event_mjd_utc": 56062.41145916,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_II_exp": {
+      "events": 116669,
+      "uptime_rows": 3954,
+      "live_days_sum": 327.1448403000395,
+      "first_event_mjd_utc": 56043.42668248,
+      "last_event_mjd_utc": 56414.41352547,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_III_exp": {
+      "events": 126535,
+      "uptime_rows": 2252,
+      "live_days_sum": 356.2130218797465,
+      "first_event_mjd_utc": 56400.49130027,
+      "last_event_mjd_utc": 56783.15237552,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_IV_exp": {
+      "events": 129520,
+      "uptime_rows": 1412,
+      "live_days_sum": 364.8939119300121,
+      "first_event_mjd_utc": 56757.39954178,
+      "last_event_mjd_utc": 57160.03913214,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_IX_exp": {
+      "events": 112830,
+      "uptime_rows": 1117,
+      "live_days_sum": 313.30404002002615,
+      "first_event_mjd_utc": 58662.78404091,
+      "last_event_mjd_utc": 58998.82737388,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_V_exp": {
+      "events": 130389,
+      "uptime_rows": 1346,
+      "live_days_sum": 365.2659941899401,
+      "first_event_mjd_utc": 57136.07162653,
+      "last_event_mjd_utc": 57528.85676154,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_VI_exp": {
+      "events": 126260,
+      "uptime_rows": 1249,
+      "live_days_sum": 357.15470724006445,
+      "first_event_mjd_utc": 57528.86815887,
+      "last_event_mjd_utc": 57891.16154456,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_VII_exp": {
+      "events": 147460,
+      "uptime_rows": 1446,
+      "live_days_sum": 410.9465719802465,
+      "first_event_mjd_utc": 57891.17694387,
+      "last_event_mjd_utc": 58309.08109377,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_VIII_exp": {
+      "events": 131516,
+      "uptime_rows": 1304,
+      "live_days_sum": 368.83567495011084,
+      "first_event_mjd_utc": 58288.81104035,
+      "last_event_mjd_utc": 58681.9975324,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_X_exp": {
+      "events": 129840,
+      "uptime_rows": 1175,
+      "live_days_sum": 361.2692982499211,
+      "first_event_mjd_utc": 58977.23277922,
+      "last_event_mjd_utc": 59361.8194288,
+      "duplicate_run_event_subevent_rows": 0
+    },
+    "IC86_XI_exp": {
+      "events": 127695,
+      "uptime_rows": 1218,
+      "live_days_sum": 356.555219089998,
+      "first_event_mjd_utc": 59337.88775251,
+      "last_event_mjd_utc": 59722.82379413,
+      "duplicate_run_event_subevent_rows": 0
+    }
+  },
+  "responses": {
+    "IC40": {
+      "effective_area_rows": 2000,
+      "max_true_log10_energy_GeV_edge": 10.0,
+      "smearing_rows": 3360000,
+      "conditional_true_bins": 420,
+      "zero_mass_bins": 76,
+      "zero_mass_cells_with_nonpositive_width": 608000,
+      "positive_mass_cells_with_nonpositive_width": 0,
+      "positive_conditional_mass_range": [
+        0.99999999971,
+        1.00000000033
+      ],
+      "positive_bins_within_1e-6_of_unit_mass": 344
+    },
+    "IC59": {
+      "effective_area_rows": 2000,
+      "max_true_log10_energy_GeV_edge": 10.0,
+      "smearing_rows": 5824000,
+      "conditional_true_bins": 728,
+      "zero_mass_bins": 129,
+      "zero_mass_cells_with_nonpositive_width": 1032000,
+      "positive_mass_cells_with_nonpositive_width": 0,
+      "positive_conditional_mass_range": [
+        0.99999999974,
+        1.0000000003
+      ],
+      "positive_bins_within_1e-6_of_unit_mass": 599
+    },
+    "IC79": {
+      "effective_area_rows": 2000,
+      "max_true_log10_energy_GeV_edge": 10.0,
+      "smearing_rows": 5488000,
+      "conditional_true_bins": 686,
+      "zero_mass_bins": 84,
+      "zero_mass_cells_with_nonpositive_width": 672000,
+      "positive_mass_cells_with_nonpositive_width": 0,
+      "positive_conditional_mass_range": [
+        0.99999999976,
+        1.00000000025
+      ],
+      "positive_bins_within_1e-6_of_unit_mass": 602
+    },
+    "IC86": {
+      "effective_area_rows": 1700,
+      "max_true_log10_energy_GeV_edge": 8.7,
+      "smearing_rows": 4592000,
+      "conditional_true_bins": 574,
+      "zero_mass_bins": 2,
+      "zero_mass_cells_with_nonpositive_width": 16000,
+      "positive_mass_cells_with_nonpositive_width": 0,
+      "positive_conditional_mass_range": [
+        0.9999999997100001,
+        1.0000000003000002
+      ],
+      "positive_bins_within_1e-6_of_unit_mass": 572
+    }
+  }
+}
