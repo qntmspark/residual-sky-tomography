@@ -6,6 +6,7 @@ SkyLLH NGC 1068 public benchmarks reproduced,reproduction,results/reproduction/d
 All supported DR2 joint smearing groups normalized,reproduction,results/reproduction/dr2_inventory.json,Zero-mass placeholders excluded from supported groups
 Ideal RA projection strongly attenuates an NFW profile,model response diagnostic,results/forecasts/dr2_ra_transfer.json,Uses true directions only; no sensitivity or flux inference
 Fermi tutorial official count cube reproduced exactly,reproduction,results/reproduction/fermi_counts_benchmark.json,Source and likelihood benchmarks separate
+Fermi tutorial fit converged from two starts and yielded signed benchmark residuals,partial reproduction,results/reproduction/fermi_fit_benchmark.json,Three of eight spectral anchors miss the chosen 3% tolerance relative to downloaded reference XML
 Galactic pilot yields 2692 selected LAT events,observation,results/archival/fermi_lat_observed_counts.fits,Four weeks; no physical foreground subtraction
 KM2A spectral indices are near 3 across uncertainty models,published-measurement fit,results/archival/lhaaso_km2a_spectrum.json,Unknown covariance tested by scenarios
 WCDA inner-plane index is near 2.7,published-measurement fit,results/archival/lhaaso_wcda_spectrum.json,No joint cross-release test

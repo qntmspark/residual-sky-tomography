@@ -10,6 +10,7 @@ from acquire import fetch
 
 FSSC = "https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/data/BinnedLikelihood"
 WEEKLY = "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly"
+LAT_CATALOG = "https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog"
 HESS = "https://www.mpi-hd.mpg.de/hfm/HESS/hgps/data"
 HAWC = "https://data.hawc-observatory.org/datasets/3hwc-survey"
 PLANCK = "https://irsa.ipac.caltech.edu/data/Planck/release_2/all-sky-maps/maps/component-maps/foregrounds"
@@ -33,7 +34,9 @@ SOURCES = {
     ] + [
         (f"{WEEKLY}/spacecraft", f"lat_spacecraft_weekly_w{w:03}_p310_v001.fits") for w in range(10, 14)
     ] + [
-        ("https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog", "gll_psc_v35.fit"),
+        (LAT_CATALOG, "gll_psc_v35.fit"),
+        (LAT_CATALOG, "gll_psc_v32.xml"),
+        (LAT_CATALOG, "LAT_extended_sources_14years.tgz"),
     ],
     "gas": [("https://lambda.gsfc.nasa.gov/data/foregrounds/HI4PI", "NHI_HPX.fits")],
     "planck": [(PLANCK, "COM_CompMap_CO-commander_0256_R2.00.fits"),

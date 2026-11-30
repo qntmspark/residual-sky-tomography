@@ -169,6 +169,59 @@ def contribution_map(release, output, fits_result):
     return output_info
 
 
+def supplemental_products(release):
+    hotspot = pd.read_csv(release/"Fig4"/"ss_results.csv", index_col=0)
+    nside = int(round(np.sqrt(len(hotspot)/12)))
+    grid = HEALPix(nside=nside, order="ring", frame="icrs")
+    if not np.array_equal(hotspot.index.to_numpy(), np.arange(grid.npix)):
+        raise ValueError("Unexpected hotspot pixel serialization")
+    centers = grid.healpix_to_skycoord(np.arange(grid.npix))
+    tabulated = SkyCoord(ra=hotspot["RA(radians)"].to_numpy()*u.rad,
+                         dec=hotspot["dec(radians)"].to_numpy()*u.rad)
+    error = float(np.max(centers.separation(tabulated).arcsec))
+    assert error < 1e-5
+    source_scan = {"nside_inferred_and_verified": nside, "pixels": int(grid.npix),
+                   "max_coordinate_separation_arcsec": error,
+                   "finite_pretrial_sigma_pixels": int(hotspot["N_Sigma"].notna().sum()),
+                   "max_pretrial_sigma": float(hotspot["N_Sigma"].max())}
+
+    effective = pd.read_csv(release/"FigS9"/"templates.csv")
+    template_nside = int(round(np.sqrt(len(effective)/12)))
+    assert 12*template_nside**2 == len(effective) and (effective >= 0).all().all()
+    template_integrals = (effective.sum()* (4*np.pi/len(effective))).to_dict()
+    expected_events = {}
+    for case in ("astro", "atmo"):
+        histograms = {
+            name: numeric_csv(release/"FigS1"/f"{case}_{name}_values.csv")
+            for name in ("nue", "numu", "nutau", "tot")
+        }
+        expected_events[case] = {"sum_over_energy_bins": {k: float(v.sum()) for k,v in histograms.items()},
+                                 "largest_component_sum_difference": float(np.max(np.abs(
+                                     histograms["nue"]+histograms["numu"]+histograms["nutau"]-histograms["tot"])))}
+    data_mc = {}
+    for name in ("angerr_plot", "sindec_plot"):
+        folder = release/"FigS2"/name
+        data, simulation = (numeric_csv(folder/f"{key}_values.csv") for key in ("data", "sim_tot"))
+        assert data.shape == simulation.shape
+        data_mc[name] = {"bins": len(data), "data_total": float(data.sum()),
+                         "displayed_simulation_total": float(simulation.sum())}
+    sens = {}
+    root = release/"FigS12"
+    for spectrum in ("E2", "E3"):
+        for label, filename, axis in (
+            ("sensitivity", f"Sensitvity_{spectrum}.csv", f"{spectrum}_sindec.csv"),
+            ("discovery_potential", f"DP_4sigma_{spectrum}.csv", f"{spectrum}_sindec_dp.csv"),
+        ):
+            flux, sin_dec = numeric_csv(root/filename), numeric_csv(root/axis)
+            assert flux.shape == sin_dec.shape and np.all(np.abs(sin_dec)<=1)
+            sens[f"{spectrum}_{label}"] = {"points": len(flux), "min": float(np.min(flux)),
+                                          "max": float(np.max(flux))}
+    sens["source_limits"] = len(pd.read_csv(root/"source_list_ULS.csv"))
+    return {"Fig4_hotspot_scan": source_scan, "FigS9_acceptance_weighted_template_nside": template_nside,
+            "FigS9_template_integrals": template_integrals, "FigS1_expected_events": expected_events,
+            "FigS2_data_mc_histograms": data_mc, "FigS12_flux_diagnostics": sens}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--release", required=True, type=Path)
@@ -178,7 +231,8 @@ def main():
     inventory(args.release, args.out)
     fitted = json.loads((args.out / "icecube2023_fits.json").read_text(encoding="utf-8"))
     results = {"response": response(args.release, args.out),
-               "contribution_map": contribution_map(args.release, args.out, fitted)}
+               "contribution_map": contribution_map(args.release, args.out, fitted),
+               "supplemental_products": supplemental_products(args.release)}
     (args.out / "icecube2023_diagnostics.json").write_text(
         json.dumps(results, indent=2) + "\n", encoding="utf-8")
 

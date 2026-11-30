@@ -34,7 +34,7 @@ python -m pytest -q
 On Windows PowerShell, activate `.venv\Scripts\Activate.ps1` and set
 `$env:RST_CACHE`. Use WSL or native Linux for SkyLLH and Fermitools.
 The Fermi Science Support Center counts benchmark, 3C 279 likelihood
-reproduction and Galactic LAT pilot use Fermitools 2.5.1.
+comparison and Galactic LAT pilot use Fermitools 2.5.1.
 
 ```bash
 python scripts/acquire_survey.py benchmark --cache "$RST_CACHE"
@@ -50,8 +50,10 @@ python scripts/fermi_fit_products.py --archive "$RST_CACHE/benchmark" --run "$RS
 ```
 
 The LAT likelihood benchmark regenerates source maps from the archive's
-fitted XML, binned exposure, livetime cube and counts cube. Source-map
-generation may take several minutes. The LAT Galactic pilot processes
+fitted XML, binned exposure, livetime cube and counts cube. Run it on the
+native Linux filesystem for faster FITS writes. To repeat the two fits after
+map generation, append `--reuse-source-maps` with the same inputs. Three
+anchors differed beyond the chosen tolerance. The Galactic pilot processes
 four mission weeks using the matching weekly spacecraft histories.
 
 ```bash

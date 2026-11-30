@@ -1,0 +1,105 @@
+{
+  "evidence_type": "FSSC point-source binned fit benchmark",
+  "fit_configuration": "Fermitools 2.5.1; CALDB with archived response selection; no energy dispersion; initialized at downloadable fitted XML",
+  "fit_diagnostics": [
+    "Minuit did successfully converge."
+  ],
+  "negative_log_likelihood": 73014.14241,
+  "energy_ranges_with_fit_warnings_MeV": [
+    "100, 199.488",
+    "251.124, 316.126",
+    "6302.3, 7933.61",
+    "39744.4, 50032.1",
+    "315519, 397190"
+  ],
+  "perturbed_start": {
+    "fit_diagnostics": [
+      "Minuit did successfully converge."
+    ],
+    "negative_log_likelihood": 73014.14263,
+    "energy_ranges_with_fit_warnings_MeV": [
+      "100, 199.488",
+      "251.124, 316.126",
+      "6302.3, 7933.61",
+      "39744.4, 50032.1",
+      "315519, 397190"
+    ],
+    "maximum_relative_anchor_change": 0.0020021386607560997,
+    "delta_negative_log_likelihood": 0.00022000000171829015
+  },
+  "parameters": {
+    "4FGL J1229.0+0202": {
+      "norm": {
+        "fit": 7.951885297e-10,
+        "archived_fit": 8.16705763e-10,
+        "delta": -2.1517233300000048e-11,
+        "fractional_delta": -0.026346371330797192
+      },
+      "alpha": {
+        "fit": 2.533184864,
+        "archived_fit": 2.496163746,
+        "delta": 0.03702111799999974,
+        "fractional_delta": 0.014831205708890117
+      },
+      "beta": {
+        "fit": 0.09577923528,
+        "archived_fit": 0.1046347195,
+        "delta": -0.008855484220000001,
+        "fractional_delta": -0.08463236927777114
+      }
+    },
+    "4FGL J1256.1-0547": {
+      "norm": {
+        "fit": 2.29881286e-10,
+        "archived_fit": 2.38177212e-10,
+        "delta": -8.295926000000026e-12,
+        "fractional_delta": -0.034830897256451325
+      },
+      "alpha": {
+        "fit": 2.283614246,
+        "archived_fit": 2.257055173,
+        "delta": 0.026559073000000044,
+        "fractional_delta": 0.011767135034053527
+      },
+      "beta": {
+        "fit": 0.05843112782,
+        "archived_fit": 0.06656065577,
+        "delta": -0.008129527950000007,
+        "fractional_delta": -0.12213713726156106
+      }
+    },
+    "gll_iem_v07": {
+      "Prefactor": {
+        "fit": 0.9000301824,
+        "archived_fit": 0.900950891,
+        "delta": -0.000920708600000042,
+        "fractional_delta": -0.0010219298401249286
+      }
+    },
+    "iso_P8R3_SOURCE_V2_v1": {
+      "Normalization": {
+        "fit": 1.136853225,
+        "archived_fit": 1.135453699,
+        "delta": 0.0013995260000001508,
+        "fractional_delta": 0.0012325698539999656
+      }
+    }
+  },
+  "residual_map": {
+    "shape": [
+      37,
+      100,
+      100
+    ],
+    "observed_counts": 207751,
+    "predicted_counts": 207406.8933972821,
+    "valid_bins": 370000
+  },
+  "anchor_relative_tolerance": 0.03,
+  "anchors_outside_tolerance": [
+    "4FGL J1229.0+0202 beta",
+    "4FGL J1256.1-0547 norm",
+    "4FGL J1256.1-0547 beta"
+  ],
+  "archived_anchor_parameters_within_tolerance": false
+}

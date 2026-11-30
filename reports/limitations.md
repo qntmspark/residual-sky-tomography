@@ -16,7 +16,11 @@
   higher-energy bin. It has counts and exposure. A physical foreground
   ensemble, complete point and extended-source treatment, migration and
   PSF response, and nuisance fit are still required at this sky scale.
-  The point-source calibration data use a separate smaller field.
+  The point-source calibration data use a separate smaller field. Its
+  regenerated source maps and refit yield signed residuals with the archived
+  model. Three of eight fitted parameter values differ from the released
+  fitted XML by more than 3%. The example terminal output uses another model
+  configuration, with mapping details in the research status.
 - WCDA and KM2A measurements come from overlapping regions, heterogeneous
   masks and known reconstruction assumptions. Covariance between bins,
   between sky profiles and spectra, and between analysis releases is
@@ -29,8 +33,8 @@
 - The graph experiment uses a static, single-band synthetic sky with
   a single free background scale and one realization of each input shape.
   It does not estimate source-population classification accuracy. Its fixed
-  tests cover false-positive calibration and injection detection at one
-  signal fraction. It lacks migration, source leakage, variable source
+  tests cover false-positive calibration, three signal fractions and two
+  angular response widths. It lacks migration, source leakage, variable source
   populations, realistic mixed injection and multi-instrument coverage.
 - The astronomical tracer graphs have matched candidate edges and total
   weight, with different effective weighted degrees and angular scales.

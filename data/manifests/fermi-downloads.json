@@ -61,5 +61,19 @@
     "bytes": 7819200,
     "sha256": "e3b3ea278412b7bda4c259ab558f00b76605be59eb84e44086a862a179ffc3e6",
     "md5": "c020f5d41b2c054a324f0ea09d1fc2fa"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog/gll_psc_v32.xml",
+    "file": "gll_psc_v32.xml",
+    "bytes": 12719321,
+    "sha256": "037cd1d8fe181d44c9f48f10c8e128f1889ecf20b7ccb09f1e688817a340cc5c",
+    "md5": "ebea5219ce264d628804207cf11307e0"
+  },
+  {
+    "url": "https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog/LAT_extended_sources_14years.tgz",
+    "file": "LAT_extended_sources_14years.tgz",
+    "bytes": 8390300,
+    "sha256": "e9ece3ccb159aaf8b24ee62539585e539bc62075f347b908f9443fdc9b0e042f",
+    "md5": "a419031b02bfeb4bc65000bd915d88c5"
   }
 ]

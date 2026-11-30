@@ -12,7 +12,7 @@ collections:
     member_index: results/reproduction/icecube2023_inventory.csv
     period: Ten years of cascade selection, nominal livetime 304047105.0735066 s
     format: ZIP containing CSV, NumPy and notebooks
-    geometry: Equatorial HEALPix RING NSIDE 64 for released sky fields; event rows have no sky coordinates
+    geometry: Equatorial HEALPix RING NSIDE 64 for Fig. 3 TS contributions and 128 for Fig. 4 sky scan; event rows have no sky coordinates
     units: Event likelihood ratios dimensionless; event energy GeV; effective area cm2 or m2; sky test-statistic density per steradian
     response: Released binned cascade effective area and resolution diagnostics with sky templates
     coverage: All-sky summary products with declination-dependent acceptance
@@ -49,7 +49,7 @@ collections:
     source: https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/
     file_index: data/manifests/fermi-downloads.json
     period: Mission weeks 010 to 013 in August and September 2008
-    format: FITS photon, spacecraft and catalog tables
+    format: FITS photon, spacecraft and catalog tables, plus DR4 XML and extended-source archive
     geometry: Equatorial and Galactic angles, derived Galactic CAR counts
     units: Reconstructed photon energy MeV, pointing deg, MET s, derived exposure cm2 s
     response: P8R3_SOURCE_V3, Front plus Back, event class 128, event type 3

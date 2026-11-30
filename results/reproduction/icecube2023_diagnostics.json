@@ -115,5 +115,81 @@
         "max_ts_per_sr": 42.117637986795586
       }
     }
+  },
+  "supplemental_products": {
+    "Fig4_hotspot_scan": {
+      "nside_inferred_and_verified": 128,
+      "pixels": 196608,
+      "max_coordinate_separation_arcsec": 2.7567360068583535e-10,
+      "finite_pretrial_sigma_pixels": 193584,
+      "max_pretrial_sigma": 3.3583584324376123
+    },
+    "FigS9_acceptance_weighted_template_nside": 128,
+    "FigS9_template_integrals": {
+      "pi0_0deg": 0.9999999996912555,
+      "pi0_7deg": 0.9999999998868573,
+      "pi0_15deg": 1.0000000000307958,
+      "kra5_0deg": 0.999999999620015,
+      "kra5_7deg": 0.9999999997549734,
+      "kra5_15deg": 1.0000000000547515,
+      "kra50_0deg": 0.9999999997868161,
+      "kra50_7deg": 1.0000000000418918,
+      "kra50_15deg": 1.0000000000122091
+    },
+    "FigS1_expected_events": {
+      "astro": {
+        "sum_over_energy_bins": {
+          "nue": 2013.003852922306,
+          "numu": 517.0019300155902,
+          "nutau": 1456.4652456511803,
+          "tot": 3986.471028589076
+        },
+        "largest_component_sum_difference": 0.0
+      },
+      "atmo": {
+        "sum_over_energy_bins": {
+          "nue": 12818.826360791902,
+          "numu": 41543.44629886172,
+          "nutau": 73.8996992285983,
+          "tot": 54436.17235888222
+        },
+        "largest_component_sum_difference": 0.0
+      }
+    },
+    "FigS2_data_mc_histograms": {
+      "angerr_plot": {
+        "bins": 35,
+        "data_total": 58399.0,
+        "displayed_simulation_total": 56426.37486362652
+      },
+      "sindec_plot": {
+        "bins": 35,
+        "data_total": 59592.0,
+        "displayed_simulation_total": 57729.63440115419
+      }
+    },
+    "FigS12_flux_diagnostics": {
+      "E2_sensitivity": {
+        "points": 80,
+        "min": 9.636608765433729e-13,
+        "max": 4.304921992186573e-12
+      },
+      "E2_discovery_potential": {
+        "points": 80,
+        "min": 2.7563619100323903e-12,
+        "max": 1.70222237780279e-11
+      },
+      "E3_sensitivity": {
+        "points": 80,
+        "min": 4.704694639798271e-13,
+        "max": 9.382152502114247e-13
+      },
+      "E3_discovery_potential": {
+        "points": 80,
+        "min": 1.5624511953235227e-12,
+        "max": 2.614625780706229e-12
+      },
+      "source_limits": 109
+    }
   }
 }
