@@ -1,5 +1,12 @@
 # Residual-Sky Tomography
 
+The [Cycle 4 research record](reports/cycle4.md) presents the controlled
+foreground fits, physical-model holdouts, matched photon measurements
+and public track response. The [MNRAS manuscript](manuscript/cycle4.pdf),
+[claim ledger](reports/cycle4-claim-evidence.csv) and
+[reproduction guide](reports/cycle4-reproduction.md) accompany the
+archived results.
+
 Research pilot for Galactic gamma-ray and neutrino residual analysis. The
 [research status](reports/research_status.md) lists executed results and the
 open scientific gates. The [manuscript audit](reports/manuscript_audit.md)

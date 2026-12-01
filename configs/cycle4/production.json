@@ -1,0 +1,17 @@
+{
+  "design": "Frozen before production counts were fit",
+  "models": ["released_base", "released_radial", "original_base", "original_radial", "calibrated_base", "calibrated_radial"],
+  "comparisons": ["SOURCE", "PSF0", "PSF1", "PSF2", "PSF3", "PSF_joint", "CLEAN"],
+  "molecular_nside": [512, 1024],
+  "atomic_nside": [128, 256],
+  "native_plane_half_width_deg": 26.0,
+  "molecular_finest_plane_half_width_deg": 8.0,
+  "atomic_finest_plane_half_width_deg": 10.0,
+  "car_deg": 0.25,
+  "subpixels_per_axis": 8,
+  "component_relative_l1_max": 0.02,
+  "component_band_total_fraction_max": 0.02,
+  "contrast_absolute_drift_max": 25.0,
+  "contrast_relative_drift_max": 0.10,
+  "contrast_gate": "Absolute and relative drift both pass, and sign is unchanged. Relative drift uses the final absolute contrast. Sign and scale refer to fixed count domains and nuisance freedom."
+}

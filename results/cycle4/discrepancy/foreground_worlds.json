@@ -1,0 +1,220 @@
+{
+  "observed_transport_contrasts": {
+    "released": -1275.2088958999811,
+    "uncalibrated": 1897.8219454543869,
+    "calibrated": -137.28803125675768
+  },
+  "observed_calibration_shift": -2035.1099767111446,
+  "trials_per_scenario": 96,
+  "scenarios": {
+    "released_radial_co_and_gas": {
+      "shift_quantiles": [
+        -1313.3622815907192,
+        -703.424806462921,
+        47.434619164692776
+      ],
+      "all_contrast_quantiles": {
+        "released": [
+          -937.6353915844502,
+          -617.6246514184822,
+          -240.944439711825
+        ],
+        "uncalibrated": [
+          -1954.994909177667,
+          -448.45068504348455,
+          1103.3447908600847
+        ],
+        "calibrated": [
+          -2369.3775460240813,
+          -1029.0779977056518,
+          79.87725941366261
+        ]
+      },
+      "fraction_shift_at_least_as_negative_as_observed": 0.0,
+      "flip_fraction": 0.2708333333333333
+    },
+    "calibrated_radial_co_and_gas": {
+      "shift_quantiles": [
+        -994.532560750803,
+        -354.8119685986858,
+        466.6670922510302
+      ],
+      "all_contrast_quantiles": {
+        "released": [
+          -48.85547920417139,
+          360.1687409139231,
+          581.3358071529956
+        ],
+        "uncalibrated": [
+          -2451.517879996989,
+          -1105.1015578739025,
+          -182.21089587885035
+        ],
+        "calibrated": [
+          -2607.816130571202,
+          -1397.531220953766,
+          -783.6415584787565
+        ]
+      },
+      "fraction_shift_at_least_as_negative_as_observed": 0.0,
+      "flip_fraction": 0.0
+    },
+    "released_radial_lepton_and_sources": {
+      "shift_quantiles": [
+        -1597.393659071331,
+        -1086.4088823629645,
+        -619.6258122998279
+      ],
+      "all_contrast_quantiles": {
+        "released": [
+          -1208.9938070362223,
+          -531.6822396545685,
+          0.7383962570820586
+        ],
+        "uncalibrated": [
+          12.410236716707004,
+          1134.886061161742,
+          2035.050594521048
+        ],
+        "calibrated": [
+          -1014.7732032917211,
+          65.08783479416888,
+          819.5531665224862
+        ]
+      },
+      "fraction_shift_at_least_as_negative_as_observed": 0.0,
+      "flip_fraction": 0.3958333333333333
+    },
+    "calibrated_radial_lepton_and_sources": {
+      "shift_quantiles": [
+        -1102.939121053516,
+        -685.6295595573247,
+        -317.1531405154619
+      ],
+      "all_contrast_quantiles": {
+        "released": [
+          -149.23494959122218,
+          461.4817210863257,
+          851.0553069528778
+        ],
+        "uncalibrated": [
+          -873.2314016886376,
+          -190.27059874191036,
+          791.5233098499448
+        ],
+        "calibrated": [
+          -1608.339112991087,
+          -864.152776821622,
+          -44.725273692896735
+        ]
+      },
+      "fraction_shift_at_least_as_negative_as_observed": 0.0,
+      "flip_fraction": 0.3125
+    },
+    "released_radial_response": {
+      "shift_quantiles": [
+        -1246.4486317593519,
+        -898.0160963045237,
+        -608.0912817012568
+      ],
+      "all_contrast_quantiles": {
+        "released": [
+          -560.1689619535764,
+          -454.882963842334,
+          -314.8063407059017
+        ],
+        "uncalibrated": [
+          720.3220185745613,
+          924.3328875933112,
+          1196.5398292152577
+        ],
+        "calibrated": [
+          -161.60289510248276,
+          32.03851365665105,
+          201.13685818802514
+        ]
+      },
+      "fraction_shift_at_least_as_negative_as_observed": 0.0,
+      "flip_fraction": 0.3854166666666667
+    },
+    "calibrated_radial_response": {
+      "shift_quantiles": [
+        -806.8454913085907,
+        -561.0225410850762,
+        -288.58909471965126
+      ],
+      "all_contrast_quantiles": {
+        "released": [
+          342.30161389598834,
+          436.3278974950081,
+          544.5413649805278
+        ],
+        "uncalibrated": [
+          -446.5988917233926,
+          -230.25105383125992,
+          -34.568312503127345
+        ],
+        "calibrated": [
+          -926.440978920682,
+          -798.3752574677201,
+          -635.2192569366835
+        ]
+      },
+      "fraction_shift_at_least_as_negative_as_observed": 0.0,
+      "flip_fraction": 0.0
+    },
+    "released_radial_combined": {
+      "shift_quantiles": [
+        -1909.9906581434761,
+        -916.1520066841767,
+        71.906179981288
+      ],
+      "all_contrast_quantiles": {
+        "released": [
+          -1462.9598629137417,
+          -637.3376494493787,
+          -5.786889733515636
+        ],
+        "uncalibrated": [
+          -1707.9346805288678,
+          17.83888011196541,
+          1882.6908450174014
+        ],
+        "calibrated": [
+          -2244.70063924183,
+          -832.826624548783,
+          697.284417326051
+        ]
+      },
+      "fraction_shift_at_least_as_negative_as_observed": 0.020833333333333332,
+      "flip_fraction": 0.3541666666666667
+    },
+    "calibrated_radial_combined": {
+      "shift_quantiles": [
+        -1523.656748821495,
+        -389.8962640695172,
+        703.773378267606
+      ],
+      "all_contrast_quantiles": {
+        "released": [
+          -282.288183894967,
+          342.3059514471897,
+          896.6274848039211
+        ],
+        "uncalibrated": [
+          -2597.365875405131,
+          -1172.5089066609507,
+          258.02226294296815
+        ],
+        "calibrated": [
+          -2866.5213793215935,
+          -1641.3195686465297,
+          -632.6273474358641
+        ]
+      },
+      "fraction_shift_at_least_as_negative_as_observed": 0.0,
+      "flip_fraction": 0.052083333333333336
+    }
+  },
+  "scope": "Positive generating means based on the same two-year response. Uncertainty scenarios describe plausible magnitudes, without an estimated frequency in the Galaxy. The alternate CO is an actual folded original-radial constant conversion shape. The lepton template uses the released radial inverse-Compton response. Correlated gas modulation and response smoothing are count-space approximations."
+}

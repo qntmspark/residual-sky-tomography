@@ -1,0 +1,20 @@
+{
+  "longitude_centre_deg": 180,
+  "selected_events": 343217,
+  "energy_range_GeV": [
+    3.16227766,
+    316.22776600000003
+  ],
+  "observation_period": [
+    10,
+    271
+  ],
+  "selection": "P8R3_SOURCE_V3",
+  "source_history": "Weeks 10\u2013271, all directions",
+  "identical_counts_livetime_exposure_gti_rows": 28297,
+  "sha256": {
+    "counts.fits": "cfc16f6fcada0d3f28b5af3f6972da0a11a1fd7a1379f1f7e9b25b6a775b5f1b",
+    "exposure.fits": "a308bfee39dd29742b7f07b1a86ca526cd8bda12f8aaae0d6bade033fcda1947",
+    "livetime.fits": "46e21072b295c9b929562cb6374f552bfcc05b6d343ed42355e21cfb4d1fff1c"
+  }
+}

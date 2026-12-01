@@ -1,0 +1,3194 @@
+{
+  "geometric_coverage_and_profiles": {
+    "inner": {
+      "WCDA": {
+        "0.5": {
+          "retained_spatial_cells": 559,
+          "geometric_solid_angle_fraction": 0.5129447857487601,
+          "retained_photons": 107760,
+          "models": {
+            "calibrated_base": {
+              "LAT": {
+                "normalization": 0.27598157340606544,
+                "conditional_3p84_range": [
+                  0.24637872635882307,
+                  0.30573670101165024
+                ],
+                "deviance": 12032.06821333657,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 1.7529221841423828,
+                  "base_min_bremsstrahlung": 6.989205688612197,
+                  "isotropic": 9.114566427332559,
+                  "catalog_point": 1.170691746005783,
+                  "catalog_extended": 1.6984957436633712,
+                  "bipolar_basis": 2343.2160391548605
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.22471024849072702,
+                  "conditional_3p84_range": [
+                    0.18439140028536535,
+                    0.2651960859988135
+                  ],
+                  "deviance": 5042.246874313723,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.5251480552181174,
+                    "base_min_bremsstrahlung": 7.0762535554321015,
+                    "isotropic": 10.442262576799166,
+                    "catalog_point": 1.122941715309077,
+                    "catalog_extended": 1.7922762485375483,
+                    "bipolar_basis": 2464.2670785662117
+                  }
+                },
+                "2": {
+                  "normalization": 0.4154397255902322,
+                  "conditional_3p84_range": [
+                    0.32368498556278463,
+                    0.508009608378302
+                  ],
+                  "deviance": 2757.599188239091,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.471195962839471,
+                    "base_min_bremsstrahlung": 6.293217518672573,
+                    "isotropic": 6.666333446267311,
+                    "catalog_point": 1.449820449198026,
+                    "catalog_extended": 0.9448299948741018,
+                    "bipolar_basis": 12481.11053669244
+                  }
+                },
+                "3": {
+                  "normalization": 0.6172602886199082,
+                  "conditional_3p84_range": [
+                    0.3830721542709483,
+                    0.8519642070416202
+                  ],
+                  "deviance": 2529.5088361618687,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 3.456228424383778,
+                    "base_min_bremsstrahlung": 10.707927252958939,
+                    "isotropic": 5.383332851645347,
+                    "catalog_point": 1.2038053538374933,
+                    "catalog_extended": 1.4607597351430335,
+                    "bipolar_basis": 49607.184663648375
+                  }
+                },
+                "4": {
+                  "normalization": 0.9225890594600753,
+                  "conditional_3p84_range": [
+                    0.3255579590967618,
+                    1.3170718291141421
+                  ],
+                  "deviance": 1345.6421917420328,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 8.70273759338518,
+                    "base_min_bremsstrahlung": 10.776510221862914,
+                    "isotropic": 3.783850400329961,
+                    "catalog_point": 0.4137122367606408,
+                    "catalog_extended": 4.510565906399495,
+                    "bipolar_basis": 23475.669376924583
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.01101982036963697,
+                  0.003608271183297091,
+                  0.0009265829846157717,
+                  0.00022205431171166016,
+                  4.834636851161457e-05,
+                  1.0055144017242057e-05,
+                  2.0720924588072482e-06,
+                  4.350965952477621e-07,
+                  9.424548800373347e-08,
+                  2.0852316491389523e-08,
+                  4.65773833983412e-09,
+                  1.0373006977502196e-09,
+                  2.2906638434114272e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  1.2,
+                  2.03,
+                  3.54,
+                  5.81,
+                  10.55,
+                  21.53
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  1.387443741034431e-10,
+                  3.384562375808601e-11,
+                  7.517356582250443e-12,
+                  1.8847617477023584e-12,
+                  3.552757975167005e-13,
+                  4.6393581668921626e-14
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 1.9671674575716034,
+                      "conditional_normalization_sd": 0.12495493231455214,
+                      "chi2_nominal_normalization": 62.29040600788067,
+                      "chi2_fitted_normalization": 2.3807889680513634,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 2.023642076367897,
+                      "conditional_normalization_sd": 0.17509986346196618,
+                      "chi2_nominal_normalization": 37.480264452281126,
+                      "chi2_fitted_normalization": 3.3039959295509465,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 2.144123964157961,
+                      "conditional_normalization_sd": 0.1863356837354138,
+                      "chi2_nominal_normalization": 43.36772664532444,
+                      "chi2_fitted_normalization": 5.66661970067,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "0.5": {
+                    "0.0": {
+                      "normalization": 1.965708629945259,
+                      "conditional_normalization_sd": 0.12495493231455214,
+                      "chi2_nominal_normalization": 62.11693277060503,
+                      "chi2_fitted_normalization": 2.3879088441437557,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 2.022203856775813,
+                      "conditional_normalization_sd": 0.17509986346196618,
+                      "chi2_nominal_normalization": 37.394752018156964,
+                      "chi2_fitted_normalization": 3.314451510186119,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 2.1428221950190824,
+                      "conditional_normalization_sd": 0.1863356837354138,
+                      "chi2_nominal_normalization": 43.30197411081837,
+                      "chi2_fitted_normalization": 5.686610003182134,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "1.0": {
+                    "0.0": {
+                      "normalization": 1.964249802318914,
+                      "conditional_normalization_sd": 0.12495493231455214,
+                      "chi2_nominal_normalization": 61.9437560476613,
+                      "chi2_fitted_normalization": 2.3950526312443277,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 2.0207656371837293,
+                      "conditional_normalization_sd": 0.17509986346196618,
+                      "chi2_nominal_normalization": 37.3094093008106,
+                      "chi2_fitted_normalization": 3.32494187751779,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 2.1415204258802043,
+                      "conditional_normalization_sd": 0.1863356837354138,
+                      "chi2_nominal_normalization": 43.23638560122136,
+                      "chi2_fitted_normalization": 5.706666718004363,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "2.0": {
+                    "0.0": {
+                      "normalization": 1.9613321470662248,
+                      "conditional_normalization_sd": 0.12495493231455214,
+                      "chi2_nominal_normalization": 61.59829214476957,
+                      "chi2_fitted_normalization": 2.409411938469993,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 2.017889197999561,
+                      "conditional_normalization_sd": 0.17509986346196618,
+                      "chi2_nominal_normalization": 37.139233016451264,
+                      "chi2_fitted_normalization": 3.3460269722706233,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 2.1389168876024467,
+                      "conditional_normalization_sd": 0.1863356837354138,
+                      "chi2_nominal_normalization": 43.105700656754465,
+                      "chi2_fitted_normalization": 5.746979384579157,
+                      "nominal_dof_after_fit": 5
+                    }
+                  }
+                }
+              }
+            },
+            "calibrated_radial": {
+              "LAT": {
+                "normalization": 0.2515698399414626,
+                "conditional_3p84_range": [
+                  0.22416095601649855,
+                  0.27912404578212435
+                ],
+                "deviance": 12042.601317532013,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 1.6136994711144697,
+                  "base_min_bremsstrahlung": 7.2467471748742085,
+                  "isotropic": 9.275687753147807,
+                  "catalog_point": 1.173834283516411,
+                  "catalog_extended": 1.6904348864780856,
+                  "bipolar_basis": 2485.4990995533185
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.20187081996566486,
+                  "conditional_3p84_range": [
+                    0.1640787723029856,
+                    0.23980901500764198
+                  ],
+                  "deviance": 5052.445570491509,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.4259622117519064,
+                    "base_min_bremsstrahlung": 7.304061279038562,
+                    "isotropic": 10.58435332756778,
+                    "catalog_point": 1.1247153228259728,
+                    "catalog_extended": 1.7851512426446954,
+                    "bipolar_basis": 2555.244636728923
+                  }
+                },
+                "2": {
+                  "normalization": 0.3810276497945177,
+                  "conditional_3p84_range": [
+                    0.2968418748716183,
+                    0.4658889657814731
+                  ],
+                  "deviance": 2758.0263803701046,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.1546402453159237,
+                    "base_min_bremsstrahlung": 6.909530667712684,
+                    "isotropic": 6.8961277510902566,
+                    "catalog_point": 1.45668377013302,
+                    "catalog_extended": 0.9110802092147984,
+                    "bipolar_basis": 13729.907464544085
+                  }
+                },
+                "3": {
+                  "normalization": 0.519651450709649,
+                  "conditional_3p84_range": [
+                    0.31281549139622616,
+                    0.731346191418602
+                  ],
+                  "deviance": 2532.220453605546,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.7929995558676906,
+                    "base_min_bremsstrahlung": 15.254604026897578,
+                    "isotropic": 5.685693528591748,
+                    "catalog_point": 1.2070119394994174,
+                    "catalog_extended": 1.427845076703103,
+                    "bipolar_basis": 53940.51229922316
+                  }
+                },
+                "4": {
+                  "normalization": 0.7102146673018854,
+                  "conditional_3p84_range": [
+                    0.2055090486471411,
+                    1.179762428351387
+                  ],
+                  "deviance": 1347.338578941976,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 6.802619819423985,
+                    "base_min_bremsstrahlung": 41.96426161536692,
+                    "isotropic": 4.2277551240793985,
+                    "catalog_point": 0.416436395955912,
+                    "catalog_extended": 4.403881980807163,
+                    "bipolar_basis": 26836.554906194124
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.011237168199452509,
+                  0.003676116721959825,
+                  0.0009460535781079405,
+                  0.0002283682072148519,
+                  5.021456149233511e-05,
+                  1.0554273835869488e-05,
+                  2.1976740016805975e-06,
+                  4.6597857840654953e-07,
+                  1.0183479364037004e-07,
+                  2.27169996769345e-08,
+                  5.113543240619075e-09,
+                  1.1473615661228163e-09,
+                  2.552362521342207e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  1.2,
+                  2.03,
+                  3.54,
+                  5.81,
+                  10.55,
+                  21.53
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  1.6311475053658788e-10,
+                  4.022514179923367e-11,
+                  9.040067892470946e-12,
+                  2.292678092666597e-12,
+                  4.3823834862231924e-13,
+                  5.831472698062201e-14
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 1.634597935688525,
+                      "conditional_normalization_sd": 0.10377288186104378,
+                      "chi2_nominal_normalization": 39.50407283480223,
+                      "chi2_fitted_normalization": 2.107693641624211,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 1.6875350098961017,
+                      "conditional_normalization_sd": 0.14577423939174158,
+                      "chi2_nominal_normalization": 25.10263184766617,
+                      "chi2_fitted_normalization": 2.8578542879959485,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 1.7919677580098319,
+                      "conditional_normalization_sd": 0.15515684895500073,
+                      "chi2_nominal_normalization": 30.73802926191884,
+                      "chi2_fitted_normalization": 4.684107749053739,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "0.5": {
+                    "0.0": {
+                      "normalization": 1.6333921638754443,
+                      "conditional_normalization_sd": 0.10377288186104378,
+                      "chi2_nominal_normalization": 39.36767272029667,
+                      "chi2_fitted_normalization": 2.113268970826984,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 1.686353796164721,
+                      "conditional_normalization_sd": 0.14577423939174158,
+                      "chi2_nominal_normalization": 25.03447435570797,
+                      "chi2_fitted_normalization": 2.8660660422206203,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 1.7909172578247694,
+                      "conditional_normalization_sd": 0.15515684895500073,
+                      "chi2_nominal_normalization": 30.68456602603991,
+                      "chi2_fitted_normalization": 4.6997167625250365,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "1.0": {
+                    "0.0": {
+                      "normalization": 1.6321863920623632,
+                      "conditional_normalization_sd": 0.10377288186104378,
+                      "chi2_nominal_normalization": 39.23156912012303,
+                      "chi2_fitted_normalization": 2.1188707964991713,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 1.6851725824333403,
+                      "conditional_normalization_sd": 0.14577423939174158,
+                      "chi2_nominal_normalization": 24.966486580527572,
+                      "chi2_fitted_normalization": 2.8743161948778955,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 1.789866757639707,
+                      "conditional_normalization_sd": 0.15515684895500073,
+                      "chi2_nominal_normalization": 30.63126681507003,
+                      "chi2_fitted_normalization": 4.715398119690383,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "2.0": {
+                    "0.0": {
+                      "normalization": 1.6297748484362011,
+                      "conditional_normalization_sd": 0.10377288186104378,
+                      "chi2_nominal_normalization": 38.96025146277144,
+                      "chi2_fitted_normalization": 2.130153937251789,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 1.682810154970579,
+                      "conditional_normalization_sd": 0.14577423939174158,
+                      "chi2_nominal_normalization": 24.831020180500143,
+                      "chi2_fitted_normalization": 2.890931695490246,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 1.787765757269582,
+                      "conditional_normalization_sd": 0.15515684895500073,
+                      "chi2_nominal_normalization": 30.525160467857376,
+                      "chi2_fitted_normalization": 4.74697786510321,
+                      "nominal_dof_after_fit": 5
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "0.8": {
+          "retained_spatial_cells": 498,
+          "geometric_solid_angle_fraction": 0.5129447857487601,
+          "retained_photons": 94147,
+          "models": {
+            "calibrated_base": {
+              "LAT": {
+                "normalization": 0.25221224245106494,
+                "conditional_3p84_range": [
+                  0.22032478750859222,
+                  0.2842673639945396
+                ],
+                "deviance": 10622.523751050687,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 1.6635185586645338,
+                  "base_min_bremsstrahlung": 7.152802501316257,
+                  "isotropic": 9.191066630214,
+                  "catalog_point": 1.1502748360806252,
+                  "catalog_extended": 1.6550234126729528,
+                  "bipolar_basis": 2498.293920797086
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.20297297932009092,
+                  "conditional_3p84_range": [
+                    0.1592855954445741,
+                    0.24682008047986295
+                  ],
+                  "deviance": 4474.389530846408,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.449223766829042,
+                    "base_min_bremsstrahlung": 7.1927414844742446,
+                    "isotropic": 10.515089675841597,
+                    "catalog_point": 1.1086570294372502,
+                    "catalog_extended": 1.7381212113392566,
+                    "bipolar_basis": 2576.4381475307846
+                  }
+                },
+                "2": {
+                  "normalization": 0.37958717733884784,
+                  "conditional_3p84_range": [
+                    0.2799775642153524,
+                    0.4799823903110528
+                  ],
+                  "deviance": 2400.1945791751828,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.3177292917704597,
+                    "base_min_bremsstrahlung": 6.945772956776408,
+                    "isotropic": 6.757818797800998,
+                    "catalog_point": 1.3576817517497228,
+                    "catalog_extended": 0.9206047079245998,
+                    "bipolar_basis": 12770.768809803565
+                  }
+                },
+                "3": {
+                  "normalization": 0.646531737155864,
+                  "conditional_3p84_range": [
+                    0.3958844308613288,
+                    0.8736192332740192
+                  ],
+                  "deviance": 2241.908152923553,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 3.481976472239563,
+                    "base_min_bremsstrahlung": 8.078474052895059,
+                    "isotropic": 5.391299940041625,
+                    "catalog_point": 1.2441568600013413,
+                    "catalog_extended": 1.670720438263561,
+                    "bipolar_basis": 51675.70684480944
+                  }
+                },
+                "4": {
+                  "normalization": 0.6703943123809448,
+                  "conditional_3p84_range": [
+                    0.028037727751688554,
+                    1.2102082703897936
+                  ],
+                  "deviance": 1192.9307825651415,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 8.573384298842964,
+                    "base_min_bremsstrahlung": 40.40321032672913,
+                    "isotropic": 4.348245698044385,
+                    "catalog_point": 0.3782635849368861,
+                    "catalog_extended": 3.4274581353470137,
+                    "bipolar_basis": 23409.665986590433
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.01080514778833534,
+                  0.0035379822100968378,
+                  0.0009085344178069467,
+                  0.00021772944592306632,
+                  4.740487173425398e-05,
+                  9.859353585182409e-06,
+                  2.031749223395011e-06,
+                  4.266259526606025e-07,
+                  9.241077132182447e-08,
+                  2.0446390699404245e-08,
+                  4.567069869318551e-09,
+                  1.0171087164187673e-09,
+                  2.2460743407237354e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  1.2,
+                  2.03,
+                  3.54,
+                  5.81,
+                  10.55,
+                  21.53
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  1.387443741034431e-10,
+                  3.384562375808601e-11,
+                  7.517356582250443e-12,
+                  1.8847617477023584e-12,
+                  3.552757975167005e-13,
+                  4.6393581668921626e-14
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 1.9671674575716034,
+                      "conditional_normalization_sd": 0.12495493231455214,
+                      "chi2_nominal_normalization": 62.29040600788067,
+                      "chi2_fitted_normalization": 2.3807889680513634,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 2.023642076367897,
+                      "conditional_normalization_sd": 0.17509986346196618,
+                      "chi2_nominal_normalization": 37.480264452281126,
+                      "chi2_fitted_normalization": 3.3039959295509465,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 2.144123964157961,
+                      "conditional_normalization_sd": 0.1863356837354138,
+                      "chi2_nominal_normalization": 43.36772664532444,
+                      "chi2_fitted_normalization": 5.66661970067,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "0.5": {
+                    "0.0": {
+                      "normalization": 1.965708629945259,
+                      "conditional_normalization_sd": 0.12495493231455214,
+                      "chi2_nominal_normalization": 62.11693277060503,
+                      "chi2_fitted_normalization": 2.3879088441437557,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 2.022203856775813,
+                      "conditional_normalization_sd": 0.17509986346196618,
+                      "chi2_nominal_normalization": 37.394752018156964,
+                      "chi2_fitted_normalization": 3.314451510186119,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 2.1428221950190824,
+                      "conditional_normalization_sd": 0.1863356837354138,
+                      "chi2_nominal_normalization": 43.30197411081837,
+                      "chi2_fitted_normalization": 5.686610003182134,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "1.0": {
+                    "0.0": {
+                      "normalization": 1.964249802318914,
+                      "conditional_normalization_sd": 0.12495493231455214,
+                      "chi2_nominal_normalization": 61.9437560476613,
+                      "chi2_fitted_normalization": 2.3950526312443277,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 2.0207656371837293,
+                      "conditional_normalization_sd": 0.17509986346196618,
+                      "chi2_nominal_normalization": 37.3094093008106,
+                      "chi2_fitted_normalization": 3.32494187751779,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 2.1415204258802043,
+                      "conditional_normalization_sd": 0.1863356837354138,
+                      "chi2_nominal_normalization": 43.23638560122136,
+                      "chi2_fitted_normalization": 5.706666718004363,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "2.0": {
+                    "0.0": {
+                      "normalization": 1.9613321470662248,
+                      "conditional_normalization_sd": 0.12495493231455214,
+                      "chi2_nominal_normalization": 61.59829214476957,
+                      "chi2_fitted_normalization": 2.409411938469993,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 2.017889197999561,
+                      "conditional_normalization_sd": 0.17509986346196618,
+                      "chi2_nominal_normalization": 37.139233016451264,
+                      "chi2_fitted_normalization": 3.3460269722706233,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 2.1389168876024467,
+                      "conditional_normalization_sd": 0.1863356837354138,
+                      "chi2_nominal_normalization": 43.105700656754465,
+                      "chi2_fitted_normalization": 5.746979384579157,
+                      "nominal_dof_after_fit": 5
+                    }
+                  }
+                }
+              }
+            },
+            "calibrated_radial": {
+              "LAT": {
+                "normalization": 0.2250020176849597,
+                "conditional_3p84_range": [
+                  0.19560796072662306,
+                  0.25455944105373446
+                ],
+                "deviance": 10638.196719451751,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 1.5506590306667714,
+                  "base_min_bremsstrahlung": 7.440258654029135,
+                  "isotropic": 9.341538628130612,
+                  "catalog_point": 1.1516919901724552,
+                  "catalog_extended": 1.6475726030824258,
+                  "bipolar_basis": 2606.77125443661
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.1740804440058241,
+                  "conditional_3p84_range": [
+                    0.13335890669716793,
+                    0.21495260912265346
+                  ],
+                  "deviance": 4487.3825693533145,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.3785801855069872,
+                    "base_min_bremsstrahlung": 7.492353321433758,
+                    "isotropic": 10.63462550680114,
+                    "catalog_point": 1.1095513054065316,
+                    "catalog_extended": 1.7312668599525611,
+                    "bipolar_basis": 2636.241441957361
+                  }
+                },
+                "2": {
+                  "normalization": 0.34269995611770326,
+                  "conditional_3p84_range": [
+                    0.25189352744273075,
+                    0.4342072491186249
+                  ],
+                  "deviance": 2401.370606369333,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.0515693834377555,
+                    "base_min_bremsstrahlung": 7.641998778364127,
+                    "isotropic": 6.958343801392433,
+                    "catalog_point": 1.3602175025504382,
+                    "catalog_extended": 0.8936257080417565,
+                    "bipolar_basis": 13769.808770557927
+                  }
+                },
+                "3": {
+                  "normalization": 0.5358460247905862,
+                  "conditional_3p84_range": [
+                    0.31494869624684824,
+                    0.7622048170253917
+                  ],
+                  "deviance": 2245.1282944625736,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.8343373486934915,
+                    "base_min_bremsstrahlung": 13.385563282156983,
+                    "isotropic": 5.692579354364252,
+                    "catalog_point": 1.245130051018471,
+                    "catalog_extended": 1.6433023497474786,
+                    "bipolar_basis": 55788.36256656207
+                  }
+                },
+                "4": {
+                  "normalization": 0.459635147172212,
+                  "conditional_3p84_range": [
+                    0.0,
+                    1.0210020925240229
+                  ],
+                  "deviance": 1194.2874940073757,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 7.497529882721087,
+                    "base_min_bremsstrahlung": 72.93579999721408,
+                    "isotropic": 4.681653278303699,
+                    "catalog_point": 0.3778504954668076,
+                    "catalog_extended": 3.351324657668569,
+                    "bipolar_basis": 25675.245534352904
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.011020073178852867,
+                  0.003605212942659996,
+                  0.0009278534538934476,
+                  0.0002239859676321685,
+                  4.925372273696954e-05,
+                  1.0352904052115228e-05,
+                  2.1558583976902532e-06,
+                  4.57133812747663e-07,
+                  9.990574852275708e-08,
+                  2.2287353786839096e-08,
+                  5.016942750485893e-09,
+                  1.1257033185386292e-09,
+                  2.504200962588187e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  1.2,
+                  2.03,
+                  3.54,
+                  5.81,
+                  10.55,
+                  21.53
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  1.6311475053658788e-10,
+                  4.022514179923367e-11,
+                  9.040067892470946e-12,
+                  2.292678092666597e-12,
+                  4.3823834862231924e-13,
+                  5.831472698062201e-14
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 1.634597935688525,
+                      "conditional_normalization_sd": 0.10377288186104378,
+                      "chi2_nominal_normalization": 39.50407283480223,
+                      "chi2_fitted_normalization": 2.107693641624211,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 1.6875350098961017,
+                      "conditional_normalization_sd": 0.14577423939174158,
+                      "chi2_nominal_normalization": 25.10263184766617,
+                      "chi2_fitted_normalization": 2.8578542879959485,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 1.7919677580098319,
+                      "conditional_normalization_sd": 0.15515684895500073,
+                      "chi2_nominal_normalization": 30.73802926191884,
+                      "chi2_fitted_normalization": 4.684107749053739,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "0.5": {
+                    "0.0": {
+                      "normalization": 1.6333921638754443,
+                      "conditional_normalization_sd": 0.10377288186104378,
+                      "chi2_nominal_normalization": 39.36767272029667,
+                      "chi2_fitted_normalization": 2.113268970826984,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 1.686353796164721,
+                      "conditional_normalization_sd": 0.14577423939174158,
+                      "chi2_nominal_normalization": 25.03447435570797,
+                      "chi2_fitted_normalization": 2.8660660422206203,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 1.7909172578247694,
+                      "conditional_normalization_sd": 0.15515684895500073,
+                      "chi2_nominal_normalization": 30.68456602603991,
+                      "chi2_fitted_normalization": 4.6997167625250365,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "1.0": {
+                    "0.0": {
+                      "normalization": 1.6321863920623632,
+                      "conditional_normalization_sd": 0.10377288186104378,
+                      "chi2_nominal_normalization": 39.23156912012303,
+                      "chi2_fitted_normalization": 2.1188707964991713,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 1.6851725824333403,
+                      "conditional_normalization_sd": 0.14577423939174158,
+                      "chi2_nominal_normalization": 24.966486580527572,
+                      "chi2_fitted_normalization": 2.8743161948778955,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 1.789866757639707,
+                      "conditional_normalization_sd": 0.15515684895500073,
+                      "chi2_nominal_normalization": 30.63126681507003,
+                      "chi2_fitted_normalization": 4.715398119690383,
+                      "nominal_dof_after_fit": 5
+                    }
+                  },
+                  "2.0": {
+                    "0.0": {
+                      "normalization": 1.6297748484362011,
+                      "conditional_normalization_sd": 0.10377288186104378,
+                      "chi2_nominal_normalization": 38.96025146277144,
+                      "chi2_fitted_normalization": 2.130153937251789,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "0.5": {
+                      "normalization": 1.682810154970579,
+                      "conditional_normalization_sd": 0.14577423939174158,
+                      "chi2_nominal_normalization": 24.831020180500143,
+                      "chi2_fitted_normalization": 2.890931695490246,
+                      "nominal_dof_after_fit": 5
+                    },
+                    "1.0": {
+                      "normalization": 1.787765757269582,
+                      "conditional_normalization_sd": 0.15515684895500073,
+                      "chi2_nominal_normalization": 30.525160467857376,
+                      "chi2_fitted_normalization": 4.74697786510321,
+                      "nominal_dof_after_fit": 5
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "KM2A": {
+        "0.5": {
+          "retained_spatial_cells": 677,
+          "geometric_solid_angle_fraction": 0.6163796639277491,
+          "retained_photons": 131627,
+          "models": {
+            "calibrated_base": {
+              "LAT": {
+                "normalization": 0.31822666245170683,
+                "conditional_3p84_range": [
+                  0.2906165991843906,
+                  0.3459584659916891
+                ],
+                "deviance": 14981.25307800547,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 1.6268546641586,
+                  "base_min_bremsstrahlung": 6.75326334186108,
+                  "isotropic": 9.271663905678091,
+                  "catalog_point": 1.2162970432632412,
+                  "catalog_extended": 2.199200585252503,
+                  "bipolar_basis": 2324.5520379101013
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.2621112317155012,
+                  "conditional_3p84_range": [
+                    0.22450398392615,
+                    0.2998501465369847
+                  ],
+                  "deviance": 6317.336705020397,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.4013596899937726,
+                    "base_min_bremsstrahlung": 6.867198952390547,
+                    "isotropic": 10.637508867985222,
+                    "catalog_point": 1.1805245148858687,
+                    "catalog_extended": 2.197849770500992,
+                    "bipolar_basis": 2423.1546970808226
+                  }
+                },
+                "2": {
+                  "normalization": 0.5181299906888317,
+                  "conditional_3p84_range": [
+                    0.4313576439893616,
+                    0.6055234459054181
+                  ],
+                  "deviance": 3470.887073919237,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.2583174331285907,
+                    "base_min_bremsstrahlung": 4.762979744745405,
+                    "isotropic": 6.746522990966205,
+                    "catalog_point": 1.4285979788403431,
+                    "catalog_extended": 1.9008200986369934,
+                    "bipolar_basis": 12240.607862874027
+                  }
+                },
+                "3": {
+                  "normalization": 0.6692234666805635,
+                  "conditional_3p84_range": [
+                    0.4468751986269223,
+                    0.8846962500703442
+                  ],
+                  "deviance": 3059.0171936408233,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 3.4760644759902704,
+                    "base_min_bremsstrahlung": 9.145875238433726,
+                    "isotropic": 5.493795263462852,
+                    "catalog_point": 1.1981071990288306,
+                    "catalog_extended": 3.4681885890629833,
+                    "bipolar_basis": 48922.74749644856
+                  }
+                },
+                "4": {
+                  "normalization": 1.1109261232632626,
+                  "conditional_3p84_range": [
+                    0.5335636162405425,
+                    1.538196855496976
+                  ],
+                  "deviance": 1701.0232446666414,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 7.120079341931851,
+                    "base_min_bremsstrahlung": 20.85228453482835,
+                    "isotropic": 3.9565422885946266,
+                    "catalog_point": 0.480324629634905,
+                    "catalog_extended": 3.7935113818306436,
+                    "bipolar_basis": 20137.4155314153
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.010967122338765192,
+                  0.0035910207482183036,
+                  0.0009221552837771268,
+                  0.00022099382606005296,
+                  4.811562771651872e-05,
+                  1.0007180412217711e-05,
+                  2.062212523215587e-06,
+                  4.3302259554699496e-07,
+                  9.379632100982036e-08,
+                  2.0752945411312158e-08,
+                  4.635542705132264e-09,
+                  1.032357474607696e-09,
+                  2.279746753014671e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  12.6,
+                  20.0,
+                  31.6,
+                  50.1,
+                  79.4,
+                  125.9,
+                  199.5,
+                  316.2,
+                  501.2,
+                  794.3
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  2.1281596369129673e-13,
+                  5.690354764102452e-14,
+                  1.536802168698795e-14,
+                  4.100768524270686e-15,
+                  1.0888899867403672e-15,
+                  2.846629425724326e-16,
+                  7.244453415601565e-17,
+                  1.733801037470789e-17,
+                  3.808030935710024e-18,
+                  7.781365943362439e-19
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 2.388684890853531,
+                      "conditional_normalization_sd": 0.13672453830624734,
+                      "chi2_nominal_normalization": 118.06257402821979,
+                      "chi2_fitted_normalization": 14.9018243302203,
+                      "nominal_dof_after_fit": 9
+                    },
+                    "0.5": {
+                      "normalization": 2.144386336556631,
+                      "conditional_normalization_sd": 0.19456811509440394,
+                      "chi2_nominal_normalization": 53.567398856699675,
+                      "chi2_fitted_normalization": 18.97330299607312,
+                      "nominal_dof_after_fit": 9
+                    },
+                    "1.0": {
+                      "normalization": 1.9626015482456751,
+                      "conditional_normalization_sd": 0.1676163522644998,
+                      "chi2_nominal_normalization": 63.050047920145815,
+                      "chi2_fitted_normalization": 30.069312048813682,
+                      "nominal_dof_after_fit": 9
+                    }
+                  }
+                }
+              }
+            },
+            "calibrated_radial": {
+              "LAT": {
+                "normalization": 0.2930409768315348,
+                "conditional_3p84_range": [
+                  0.26766974237449487,
+                  0.3185286735070961
+                ],
+                "deviance": 14977.658882992186,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 1.4530773230990157,
+                  "base_min_bremsstrahlung": 7.012635619366794,
+                  "isotropic": 9.453420777333474,
+                  "catalog_point": 1.2214137090715362,
+                  "catalog_extended": 2.201482988797966,
+                  "bipolar_basis": 2514.149209375445
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.2413392531176295,
+                  "conditional_3p84_range": [
+                    0.20637938460905222,
+                    0.2764147569151445
+                  ],
+                  "deviance": 6321.275680493353,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.2687302826265432,
+                    "base_min_bremsstrahlung": 7.059904850628252,
+                    "isotropic": 10.810323361676721,
+                    "catalog_point": 1.1838631889901579,
+                    "catalog_extended": 2.1969601354574557,
+                    "bipolar_basis": 2554.4242639768304
+                  }
+                },
+                "2": {
+                  "normalization": 0.4786738620475576,
+                  "conditional_3p84_range": [
+                    0.4000455454409978,
+                    0.5578226188261541
+                  ],
+                  "deviance": 3465.72713508478,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.8403315501814252,
+                    "base_min_bremsstrahlung": 5.4110418107634395,
+                    "isotropic": 7.038314772568126,
+                    "catalog_point": 1.4384364012227886,
+                    "catalog_extended": 1.8998906381072107,
+                    "bipolar_basis": 13971.345271782908
+                  }
+                },
+                "3": {
+                  "normalization": 0.5782889209925544,
+                  "conditional_3p84_range": [
+                    0.38487100504450267,
+                    0.7756875543415109
+                  ],
+                  "deviance": 3059.599254785029,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.6766208483500207,
+                    "base_min_bremsstrahlung": 13.047005864818447,
+                    "isotropic": 5.832713288781254,
+                    "catalog_point": 1.2034425430960567,
+                    "catalog_extended": 3.4843312599048817,
+                    "bipolar_basis": 54623.384428517165
+                  }
+                },
+                "4": {
+                  "normalization": 0.8763886605439278,
+                  "conditional_3p84_range": [
+                    0.3970456882706361,
+                    1.3552236862916154
+                  ],
+                  "deviance": 1702.5111815117891,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 4.6196521249903375,
+                    "base_min_bremsstrahlung": 53.87244983529741,
+                    "isotropic": 4.494529541651208,
+                    "catalog_point": 0.48186114888406245,
+                    "catalog_extended": 3.7110041176868336,
+                    "bipolar_basis": 24976.58453821697
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.011187728434851071,
+                  0.0036602405768326705,
+                  0.0009420910816781962,
+                  0.00022744248826953386,
+                  5.001917555643881e-05,
+                  1.0515126735931845e-05,
+                  2.1899528543914487e-06,
+                  4.644357465844583e-07,
+                  1.0151819658306185e-07,
+                  2.265091545037115e-08,
+                  5.099679786781672e-09,
+                  1.1444795059589945e-09,
+                  2.546461498829373e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  12.6,
+                  20.0,
+                  31.6,
+                  50.1,
+                  79.4,
+                  125.9,
+                  199.5,
+                  316.2,
+                  501.2,
+                  794.3
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  2.627216934444754e-13,
+                  7.110113146864686e-14,
+                  1.9442679329766916e-14,
+                  5.255410709310606e-15,
+                  1.414061113807055e-15,
+                  3.7465373008930695e-16,
+                  9.654171138418943e-17,
+                  2.3309343195240155e-17,
+                  5.1362315834379355e-18,
+                  1.0503639381304684e-18
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 1.8399857148580954,
+                      "conditional_normalization_sd": 0.10558270975763903,
+                      "chi2_nominal_normalization": 79.72453462986452,
+                      "chi2_fitted_normalization": 16.431168567130683,
+                      "nominal_dof_after_fit": 9
+                    },
+                    "0.5": {
+                      "normalization": 1.6433104087084875,
+                      "conditional_normalization_sd": 0.1503104076386333,
+                      "chi2_nominal_normalization": 39.23325673417117,
+                      "chi2_fitted_normalization": 20.915889542508502,
+                      "nominal_dof_after_fit": 9
+                    },
+                    "1.0": {
+                      "normalization": 1.5038828328345837,
+                      "conditional_normalization_sd": 0.12992638502650777,
+                      "chi2_nominal_normalization": 48.23006841604078,
+                      "chi2_fitted_normalization": 33.189494291834706,
+                      "nominal_dof_after_fit": 9
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "0.8": {
+          "retained_spatial_cells": 590,
+          "geometric_solid_angle_fraction": 0.6163796639277491,
+          "retained_photons": 110588,
+          "models": {
+            "calibrated_base": {
+              "LAT": {
+                "normalization": 0.25588135376694293,
+                "conditional_3p84_range": [
+                  0.2262622017093999,
+                  0.2856558199126026
+                ],
+                "deviance": 12747.990727466828,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 1.5791626099902494,
+                  "base_min_bremsstrahlung": 7.237045014750425,
+                  "isotropic": 9.389956647589518,
+                  "catalog_point": 1.1964426623011442,
+                  "catalog_extended": 2.0299880400771553,
+                  "bipolar_basis": 2394.8793496700655
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.2040571418219453,
+                  "conditional_3p84_range": [
+                    0.16362185983799976,
+                    0.24466884164407907
+                  ],
+                  "deviance": 5378.737707900129,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.3575692385797757,
+                    "base_min_bremsstrahlung": 7.287607475279248,
+                    "isotropic": 10.7491796397839,
+                    "catalog_point": 1.1626880201529117,
+                    "catalog_extended": 2.073723316337575,
+                    "bipolar_basis": 2468.2765140570023
+                  }
+                },
+                "2": {
+                  "normalization": 0.4545822574145528,
+                  "conditional_3p84_range": [
+                    0.3615694227599911,
+                    0.5484343954521897
+                  ],
+                  "deviance": 2930.649538509918,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.127946806138715,
+                    "base_min_bremsstrahlung": 5.2974841982296335,
+                    "isotropic": 6.978241980407831,
+                    "catalog_point": 1.3899587698353373,
+                    "catalog_extended": 1.509673838643911,
+                    "bipolar_basis": 13031.4904322071
+                  }
+                },
+                "3": {
+                  "normalization": 0.5965154445561665,
+                  "conditional_3p84_range": [
+                    0.3572387306520269,
+                    0.8209102284271
+                  ],
+                  "deviance": 2658.4324729714085,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 3.3106995509996078,
+                    "base_min_bremsstrahlung": 8.856703946813715,
+                    "isotropic": 5.829482704848145,
+                    "catalog_point": 1.1091742680419368,
+                    "catalog_extended": 2.7079583792249218,
+                    "bipolar_basis": 49115.47175911082
+                  }
+                },
+                "4": {
+                  "normalization": 1.041623794546417,
+                  "conditional_3p84_range": [
+                    0.438157679006769,
+                    1.4757612158295825
+                  ],
+                  "deviance": 1404.772829667873,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 8.206436564499393,
+                    "base_min_bremsstrahlung": 18.375826939324956,
+                    "isotropic": 3.369229236971623,
+                    "catalog_point": 0.48056383224823374,
+                    "catalog_extended": 3.9329527264758086,
+                    "bipolar_basis": 18678.361931763466
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.010609755138877134,
+                  0.0034740096514726563,
+                  0.0008921094968899533,
+                  0.00021379417777061643,
+                  4.654832591972925e-05,
+                  9.681252777179113e-06,
+                  1.9950545054742277e-06,
+                  4.189218366715501e-07,
+                  9.074213442165016e-08,
+                  2.0077212008950977e-08,
+                  4.4846078197892986e-09,
+                  9.98743506838983e-10,
+                  2.2055159760017068e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  12.6,
+                  20.0,
+                  31.6,
+                  50.1,
+                  79.4,
+                  125.9,
+                  199.5,
+                  316.2,
+                  501.2,
+                  794.3
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  2.1281596369129673e-13,
+                  5.690354764102452e-14,
+                  1.536802168698795e-14,
+                  4.100768524270686e-15,
+                  1.0888899867403672e-15,
+                  2.846629425724326e-16,
+                  7.244453415601565e-17,
+                  1.733801037470789e-17,
+                  3.808030935710024e-18,
+                  7.781365943362439e-19
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 2.388684890853531,
+                      "conditional_normalization_sd": 0.13672453830624734,
+                      "chi2_nominal_normalization": 118.06257402821979,
+                      "chi2_fitted_normalization": 14.9018243302203,
+                      "nominal_dof_after_fit": 9
+                    },
+                    "0.5": {
+                      "normalization": 2.144386336556631,
+                      "conditional_normalization_sd": 0.19456811509440394,
+                      "chi2_nominal_normalization": 53.567398856699675,
+                      "chi2_fitted_normalization": 18.97330299607312,
+                      "nominal_dof_after_fit": 9
+                    },
+                    "1.0": {
+                      "normalization": 1.9626015482456751,
+                      "conditional_normalization_sd": 0.1676163522644998,
+                      "chi2_nominal_normalization": 63.050047920145815,
+                      "chi2_fitted_normalization": 30.069312048813682,
+                      "nominal_dof_after_fit": 9
+                    }
+                  }
+                }
+              }
+            },
+            "calibrated_radial": {
+              "LAT": {
+                "normalization": 0.2300670826028784,
+                "conditional_3p84_range": [
+                  0.20267383161666216,
+                  0.2576063412908771
+                ],
+                "deviance": 12764.626048324564,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 1.4586821407696564,
+                  "base_min_bremsstrahlung": 7.508462426522748,
+                  "isotropic": 9.53548295859667,
+                  "catalog_point": 1.1985129154913685,
+                  "catalog_extended": 2.0342299386280724,
+                  "bipolar_basis": 2514.911076208794
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.1792106049650552,
+                  "conditional_3p84_range": [
+                    0.1413137281950243,
+                    0.21726013370580177
+                  ],
+                  "deviance": 5391.151575085296,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.2767132148433598,
+                    "base_min_bremsstrahlung": 7.540201488736578,
+                    "isotropic": 10.868935973547806,
+                    "catalog_point": 1.1639221852911565,
+                    "catalog_extended": 2.0762706074406507,
+                    "bipolar_basis": 2541.7630376209545
+                  }
+                },
+                "2": {
+                  "normalization": 0.4096436510704463,
+                  "conditional_3p84_range": [
+                    0.32455537898339387,
+                    0.4954277588142001
+                  ],
+                  "deviance": 2933.996334695922,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.8066807551253559,
+                    "base_min_bremsstrahlung": 6.13873006103812,
+                    "isotropic": 7.211035916239977,
+                    "catalog_point": 1.3948287706409737,
+                    "catalog_extended": 1.5135390839886385,
+                    "bipolar_basis": 14285.687401295196
+                  }
+                },
+                "3": {
+                  "normalization": 0.5002728722832708,
+                  "conditional_3p84_range": [
+                    0.28898258494339046,
+                    0.7166056558356683
+                  ],
+                  "deviance": 2661.055046606499,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 2.685272508783488,
+                    "base_min_bremsstrahlung": 13.411822423491566,
+                    "isotropic": 6.099354354128212,
+                    "catalog_point": 1.1101661885548972,
+                    "catalog_extended": 2.717168766894093,
+                    "bipolar_basis": 53247.196142680295
+                  }
+                },
+                "4": {
+                  "normalization": 0.798868328665446,
+                  "conditional_3p84_range": [
+                    0.293020351298465,
+                    1.3047698115197206
+                  ],
+                  "deviance": 1406.8365136732596,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 6.083576989936086,
+                    "base_min_bremsstrahlung": 55.35523780753146,
+                    "isotropic": 3.8215081069776664,
+                    "catalog_point": 0.4838238018619999,
+                    "catalog_extended": 3.8720278232640144,
+                    "bipolar_basis": 22614.296268831826
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.010827756829543324,
+                  0.0035427613729861187,
+                  0.0009119723566974253,
+                  0.000220199613284342,
+                  4.8433490473563065e-05,
+                  1.0183331492260613e-05,
+                  2.121162389127033e-06,
+                  4.499064282613171e-07,
+                  9.835326202412837e-08,
+                  2.194669613744574e-08,
+                  4.941455594379821e-09,
+                  1.109019762138366e-09,
+                  2.467618088628935e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  12.6,
+                  20.0,
+                  31.6,
+                  50.1,
+                  79.4,
+                  125.9,
+                  199.5,
+                  316.2,
+                  501.2,
+                  794.3
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  2.627216934444754e-13,
+                  7.110113146864686e-14,
+                  1.9442679329766916e-14,
+                  5.255410709310606e-15,
+                  1.414061113807055e-15,
+                  3.7465373008930695e-16,
+                  9.654171138418943e-17,
+                  2.3309343195240155e-17,
+                  5.1362315834379355e-18,
+                  1.0503639381304684e-18
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 1.8399857148580954,
+                      "conditional_normalization_sd": 0.10558270975763903,
+                      "chi2_nominal_normalization": 79.72453462986452,
+                      "chi2_fitted_normalization": 16.431168567130683,
+                      "nominal_dof_after_fit": 9
+                    },
+                    "0.5": {
+                      "normalization": 1.6433104087084875,
+                      "conditional_normalization_sd": 0.1503104076386333,
+                      "chi2_nominal_normalization": 39.23325673417117,
+                      "chi2_fitted_normalization": 20.915889542508502,
+                      "nominal_dof_after_fit": 9
+                    },
+                    "1.0": {
+                      "normalization": 1.5038828328345837,
+                      "conditional_normalization_sd": 0.12992638502650777,
+                      "chi2_nominal_normalization": 48.23006841604078,
+                      "chi2_fitted_normalization": 33.189494291834706,
+                      "nominal_dof_after_fit": 9
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "outer": {
+      "WCDA": {
+        "0.5": {
+          "retained_spatial_cells": 846,
+          "geometric_solid_angle_fraction": 0.7648471727665536,
+          "retained_photons": 98539,
+          "models": {
+            "calibrated_base": {
+              "LAT": {
+                "normalization": 0.3385763877230859,
+                "conditional_3p84_range": [
+                  0.294686634845058,
+                  0.38263491674316136
+                ],
+                "deviance": 15962.398854609815,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 25.992298520239252,
+                  "base_min_bremsstrahlung": 6.862268291506495,
+                  "isotropic": 2.7400465928231905,
+                  "catalog_point": 1.0798235192446168,
+                  "catalog_extended": 0.8659777696992318,
+                  "bipolar_basis": 0.0
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.24140967944560857,
+                  "conditional_3p84_range": [
+                    0.1851478349370253,
+                    0.29789897426065204
+                  ],
+                  "deviance": 7020.615830355266,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 23.227510482596,
+                    "base_min_bremsstrahlung": 7.65634774298015,
+                    "isotropic": 3.591094488144782,
+                    "catalog_point": 1.0581671076134007,
+                    "catalog_extended": 0.8276148931065799,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "2": {
+                  "normalization": 0.46632722853604036,
+                  "conditional_3p84_range": [
+                    0.33935423538679227,
+                    0.5944164672318722
+                  ],
+                  "deviance": 4022.5907722108286,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 27.28098399954573,
+                    "base_min_bremsstrahlung": 6.1507310765868795,
+                    "isotropic": 1.8261519322072028,
+                    "catalog_point": 1.246671161620713,
+                    "catalog_extended": 1.2482814374269358,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "3": {
+                  "normalization": 0.882293108993287,
+                  "conditional_3p84_range": [
+                    0.6028631662621052,
+                    1.046820720817417
+                  ],
+                  "deviance": 3328.3268102186307,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 15.038489245759521,
+                    "base_min_bremsstrahlung": 0.0,
+                    "isotropic": 2.506440188283554,
+                    "catalog_point": 0.9013528064695178,
+                    "catalog_extended": 2.5774731415820966,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "4": {
+                  "normalization": 0.6916345823800921,
+                  "conditional_3p84_range": [
+                    0.0,
+                    1.4622718265493821
+                  ],
+                  "deviance": 1482.7978366899558,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 0.0,
+                    "base_min_bremsstrahlung": 64.78380520775475,
+                    "isotropic": 3.3912148615218713,
+                    "catalog_point": 0.8554758174611665,
+                    "catalog_extended": 0.6820193184851548,
+                    "bipolar_basis": 0.0
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.004873668037358148,
+                  0.001595624930732429,
+                  0.00040966583949176086,
+                  9.815262887101367e-05,
+                  2.136434378878762e-05,
+                  4.442404756278071e-06,
+                  9.153121449797663e-07,
+                  1.921767049212193e-07,
+                  4.1624501949207653e-08,
+                  9.209338701743072e-09,
+                  2.057049387477713e-09,
+                  4.5812057229535333e-10,
+                  1.0117027200036709e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  3.23,
+                  5.36,
+                  9.91,
+                  20.59
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  4.253191865038665e-12,
+                  1.0340908156267754e-12,
+                  1.859186117963874e-13,
+                  2.309749590132827e-14
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 1.962854985212061,
+                      "conditional_normalization_sd": 0.26276480159829174,
+                      "chi2_nominal_normalization": 13.468830342450916,
+                      "chi2_fitted_normalization": 0.04157066538776282,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 1.9514419595165693,
+                      "conditional_normalization_sd": 0.30028200030656926,
+                      "chi2_nominal_normalization": 10.083276566295666,
+                      "chi2_fitted_normalization": 0.04391720511331511,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 1.9400386900233877,
+                      "conditional_normalization_sd": 0.3220340358724777,
+                      "chi2_nominal_normalization": 8.569620360844985,
+                      "chi2_fitted_normalization": 0.04867250634694243,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "0.5": {
+                    "0.0": {
+                      "normalization": 1.9616970433338734,
+                      "conditional_normalization_sd": 0.26276480159829174,
+                      "chi2_nominal_normalization": 13.436585415740687,
+                      "chi2_fitted_normalization": 0.041601911981215975,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 1.9502630891842974,
+                      "conditional_normalization_sd": 0.30028200030656926,
+                      "chi2_nominal_normalization": 10.058413173528661,
+                      "chi2_fitted_normalization": 0.04391664445389364,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 1.9388396685617453,
+                      "conditional_normalization_sd": 0.3220340358724777,
+                      "chi2_nominal_normalization": 8.547831251377897,
+                      "chi2_fitted_normalization": 0.048606510373322566,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "1.0": {
+                    "0.0": {
+                      "normalization": 1.9605391014556857,
+                      "conditional_normalization_sd": 0.26276480159829174,
+                      "chi2_nominal_normalization": 13.40438019556699,
+                      "chi2_fitted_normalization": 0.04163402601287734,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 1.9490842188520259,
+                      "conditional_normalization_sd": 0.30028200030656926,
+                      "chi2_nominal_normalization": 10.033581687296632,
+                      "chi2_fitted_normalization": 0.04391716530201838,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 1.9376406471001022,
+                      "conditional_normalization_sd": 0.3220340358724777,
+                      "chi2_nominal_normalization": 8.526071448032866,
+                      "chi2_fitted_normalization": 0.048542094959672336,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "2.0": {
+                    "0.0": {
+                      "normalization": 1.9582232176993104,
+                      "conditional_normalization_sd": 0.26276480159829174,
+                      "chi2_nominal_normalization": 13.340088874829199,
+                      "chi2_fitted_normalization": 0.04170085639082293,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 1.9467264781874825,
+                      "conditional_normalization_sd": 0.30028200030656926,
+                      "chi2_nominal_normalization": 9.984014434437519,
+                      "chi2_fitted_normalization": 0.043921451520907026,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 1.9352426041768171,
+                      "conditional_normalization_sd": 0.3220340358724777,
+                      "chi2_nominal_normalization": 8.482639759708974,
+                      "chi2_fitted_normalization": 0.04841800581228322,
+                      "nominal_dof_after_fit": 3
+                    }
+                  }
+                }
+              }
+            },
+            "calibrated_radial": {
+              "LAT": {
+                "normalization": 0.3170539864412785,
+                "conditional_3p84_range": [
+                  0.2720002288034285,
+                  0.362286044639521
+                ],
+                "deviance": 16002.32569187635,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 25.36660361150576,
+                  "base_min_bremsstrahlung": 7.180011325355284,
+                  "isotropic": 2.906608278016551,
+                  "catalog_point": 1.0791013180316802,
+                  "catalog_extended": 0.8759782781201021,
+                  "bipolar_basis": 0.0
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.2077025123898897,
+                  "conditional_3p84_range": [
+                    0.15022184595589907,
+                    0.2654219891238671
+                  ],
+                  "deviance": 7041.609031614628,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 22.220525956803762,
+                    "base_min_bremsstrahlung": 8.06462676052994,
+                    "isotropic": 3.836867865938636,
+                    "catalog_point": 1.0585007544951301,
+                    "catalog_extended": 0.8355421034216993,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "2": {
+                  "normalization": 0.4417750141188216,
+                  "conditional_3p84_range": [
+                    0.31128399368163656,
+                    0.5734492243217821
+                  ],
+                  "deviance": 4030.706489169876,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 26.16142806488711,
+                    "base_min_bremsstrahlung": 6.996327782650761,
+                    "isotropic": 2.0100195374146965,
+                    "catalog_point": 1.2462307893029287,
+                    "catalog_extended": 1.263144923501599,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "3": {
+                  "normalization": 0.9125564164018557,
+                  "conditional_3p84_range": [
+                    0.5864373220130846,
+                    1.08471544355057
+                  ],
+                  "deviance": 3331.234199188918,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 14.924381034909647,
+                    "base_min_bremsstrahlung": 0.0,
+                    "isotropic": 2.5954816919146486,
+                    "catalog_point": 0.8981796314253735,
+                    "catalog_extended": 2.644440120640999,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "4": {
+                  "normalization": 0.6649298731215929,
+                  "conditional_3p84_range": [
+                    0.0,
+                    1.5149490299658803
+                  ],
+                  "deviance": 1483.343896018501,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 0.0,
+                    "base_min_bremsstrahlung": 73.48882299987119,
+                    "isotropic": 3.4628617326922613,
+                    "catalog_point": 0.853427060072254,
+                    "catalog_extended": 0.6404524447773949,
+                    "bipolar_basis": 0.0
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.004800461299696544,
+                  0.0015587909145195356,
+                  0.0003963419907377461,
+                  9.447205311764606e-05,
+                  2.0455385756210706e-05,
+                  4.2252237888793245e-06,
+                  8.633498735230566e-07,
+                  1.7950248471040698e-07,
+                  3.846595262283072e-08,
+                  8.416075133979408e-09,
+                  1.858634219579946e-09,
+                  4.091752538607634e-10,
+                  8.932554285922922e-11
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  3.23,
+                  5.36,
+                  9.91,
+                  20.59
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  3.8714247939346485e-12,
+                  9.348774214521406e-13,
+                  1.6669680334750465e-13,
+                  2.0511865379239347e-14
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 2.175638153323604,
+                      "conditional_normalization_sd": 0.29124911948561294,
+                      "chi2_nominal_normalization": 16.334948206286548,
+                      "chi2_fitted_normalization": 0.0413087635807182,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 2.162038906539814,
+                      "conditional_normalization_sd": 0.33267943217769747,
+                      "chi2_nominal_normalization": 12.242567644176903,
+                      "chi2_fitted_normalization": 0.04173598606338759,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 2.1485594157700483,
+                      "conditional_normalization_sd": 0.35661793970173084,
+                      "chi2_nominal_normalization": 10.415636700216629,
+                      "chi2_fitted_normalization": 0.04272789642308396,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "0.5": {
+                    "0.0": {
+                      "normalization": 2.174353476525885,
+                      "conditional_normalization_sd": 0.29124911948561294,
+                      "chi2_nominal_normalization": 16.299451463936634,
+                      "chi2_fitted_normalization": 0.04140226427404804,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 2.1607308149535873,
+                      "conditional_normalization_sd": 0.33267943217769747,
+                      "chi2_nominal_normalization": 12.21519461445114,
+                      "chi2_fitted_normalization": 0.04181612038918521,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 2.1472280952929994,
+                      "conditional_normalization_sd": 0.35661793970173084,
+                      "chi2_nominal_normalization": 10.391660703445918,
+                      "chi2_fitted_normalization": 0.04278489640262188,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "1.0": {
+                    "0.0": {
+                      "normalization": 2.1730687997281652,
+                      "conditional_normalization_sd": 0.29124911948561294,
+                      "chi2_nominal_normalization": 16.26399442812326,
+                      "chi2_fitted_normalization": 0.04149655905938958,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 2.1594227233673613,
+                      "conditional_normalization_sd": 0.33267943217769747,
+                      "chi2_nominal_normalization": 12.187853491260354,
+                      "chi2_fitted_normalization": 0.04189724018828443,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 2.14589677481595,
+                      "conditional_normalization_sd": 0.35661793970173084,
+                      "chi2_nominal_normalization": 10.36771401279726,
+                      "chi2_fitted_normalization": 0.04284332917487414,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "2.0": {
+                    "0.0": {
+                      "normalization": 2.170499446132726,
+                      "conditional_normalization_sd": 0.29124911948561294,
+                      "chi2_nominal_normalization": 16.193199476106106,
+                      "chi2_fitted_normalization": 0.041687530906108626,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 2.156806540194908,
+                      "conditional_normalization_sd": 0.33267943217769747,
+                      "chi2_nominal_normalization": 12.13326696448372,
+                      "chi2_fitted_normalization": 0.042062436206386826,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 2.143234133861853,
+                      "conditional_normalization_sd": 0.35661793970173084,
+                      "chi2_nominal_normalization": 10.31990854986612,
+                      "chi2_fitted_normalization": 0.04296449309752179,
+                      "nominal_dof_after_fit": 3
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "0.8": {
+          "retained_spatial_cells": 807,
+          "geometric_solid_angle_fraction": 0.7648471727665536,
+          "retained_photons": 93133,
+          "models": {
+            "calibrated_base": {
+              "LAT": {
+                "normalization": 0.32772168178879885,
+                "conditional_3p84_range": [
+                  0.2825407672127157,
+                  0.3730832760349922
+                ],
+                "deviance": 15149.09479312397,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 25.462775939309083,
+                  "base_min_bremsstrahlung": 7.07260032108493,
+                  "isotropic": 2.7417438674884997,
+                  "catalog_point": 1.077925987952974,
+                  "catalog_extended": 1.0718615347135847,
+                  "bipolar_basis": 0.0
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.22484715082209983,
+                  "conditional_3p84_range": [
+                    0.16677943442384516,
+                    0.28315469595484244
+                  ],
+                  "deviance": 6619.017447063839,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 23.22989825972985,
+                    "base_min_bremsstrahlung": 7.931146841331298,
+                    "isotropic": 3.4559951268380695,
+                    "catalog_point": 1.0541051806906763,
+                    "catalog_extended": 1.081763763940317,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "2": {
+                  "normalization": 0.4815452789335926,
+                  "conditional_3p84_range": [
+                    0.3503679380279043,
+                    0.6138776890686025
+                  ],
+                  "deviance": 3848.9812471997393,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 28.588906684697793,
+                    "base_min_bremsstrahlung": 5.684933433636955,
+                    "isotropic": 1.6405146445269945,
+                    "catalog_point": 1.2441714491262468,
+                    "catalog_extended": 1.0509587161116682,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "3": {
+                  "normalization": 0.8763129059380234,
+                  "conditional_3p84_range": [
+                    0.576108526551535,
+                    1.0447429823130283
+                  ],
+                  "deviance": 3164.479007585527,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 18.024121826030985,
+                    "base_min_bremsstrahlung": 0.0,
+                    "isotropic": 2.2615679024198125,
+                    "catalog_point": 0.9129004180896796,
+                    "catalog_extended": 3.8330035415872215,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "4": {
+                  "normalization": 0.9713382962361462,
+                  "conditional_3p84_range": [
+                    0.12400544787993445,
+                    1.6369022941224638
+                  ],
+                  "deviance": 1412.624622316608,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 1.3228670307336372,
+                    "base_min_bremsstrahlung": 32.79917283729848,
+                    "isotropic": 3.1712876686203195,
+                    "catalog_point": 0.8085474969153178,
+                    "catalog_extended": 4.257260879504065,
+                    "bipolar_basis": 0.0
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.00481055121590424,
+                  0.0015749604228726508,
+                  0.00040436021650751047,
+                  9.688138234752277e-05,
+                  2.1087620544734667e-05,
+                  4.384861068907914e-06,
+                  9.034554179984663e-07,
+                  1.8968725053767976e-07,
+                  4.108529794117655e-08,
+                  9.09004232286515e-09,
+                  2.0304033446016053e-09,
+                  4.5218652511646036e-10,
+                  9.985988190658523e-11
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  3.23,
+                  5.36,
+                  9.91,
+                  20.59
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  4.253191865038665e-12,
+                  1.0340908156267754e-12,
+                  1.859186117963874e-13,
+                  2.309749590132827e-14
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 1.962854985212061,
+                      "conditional_normalization_sd": 0.26276480159829174,
+                      "chi2_nominal_normalization": 13.468830342450916,
+                      "chi2_fitted_normalization": 0.04157066538776282,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 1.9514419595165693,
+                      "conditional_normalization_sd": 0.30028200030656926,
+                      "chi2_nominal_normalization": 10.083276566295666,
+                      "chi2_fitted_normalization": 0.04391720511331511,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 1.9400386900233877,
+                      "conditional_normalization_sd": 0.3220340358724777,
+                      "chi2_nominal_normalization": 8.569620360844985,
+                      "chi2_fitted_normalization": 0.04867250634694243,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "0.5": {
+                    "0.0": {
+                      "normalization": 1.9616970433338734,
+                      "conditional_normalization_sd": 0.26276480159829174,
+                      "chi2_nominal_normalization": 13.436585415740687,
+                      "chi2_fitted_normalization": 0.041601911981215975,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 1.9502630891842974,
+                      "conditional_normalization_sd": 0.30028200030656926,
+                      "chi2_nominal_normalization": 10.058413173528661,
+                      "chi2_fitted_normalization": 0.04391664445389364,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 1.9388396685617453,
+                      "conditional_normalization_sd": 0.3220340358724777,
+                      "chi2_nominal_normalization": 8.547831251377897,
+                      "chi2_fitted_normalization": 0.048606510373322566,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "1.0": {
+                    "0.0": {
+                      "normalization": 1.9605391014556857,
+                      "conditional_normalization_sd": 0.26276480159829174,
+                      "chi2_nominal_normalization": 13.40438019556699,
+                      "chi2_fitted_normalization": 0.04163402601287734,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 1.9490842188520259,
+                      "conditional_normalization_sd": 0.30028200030656926,
+                      "chi2_nominal_normalization": 10.033581687296632,
+                      "chi2_fitted_normalization": 0.04391716530201838,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 1.9376406471001022,
+                      "conditional_normalization_sd": 0.3220340358724777,
+                      "chi2_nominal_normalization": 8.526071448032866,
+                      "chi2_fitted_normalization": 0.048542094959672336,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "2.0": {
+                    "0.0": {
+                      "normalization": 1.9582232176993104,
+                      "conditional_normalization_sd": 0.26276480159829174,
+                      "chi2_nominal_normalization": 13.340088874829199,
+                      "chi2_fitted_normalization": 0.04170085639082293,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 1.9467264781874825,
+                      "conditional_normalization_sd": 0.30028200030656926,
+                      "chi2_nominal_normalization": 9.984014434437519,
+                      "chi2_fitted_normalization": 0.043921451520907026,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 1.9352426041768171,
+                      "conditional_normalization_sd": 0.3220340358724777,
+                      "chi2_nominal_normalization": 8.482639759708974,
+                      "chi2_fitted_normalization": 0.04841800581228322,
+                      "nominal_dof_after_fit": 3
+                    }
+                  }
+                }
+              }
+            },
+            "calibrated_radial": {
+              "LAT": {
+                "normalization": 0.30586376755358263,
+                "conditional_3p84_range": [
+                  0.25949538164633185,
+                  0.35242336721448875
+                ],
+                "deviance": 15185.432397320823,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 24.83971412394703,
+                  "base_min_bremsstrahlung": 7.392304839727344,
+                  "isotropic": 2.906018285650693,
+                  "catalog_point": 1.0770363843530113,
+                  "catalog_extended": 1.084949085729391,
+                  "bipolar_basis": 0.0
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.1905622732599589,
+                  "conditional_3p84_range": [
+                    0.13126745403392115,
+                    0.25010988969530945
+                  ],
+                  "deviance": 6637.267003156749,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 22.231204432361913,
+                    "base_min_bremsstrahlung": 8.341747967181172,
+                    "isotropic": 3.69807594203582,
+                    "catalog_point": 1.054138146074479,
+                    "catalog_extended": 1.0948650594743163,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "2": {
+                  "normalization": 0.4563704781267993,
+                  "conditional_3p84_range": [
+                    0.32163337651600726,
+                    0.5923349283594482
+                  ],
+                  "deviance": 3857.0043030452835,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 27.45078147690915,
+                    "base_min_bremsstrahlung": 6.558873314751687,
+                    "isotropic": 1.8273477171875658,
+                    "catalog_point": 1.2434485532143,
+                    "catalog_extended": 1.0701683922739151,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "3": {
+                  "normalization": 0.9075504382040934,
+                  "conditional_3p84_range": [
+                    0.5598159077514384,
+                    1.0838583577413152
+                  ],
+                  "deviance": 3166.9944897079567,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 17.889364515768428,
+                    "base_min_bremsstrahlung": 0.0,
+                    "isotropic": 2.348597617999311,
+                    "catalog_point": 0.9097849969686713,
+                    "catalog_extended": 3.879110750574514,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "4": {
+                  "normalization": 0.964226456628032,
+                  "conditional_3p84_range": [
+                    0.07195306312367551,
+                    1.7181990327827206
+                  ],
+                  "deviance": 1413.2394763293685,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 0.0,
+                    "base_min_bremsstrahlung": 42.33964287339652,
+                    "isotropic": 3.2875294339817627,
+                    "catalog_point": 0.8067246617075581,
+                    "catalog_extended": 4.22007255441611,
+                    "bipolar_basis": 0.0
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.004737987203525668,
+                  0.0015384838003214647,
+                  0.00039117012747321957,
+                  9.32372001514965e-05,
+                  2.0187472132350798e-05,
+                  4.16976259374211e-06,
+                  8.519914853366203e-07,
+                  1.771355665870692e-07,
+                  3.795764592325801e-08,
+                  8.304636441540356e-09,
+                  1.833977602997386e-09,
+                  4.037376099470809e-10,
+                  8.813654284389359e-11
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  3.23,
+                  5.36,
+                  9.91,
+                  20.59
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  3.8714247939346485e-12,
+                  9.348774214521406e-13,
+                  1.6669680334750465e-13,
+                  2.0511865379239347e-14
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 2.175638153323604,
+                      "conditional_normalization_sd": 0.29124911948561294,
+                      "chi2_nominal_normalization": 16.334948206286548,
+                      "chi2_fitted_normalization": 0.0413087635807182,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 2.162038906539814,
+                      "conditional_normalization_sd": 0.33267943217769747,
+                      "chi2_nominal_normalization": 12.242567644176903,
+                      "chi2_fitted_normalization": 0.04173598606338759,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 2.1485594157700483,
+                      "conditional_normalization_sd": 0.35661793970173084,
+                      "chi2_nominal_normalization": 10.415636700216629,
+                      "chi2_fitted_normalization": 0.04272789642308396,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "0.5": {
+                    "0.0": {
+                      "normalization": 2.174353476525885,
+                      "conditional_normalization_sd": 0.29124911948561294,
+                      "chi2_nominal_normalization": 16.299451463936634,
+                      "chi2_fitted_normalization": 0.04140226427404804,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 2.1607308149535873,
+                      "conditional_normalization_sd": 0.33267943217769747,
+                      "chi2_nominal_normalization": 12.21519461445114,
+                      "chi2_fitted_normalization": 0.04181612038918521,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 2.1472280952929994,
+                      "conditional_normalization_sd": 0.35661793970173084,
+                      "chi2_nominal_normalization": 10.391660703445918,
+                      "chi2_fitted_normalization": 0.04278489640262188,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "1.0": {
+                    "0.0": {
+                      "normalization": 2.1730687997281652,
+                      "conditional_normalization_sd": 0.29124911948561294,
+                      "chi2_nominal_normalization": 16.26399442812326,
+                      "chi2_fitted_normalization": 0.04149655905938958,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 2.1594227233673613,
+                      "conditional_normalization_sd": 0.33267943217769747,
+                      "chi2_nominal_normalization": 12.187853491260354,
+                      "chi2_fitted_normalization": 0.04189724018828443,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 2.14589677481595,
+                      "conditional_normalization_sd": 0.35661793970173084,
+                      "chi2_nominal_normalization": 10.36771401279726,
+                      "chi2_fitted_normalization": 0.04284332917487414,
+                      "nominal_dof_after_fit": 3
+                    }
+                  },
+                  "2.0": {
+                    "0.0": {
+                      "normalization": 2.170499446132726,
+                      "conditional_normalization_sd": 0.29124911948561294,
+                      "chi2_nominal_normalization": 16.193199476106106,
+                      "chi2_fitted_normalization": 0.041687530906108626,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "0.5": {
+                      "normalization": 2.156806540194908,
+                      "conditional_normalization_sd": 0.33267943217769747,
+                      "chi2_nominal_normalization": 12.13326696448372,
+                      "chi2_fitted_normalization": 0.042062436206386826,
+                      "nominal_dof_after_fit": 3
+                    },
+                    "1.0": {
+                      "normalization": 2.143234133861853,
+                      "conditional_normalization_sd": 0.35661793970173084,
+                      "chi2_nominal_normalization": 10.31990854986612,
+                      "chi2_fitted_normalization": 0.04296449309752179,
+                      "nominal_dof_after_fit": 3
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "KM2A": {
+        "0.5": {
+          "retained_spatial_cells": 890,
+          "geometric_solid_angle_fraction": 0.8036960275717724,
+          "retained_photons": 104728,
+          "models": {
+            "calibrated_base": {
+              "LAT": {
+                "normalization": 0.34547150114182396,
+                "conditional_3p84_range": [
+                  0.3022146787205707,
+                  0.38888067901910134
+                ],
+                "deviance": 16997.433655649817,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 26.341292807466104,
+                  "base_min_bremsstrahlung": 6.741424873376551,
+                  "isotropic": 2.7625323420006556,
+                  "catalog_point": 1.073862495889058,
+                  "catalog_extended": 0.8616286914645499,
+                  "bipolar_basis": 0.0
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.2624636651254462,
+                  "conditional_3p84_range": [
+                    0.20696156022715956,
+                    0.3181709523499637
+                  ],
+                  "deviance": 7489.745526194979,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 23.544243724002435,
+                    "base_min_bremsstrahlung": 7.383294160330348,
+                    "isotropic": 3.6266196495810137,
+                    "catalog_point": 1.0519634288190616,
+                    "catalog_extended": 0.9096224302695632,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "2": {
+                  "normalization": 0.462382787108205,
+                  "conditional_3p84_range": [
+                    0.33761580117061935,
+                    0.5881797520120241
+                  ],
+                  "deviance": 4296.876241626959,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 24.18859205941221,
+                    "base_min_bremsstrahlung": 6.001687723224187,
+                    "isotropic": 2.3541777521298553,
+                    "catalog_point": 1.2349221446332053,
+                    "catalog_extended": 0.6973352818941075,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "3": {
+                  "normalization": 0.8874226804369386,
+                  "conditional_3p84_range": [
+                    0.599487355390262,
+                    1.0500660384652492
+                  ],
+                  "deviance": 3537.43638231621,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 16.762126364856453,
+                    "base_min_bremsstrahlung": 0.0,
+                    "isotropic": 2.437201536006269,
+                    "catalog_point": 0.9281031278133026,
+                    "catalog_extended": 0.8434852046667424,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "4": {
+                  "normalization": 0.9197604632647535,
+                  "conditional_3p84_range": [
+                    0.13227705780329121,
+                    1.491779717660497
+                  ],
+                  "deviance": 1572.7481460397132,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 0.0,
+                    "base_min_bremsstrahlung": 20.257613372917692,
+                    "isotropic": 3.3945513381325214,
+                    "catalog_point": 0.8191923947887497,
+                    "catalog_extended": 0.40970734997485714,
+                    "bipolar_basis": 0.0
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.004933098755638295,
+                  0.0016150838223987526,
+                  0.00041466259792178613,
+                  9.935012357494482e-05,
+                  2.16250848370805e-05,
+                  4.496638018948575e-06,
+                  9.264888199963682e-07,
+                  1.9452366158105027e-07,
+                  4.213287725024224e-08,
+                  9.321817891806141e-09,
+                  2.0821727205823916e-09,
+                  4.6371534163599213e-10,
+                  1.0240566406266653e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  15.8,
+                  39.8,
+                  100.0,
+                  251.2,
+                  631.0
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  4.962566013259577e-14,
+                  3.528231490458017e-15,
+                  2.485745639242071e-16,
+                  1.6261989877379794e-17,
+                  8.548311635630888e-19
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 2.436910242024922,
+                      "conditional_normalization_sd": 0.28596886798179033,
+                      "chi2_nominal_normalization": 28.384388851796768,
+                      "chi2_fitted_normalization": 3.1366919241597833,
+                      "nominal_dof_after_fit": 4
+                    },
+                    "0.5": {
+                      "normalization": 2.4049912349316886,
+                      "conditional_normalization_sd": 0.3702428623581511,
+                      "chi2_nominal_normalization": 18.52729502448282,
+                      "chi2_fitted_normalization": 4.126918750134447,
+                      "nominal_dof_after_fit": 4
+                    },
+                    "1.0": {
+                      "normalization": 2.377562623810003,
+                      "conditional_normalization_sd": 0.3833217596580568,
+                      "chi2_nominal_normalization": 19.413090710419098,
+                      "chi2_fitted_normalization": 6.4980507096621,
+                      "nominal_dof_after_fit": 4
+                    }
+                  }
+                }
+              }
+            },
+            "calibrated_radial": {
+              "LAT": {
+                "normalization": 0.32487119045435975,
+                "conditional_3p84_range": [
+                  0.2804956295382401,
+                  0.36940727997124523
+                ],
+                "deviance": 17038.10190689181,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 25.73320024123405,
+                  "base_min_bremsstrahlung": 7.049925322966331,
+                  "isotropic": 2.9266390173863814,
+                  "catalog_point": 1.0729838328028973,
+                  "catalog_extended": 0.867011086339336,
+                  "bipolar_basis": 0.0
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.23013494164279016,
+                  "conditional_3p84_range": [
+                    0.17345839512533082,
+                    0.2870262160278546
+                  ],
+                  "deviance": 7512.800626538762,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 22.541430156477723,
+                    "base_min_bremsstrahlung": 7.782121071288813,
+                    "isotropic": 3.8737060480535526,
+                    "catalog_point": 1.0522568276499997,
+                    "catalog_extended": 0.9156127979768641,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "2": {
+                  "normalization": 0.4375820963343123,
+                  "conditional_3p84_range": [
+                    0.30947630472620913,
+                    0.566775257696344
+                  ],
+                  "deviance": 4305.138240868689,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 23.082383626694153,
+                    "base_min_bremsstrahlung": 6.842245558172711,
+                    "isotropic": 2.5372782898434028,
+                    "catalog_point": 1.2343005721540574,
+                    "catalog_extended": 0.6990611283857986,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "3": {
+                  "normalization": 0.9179511158103337,
+                  "conditional_3p84_range": [
+                    0.5830172962113495,
+                    1.0880263905975263
+                  ],
+                  "deviance": 3540.2288160976022,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 16.70995371111052,
+                    "base_min_bremsstrahlung": 0.0,
+                    "isotropic": 2.521822238876807,
+                    "catalog_point": 0.9243498545372786,
+                    "catalog_extended": 0.8388164874550363,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "4": {
+                  "normalization": 0.9191861370011978,
+                  "conditional_3p84_range": [
+                    0.08432113852274696,
+                    1.5650438460606912
+                  ],
+                  "deviance": 1573.36991816458,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 0.0,
+                    "base_min_bremsstrahlung": 27.525014718108626,
+                    "isotropic": 3.471420947716198,
+                    "catalog_point": 0.8168997159411084,
+                    "catalog_extended": 0.4087979243763189,
+                    "bipolar_basis": 0.0
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.0048604424474468335,
+                  0.0015783668169392039,
+                  0.0004013601975535254,
+                  9.567820866055352e-05,
+                  2.0719143454613222e-05,
+                  4.280293599122146e-06,
+                  8.747287104084913e-07,
+                  1.8189466832188993e-07,
+                  3.89840358723438e-08,
+                  8.530564297396152e-09,
+                  1.8841553687339774e-09,
+                  4.1484354647282833e-10,
+                  9.057324993891035e-11
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  15.8,
+                  39.8,
+                  100.0,
+                  251.2,
+                  631.0
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  4.4304320101550824e-14,
+                  3.115122580974654e-15,
+                  2.176658028181059e-16,
+                  1.4194538243589175e-17,
+                  7.533202064414095e-19
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 2.7692228799100804,
+                      "conditional_normalization_sd": 0.32471555628544163,
+                      "chi2_nominal_normalization": 32.711391483093124,
+                      "chi2_fitted_normalization": 3.024897891169435,
+                      "nominal_dof_after_fit": 4
+                    },
+                    "0.5": {
+                      "normalization": 2.7360866850589938,
+                      "conditional_normalization_sd": 0.42047207731891806,
+                      "chi2_nominal_normalization": 21.025640550758627,
+                      "chi2_fitted_normalization": 3.977834669118366,
+                      "nominal_dof_after_fit": 4
+                    },
+                    "1.0": {
+                      "normalization": 2.7075421079850477,
+                      "conditional_normalization_sd": 0.43504457143835273,
+                      "chi2_nominal_normalization": 21.641684953830286,
+                      "chi2_fitted_normalization": 6.236201327634845,
+                      "nominal_dof_after_fit": 4
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "0.8": {
+          "retained_spatial_cells": 852,
+          "geometric_solid_angle_fraction": 0.8036960275717724,
+          "retained_photons": 99360,
+          "models": {
+            "calibrated_base": {
+              "LAT": {
+                "normalization": 0.3360684099247721,
+                "conditional_3p84_range": [
+                  0.29147151233930607,
+                  0.3808250695676168
+                ],
+                "deviance": 16235.291681058752,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 25.935180776024847,
+                  "base_min_bremsstrahlung": 6.895365749096045,
+                  "isotropic": 2.760134321602053,
+                  "catalog_point": 1.0654287476521513,
+                  "catalog_extended": 1.0747894940420593,
+                  "bipolar_basis": 0.0
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.24650781423894405,
+                  "conditional_3p84_range": [
+                    0.18908732095114236,
+                    0.3041303627463724
+                  ],
+                  "deviance": 7156.094383568375,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 22.747328965809775,
+                    "base_min_bremsstrahlung": 7.610421515448762,
+                    "isotropic": 3.7023215491880026,
+                    "catalog_point": 1.042015307546549,
+                    "catalog_extended": 1.161703449773052,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "2": {
+                  "normalization": 0.47544520771085474,
+                  "conditional_3p84_range": [
+                    0.3468660590304893,
+                    0.605047865062876
+                  ],
+                  "deviance": 4110.376971192741,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 25.315894442650446,
+                    "base_min_bremsstrahlung": 5.681503186892431,
+                    "isotropic": 2.1683349662669396,
+                    "catalog_point": 1.231746838256563,
+                    "catalog_extended": 0.7417783237073058,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "3": {
+                  "normalization": 0.8585975950779875,
+                  "conditional_3p84_range": [
+                    0.5705826596949733,
+                    1.025230249207513
+                  ],
+                  "deviance": 3379.4299439159995,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 17.22284329673583,
+                    "base_min_bremsstrahlung": 0.0,
+                    "isotropic": 2.4366233863329705,
+                    "catalog_point": 0.9452584937274386,
+                    "catalog_extended": 0.6204494493402666,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "4": {
+                  "normalization": 0.8456273999246552,
+                  "conditional_3p84_range": [
+                    0.03455567865648653,
+                    1.4907080829609174
+                  ],
+                  "deviance": 1492.604639217426,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 0.0,
+                    "base_min_bremsstrahlung": 32.33382958832087,
+                    "isotropic": 3.3844735911882813,
+                    "catalog_point": 0.7793515341768792,
+                    "catalog_extended": 0.0,
+                    "bipolar_basis": 0.0
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.004867523318897988,
+                  0.0015936142987509412,
+                  0.0004091502557947267,
+                  9.802933614446217e-05,
+                  2.1337574761886376e-05,
+                  4.436850699862402e-06,
+                  9.14169700698794e-07,
+                  1.9193710523794655e-07,
+                  4.157263818045647e-08,
+                  9.197866944896021e-09,
+                  2.0544868878766245e-09,
+                  4.5754969947608566e-10,
+                  1.0104412314421124e-10
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  15.8,
+                  39.8,
+                  100.0,
+                  251.2,
+                  631.0
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  4.962566013259577e-14,
+                  3.528231490458017e-15,
+                  2.485745639242071e-16,
+                  1.6261989877379794e-17,
+                  8.548311635630888e-19
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 2.436910242024922,
+                      "conditional_normalization_sd": 0.28596886798179033,
+                      "chi2_nominal_normalization": 28.384388851796768,
+                      "chi2_fitted_normalization": 3.1366919241597833,
+                      "nominal_dof_after_fit": 4
+                    },
+                    "0.5": {
+                      "normalization": 2.4049912349316886,
+                      "conditional_normalization_sd": 0.3702428623581511,
+                      "chi2_nominal_normalization": 18.52729502448282,
+                      "chi2_fitted_normalization": 4.126918750134447,
+                      "nominal_dof_after_fit": 4
+                    },
+                    "1.0": {
+                      "normalization": 2.377562623810003,
+                      "conditional_normalization_sd": 0.3833217596580568,
+                      "chi2_nominal_normalization": 19.413090710419098,
+                      "chi2_fitted_normalization": 6.4980507096621,
+                      "nominal_dof_after_fit": 4
+                    }
+                  }
+                }
+              }
+            },
+            "calibrated_radial": {
+              "LAT": {
+                "normalization": 0.314712342857501,
+                "conditional_3p84_range": [
+                  0.26896388657838,
+                  0.3606291218649314
+                ],
+                "deviance": 16272.997354277131,
+                "nuisance_scales": {
+                  "base_min_inverse_compton": 25.326204723553694,
+                  "base_min_bremsstrahlung": 7.20883973815719,
+                  "isotropic": 2.9235610344577454,
+                  "catalog_point": 1.0646635726763742,
+                  "catalog_extended": 1.0812516353917194,
+                  "bipolar_basis": 0.0
+                }
+              },
+              "LAT_reconstructed_band_profiles": {
+                "1": {
+                  "normalization": 0.21291883470457407,
+                  "conditional_3p84_range": [
+                    0.15427910432472347,
+                    0.27176968063153806
+                  ],
+                  "deviance": 7176.6102803075855,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 21.742850836700057,
+                    "base_min_bremsstrahlung": 8.016879047122208,
+                    "isotropic": 3.9487896654250494,
+                    "catalog_point": 1.042378587177683,
+                    "catalog_extended": 1.1694781264823029,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "2": {
+                  "normalization": 0.45065047587528806,
+                  "conditional_3p84_range": [
+                    0.318660189167261,
+                    0.58372058167231
+                  ],
+                  "deviance": 4118.4242156238915,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 24.216441593106122,
+                    "base_min_bremsstrahlung": 6.529712697540249,
+                    "isotropic": 2.351486619104457,
+                    "catalog_point": 1.2311291338795507,
+                    "catalog_extended": 0.743648548692905,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "3": {
+                  "normalization": 0.8875531711390633,
+                  "conditional_3p84_range": [
+                    0.5530203103510491,
+                    1.0618022502641304
+                  ],
+                  "deviance": 3382.085001240928,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 17.152285914869285,
+                    "base_min_bremsstrahlung": 0.0,
+                    "isotropic": 2.5212969834929067,
+                    "catalog_point": 0.9417272841552468,
+                    "catalog_extended": 0.6118316865872722,
+                    "bipolar_basis": 0.0
+                  }
+                },
+                "4": {
+                  "normalization": 0.832494057587825,
+                  "conditional_3p84_range": [
+                    0.0,
+                    1.558251976206736
+                  ],
+                  "deviance": 1493.217372732053,
+                  "nuisance_scales": {
+                    "base_min_inverse_compton": 0.0,
+                    "base_min_bremsstrahlung": 40.53908020157121,
+                    "isotropic": 3.461060206999383,
+                    "catalog_point": 0.7772051273358982,
+                    "catalog_extended": 0.0,
+                    "bipolar_basis": 0.0
+                  }
+                }
+              },
+              "GeV_intensity_at_unit_scale": {
+                "energy_TeV": [
+                  0.001,
+                  0.00177827941,
+                  0.0031622776602,
+                  0.0056234132519,
+                  0.01,
+                  0.0177827941004,
+                  0.0316227766017,
+                  0.056234132519,
+                  0.1,
+                  0.17782794100399998,
+                  0.31622776601700003,
+                  0.56234132519,
+                  1.0
+                ],
+                "total_hadronic_per_TeV_cm2_s_sr": [
+                  0.004795493992488971,
+                  0.0015572525596667772,
+                  0.00039598159174852236,
+                  9.439370307498387e-05,
+                  2.0440381609262034e-05,
+                  4.222569398186613e-06,
+                  8.629031014178541e-07,
+                  1.794295906838356e-07,
+                  3.845448041923394e-08,
+                  8.41443113131348e-09,
+                  1.8584523295285351e-09,
+                  4.091734510895069e-10,
+                  8.933306450517701e-11
+                ]
+              },
+              "TeV": {
+                "energy_TeV": [
+                  15.8,
+                  39.8,
+                  100.0,
+                  251.2,
+                  631.0
+                ],
+                "hadronic_intensity_per_TeV_cm2_s_sr": [
+                  4.4304320101550824e-14,
+                  3.115122580974654e-15,
+                  2.176658028181059e-16,
+                  1.4194538243589175e-17,
+                  7.533202064414095e-19
+                ],
+                "geometric_mask_only": true,
+                "hadronic_scale": {
+                  "0.0": {
+                    "0.0": {
+                      "normalization": 2.7692228799100804,
+                      "conditional_normalization_sd": 0.32471555628544163,
+                      "chi2_nominal_normalization": 32.711391483093124,
+                      "chi2_fitted_normalization": 3.024897891169435,
+                      "nominal_dof_after_fit": 4
+                    },
+                    "0.5": {
+                      "normalization": 2.7360866850589938,
+                      "conditional_normalization_sd": 0.42047207731891806,
+                      "chi2_nominal_normalization": 21.025640550758627,
+                      "chi2_fitted_normalization": 3.977834669118366,
+                      "nominal_dof_after_fit": 4
+                    },
+                    "1.0": {
+                      "normalization": 2.7075421079850477,
+                      "conditional_normalization_sd": 0.43504457143835273,
+                      "chi2_nominal_normalization": 21.641684953830286,
+                      "chi2_fitted_normalization": 6.236201327634845,
+                      "nominal_dof_after_fit": 4
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "LAT_foreground_level": 512,
+  "scope": "Apply the published source exclusions using quadrature, then select LAT pixels by retained area. The LAT fit uses its own PSF, exposure, and catalog response. LHAASO flux projections are effective-energy and equal-angle scenarios with covariance sensitivities. Geometrically matched masks do not remove PSF leakage or identify the same unresolved population."
+}

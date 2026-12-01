@@ -1,0 +1,764 @@
+{
+  "events": 1643355,
+  "pooling": {
+    "fine": {
+      "lost_rows_without_observed_events": 689,
+      "grouping": {
+        "angular_groups": 3,
+        "declination_factor": 1,
+        "ra_factor": 1
+      },
+      "normalized_shape_l1": {
+        "base_public_input_high_xco": 0.20061994200768135,
+        "radial_published_parameters_high_xco": 0.2149100318013336
+      },
+      "asimov_distance_250": 0.9209280414110638,
+      "independent_integration_asimov_distance_250": 0.9172658675775187,
+      "three_distance_events": 911.5456150518652
+    },
+    "primary": {
+      "lost_rows_without_observed_events": 71,
+      "grouping": {
+        "angular_groups": 1,
+        "declination_factor": 2,
+        "ra_factor": 3
+      },
+      "normalized_shape_l1": {
+        "base_public_input_high_xco": 0.06291106725218007,
+        "radial_published_parameters_high_xco": 0.07544891744932909
+      },
+      "asimov_distance_250": 0.42165388968605555,
+      "independent_integration_asimov_distance_250": 0.4271961347927711,
+      "three_distance_events": 1869.7149259964722
+    },
+    "coarse": {
+      "lost_rows_without_observed_events": 39,
+      "grouping": {
+        "angular_groups": 1,
+        "declination_factor": 3,
+        "ra_factor": 4
+      },
+      "normalized_shape_l1": {
+        "base_public_input_high_xco": 0.05482061492929118,
+        "radial_published_parameters_high_xco": 0.06906657120503451
+      },
+      "asimov_distance_250": 0.30941182936655337,
+      "independent_integration_asimov_distance_250": 0.3051097869627679,
+      "three_distance_events": 2543.497721298192
+    }
+  },
+  "coverage": {
+    "base_public_input_high_xco": {
+      "observed_best_grid_events": 0.0,
+      "calibration": [
+        {
+          "injected_preconditioning_events": 0.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9573333333333334,
+              "coverage_uniform_cut": 0.9286666666666666,
+              "lower_one_sided_95": 0.947894854252228
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.962,
+              "coverage_uniform_cut": 0.9246666666666666,
+              "lower_one_sided_95": 0.9530128826186045
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.92,
+              "coverage_uniform_cut": 0.846,
+              "lower_one_sided_95": 0.9077075729353064
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9693333333333334,
+              "coverage_uniform_cut": 0.942,
+              "lower_one_sided_95": 0.9611239109257123
+            }
+          },
+          "conservative_cut": 2.8776335620736377,
+          "uniform_cut": 1.9600920301750784,
+          "observed_twice_profile_loss": 0.0
+        },
+        {
+          "injected_preconditioning_events": 25.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9446666666666667,
+              "coverage_uniform_cut": 0.894,
+              "lower_one_sided_95": 0.9341319425557448
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9566666666666667,
+              "coverage_uniform_cut": 0.9233333333333333,
+              "lower_one_sided_95": 0.9471660635369591
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9193333333333333,
+              "coverage_uniform_cut": 0.8526666666666667,
+              "lower_one_sided_95": 0.9069986025998084
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9693333333333334,
+              "coverage_uniform_cut": 0.9346666666666666,
+              "lower_one_sided_95": 0.9611239109257123
+            }
+          },
+          "conservative_cut": 2.685633291396496,
+          "uniform_cut": 1.6735446177949003,
+          "observed_twice_profile_loss": 0.017366395241834816
+        },
+        {
+          "injected_preconditioning_events": 50.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9546666666666667,
+              "coverage_uniform_cut": 0.9066666666666666,
+              "lower_one_sided_95": 0.9449829453913833
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9526666666666667,
+              "coverage_uniform_cut": 0.9126666666666666,
+              "lower_one_sided_95": 0.9428044742170402
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.908,
+              "coverage_uniform_cut": 0.8386666666666667,
+              "lower_one_sided_95": 0.8949795777036136
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9773333333333334,
+              "coverage_uniform_cut": 0.9446666666666667,
+              "lower_one_sided_95": 0.9701002453707569
+            }
+          },
+          "conservative_cut": 2.786079570753534,
+          "uniform_cut": 1.75391744025187,
+          "observed_twice_profile_loss": 0.049522037572151054
+        },
+        {
+          "injected_preconditioning_events": 100.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.95,
+              "coverage_uniform_cut": 0.9153333333333333,
+              "lower_one_sided_95": 0.9399066030144783
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.958,
+              "coverage_uniform_cut": 0.914,
+              "lower_one_sided_95": 0.9486242072956377
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9253333333333333,
+              "coverage_uniform_cut": 0.872,
+              "lower_one_sided_95": 0.9133879988713475
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9693333333333334,
+              "coverage_uniform_cut": 0.9406666666666667,
+              "lower_one_sided_95": 0.9611239109257123
+            }
+          },
+          "conservative_cut": 2.8163672283588155,
+          "uniform_cut": 1.9313532243592335,
+          "observed_twice_profile_loss": 0.15803075551498777
+        },
+        {
+          "injected_preconditioning_events": 250.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.932,
+              "coverage_uniform_cut": 0.9093333333333333,
+              "lower_one_sided_95": 0.9205119231764071
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9233333333333333,
+              "coverage_uniform_cut": 0.9,
+              "lower_one_sided_95": 0.9112559918599115
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.912,
+              "coverage_uniform_cut": 0.882,
+              "lower_one_sided_95": 0.8992146688125053
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9466666666666667,
+              "coverage_uniform_cut": 0.9166666666666666,
+              "lower_one_sided_95": 0.9362943232017755
+            }
+          },
+          "conservative_cut": 2.8308762712967077,
+          "uniform_cut": 2.4947734654477123,
+          "observed_twice_profile_loss": 0.8341377689435998
+        },
+        {
+          "injected_preconditioning_events": 500.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9273333333333333,
+              "coverage_uniform_cut": 0.9153333333333333,
+              "lower_one_sided_95": 0.9155223221777778
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9346666666666666,
+              "coverage_uniform_cut": 0.9206666666666666,
+              "lower_one_sided_95": 0.9233694809298573
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9126666666666666,
+              "coverage_uniform_cut": 0.9026666666666666,
+              "lower_one_sided_95": 0.8999212257620745
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9213333333333333,
+              "coverage_uniform_cut": 0.9093333333333333,
+              "lower_one_sided_95": 0.9091262188335577
+            }
+          },
+          "conservative_cut": 3.240292788649505,
+          "uniform_cut": 2.9392068996692267,
+          "observed_twice_profile_loss": 3.1103734969689008
+        },
+        {
+          "injected_preconditioning_events": 1000.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9373333333333334,
+              "coverage_uniform_cut": 0.9113333333333333,
+              "lower_one_sided_95": 0.9262319895857454
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9306666666666666,
+              "coverage_uniform_cut": 0.898,
+              "lower_one_sided_95": 0.919084916569575
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.912,
+              "coverage_uniform_cut": 0.8826666666666667,
+              "lower_one_sided_95": 0.8992146688125053
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.92,
+              "coverage_uniform_cut": 0.8946666666666667,
+              "lower_one_sided_95": 0.9077075729353064
+            }
+          },
+          "conservative_cut": 3.2328993546429814,
+          "uniform_cut": 2.7820456355063605,
+          "observed_twice_profile_loss": 11.838999559153626
+        },
+        {
+          "injected_preconditioning_events": 1750.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9146666666666666,
+              "coverage_uniform_cut": 0.906,
+              "lower_one_sided_95": 0.9020421529222546
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9153333333333333,
+              "coverage_uniform_cut": 0.9066666666666666,
+              "lower_one_sided_95": 0.9027495547560371
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9073333333333333,
+              "coverage_uniform_cut": 0.9006666666666666,
+              "lower_one_sided_95": 0.8942744190485956
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.8986666666666666,
+              "coverage_uniform_cut": 0.8833333333333333,
+              "lower_one_sided_95": 0.8851241923142243
+            }
+          },
+          "conservative_cut": 2.9504323861332367,
+          "uniform_cut": 2.7271680530193194,
+          "observed_twice_profile_loss": 34.87130088079603
+        },
+        {
+          "injected_preconditioning_events": 2500.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9186666666666666,
+              "coverage_uniform_cut": 0.914,
+              "lower_one_sided_95": 0.9062898638158322
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9293333333333333,
+              "coverage_uniform_cut": 0.922,
+              "lower_one_sided_95": 0.9176590496968206
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.912,
+              "coverage_uniform_cut": 0.906,
+              "lower_one_sided_95": 0.8992146688125053
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.922,
+              "coverage_uniform_cut": 0.918,
+              "lower_one_sided_95": 0.9098358998203739
+            }
+          },
+          "conservative_cut": 3.041657356042961,
+          "uniform_cut": 2.940448501131776,
+          "observed_twice_profile_loss": 69.12416714473584
+        }
+      ],
+      "grid_events": [
+        0.0,
+        7.0,
+        8.36045117083346,
+        9.985306254270085,
+        11.925952194949005,
+        14.243762998795036,
+        17.012040720050045,
+        20.31833367945842,
+        24.267205228544718,
+        25.0,
+        28.983540623691805,
+        34.616496591749055,
+        41.34421849437726,
+        49.379474274072976,
+        50.0,
+        58.976383358544894,
+        70.43845332878136,
+        84.12817851490124,
+        100.0,
+        100.47850408071318,
+        120.00651815502756,
+        143.32980503097826,
+        171.18597661236765,
+        204.45599979987688,
+        244.1920575586868,
+        250.0,
+        291.65082478925063,
+        348.33321136911917,
+        416.0318292615906,
+        496.8876848648643,
+        500.0,
+        593.4578895287402,
+        708.7965296215592,
+        846.5512537081795,
+        1000.0,
+        1011.0786314621555,
+        1207.5819326017813,
+        1442.2756831854133,
+        1722.5822034503037,
+        1750.0,
+        2057.3663428132813,
+        2457.2158356580926,
+        2500.0,
+        2934.776144316891,
+        3505.150378841179,
+        4186.376941247154,
+        5000.0
+      ],
+      "observed_twice_profile_loss": [
+        0.0,
+        0.0033693530675183454,
+        0.004159068549067628,
+        0.0051597661771992966,
+        0.00643695713956683,
+        0.008079325267795607,
+        0.010207675410724735,
+        0.012987511101355445,
+        0.016646749500412207,
+        0.017366395241834816,
+        0.021500713008359207,
+        0.027987437133912614,
+        0.0367176081919105,
+        0.04854525581382359,
+        0.049522037572151054,
+        0.06466789271995316,
+        0.0867684343219062,
+        0.11721638335120801,
+        0.15803075551498777,
+        0.1593530528694449,
+        0.21789589381424934,
+        0.29951150359260403,
+        0.413627308795192,
+        0.573580571858497,
+        0.798243484081663,
+        0.8341377689435998,
+        1.1143190666479612,
+        1.5595803751945077,
+        2.1874331078288978,
+        3.0733298269488536,
+        3.1103734969689008,
+        4.323766635090835,
+        6.088868409443171,
+        8.579939538613381,
+        11.838999559153626,
+        12.093851808444212,
+        17.046793290787768,
+        24.020749764958477,
+        33.82717279073754,
+        34.87130088079603,
+        47.59364127986389,
+        66.88096750381811,
+        69.12416714473584,
+        93.84012612761148,
+        131.42053863989128,
+        183.6434934381197,
+        255.95659213882803
+      ]
+    },
+    "radial_published_parameters_high_xco": {
+      "observed_best_grid_events": 0.0,
+      "calibration": [
+        {
+          "injected_preconditioning_events": 0.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.946,
+              "coverage_uniform_cut": 0.9033333333333333,
+              "lower_one_sided_95": 0.93557312857378
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9393333333333334,
+              "coverage_uniform_cut": 0.9013333333333333,
+              "lower_one_sided_95": 0.9283822962811837
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.908,
+              "coverage_uniform_cut": 0.852,
+              "lower_one_sided_95": 0.8949795777036136
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.962,
+              "coverage_uniform_cut": 0.9373333333333334,
+              "lower_one_sided_95": 0.9530128826186045
+            }
+          },
+          "conservative_cut": 2.429909552585164,
+          "uniform_cut": 1.6781651756069045,
+          "observed_twice_profile_loss": 0.0
+        },
+        {
+          "injected_preconditioning_events": 25.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9406666666666667,
+              "coverage_uniform_cut": 0.914,
+              "lower_one_sided_95": 0.9298175397809526
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.95,
+              "coverage_uniform_cut": 0.9106666666666666,
+              "lower_one_sided_95": 0.9399066030144783
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9006666666666666,
+              "coverage_uniform_cut": 0.8606666666666667,
+              "lower_one_sided_95": 0.8872331006195008
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.962,
+              "coverage_uniform_cut": 0.9433333333333334,
+              "lower_one_sided_95": 0.9530128826186045
+            }
+          },
+          "conservative_cut": 2.3939125888016886,
+          "uniform_cut": 1.7993790100494438,
+          "observed_twice_profile_loss": 0.17338693551517786
+        },
+        {
+          "injected_preconditioning_events": 50.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.946,
+              "coverage_uniform_cut": 0.9266666666666666,
+              "lower_one_sided_95": 0.93557312857378
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.936,
+              "coverage_uniform_cut": 0.9113333333333333,
+              "lower_one_sided_95": 0.924800098676872
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9033333333333333,
+              "coverage_uniform_cut": 0.8673333333333333,
+              "lower_one_sided_95": 0.890047436243305
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.968,
+              "coverage_uniform_cut": 0.954,
+              "lower_one_sided_95": 0.9596420277296515
+            }
+          },
+          "conservative_cut": 2.3928571650207284,
+          "uniform_cut": 1.9164919941490215,
+          "observed_twice_profile_loss": 0.3703513286824502
+        },
+        {
+          "injected_preconditioning_events": 100.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9406666666666667,
+              "coverage_uniform_cut": 0.92,
+              "lower_one_sided_95": 0.9298175397809526
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.946,
+              "coverage_uniform_cut": 0.914,
+              "lower_one_sided_95": 0.93557312857378
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9013333333333333,
+              "coverage_uniform_cut": 0.8726666666666667,
+              "lower_one_sided_95": 0.887936418034692
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9646666666666667,
+              "coverage_uniform_cut": 0.9426666666666667,
+              "lower_one_sided_95": 0.9559517343933311
+            }
+          },
+          "conservative_cut": 2.32630818125781,
+          "uniform_cut": 1.9321609847669512,
+          "observed_twice_profile_loss": 0.8346995502894923
+        },
+        {
+          "injected_preconditioning_events": 250.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9253333333333333,
+              "coverage_uniform_cut": 0.902,
+              "lower_one_sided_95": 0.9133879988713475
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.93,
+              "coverage_uniform_cut": 0.904,
+              "lower_one_sided_95": 0.9183718425439799
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.932,
+              "coverage_uniform_cut": 0.9086666666666666,
+              "lower_one_sided_95": 0.9205119231764071
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9266666666666666,
+              "coverage_uniform_cut": 0.9046666666666666,
+              "lower_one_sided_95": 0.9148106184036726
+            }
+          },
+          "conservative_cut": 2.9959845370960094,
+          "uniform_cut": 2.6241000100353054,
+          "observed_twice_profile_loss": 2.785558609034392
+        },
+        {
+          "injected_preconditioning_events": 500.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9366666666666666,
+              "coverage_uniform_cut": 0.928,
+              "lower_one_sided_95": 0.9255158826717973
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9366666666666666,
+              "coverage_uniform_cut": 0.9253333333333333,
+              "lower_one_sided_95": 0.9255158826717973
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9213333333333333,
+              "coverage_uniform_cut": 0.9126666666666666,
+              "lower_one_sided_95": 0.9091262188335577
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9226666666666666,
+              "coverage_uniform_cut": 0.9133333333333333,
+              "lower_one_sided_95": 0.9105458232100954
+            }
+          },
+          "conservative_cut": 3.3492602650693932,
+          "uniform_cut": 3.1573125409766103,
+          "observed_twice_profile_loss": 7.860538025045621
+        },
+        {
+          "injected_preconditioning_events": 1000.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.924,
+              "coverage_uniform_cut": 0.91,
+              "lower_one_sided_95": 0.9119664086882306
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.934,
+              "coverage_uniform_cut": 0.9193333333333333,
+              "lower_one_sided_95": 0.9226546382109658
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9133333333333333,
+              "coverage_uniform_cut": 0.8933333333333333,
+              "lower_one_sided_95": 0.9006279906491087
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9166666666666666,
+              "coverage_uniform_cut": 0.9006666666666666,
+              "lower_one_sided_95": 0.9041650112621905
+            }
+          },
+          "conservative_cut": 3.096680322813576,
+          "uniform_cut": 2.7982012672634555,
+          "observed_twice_profile_loss": 24.595228415192807
+        },
+        {
+          "injected_preconditioning_events": 1750.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9166666666666666,
+              "coverage_uniform_cut": 0.9146666666666666,
+              "lower_one_sided_95": 0.9041650112621905
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9166666666666666,
+              "coverage_uniform_cut": 0.9133333333333333,
+              "lower_one_sided_95": 0.9041650112621905
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.9126666666666666,
+              "coverage_uniform_cut": 0.91,
+              "lower_one_sided_95": 0.8999212257620745
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9066666666666666,
+              "coverage_uniform_cut": 0.9,
+              "lower_one_sided_95": 0.8935694524042168
+            }
+          },
+          "conservative_cut": 2.890360147849009,
+          "uniform_cut": 2.8247083730573337,
+          "observed_twice_profile_loss": 65.19782985713452
+        },
+        {
+          "injected_preconditioning_events": 2500.0,
+          "scenario_validation": {
+            "uniform_plugin": {
+              "coverage_conservative_cut": 0.9186666666666666,
+              "coverage_uniform_cut": 0.9006666666666666,
+              "lower_one_sided_95": 0.9062898638158322
+            },
+            "decontaminated_total": {
+              "coverage_conservative_cut": 0.9146666666666666,
+              "coverage_uniform_cut": 0.9,
+              "lower_one_sided_95": 0.9020421529222546
+            },
+            "harmonic_zero": {
+              "coverage_conservative_cut": 0.914,
+              "coverage_uniform_cut": 0.898,
+              "lower_one_sided_95": 0.9013349656349574
+            },
+            "harmonic_quadrature": {
+              "coverage_conservative_cut": 0.9213333333333333,
+              "coverage_uniform_cut": 0.9046666666666666,
+              "lower_one_sided_95": 0.9091262188335577
+            }
+          },
+          "conservative_cut": 3.1940296201032936,
+          "uniform_cut": 2.8162773371558103,
+          "observed_twice_profile_loss": 123.03651691707238
+        }
+      ],
+      "grid_events": [
+        0.0,
+        7.0,
+        8.36045117083346,
+        9.985306254270085,
+        11.925952194949005,
+        14.243762998795036,
+        17.012040720050045,
+        20.31833367945842,
+        24.267205228544718,
+        25.0,
+        28.983540623691805,
+        34.616496591749055,
+        41.34421849437726,
+        49.379474274072976,
+        50.0,
+        58.976383358544894,
+        70.43845332878136,
+        84.12817851490124,
+        100.0,
+        100.47850408071318,
+        120.00651815502756,
+        143.32980503097826,
+        171.18597661236765,
+        204.45599979987688,
+        244.1920575586868,
+        250.0,
+        291.65082478925063,
+        348.33321136911917,
+        416.0318292615906,
+        496.8876848648643,
+        500.0,
+        593.4578895287402,
+        708.7965296215592,
+        846.5512537081795,
+        1000.0,
+        1011.0786314621555,
+        1207.5819326017813,
+        1442.2756831854133,
+        1722.5822034503037,
+        1750.0,
+        2057.3663428132813,
+        2457.2158356580926,
+        2500.0,
+        2934.776144316891,
+        3505.150378841179,
+        4186.376941247154,
+        5000.0
+      ],
+      "observed_twice_profile_loss": [
+        0.0,
+        0.046167184792276425,
+        0.055354890653941544,
+        0.06641992451040081,
+        0.07976622238065814,
+        0.09589287049236453,
+        0.1154196820694279,
+        0.13912075659284967,
+        0.16796885002713335,
+        0.17338693551517786,
+        0.20319447419805534,
+        0.24636517160105093,
+        0.29949255893518656,
+        0.36517774968562794,
+        0.3703513286824502,
+        0.44681001126333664,
+        0.548839486014173,
+        0.6771532090847637,
+        0.8346995502894923,
+        0.8395954688323767,
+        1.046690149560403,
+        1.3126459633511536,
+        1.6567580383468972,
+        2.1053647796896975,
+        2.6945821452383623,
+        2.785558609034392,
+        3.474125086748598,
+        4.512646703312287,
+        5.905191234405984,
+        7.783582384465905,
+        7.860538025045621,
+        10.330872622553153,
+        13.80138546023162,
+        18.5484191254388,
+        24.595228415192807,
+        25.062378032322247,
+        34.02299115146843,
+        46.370394705419436,
+        63.40122275031871,
+        65.19782985713452,
+        86.897467245157,
+        119.29771270201236,
+        123.03651691707238,
+        163.92234803384954,
+        225.2663792361367,
+        309.37531134119496,
+        424.3209664091114
+      ]
+    }
+  },
+  "replicates_per_strength_case_and_panel": 1500,
+  "scope": "Bounds are calibrated and validated on the listed finite strength grid. The RA dipole stress is 0.3% in two fixed phases. The validation pertains to the listed conditional experiments."
+}

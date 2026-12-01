@@ -1,0 +1,1019 @@
+{
+  "models_by_group": {
+    "released": [
+      "released_base",
+      "released_radial"
+    ],
+    "regenerated": [
+      "original_base",
+      "original_radial",
+      "calibrated_base",
+      "calibrated_radial"
+    ],
+    "transport_variants": [
+      "trial_base_halo_low",
+      "trial_radial_diffusion_low"
+    ],
+    "source_gradient_variants": [
+      "trial_base_lorimer",
+      "trial_radial_slope_high"
+    ]
+  },
+  "results": {
+    "matched": {
+      "released": {
+        "centroid_separation": 14.852388095550086,
+        "mean_within_training_class_centroid_distance": 48.96552718668694,
+        "held_out_model_centroid_distances": [
+          [
+            43.08447052908479,
+            49.6115266092622
+          ],
+          [
+            41.418734483723796,
+            47.72761432110466
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.596875,
+          "conditional_accuracy": 0.612565445026178,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 135.79604744583736
+        },
+        "distance_threshold_training_only": 163.015140781189
+      },
+      "regenerated": {
+        "centroid_separation": 15.303285743511834,
+        "mean_within_training_class_centroid_distance": 40.991842337823805,
+        "held_out_model_centroid_distances": [
+          [
+            60.476547227989265,
+            71.5037495535887
+          ],
+          [
+            65.78346092317672,
+            75.49765252234624
+          ],
+          [
+            60.541304799621024,
+            71.5559534942617
+          ],
+          [
+            66.30495604583119,
+            75.73330435570539
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.8703125,
+          "conditional_accuracy": 0.49371633752244165,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 136.4481642469989
+        },
+        "distance_threshold_training_only": 160.22195411280074
+      },
+      "transport_variants": {
+        "centroid_separation": 12.29538426085376,
+        "mean_within_training_class_centroid_distance": 37.596307597758994,
+        "held_out_model_centroid_distances": [
+          [
+            65.62725069808343,
+            63.76175062419885
+          ],
+          [
+            78.39461960722826,
+            74.81176153157942
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.9625
+        ],
+        "balanced_accuracy": 0.98125,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.98125,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.965625,
+          0.99375
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.965625,
+          "conditional_accuracy": 0.9805825242718447,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 136.70502979249957
+        },
+        "distance_threshold_training_only": 158.41420142504037
+      },
+      "source_gradient_variants": {
+        "centroid_separation": 11.975849350645223,
+        "mean_within_training_class_centroid_distance": 36.74318404678679,
+        "held_out_model_centroid_distances": [
+          [
+            68.03223227452386,
+            66.10667405681768
+          ],
+          [
+            81.95835529413837,
+            78.31051115156602
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0125,
+          1.0
+        ],
+        "balanced_accuracy": 0.99375,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.99375,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.984375,
+          1.0
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.928125,
+          "conditional_accuracy": 0.9966329966329966,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 136.58019022652954
+        },
+        "distance_threshold_training_only": 157.53303442986768
+      }
+    },
+    "graph": {
+      "released": {
+        "centroid_separation": 14.710576803337208,
+        "mean_within_training_class_centroid_distance": 42.071876531247334,
+        "held_out_model_centroid_distances": [
+          [
+            35.79017457191314,
+            42.37168698259943
+          ],
+          [
+            33.77230233628581,
+            40.175389185104216
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.471875,
+          "conditional_accuracy": 0.7615894039735099,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 84.7804690251571
+        },
+        "distance_threshold_training_only": 115.21756359829057
+      },
+      "regenerated": {
+        "centroid_separation": 14.456193547753442,
+        "mean_within_training_class_centroid_distance": 34.501445970235146,
+        "held_out_model_centroid_distances": [
+          [
+            51.946593897557435,
+            62.70280700864489
+          ],
+          [
+            57.214359634464884,
+            66.335642392422
+          ],
+          [
+            52.02227231537279,
+            62.76331935325399
+          ],
+          [
+            57.724912390241215,
+            66.50640825992471
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.78125,
+          "conditional_accuracy": 0.552,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 85.26961831409457
+        },
+        "distance_threshold_training_only": 110.85971507450049
+      },
+      "transport_variants": {
+        "centroid_separation": 12.268793209430575,
+        "mean_within_training_class_centroid_distance": 32.41454924118099,
+        "held_out_model_centroid_distances": [
+          [
+            55.66603752993662,
+            53.812289101226916
+          ],
+          [
+            67.65788371777765,
+            63.83106242282054
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.9625
+        ],
+        "balanced_accuracy": 0.98125,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.98125,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.965625,
+          0.99375
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.971875,
+          "conditional_accuracy": 0.9807073954983923,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 85.45689198485776
+        },
+        "distance_threshold_training_only": 111.87106427104851
+      },
+      "source_gradient_variants": {
+        "centroid_separation": 11.95586914997987,
+        "mean_within_training_class_centroid_distance": 31.63026369654396,
+        "held_out_model_centroid_distances": [
+          [
+            57.90694258223787,
+            55.94851617997709
+          ],
+          [
+            70.99976784516069,
+            67.06942009523021
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.00625,
+          1.0
+        ],
+        "balanced_accuracy": 0.996875,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.996875,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.990625,
+          1.0
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.921875,
+          "conditional_accuracy": 1.0,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 85.33934004337064
+        },
+        "distance_threshold_training_only": 110.56836546812458
+      }
+    },
+    "unit_matched": {
+      "released": {
+        "centroid_separation": 14.852388095550086,
+        "mean_within_training_class_centroid_distance": 48.96552718668694,
+        "held_out_model_centroid_distances": [
+          [
+            43.08447052908479,
+            49.6115266092622
+          ],
+          [
+            41.418734483723796,
+            47.72761432110466
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.01875,
+          1.0
+        ],
+        "balanced_accuracy": 0.990625,
+        "coverage": 0.996875,
+        "conditional_accuracy": 0.9905956112852664,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.978125,
+          1.0
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.43125,
+          "conditional_accuracy": 0.9855072463768116,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 135.7961078088512
+        },
+        "distance_threshold_training_only": 171.19819084301048
+      },
+      "regenerated": {
+        "centroid_separation": 15.303285743511834,
+        "mean_within_training_class_centroid_distance": 40.991842337823805,
+        "held_out_model_centroid_distances": [
+          [
+            60.476547227989265,
+            71.5037495535887
+          ],
+          [
+            65.78346092317672,
+            75.49765252234624
+          ],
+          [
+            60.541304799621024,
+            71.5559534942617
+          ],
+          [
+            66.30495604583119,
+            75.73330435570539
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.8703125,
+          "conditional_accuracy": 0.49371633752244165,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 136.4481642469989
+        },
+        "distance_threshold_training_only": 168.53752710114844
+      },
+      "transport_variants": {
+        "centroid_separation": 12.29538426085376,
+        "mean_within_training_class_centroid_distance": 37.596307597758994,
+        "held_out_model_centroid_distances": [
+          [
+            65.62725069808343,
+            63.76175062419885
+          ],
+          [
+            78.39461960722826,
+            74.81176153157942
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          1.0
+        ],
+        "balanced_accuracy": 1.0,
+        "coverage": 1.0,
+        "conditional_accuracy": 1.0,
+        "balanced_accuracy_repeat_poisson_95": [
+          1.0,
+          1.0
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.965625,
+          "conditional_accuracy": 1.0,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 136.70502979249957
+        },
+        "distance_threshold_training_only": 160.9813688345127
+      },
+      "source_gradient_variants": {
+        "centroid_separation": 11.975849350645223,
+        "mean_within_training_class_centroid_distance": 36.74318404678679,
+        "held_out_model_centroid_distances": [
+          [
+            68.03223227452386,
+            66.10667405681768
+          ],
+          [
+            81.95835529413837,
+            78.31051115156602
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          1.0
+        ],
+        "balanced_accuracy": 1.0,
+        "coverage": 1.0,
+        "conditional_accuracy": 1.0,
+        "balanced_accuracy_repeat_poisson_95": [
+          1.0,
+          1.0
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.928125,
+          "conditional_accuracy": 1.0,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 136.58055118138458
+        },
+        "distance_threshold_training_only": 159.5855718296683
+      }
+    },
+    "angular": {
+      "released": {
+        "centroid_separation": 15.922960926272411,
+        "mean_within_training_class_centroid_distance": 38.883508685987536,
+        "held_out_model_centroid_distances": [
+          [
+            32.55420737197191,
+            40.60780144847167
+          ],
+          [
+            30.708044167931035,
+            38.696933125901296
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.46875,
+          "conditional_accuracy": 0.76,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 83.11723870574376
+        },
+        "distance_threshold_training_only": 109.41419874294958
+      },
+      "regenerated": {
+        "centroid_separation": 14.454949293184358,
+        "mean_within_training_class_centroid_distance": 32.00130585385669,
+        "held_out_model_centroid_distances": [
+          [
+            48.565528979669644,
+            59.680069384972775
+          ],
+          [
+            51.89016355578421,
+            60.899541235278946
+          ],
+          [
+            48.59982240381438,
+            59.6926044413621
+          ],
+          [
+            52.36923736844687,
+            61.02619333515846
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.778125,
+          "conditional_accuracy": 0.5421686746987951,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 83.54151280534029
+        },
+        "distance_threshold_training_only": 105.68931485535549
+      },
+      "transport_variants": {
+        "centroid_separation": 13.046931108808412,
+        "mean_within_training_class_centroid_distance": 30.16253410373631,
+        "held_out_model_centroid_distances": [
+          [
+            51.46495072883165,
+            48.62362530415111
+          ],
+          [
+            63.970942317785415,
+            58.7375548054959
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.96875
+        ],
+        "balanced_accuracy": 0.984375,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.984375,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.96875,
+          0.996875
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.965625,
+          "conditional_accuracy": 0.9838187702265372,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 83.75181662579325
+        },
+        "distance_threshold_training_only": 106.98531371345238
+      },
+      "source_gradient_variants": {
+        "centroid_separation": 12.721378606238135,
+        "mean_within_training_class_centroid_distance": 29.36861899251211,
+        "held_out_model_centroid_distances": [
+          [
+            53.697828173047775,
+            50.665906985735944
+          ],
+          [
+            67.45282131188222,
+            62.0793682395883
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0125,
+          1.0
+        ],
+        "balanced_accuracy": 0.99375,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.99375,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.984375,
+          1.0
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.915625,
+          "conditional_accuracy": 0.9965870307167235,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 83.5429331531112
+        },
+        "distance_threshold_training_only": 105.80630596381145
+      }
+    },
+    "graph_weak": {
+      "released": {
+        "centroid_separation": 14.793170906435712,
+        "mean_within_training_class_centroid_distance": 46.42526869149857,
+        "held_out_model_centroid_distances": [
+          [
+            40.38309493039281,
+            46.94180806310164
+          ],
+          [
+            38.579254470090675,
+            44.93301927226101
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.553125,
+          "conditional_accuracy": 0.6610169491525424,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 114.14941804169962
+        },
+        "distance_threshold_training_only": 142.7345565683511
+      },
+      "regenerated": {
+        "centroid_separation": 15.008406275180132,
+        "mean_within_training_class_centroid_distance": 38.599185390965694,
+        "held_out_model_centroid_distances": [
+          [
+            57.309093240167165,
+            68.26940958057759
+          ],
+          [
+            62.60723114641395,
+            72.1452263400402
+          ],
+          [
+            57.378154064862336,
+            68.32494329597183
+          ],
+          [
+            63.121328646543226,
+            72.35553218862549
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.8484375,
+          "conditional_accuracy": 0.5064456721915286,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 114.73117205900871
+        },
+        "distance_threshold_training_only": 139.45543092093743
+      },
+      "transport_variants": {
+        "centroid_separation": 12.276106390936778,
+        "mean_within_training_class_centroid_distance": 35.684662622852265,
+        "held_out_model_centroid_distances": [
+          [
+            61.92696858440151,
+            60.05161485752926
+          ],
+          [
+            74.45856453775917,
+            70.78329643530692
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.9625
+        ],
+        "balanced_accuracy": 0.98125,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.98125,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.965625,
+          0.99375
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.965625,
+          "conditional_accuracy": 0.9805825242718447,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 114.97059863007209
+        },
+        "distance_threshold_training_only": 138.7974642452545
+      },
+      "source_gradient_variants": {
+        "centroid_separation": 11.958502516506552,
+        "mean_within_training_class_centroid_distance": 34.85293760831752,
+        "held_out_model_centroid_distances": [
+          [
+            64.28381482550101,
+            62.33452563547625
+          ],
+          [
+            77.95223283283386,
+            74.19988390703587
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0125,
+          1.0
+        ],
+        "balanced_accuracy": 0.99375,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.99375,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.984375,
+          1.0
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.921875,
+          "conditional_accuracy": 0.9966101694915255,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 114.81044513507126
+        },
+        "distance_threshold_training_only": 137.64726195530326
+      }
+    },
+    "graph_strong": {
+      "released": {
+        "centroid_separation": 14.644119507190453,
+        "mean_within_training_class_centroid_distance": 36.091253067961304,
+        "held_out_model_centroid_distances": [
+          [
+            29.552363397370694,
+            36.24140447641675
+          ],
+          [
+            27.33313239437495,
+            33.90791666519163
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.346875,
+          "conditional_accuracy": 0.9819819819819819,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 55.609050412054
+        },
+        "distance_threshold_training_only": 87.3963164101475
+      },
+      "regenerated": {
+        "centroid_separation": 13.609490433335722,
+        "mean_within_training_class_centroid_distance": 28.921436379433,
+        "held_out_model_centroid_distances": [
+          [
+            44.703152931580355,
+            55.06899547524359
+          ],
+          [
+            49.79691171579134,
+            58.171212603815704
+          ],
+          [
+            44.78540435902111,
+            55.13348116296598
+          ],
+          [
+            50.316292004085305,
+            58.29133309458966
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_accuracy": 0.5,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.5,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.5,
+          0.5
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.6453125,
+          "conditional_accuracy": 0.6416464891041163,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 55.853516559374704
+        },
+        "distance_threshold_training_only": 81.950050309087
+      },
+      "transport_variants": {
+        "centroid_separation": 12.284456880241764,
+        "mean_within_training_class_centroid_distance": 27.947572302204897,
+        "held_out_model_centroid_distances": [
+          [
+            47.21073296063457,
+            45.38969912701129
+          ],
+          [
+            58.32785587441186,
+            54.218999613137264
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.0,
+          0.9625
+        ],
+        "balanced_accuracy": 0.98125,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.98125,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.965625,
+          0.99375
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.971875,
+          "conditional_accuracy": 0.9807073954983923,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 55.96585800446581
+        },
+        "distance_threshold_training_only": 83.51524444735578
+      },
+      "source_gradient_variants": {
+        "centroid_separation": 11.98007418779803,
+        "mean_within_training_class_centroid_distance": 27.242189700605035,
+        "held_out_model_centroid_distances": [
+          [
+            49.24427289377238,
+            47.261391272020845
+          ],
+          [
+            61.42915977962715,
+            57.17189841252474
+          ]
+        ],
+        "held_out_radial_assignment_rates": [
+          0.00625,
+          1.0
+        ],
+        "balanced_accuracy": 0.996875,
+        "coverage": 1.0,
+        "conditional_accuracy": 0.996875,
+        "balanced_accuracy_repeat_poisson_95": [
+          0.990625,
+          1.0
+        ],
+        "unknown_false_acceptance": 1.0,
+        "unknown_false_acceptance_repeat_poisson_95": [
+          0.9772082505445335,
+          1.0
+        ],
+        "in_family_distance_sensitivity": {
+          "coverage": 0.903125,
+          "conditional_accuracy": 1.0,
+          "unknown_false_acceptance": 0.0,
+          "training_threshold": 55.901128779460365
+        },
+        "distance_threshold_training_only": 82.45239234665746
+      }
+    }
+  },
+  "seed": 402982,
+  "draws_per_case": 160,
+  "feature_views": {
+    "matched": [
+      null,
+      0.0,
+      false
+    ],
+    "graph": [
+      "joint_gas",
+      0.7,
+      false
+    ],
+    "unit_matched": [
+      null,
+      0.0,
+      true
+    ],
+    "angular": [
+      "angular",
+      0.7,
+      false
+    ],
+    "graph_weak": [
+      "joint_gas",
+      0.2,
+      false
+    ],
+    "graph_strong": [
+      "joint_gas",
+      2.0,
+      false
+    ]
+  },
+  "scope": "Ten actual forward-folded configurations and four held-out provenance groups. Original and locally recalibrated grids share the same held-out group. Distance thresholds use inner group holdouts only. Unknown data use a separate folded alternate foreground and an independently generated Poisson sample."
+}

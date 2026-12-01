@@ -1,0 +1,15 @@
+{
+  "reused": {
+    "512": {
+      "cube_sha256": "1922871247a52e8cd60b63c6ea09af728789c506356f597b0bd30ae1653bbc1f",
+      "density_sha256": "35decd22dc4fdab8a986e959f321e9c4eafc1cf0dbb5d285f18b0c5287291393",
+      "native_layers": 13
+    },
+    "1024": {
+      "cube_sha256": "a32ad08d0a5d20e42f64c06a3cbcde49b5da9c4ab0f3c791ec162a40827fe903",
+      "density_sha256": "35decd22dc4fdab8a986e959f321e9c4eafc1cf0dbb5d285f18b0c5287291393",
+      "native_layers": 13
+    }
+  },
+  "scope": "Original conventional molecular map. Reader change beyond the earlier origin fix excludes rho below rmin. This input has rmin = 0 and nonnegative cylindrical radius."
+}

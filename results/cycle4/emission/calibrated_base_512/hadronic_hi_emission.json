@@ -1,0 +1,136 @@
+{
+  "case": "calibrated_base",
+  "density_sha256": "112d907225bf3469ca9df43bf061ac60a6f387cce1be381bebff0ec8188525aa",
+  "molecular_nside_in_plane": 512,
+  "atomic_nside_in_plane": 128,
+  "nside_outside_plane": 64,
+  "native_latitude_limit_deg": 26.0,
+  "energy_GeV": [
+    1.0,
+    1.77827941,
+    3.1622776602,
+    5.6234132519,
+    10.0,
+    17.7827941004,
+    31.6227766017,
+    56.234132519,
+    100.0,
+    177.827941004,
+    316.227766017,
+    562.34132519,
+    1000.0
+  ],
+  "car_deg": 0.25,
+  "car_subpixels_per_axis": 8,
+  "los_steps": 360,
+  "cache": [
+    48,
+    48,
+    24
+  ],
+  "cross_section": "AAfrag",
+  "observer_kpc": 8.3,
+  "co_ring_profile": [
+    1.8,
+    1.8,
+    1.8,
+    3.5,
+    3.5,
+    4.0,
+    4.5,
+    7.5,
+    7.5,
+    7.5,
+    8.0,
+    8.0
+  ],
+  "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+  "hermes_version": "1.1.0-no-git",
+  "output": {
+    "car_file": "hi_calibrated_base_512.fits",
+    "car_sha256": "65eb0005182d565fe1ed050f1dc4f2ab4330375f4e511ce6983bff0d11bfadee",
+    "native": [
+      {
+        "energy_GeV": 1.0,
+        "finest_sha256": "caa767636c84d98b4f20deb5e0f1986a514283edd7c1cb241a33a6859a2200e7",
+        "outside_sha256": "0527449de58d7fef631cfeef38d69eb18654dde23a17d490c881a04a360549a7"
+      },
+      {
+        "energy_GeV": 1.77827941,
+        "finest_sha256": "6f2006c7d7120b8a93ecea091a04b72786dd121cffb1e5724cb86a4fe50e5fcc",
+        "outside_sha256": "603bf93b41e1aa71ee0f12e7541f3a2054b50334b673162cb92db033d56d6a45"
+      },
+      {
+        "energy_GeV": 3.1622776602,
+        "finest_sha256": "8eb4e5bd3dc96344ca3b5bc33f88685c2b50969fe0c9ae1473028c10a292437a",
+        "outside_sha256": "16e1d24aa9d6a2096cdd06be81fb369dddc9eb0e7cb7910e8e5a7a1cf7352984"
+      },
+      {
+        "energy_GeV": 5.6234132519,
+        "finest_sha256": "7b470df08714010c60f41e4331417a99c8d1d5ec9601baf3db3a5a20a58f2e55",
+        "outside_sha256": "cd6533ec086e1e1a833b4d2a4cc2f624344f07c32794bf052db3792cbdd00b89"
+      },
+      {
+        "energy_GeV": 10.0,
+        "finest_sha256": "65145b2f1544bafa70d81806f17650095e322b6fde833fffbfd8502b1891e3f2",
+        "outside_sha256": "c66b5bc2469702970f6d470b286da4ae5c1acf72fdca1c6ce475b24399343aef"
+      },
+      {
+        "energy_GeV": 17.7827941004,
+        "finest_sha256": "e68e1b71732ccc720d68cd8eb5e58820be64b5ca19f35ea0a3e786a521a2530c",
+        "outside_sha256": "2bac056d55fa4fc71d7c60a2db1439a320bce015a9e641060fb8c6110c9cd0f2"
+      },
+      {
+        "energy_GeV": 31.6227766017,
+        "finest_sha256": "33394ba9c68bcd0772b71e11c7d627f2c099cd9fbda8228c67d2fb647ebc9983",
+        "outside_sha256": "a342fba2fb8d7db598c63ffe03bdb13a6b50463356023fafaf508b2ba1116fa9"
+      },
+      {
+        "energy_GeV": 56.234132519,
+        "finest_sha256": "ccef13b71ac644bed859fa5899918be0d1cc04c2e743d90080ea33ecdb15126d",
+        "outside_sha256": "84c92eab7f230c9ec2196122e4d273cff38939109c1db7fd5d8d1d441c5d81ab"
+      },
+      {
+        "energy_GeV": 100.0,
+        "finest_sha256": "ba1c9652eab74d243b32dc27c23071997bd2497a2aa221c10ae16556cf855299",
+        "outside_sha256": "9bd82eab50b15190eda548baa4fed15f8704838301926fb5cad69ff945e8a088"
+      },
+      {
+        "energy_GeV": 177.827941004,
+        "finest_sha256": "a9e7583c46275553dc520f0bc97847ee0641ee8a06e08c26741af86ef63ae7f4",
+        "outside_sha256": "219198250a373879c893d5727cf1ad054f9316d0f7097f70d0af3deab6d66841"
+      },
+      {
+        "energy_GeV": 316.227766017,
+        "finest_sha256": "80d5bd3d786387892da1e055473ed8859a42a7ebbd463ceea07e31abfd3df3d9",
+        "outside_sha256": "c3a860d1f3af34509f9d37c13ed9ebe8ca91a464aaa580fce3dc96c72a851f72"
+      },
+      {
+        "energy_GeV": 562.34132519,
+        "finest_sha256": "ee8a0e620c5f9d6ddd378ff287028ef79636ef7d5bda53d867d0647581d90d63",
+        "outside_sha256": "a02a7059cc95d23a797c5bb60234ef9387b0c2992a06c071a1dfe9d8fb1c588c"
+      },
+      {
+        "energy_GeV": 1000.0,
+        "finest_sha256": "e895012c7f4e3d04b3aeac8b8f3730e50aa96ab202b24fe3cd693b914f84c4ab",
+        "outside_sha256": "5e1c4c8fb28e721199dce3de0b86d3e06c6b861fcb2fccb507fced9109244b02"
+      }
+    ],
+    "actual_high_resolution_nside": 128,
+    "integrated_differential_flux_cm2_s_MeV": [
+      1.2960317760906464e-08,
+      4.24353725999618e-09,
+      1.0896544085714395e-09,
+      2.6111331040015214e-10,
+      5.6844681578986597e-11,
+      1.1821556807035496e-11,
+      2.4359164391202864e-12,
+      5.114608051720455e-13,
+      1.107810486734945e-13,
+      2.450981619401184e-14,
+      5.474482015127309e-15,
+      1.2191445387932139e-15,
+      2.692119860090107e-16
+    ]
+  }
+}

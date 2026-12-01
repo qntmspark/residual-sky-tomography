@@ -26,20 +26,24 @@ class PoissonDesign:
             raise ValueError("Every component needs support in the fitting region")
         self.normalized = raw / self.totals
 
-    def fit(self, data, start=None):
+    def fit(self, data, start=None, fixed=None):
         y = np.asarray(data,dtype=float)
         a = self.normalized
         if y.shape != a.shape[:1] or np.any(y < 0) or np.any(y != np.floor(y)):
             raise ValueError("Expected nonnegative integer observed counts on the fit grid")
         norm = max(float(y.sum()),1.)
+        fixed_counts = np.zeros_like(y) if fixed is None else np.asarray(fixed,dtype=float)
+        if fixed_counts.shape != y.shape or np.any(~np.isfinite(fixed_counts) | (fixed_counts<0)):
+            raise ValueError("Expected a finite nonnegative fixed contribution")
+        offset = fixed_counts/norm
         n = y/norm
         support = n>0
-        if np.any(support & (a.sum(axis=1) == 0)):
+        if np.any(support & (a.sum(axis=1) + offset == 0)):
             raise ValueError("Observed counts lack model support")
         once = n[support]
 
         def objective(x):
-            mu = a@x
+            mu = a@x+offset
             safe = np.maximum(mu[support],1e-50)
             # Use the saturated-model constant so ftol remains meaningful.
             delta = mu[support]-once
@@ -71,7 +75,7 @@ class PoissonDesign:
                     break
                 free = active | (gradient<0)
                 design = a[support][:,free]
-                mu = np.maximum((a@estimate)[support],1e-40)
+                mu = np.maximum((a@estimate+offset)[support],1e-40)
                 hessian = (design.T*(once/mu**2))@design
                 direction = np.zeros_like(estimate)
                 direction[free] = np.linalg.lstsq(hessian,-gradient[free],rcond=1e-12)[0]

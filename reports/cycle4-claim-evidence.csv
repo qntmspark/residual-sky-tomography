@@ -1,0 +1,16 @@
+claim,evidence,scope
+Released and independently regenerated grid pairs give opposing transport orders,results/cycle4/foreground_profiles/observed_nuisance_profile.json,Two-year LAT count likelihood and common factorial reference
+Four-band gas amplitude profiling reverses the locally recalibrated comparison,results/cycle4/foreground_profiles/observed_nuisance_profile.json,Actual full and retained LAT fits with separately profiled nuisances
+The observed local calibration shift lies outside eight central intervals,results/cycle4/discrepancy/foreground_worlds.json,Conditional distributions with 96 independent draws per generating scenario
+Galactic Centre exclusion changes the older-resolution calibrated sign,results/cycle4/source_epoch_control/production_likelihood.json,Five-year NSIDE 64 adaptive-control reference with individually fitted bright sources
+The older-resolution PSF2 likelihood changes sign between the full and masked domains,results/cycle4/psf_resolution_control/production_likelihood.json,Four independent quartile responses and a shared-parameter joint fit
+The five-year full-range calibrated sign changes between the inherited and intermediate angular grids,results/cycle4/source_intermediate_calibrated/production_likelihood.json,Actual count fit with the first adaptive HERMES refinement and separate named sources
+Cross-epoch predictive transfer carries a likelihood penalty,results/cycle4/source_epoch_control/production_likelihood.json,Target exposure and target named-source and isotropic profiles
+Resolved AAfrag flavor and charge yields support the aggregate interpretation of the legacy table,results/cycle4/tracks/aa_frag_flavor.json,The exact historical generation script was unavailable
+Pooling reduces independent response discrepancies and conditional shape resolution,results/cycle4/tracks/conditional_validation.json,Public tracks and stated grouping and background scenarios
+Conditional physical track rates yield small transport separation,results/cycle4/tracks/track_photon_scenarios.json,Photon-derived normalizations and charge-combined public effective areas
+The DAMPE-trained high-energy softening models leave large proton knee discrepancies,results/cycle4/nuclei/nuclear_ensemble.json,Six actual DRAGON2 propagations and independent high-energy measurements
+Matched sky geometry leaves a GeV-to-TeV hadronic multiplier gap,results/cycle4/matched_resolution_control/matched_photons.json,Separate LAT count likelihoods and TeV measurement-level weighting
+Graph classification generalizes poorly to two provenance groups,results/cycle4/graph_holdout/holdout_geometry.json,Ten physical models across four fully held-out provenance groups
+The stricter graph distance cut trades known coverage for alternate-foreground rejection,results/cycle4/graph_holdout/holdout_geometry.json,Finite independent count draws on one alternate foreground
+HERMES displaced-grid origin is reproducible with a manufactured fixture,results/cycle4/hermes/nonlinear_offset.fits,Standalone implementation regression documented in reports/hermes-reproduction-cycle4.md

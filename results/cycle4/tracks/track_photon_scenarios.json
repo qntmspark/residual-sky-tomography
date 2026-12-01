@@ -1,0 +1,190 @@
+{
+  "anchor_models": {
+    "conventional": {
+      "expected_tracks_each_true_energy_decade": [
+        157.3773493654919,
+        47.89135578359987,
+        4.048527988504844
+      ],
+      "expected_tracks_1_1000_TeV": 209.31723313759662,
+      "conditional_LAT_HI_and_H2_scales": [
+        0.8475625950169527,
+        0.8475625950169527
+      ],
+      "independent_integration_fraction_rate_difference": 0.003426987123896774,
+      "independent_integration_shape_L1": 0.048585683744644385,
+      "alternative_transport_profiled_asimov_distance": 0.12070197199964439,
+      "independent_alternative_transport_profiled_asimov_distance": 0.13479238774258342,
+      "conditional_signal_information_at_zero": [
+        3.6106085134327873e-06,
+        3.8313243794178325e-06
+      ],
+      "observed_conditional_profile": {
+        "expected_tracks": [
+          0.0,
+          100.0,
+          250.0,
+          500.0,
+          1000.0,
+          2500.0
+        ],
+        "delta_deviance_from_zero_first_integration": [
+          -0.0,
+          -0.11792821720244245,
+          -0.1594276454020932,
+          0.13037223392022557,
+          2.042463667090978,
+          18.183425167361314
+        ],
+        "delta_deviance_from_zero_second_integration": [
+          -0.0,
+          -0.04553930807967496,
+          0.026865811769797965,
+          0.5203555693586936,
+          2.889679037801417,
+          20.767382998331794
+        ],
+        "maximum_independent_kernel_delta_deviance": 2.58395783097048
+      }
+    },
+    "radial": {
+      "expected_tracks_each_true_energy_decade": [
+        116.25364472328727,
+        38.3093764984031,
+        4.143533020994094
+      ],
+      "expected_tracks_1_1000_TeV": 158.70655424268443,
+      "conditional_LAT_HI_and_H2_scales": [
+        0.5690314351479488,
+        0.5690314351479488
+      ],
+      "independent_integration_fraction_rate_difference": 0.010985676905900243,
+      "independent_integration_shape_L1": 0.05811319541781608,
+      "alternative_transport_profiled_asimov_distance": 0.10902726223238629,
+      "independent_alternative_transport_profiled_asimov_distance": 0.12940548604283417,
+      "conditional_signal_information_at_zero": [
+        5.121025275961073e-06,
+        6.077924274785942e-06
+      ],
+      "observed_conditional_profile": {
+        "expected_tracks": [
+          0.0,
+          100.0,
+          250.0,
+          500.0,
+          1000.0,
+          2500.0
+        ],
+        "delta_deviance_from_zero_first_integration": [
+          -0.0,
+          -0.033774349064682796,
+          0.1053823317064555,
+          0.8398802831108895,
+          4.169973356677012,
+          28.6119490210399
+        ],
+        "delta_deviance_from_zero_second_integration": [
+          -0.0,
+          0.13231300123792486,
+          0.5397910976414397,
+          1.770060842965981,
+          6.259089300603781,
+          35.30930371896335
+        ],
+        "maximum_independent_kernel_delta_deviance": 6.697354697923448
+      }
+    }
+  },
+  "photon_scaling": {
+    "conventional": [
+      0.8475625950169527,
+      0.8475625950169527
+    ],
+    "radial": [
+      0.5690314351479488,
+      0.5690314351479488
+    ]
+  },
+  "source_of_photon_scaling": "earlier five-year tied hadronic profile",
+  "scope": "Forecasts use the flavor-resolved Earth muon plus antimuon table and the single track effective area. True-energy strata are 1\u201310, 10\u2013100, and 100\u20131000 TeV. No independent charge efficiency is inferred. Simulated kernels and fixed photons are insufficient for a calibrated absolute Galactic diffuse likelihood.",
+  "high_energy_ensemble": {
+    "conventional_soft_central": {
+      "expected_tracks_each_true_energy_decade": [
+        206.6385199852463,
+        59.96088003276719,
+        4.892471334203939
+      ],
+      "expected_tracks_1_1000_TeV": 271.49187135221746,
+      "conditional_LAT_HI_and_H2_scales": [
+        0.8475625950169527,
+        0.8475625950169527
+      ],
+      "alternative_transport_profiled_asimov_distance": 0.21630569415855588
+    },
+    "conventional_soft_lower": {
+      "expected_tracks_each_true_energy_decade": [
+        202.38234191244504,
+        58.60863467948836,
+        4.790110279590119
+      ],
+      "expected_tracks_1_1000_TeV": 265.78108687152354,
+      "conditional_LAT_HI_and_H2_scales": [
+        0.8475625950169527,
+        0.8475625950169527
+      ],
+      "alternative_transport_profiled_asimov_distance": 0.2116460164289025
+    },
+    "conventional_soft_upper": {
+      "expected_tracks_each_true_energy_decade": [
+        209.9722985846106,
+        61.09586423003732,
+        4.978333895311868
+      ],
+      "expected_tracks_1_1000_TeV": 276.0464967099598,
+      "conditional_LAT_HI_and_H2_scales": [
+        0.8475625950169527,
+        0.8475625950169527
+      ],
+      "alternative_transport_profiled_asimov_distance": 0.22009588807695588
+    },
+    "radial_soft_central": {
+      "expected_tracks_each_true_energy_decade": [
+        167.0664760641538,
+        54.93500594758606,
+        6.081599838725916
+      ],
+      "expected_tracks_1_1000_TeV": 228.08308185046576,
+      "conditional_LAT_HI_and_H2_scales": [
+        0.5690314351479488,
+        0.5690314351479488
+      ],
+      "alternative_transport_profiled_asimov_distance": 0.2356136697454717
+    },
+    "radial_soft_lower": {
+      "expected_tracks_each_true_energy_decade": [
+        163.56402281294993,
+        53.67380771752064,
+        5.95057261525835
+      ],
+      "expected_tracks_1_1000_TeV": 223.18840314572893,
+      "conditional_LAT_HI_and_H2_scales": [
+        0.5690314351479488,
+        0.5690314351479488
+      ],
+      "alternative_transport_profiled_asimov_distance": 0.2304007371663277
+    },
+    "radial_soft_upper": {
+      "expected_tracks_each_true_energy_decade": [
+        169.8172801495836,
+        55.99279323231286,
+        6.191425248996779
+      ],
+      "expected_tracks_1_1000_TeV": 232.00149863089325,
+      "conditional_LAT_HI_and_H2_scales": [
+        0.5690314351479488,
+        0.5690314351479488
+      ],
+      "alternative_transport_profiled_asimov_distance": 0.23988273870760332
+    }
+  }
+}

@@ -1,0 +1,61 @@
+\newcommand{\CycleFourAbstract}{The analysis contains 946,703 selected photons. With a common radiation and detector calculation, the released and regenerated input grids give opposing likelihood orderings before local recalibration. Four-band gas profiling reverses the recalibrated two-year contrast from -137 to +265. The observed local-calibration shift lies outside the central intervals of eight foreground-discrepancy scenarios. The gas graph reaches only chance accuracy on two held-out physical model groups. The pooled public track response reaches a three-unit conditional shape distance near 1,870 hypothesized events.}
+\newcommand{\CycleFourResults}{\subsection{Transport contrasts and observing selections}
+
+\CycleFourFigureAttribution{}\CycleFourFigureRobust{}
+
+The inherited NSIDE 64 hadronic control with individual spectral brackets gives radial-minus-conventional deviance -232.0 in the five-year SOURCE fit. Excluding the Galactic Centre gives +169.2. The west and east sectors give +569.4 and +929.4.
+
+The grouped and individually fitted nominal source terms give full-region contrasts of -231.9 and -231.5, respectively.
+
+The intermediate adaptive HERMES foreground gives a five-year contrast of +27.3.
+
+The calibrated full-region selection contrasts are PSF0 -186.2, PSF1 -88.1, PSF2 +36.6, PSF3 -15.1, PSF joint -217.3 using the inherited angular control.
+
+Transferring the calibrated conventional foreground with the stated target nuisances adds 78.4 deviance units from early to late and 55.2 in the reverse direction. The radial penalties are 99.1 and 70.0.
+
+Allowing the two gas amplitudes in four reconstructed energy bands reverses the calibrated contrast from -137.3 to +265.2 in the full fit and from -217.7 to +119.3 in the retained fit. The released and uncalibrated grid pairs preserve their opposing signs (Figure~\ref{fig:attribution}).
+
+\subsection{Nuclear calibration and foreground discrepancy}
+
+The earlier local nuclear anchors show median absolute proton flux errors of 73.9\% and 74.6\% over supported LHAASO knee measurements. The direct nuclear comparisons (Figure~\ref{fig:nuclei}) bound the extrapolation from LAT to the TeV surveys.
+
+The 6 new high-energy-injection runs give held-out DAMPE proton median absolute errors from 4.8\% to 6.3\%. Independent CALET, CREAM and air-shower results remain necessary to assess the portability of the correction.
+
+The observed recalibration shift of -2,035.1 lies outside the central 95 per cent interval of each simulated world. The broadest released combined scenario spans -1,910.0 to +71.9 with median -916.2. A fraction 2.08\% crosses the measured shift (Figure~\ref{fig:worlds}). These scenario frequencies are conditional on the perturbation prescriptions.
+
+\subsection{Graph residuals and physical-model generalization}
+
+\CycleFourFigureCoherence{}\CycleFourFigureHoldout{}
+
+Known-class simulations give a 8.63-point balanced accuracy gain from combining conventional and graph features. The paired 95 per cent interval is 7.14 to 10.06 percentage points. The independent epochs retain coherent lowest-band residual structure under both angular and gas graphs (Figure~\ref{fig:coherence}).
+
+Across held-out provenance groups the nearest-template balanced accuracy spans 50.0\% to 99.4\%. The train-only distance rule accepts the tested unknown sky in 100.0\% to 100.0\% of runs across these folds. The graph and unit-direction controls retain this population dependence (Figure~\ref{fig:holdout}).
+
+The joint gas graph assigns all released and regenerated samples to the conventional class. With the more restrictive training-family threshold, coverage spans 47.2\% to 97.2\% and the tested unknown sky is accepted in 0.0\% of the draws. Unit-direction features recover released-pair accuracy while the regenerated group retains its class collapse.
+
+\subsection{GeV--TeV consistency and conditional track response}
+
+\CycleFourFigurePhotons{}\CycleFourFigureTracks{}
+
+For the inner WCDA geometric mask the independent LAT and WCDA hadronic multipliers are 0.25 versus 2.02 for conventional diffusion and 0.23 versus 1.69 for radial diffusion. The outer sector and the KM2A geometry are shown in Figure~\ref{fig:photons}.
+
+The LAT count-space estimates in this comparison use foreground level 512. The matched geometric cuts change the LAT fit substantially and leave sensitivity to its nuisance terms.
+
+The high-energy injection scenarios give inner WCDA radial hadronic multipliers of 1.02 to 1.05 with the same mask and assumed half-correlated spectral systematics.
+
+Pooling reconstructed direction and angular uncertainty gives a maximum independent-kernel normalized L1 difference of 7.54\%. The conditional Asimov shape distance is 0.42 at 250 hypothetical signal events and reaches three units at 1,870. The fitted conditional profile peaks at zero on the tested grid.
+
+The Earth-muon flavor response gives 209.3 and 158.7 expected tracks over 1--1000 TeV under the stated LAT normalization. These are physical model forecasts. The conditional profile and the predicted counts answer different questions (Figure~\ref{fig:tracks}).
+
+At these fluxes, profiling the alternative normalization leaves conditional Asimov distances of 0.12 and 0.11.
+
+The six repropagated injection scenarios span 223.2 to 276.0 photon-normalized tracks at 1--1000 TeV.}
+\newcommand{\CycleFourFigureAtlas}{\researchfigure{source_atlas_control/lat_residual_atlas.pdf}{atlas}{Observed LAT counts, fitted expectation, exposure and signed count-space deviance on the Galactic grid.}}
+\newcommand{\CycleFourFigureNuclei}{\researchfigure{nuclei/nuclear_validation.pdf}{nuclei}{Differential proton and helium fluxes per kinetic energy per particle, with independently propagated LAT-era local anchors.}}
+\newcommand{\CycleFourFigureAttribution}{\researchfigure{foreground_profiles/controlled_attribution.pdf}{attribution}{Two-year controlled attribution and observed foreground profiling. Filled marks use the full analysis region. Open marks use the independent retained-sky likelihood.}}
+\newcommand{\CycleFourFigureRobust}{\researchfigure{figures/lat_robustness.pdf}{robust}{Signed transport contrasts across observing selections. The joint PSF likelihood uses disjoint events. The right panel uses independently fitted domains of the five-year SOURCE sample.}}
+\newcommand{\CycleFourFigureCoherence}{\researchfigure{cross_epoch_graphs/cross_epoch_graphs.pdf}{coherence}{Independent-epoch residual cross-power after separate foreground refits. Vertical scales report descriptive units of the conditional reference distribution.}}
+\newcommand{\CycleFourFigureHoldout}{\researchfigure{graph_holdout/holdout_geometry.pdf}{holdout}{Complete physical-model group holdouts after nuisance projection. Error bars show finite repeated-count uncertainty. The stricter training-family threshold rejects every realization of the tested alternate foreground.}}
+\newcommand{\CycleFourFigurePhotons}{\researchfigure{matched_intermediate_calibrated/matched_spectra.pdf}{photons}{GeV hadronic spectra inferred from the LAT count-fit amplitudes, their extrapolations to the published TeV effective energies and observed WCDA and KM2A spectra. Shading uses the six nuclear injections. Zero LAT amplitudes are absent on logarithmic axes.}}
+\newcommand{\CycleFourFigureTracks}{\researchfigure{tracks/track_photon_scenarios.pdf}{tracks}{Photon-normalized Earth-muon track scenarios by true energy and high-energy nuclear input.}}
+\newcommand{\CycleFourFigureWorlds}{\researchfigure{discrepancy/foreground_worlds.pdf}{worlds}{Two-year simulated changes in transport contrast. Each interval is conditional on its indicated reference sky and foreground perturbations.}}

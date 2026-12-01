@@ -1,0 +1,152 @@
+{
+  "case": "calibrated_radial",
+  "density_sha256": "116755e388af439d7868e6c6a17eba4ffc1a42b4d816bf704a72e0e138a558f4",
+  "molecular_nside_in_plane": 1024,
+  "atomic_nside_in_plane": 256,
+  "nside_outside_plane": 64,
+  "native_latitude_limit_deg": 26.0,
+  "energy_GeV": [
+    1.0,
+    1.77827941,
+    3.1622776602,
+    5.6234132519,
+    10.0,
+    17.7827941004,
+    31.6227766017,
+    56.234132519,
+    100.0,
+    177.827941004,
+    316.227766017,
+    562.34132519,
+    1000.0
+  ],
+  "car_deg": 0.25,
+  "car_subpixels_per_axis": 8,
+  "los_steps": 360,
+  "cache": [
+    48,
+    48,
+    24
+  ],
+  "cross_section": "AAfrag",
+  "observer_kpc": 8.3,
+  "co_ring_profile": [
+    1.8,
+    1.8,
+    1.8,
+    3.5,
+    3.5,
+    4.0,
+    4.5,
+    7.5,
+    7.5,
+    7.5,
+    8.0,
+    8.0
+  ],
+  "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+  "hermes_version": "1.1.0-no-git",
+  "molecular_maximum_fine_latitude_deg": 8.0,
+  "atomic_maximum_fine_latitude_deg": 10.0,
+  "intermediate_latitude_boundary_deg": 25.0,
+  "output": {
+    "car_file": "h2_calibrated_radial_1024.fits",
+    "car_sha256": "6dba64f2e68b4d60f25d866da9c65422a4b39ff042e92c1098f6619937f5c926",
+    "native": [
+      {
+        "energy_GeV": 1.0,
+        "finest_sha256": "9290cd328e2929204fc0e98b86e92ff54fc7ca79ec9e2e9120657a916f3a8e30",
+        "outside_sha256": "8c1d515a6661d6074fcdbd96c4959bc7c31523e07f44cd106068792758db5609",
+        "intermediate_sha256": "482c6ecc09f0ed856d67ff96199e617710faa52cfe77d2e35242ad94b587f9ab"
+      },
+      {
+        "energy_GeV": 1.77827941,
+        "finest_sha256": "4a82c1a2e133cddbcad1678e1032c0180a73aa51e4979fb4c4c4d630c7730299",
+        "outside_sha256": "cf6ac8b4832928765b91a6c98d9074946f64b8396d77972d0964c245f5404825",
+        "intermediate_sha256": "caba09647c6fc3ad7ac1921e044b86910af15899400b1d484e8b3b0e5af505f8"
+      },
+      {
+        "energy_GeV": 3.1622776602,
+        "finest_sha256": "c9dcd28f121ebd3dee0338c5168c3e5018994ef1dc803a4c5079f606f068aeff",
+        "outside_sha256": "243ecdda13037b8c84f5c5d0a8fc1a3ec7409adde4952fe7e03041f6a7407602",
+        "intermediate_sha256": "3e2c9b43633a9e43c6359df6617566753fe67991d774e1185a54647b161595a5"
+      },
+      {
+        "energy_GeV": 5.6234132519,
+        "finest_sha256": "8a886ef132cc186ad6efb4c457a734dd734bed7a5458a6b8d951722be4b03528",
+        "outside_sha256": "7f72e25b421a07fa78836f9483b1f9746c0d8db885084870e4ac665acd89fc12",
+        "intermediate_sha256": "d4b44940e806d94e0fc6b9835d26b949063f2a6f97b2a5d3b065d40212c396af"
+      },
+      {
+        "energy_GeV": 10.0,
+        "finest_sha256": "04d29615c1fd5500882496f71f63f1e27b11f97b717908b70a62538912813c8e",
+        "outside_sha256": "3970dad058e98594883f1b406239e5ad04e7b20a2a6cc2f640f4163c3fdb1d0d",
+        "intermediate_sha256": "a53e14a5213c73995077cda4ffca808c692a4b322bdc1a58845b13c24c0a26eb"
+      },
+      {
+        "energy_GeV": 17.7827941004,
+        "finest_sha256": "75a149891cdc5b5d1fbd46cef082121da0d22204b9e7bb3cd4ee071b1e805384",
+        "outside_sha256": "7307230b279ff8c4b14b0364b0002e047cf0b6e3027f5d19040cdf360c038d6a",
+        "intermediate_sha256": "8d54dae9c9c1fedc037d2fbe9f31b6d562ab09791f4e84121fbff0b2b0238af1"
+      },
+      {
+        "energy_GeV": 31.6227766017,
+        "finest_sha256": "8bad7f53a1bd2d1fdcc799547cc17eae3f27fb15a1f1e0bb188cade3d36aa983",
+        "outside_sha256": "dfd45632132b43d547512cee0296f2179ecd04e61b4f391a34915d03cc399c04",
+        "intermediate_sha256": "c0ae2607243da7067e97a0952df54c17da0124083f9c7857928b668f790665bc"
+      },
+      {
+        "energy_GeV": 56.234132519,
+        "finest_sha256": "156d4020021730a1710bafe37a7681333eff533a718b8437831ef730f9239d1f",
+        "outside_sha256": "72f7776c284341ee6acbb0b96d8be7c0ba861c14c10ed6ad9ead3692fb72e005",
+        "intermediate_sha256": "712ead9627c0b74ce95468f7a6a819f83fbfc01250ac3fef22256dd7e54c52ee"
+      },
+      {
+        "energy_GeV": 100.0,
+        "finest_sha256": "049abf7b8c7f08412b423e9b1b93b497fce7121a43d17026c4528b02653083b8",
+        "outside_sha256": "af45c812787915798f69806f3062719f878c984ac2b77fb2fbe9e8f6012081ed",
+        "intermediate_sha256": "f50bde01f270f4a78c4c0aa3f169a5925e8100e45cff392b035637d6e0a1c7d6"
+      },
+      {
+        "energy_GeV": 177.827941004,
+        "finest_sha256": "cd28f566e126d45006e92b3b0aaf61e292594e3e2b10d2fd269b0c26a1db2629",
+        "outside_sha256": "3aca51c93197a0b69fe220dba5a188b8dd5f135d0f6f5aa4f38bc0bd9962b23a",
+        "intermediate_sha256": "c4d257d4d637d64c5c0b362fcf9d167251360a52982b2c50235d1b15adcb8edf"
+      },
+      {
+        "energy_GeV": 316.227766017,
+        "finest_sha256": "ceb7f1b978c07ee7366bd1693c3baf357a44d31bd92b2bf475a8291dd9ab8595",
+        "outside_sha256": "3e25cefa852694c58a6415aaaadccfd136ae7c22c031d67faa605381a0e8ee5d",
+        "intermediate_sha256": "79323d05559ede8dcb2fd2b878689293dbe8a9ecfa01520013394c1689aaf963"
+      },
+      {
+        "energy_GeV": 562.34132519,
+        "finest_sha256": "5983f2b492b906ab3fb1a9d7d85fc253becb090aefd14a545383675883c177c5",
+        "outside_sha256": "8a83dc2f4569da8da269c07f3006fb01da02f943a7f059e88af1107bb0495a5b",
+        "intermediate_sha256": "d9562e6e4747a0dfe2fd4ded5c824375441f9edc68a34790c25c92f5f603a6ef"
+      },
+      {
+        "energy_GeV": 1000.0,
+        "finest_sha256": "6e2848da0efeb70e67bef91a3bd6fc7848be0e18bf07ccd7aede825cdbeb8ced",
+        "outside_sha256": "ec0825edd7cfe122db3155539ebe09f051c1268afc9fac54a26d3142ad7b5081",
+        "intermediate_sha256": "80315b9ca4c6d753c3b139d736ac878f5fd0b99a1e97774269d3e3b29084170e"
+      }
+    ],
+    "actual_high_resolution_nside": 1024,
+    "integrated_differential_flux_cm2_s_MeV": [
+      1.747898889812239e-08,
+      5.769665920388913e-09,
+      1.5066616178190461e-09,
+      3.6939696631585515e-10,
+      8.281205484016167e-11,
+      1.7803190613698298e-11,
+      3.802169871714144e-12,
+      8.284045296132107e-13,
+      1.861890472973805e-13,
+      4.2737595177569075e-14,
+      9.90287670606425e-15,
+      2.2889948232930798e-15,
+      5.248487232566924e-16
+    ]
+  }
+}

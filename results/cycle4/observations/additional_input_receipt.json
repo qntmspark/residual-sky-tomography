@@ -1,0 +1,91 @@
+{
+  "nuclear": [
+    {
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/calet/data/ccal/calsp/ccal_proton_flux_211231.fits.gz",
+      "file": "calet_proton.fits.gz",
+      "bytes": 3764,
+      "sha256": "98dcb5d290b90b663b31580aaa998afbf103a706c709d8df5c897b9a6357d18c",
+      "md5": "bba7292b70417a0b98ae0cd42e5db838",
+      "normalized_numeric_tables_sha256": {
+        "proton": "1a22940c131acd249a41d9c2d77e297c851369e936ce038375970623dfb8501d"
+      }
+    },
+    {
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/calet/data/ccal/calsp/ccal_helium_flux_220430.fits.gz",
+      "file": "calet_helium.fits.gz",
+      "bytes": 3467,
+      "sha256": "fab73f62b7668acec79f6e40bc91e6ced6e6e56140d04fa68c24478f06f32ca9",
+      "md5": "ae6e09a6386a392ac07a0d689f38be8b",
+      "normalized_numeric_tables_sha256": {
+        "helium": "f849b40e5c460309b63f26a51754cd3faed12fe9c101d75145310741fa888567"
+      }
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868675/",
+      "file": "dampe_proton.html",
+      "bytes": 330076,
+      "sha256": "d9ba12be491ac46c029c20782fc469a5942544e9695d754b9dd70d91b13ce848",
+      "md5": "3b754ff62579c19173b1776eaa1d3b87",
+      "normalized_numeric_tables_sha256": {
+        "proton": "33a3596bae56f7f1d4d5f2d4cf64daf1e5b777cd07bbdaaf9627578bc982c5ab"
+      }
+    },
+    {
+      "url": "https://arxiv.org/html/2105.09073v2",
+      "file": "dampe_helium.html",
+      "bytes": 299146,
+      "sha256": "ee88bf79c34b4a1a8f1f8927ec5fcf846c1cbfdd675a71934fd05b3bdeb4e263",
+      "md5": "5430b549ee2251caae144a18a3a5274a",
+      "normalized_numeric_tables_sha256": {
+        "helium": "4364b590721775be0b0791cc6f407b52884bfdf877a6e51633c5749b9ab54f25"
+      }
+    },
+    {
+      "url": "https://arxiv.org/html/1704.02512",
+      "file": "cream3.html",
+      "bytes": 169196,
+      "sha256": "def86ff16e858f4c2b8f252bea1fecaaabae58bc82975327a38f0b9684b952a2",
+      "md5": "7135091483a9f6b5806c6793db21bd7c",
+      "normalized_numeric_tables_sha256": {
+        "proton": "dd70d08a82a3e0b29750eea8ebeddb097d65b342128882b86ad631191e18c812",
+        "helium": "b165dfb96ea4e63e1de1a2d6dd8a1048564971c536eac747aa2cff1aec2f0847"
+      }
+    },
+    {
+      "url": "https://arxiv.org/html/2505.14447v2",
+      "file": "lhaaso_knee_p.html",
+      "bytes": 446913,
+      "sha256": "5c13811ce67b0d6bfb4d703b5324b46de9fbc12febeaf02355ee42e31b88a203",
+      "md5": "e8456a6b5ddd0eb512c91699e630a83a",
+      "normalized_numeric_tables_sha256": {
+        "proton": "9d9632c64540202792794c4541daf804cba1f0a880a0e54228815c8b328e7b1c"
+      }
+    },
+    {
+      "url": "https://arxiv.org/html/2511.05013v2",
+      "file": "lhaaso_knee_he.html",
+      "bytes": 675504,
+      "sha256": "6ff06c1f76f4960709b34fc38c4138ffb688b1080d107e9208b30b358c084d25",
+      "md5": "8ba781a85ebf2cf6f4900541a4182abe",
+      "normalized_numeric_tables_sha256": {
+        "helium": "c49f90398bb84a74a08282af44b3cea5a59276f6d850622006678a5a1fb9b555"
+      }
+    }
+  ],
+  "photon": [
+    {
+      "url": "https://arxiv.org/src/2411.16021v4",
+      "file": "wcda-source",
+      "bytes": 1102285,
+      "sha256": "04c9548d7486ec7072827ff5a4026f758ed3364a675e87a066223da0f98860a8",
+      "md5": "268dd9d2360324f86df8cb5110705ab1"
+    },
+    {
+      "url": "https://arxiv.org/src/2305.05372v2",
+      "file": "km2a-source-v2.tar.gz",
+      "bytes": 3760335,
+      "sha256": "9dbb374e16f14a6c925f4402a149cd2d30e3694a7650cad7ad591b3127366ce1",
+      "md5": "7e5b3482a422c055b1a51699bf25a501"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "case": "original_base",
+  "density_sha256": "35decd22dc4fdab8a986e959f321e9c4eafc1cf0dbb5d285f18b0c5287291393",
+  "molecular_nside_in_plane": 1024,
+  "atomic_nside_in_plane": 256,
+  "nside_outside_plane": 64,
+  "native_latitude_limit_deg": 26.0,
+  "energy_GeV": [
+    1.0,
+    1.77827941,
+    3.1622776602,
+    5.6234132519,
+    10.0,
+    17.7827941004,
+    31.6227766017,
+    56.234132519,
+    100.0,
+    177.827941004,
+    316.227766017,
+    562.34132519,
+    1000.0
+  ],
+  "car_deg": 0.25,
+  "car_subpixels_per_axis": 8,
+  "los_steps": 360,
+  "cache": [
+    48,
+    48,
+    24
+  ],
+  "cross_section": "AAfrag",
+  "observer_kpc": 8.3,
+  "co_ring_profile": [
+    1.8,
+    1.8,
+    1.8,
+    3.5,
+    3.5,
+    4.0,
+    4.5,
+    7.5,
+    7.5,
+    7.5,
+    8.0,
+    8.0
+  ],
+  "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+  "hermes_version": "1.1.0-no-git",
+  "molecular_maximum_fine_latitude_deg": 8.0,
+  "atomic_maximum_fine_latitude_deg": 10.0,
+  "intermediate_latitude_boundary_deg": 25.0,
+  "output": {
+    "car_file": "hi_original_base_1024.fits",
+    "car_sha256": "599f5c6ba0186764887530952a0d13488467b3f1057d9ab8f20056ffabad3f0f",
+    "native": [
+      {
+        "energy_GeV": 1.0,
+        "finest_sha256": "15339b1a21d628c7c43c89b027dc2ab255f43bc0b344ee6e45a3b3c588b5cf71",
+        "outside_sha256": "4fe22827109a1fcc81a11f9d1857ffe3fc13c2eba483e09218f1a9a4f6b13ff5",
+        "intermediate_sha256": "0f2636190a2727719bc93d2375c770d58e3b107f2259909a69f656cb6295663f"
+      },
+      {
+        "energy_GeV": 1.77827941,
+        "finest_sha256": "8d5644ae159e9690db74f1aa8dd6a4f1e20d50b1fe0080a38a5c39b652cafa06",
+        "outside_sha256": "ec09f8a529ac0a7147c660145132523f70d0139c15e56fda69b2d403e086c06c",
+        "intermediate_sha256": "2c9092221a51316ba412af0fdc7d84312c7abe74b83367dc645270acea33a1b7"
+      },
+      {
+        "energy_GeV": 3.1622776602,
+        "finest_sha256": "a41be07804c44ce8472dfec268ba24ec2a0e6362fee551a198271ed97be105af",
+        "outside_sha256": "e871ca7e5e384ec4e2fed5494234c6a11a6af48b59d7b764172b0980dabc2944",
+        "intermediate_sha256": "894274307265a139505b5ecde0fe66fd2fe0a44b10ad070330ac3f4b8c5cb94b"
+      },
+      {
+        "energy_GeV": 5.6234132519,
+        "finest_sha256": "2144d860e48079585765833f1cca385239a01deb365de8e548e93001bc40da7c",
+        "outside_sha256": "aa2e2d392411b171f69c1722144d01158543fa20cf63e336e4d0a6a9e12a7460",
+        "intermediate_sha256": "fabd24c3a293e79024426199daca3ac6c719af94f2a2900436e705534d700775"
+      },
+      {
+        "energy_GeV": 10.0,
+        "finest_sha256": "f2bc79b689cb8f3019fd8361c3630f29555556d3c57bc7234508ab3a9ba4e572",
+        "outside_sha256": "0e5ebf8e96c94cd1477c4ac9e05e8161dbc9f0b4200f2fe185d278fd2b305b80",
+        "intermediate_sha256": "c352f3a230851816b64d05e96598acc0c250668d900d30dac13af7c5d53aa579"
+      },
+      {
+        "energy_GeV": 17.7827941004,
+        "finest_sha256": "5ed6ce6e1d509fb8e6f08d01ef12f7a52f2512dc682d0cbd811e960f7f1bbe47",
+        "outside_sha256": "d55011d5cea4a046ca5cd6635de01501091db63a1b5dd4d52fd35bb804e40d9a",
+        "intermediate_sha256": "d70c44a8400dbcab7b5dc3843e2b7d4fcbd75bd1546523217447e66b53c9c1b9"
+      },
+      {
+        "energy_GeV": 31.6227766017,
+        "finest_sha256": "527f84098bb89a07beff14c79638d4d7f4cd8554f2331b4d70e3e3ae7ae650ba",
+        "outside_sha256": "079f13c85a7d6a75cb852ad40bce6faacc73de728aaed9fa945fb53324d25b41",
+        "intermediate_sha256": "4c7e6bb4bf85a9e4fcc9fc599074ba74b6994b64435d96b01d0b48e37fcedbe4"
+      },
+      {
+        "energy_GeV": 56.234132519,
+        "finest_sha256": "2cc4140878c2dce5d81bc44ba293b57a5e5b942a9114b8c8f7d2f65cc025ed6c",
+        "outside_sha256": "47b7407161b4de4ce42a38b03843046898d8a2e395a5f7db6e90275e8a1d365d",
+        "intermediate_sha256": "efa90eab50f6bbffbae6ab6499e989a47687d0fa1c84023092c42333efad7744"
+      },
+      {
+        "energy_GeV": 100.0,
+        "finest_sha256": "a946cc74fdf620693b31c166b8a6e03aa7f4c81ec206798ccc83c6e67c5dddac",
+        "outside_sha256": "34dae41211429b50ae6d2bb5595b5faf1ebb400c6954b0e4399be96eccc36062",
+        "intermediate_sha256": "fdbedb90482f5a7cfb9127a2cfc8d00366bf55f7c909b8b08f6d450ba8ece9ab"
+      },
+      {
+        "energy_GeV": 177.827941004,
+        "finest_sha256": "156591e96ae798a99dcd0c88e3d21bf2e5dbf1a46fc289097fe3efe3ec8f54b0",
+        "outside_sha256": "4116c5862cc6f429082a55fcef8be232849b053c1a4a6b63a4c2779bc5c24d70",
+        "intermediate_sha256": "2a8a087e6cab604b95583acc6c8297e9a5cd5be27f704d1337b3974ada71de3b"
+      },
+      {
+        "energy_GeV": 316.227766017,
+        "finest_sha256": "0ba69d0e3cebe567109e802264e23fc1eb96339ef71034c603c7ea90d3b9c083",
+        "outside_sha256": "2af6da1ddf118c9bd09e7ec1e5145840482821d3f373be7be947cccde652724f",
+        "intermediate_sha256": "bf8d0a25479a97eb99f635db0affa63550869cca4e0f5f09edc7aaa5b80fc3d2"
+      },
+      {
+        "energy_GeV": 562.34132519,
+        "finest_sha256": "2cf91f19584470cd5bcff593e8a114dd47e0b6182536a01555c28a6c01e528ff",
+        "outside_sha256": "bcbee74468f7fd6f11b75003d84ede3baba13bd677ac645c1ec48bb1ce8727f8",
+        "intermediate_sha256": "aa841e563c400dd16d868087cb365e4e5ffa427a6a63209f73d48e4f8dc41072"
+      },
+      {
+        "energy_GeV": 1000.0,
+        "finest_sha256": "ec6f2e117bfa67b24ac51a6b6b4109751097b51f2f66cf11e48caa2f99c28dae",
+        "outside_sha256": "cf534b65a886919698ddd292b5ee092aa310a5f3b9d54e2876e263e2434fa922",
+        "intermediate_sha256": "91264b3c9a4d80056982861db1a3c14815227fdcdcbdbfca6dc6f62e25280657"
+      }
+    ],
+    "actual_high_resolution_nside": 256,
+    "integrated_differential_flux_cm2_s_MeV": [
+      1.2310763378217702e-08,
+      4.063320533676752e-09,
+      1.0564754517668847e-09,
+      2.561625383054826e-10,
+      5.648746844717975e-11,
+      1.1909652254419644e-11,
+      2.4893398853517125e-12,
+      5.301232773825431e-13,
+      1.1636086938795405e-13,
+      2.6061255079805946e-14,
+      5.887214881501613e-15,
+      1.3254836230885223e-15,
+      2.9590095281363913e-16
+    ]
+  }
+}

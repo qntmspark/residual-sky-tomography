@@ -1,0 +1,142 @@
+{
+  "baseline_repository_commit": "92941e9333fc7c839618d462efa2030ac0c040a8",
+  "full_sky_LAT_week_ledgers": [
+    "data/manifests/lat_weeks_010_061.json",
+    "data/manifests/lat_weeks_062_113.json",
+    "data/manifests/lat_weeks_114_269.json",
+    "data/manifests/lat_weeks_270_271.json"
+  ],
+  "additional_nuclear_data": [
+    {
+      "file": "calet_proton.fits.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/calet/data/ccal/calsp/ccal_proton_flux_211231.fits.gz",
+      "sha256": "98dcb5d290b90b663b31580aaa998afbf103a706c709d8df5c897b9a6357d18c",
+      "normalized_numeric_tables_sha256": {
+        "proton": "1a22940c131acd249a41d9c2d77e297c851369e936ce038375970623dfb8501d"
+      }
+    },
+    {
+      "file": "calet_helium.fits.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/calet/data/ccal/calsp/ccal_helium_flux_220430.fits.gz",
+      "sha256": "fab73f62b7668acec79f6e40bc91e6ced6e6e56140d04fa68c24478f06f32ca9",
+      "normalized_numeric_tables_sha256": {
+        "helium": "f849b40e5c460309b63f26a51754cd3faed12fe9c101d75145310741fa888567"
+      }
+    },
+    {
+      "file": "dampe_proton.html",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868675/",
+      "sha256": "d9ba12be491ac46c029c20782fc469a5942544e9695d754b9dd70d91b13ce848",
+      "normalized_numeric_tables_sha256": {
+        "proton": "33a3596bae56f7f1d4d5f2d4cf64daf1e5b777cd07bbdaaf9627578bc982c5ab"
+      }
+    },
+    {
+      "file": "dampe_helium.html",
+      "url": "https://arxiv.org/html/2105.09073v2",
+      "sha256": "ee88bf79c34b4a1a8f1f8927ec5fcf846c1cbfdd675a71934fd05b3bdeb4e263",
+      "normalized_numeric_tables_sha256": {
+        "helium": "4364b590721775be0b0791cc6f407b52884bfdf877a6e51633c5749b9ab54f25"
+      }
+    },
+    {
+      "file": "cream3.html",
+      "url": "https://arxiv.org/html/1704.02512",
+      "sha256": "def86ff16e858f4c2b8f252bea1fecaaabae58bc82975327a38f0b9684b952a2",
+      "normalized_numeric_tables_sha256": {
+        "proton": "dd70d08a82a3e0b29750eea8ebeddb097d65b342128882b86ad631191e18c812",
+        "helium": "b165dfb96ea4e63e1de1a2d6dd8a1048564971c536eac747aa2cff1aec2f0847"
+      }
+    },
+    {
+      "file": "lhaaso_knee_p.html",
+      "url": "https://arxiv.org/html/2505.14447v2",
+      "sha256": "5c13811ce67b0d6bfb4d703b5324b46de9fbc12febeaf02355ee42e31b88a203",
+      "normalized_numeric_tables_sha256": {
+        "proton": "9d9632c64540202792794c4541daf804cba1f0a880a0e54228815c8b328e7b1c"
+      }
+    },
+    {
+      "file": "lhaaso_knee_he.html",
+      "url": "https://arxiv.org/html/2511.05013v2",
+      "sha256": "6ff06c1f76f4960709b34fc38c4138ffb688b1080d107e9208b30b358c084d25",
+      "normalized_numeric_tables_sha256": {
+        "helium": "c49f90398bb84a74a08282af44b3cea5a59276f6d850622006678a5a1fb9b555"
+      }
+    }
+  ],
+  "additional_photon_data": {
+    "WCDA source release": {
+      "url": "https://arxiv.org/src/2411.16021v4",
+      "cache_path": "public archive/lhaaso/wcda-source",
+      "sha256": "04c9548d7486ec7072827ff5a4026f758ed3364a675e87a066223da0f98860a8"
+    },
+    "KM2A source release": {
+      "url": "https://arxiv.org/src/2305.05372v2",
+      "cache_path": "cycle3/lhaaso/km2a-source-v2.tar.gz",
+      "sha256": "9dbb374e16f14a6c925f4402a149cd2d30e3694a7650cad7ad591b3127366ce1"
+    }
+  },
+  "observational_inputs": {
+    "inner": {
+      "longitude_centre_deg": 70,
+      "selected_events": 653346,
+      "energy_range_GeV": [
+        3.16227766,
+        316.22776600000003
+      ],
+      "observation_period": [
+        10,
+        271
+      ],
+      "selection": "P8R3_SOURCE_V3",
+      "source_history": "Weeks 10\u2013271, all directions",
+      "identical_counts_livetime_exposure_gti_rows": 28297,
+      "sha256": {
+        "counts.fits": "57d7cb3bcaf0cf563ecfd692c554db5e6a22c4819918699f64f818b9d6bfc919",
+        "exposure.fits": "a308bfee39dd29742b7f07b1a86ca526cd8bda12f8aaae0d6bade033fcda1947",
+        "livetime.fits": "46e21072b295c9b929562cb6374f552bfcc05b6d343ed42355e21cfb4d1fff1c"
+      }
+    },
+    "outer": {
+      "longitude_centre_deg": 180,
+      "selected_events": 343217,
+      "energy_range_GeV": [
+        3.16227766,
+        316.22776600000003
+      ],
+      "observation_period": [
+        10,
+        271
+      ],
+      "selection": "P8R3_SOURCE_V3",
+      "source_history": "Weeks 10\u2013271, all directions",
+      "identical_counts_livetime_exposure_gti_rows": 28297,
+      "sha256": {
+        "counts.fits": "cfc16f6fcada0d3f28b5af3f6972da0a11a1fd7a1379f1f7e9b25b6a775b5f1b",
+        "exposure.fits": "a308bfee39dd29742b7f07b1a86ca526cd8bda12f8aaae0d6bade033fcda1947",
+        "livetime.fits": "46e21072b295c9b929562cb6374f552bfcc05b6d343ed42355e21cfb4d1fff1c"
+      }
+    }
+  },
+  "pinned_software": {
+    "Fermitools": "2.5.1",
+    "HERMES": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+    "HERMES_patches": [
+      "configs/propagation/hermes_dragon2d_grid_origin.patch",
+      "configs/propagation/hermes_dragon2d_radial_bound.patch",
+      "configs/propagation/hermes_dragon2d_validated_anchor.patch"
+    ],
+    "DRAGON2": "cd588707fe03c76f19bda1b8092e136dcbe3fe90",
+    "Flavor_yields": "aafragpy==2.0.3",
+    "Research_Python": "3.12.16",
+    "Python_direct_dependencies": "requirements-lock.txt"
+  },
+  "inherited_archive_manifests": [
+    "data/manifests/cycle2-propagation-inputs.json",
+    "data/manifests/dr2-downloads.json",
+    "data/manifests/fermi-downloads.json",
+    "data/manifests/hermes-downloads.json",
+    "data/manifests/cycle3-derived-products.json"
+  ]
+}

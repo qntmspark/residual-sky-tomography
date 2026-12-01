@@ -37,7 +37,7 @@ def cross_values(residuals, ops):
     return np.vstack((mean, cross))
 
 
-def run(early, late, graphs, out, draws):
+def run(early, late, graphs, out, draws, families=FAMILIES):
     rng = np.random.default_rng(290621)
     out.mkdir(parents=True, exist_ok=True)
     result = {"draws": draws, "seed": 290621, "observables": ["pixel_product", *OPERATORS], "models": {},
@@ -46,7 +46,7 @@ def run(early, late, graphs, out, draws):
                        "both gas spectra vary in four bands. Results are descriptive and conditioned on "
                        "two fixed physical families and one common source mask."}
     fig, axes = plt.subplots(1, 2, figsize=(8.7, 3.55), layout="constrained")
-    for ax, family in zip(axes, FAMILIES):
+    for ax, family in zip(axes, families):
         epochs = [epoch_fit(path / f"{family}_full.fits") for path in (early, late)]
         np.testing.assert_array_equal(epochs[0][-2], epochs[1][-2])
         names, bank = graph_bank(graphs, {"retained": epochs[0][-2]})
@@ -86,5 +86,6 @@ if __name__ == "__main__":
     for name in ("early", "late", "graphs", "out"):
         parser.add_argument(f"--{name}", type=Path, required=True)
     parser.add_argument("--draws", type=int, default=192)
+    parser.add_argument("--families", nargs=2, default=FAMILIES)
     args = parser.parse_args()
-    run(args.early, args.late, args.graphs, args.out, args.draws)
+    run(args.early, args.late, args.graphs, args.out, args.draws, args.families)

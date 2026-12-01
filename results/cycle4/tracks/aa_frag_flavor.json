@@ -1,0 +1,106 @@
+{
+  "mixing_reference": "https://arxiv.org/abs/2410.05380",
+  "oscillation_parameters": {
+    "sin2_theta12": 0.307,
+    "sin2_theta23": 0.561,
+    "sin2_theta13": 0.02195,
+    "delta_cp_deg": 177.0
+  },
+  "averaged_probabilities": [
+    [
+      0.5500361348726449,
+      0.17608682957622435,
+      0.27387703555113063
+    ],
+    [
+      0.17608682957622435,
+      0.44794866013788487,
+      0.37596451028589056
+    ],
+    [
+      0.27387703555113063,
+      0.37596451028589056,
+      0.35015845416297886
+    ]
+  ],
+  "source_cross_sections": "aafragpy==2.0.3 with explicit electron and muon flavors and both charges",
+  "source_shape": [
+    1024,
+    768,
+    6
+  ],
+  "legacy_sha256": "10a858b1864a63201288016a83ad56e4ae777f01cd945f4dafa669498c25ece3",
+  "generated_sha256": "f38e55ca75c7a38b9e67c45c8a51e89d51237f9a07e0627064dc153465cc46d9",
+  "diagnostics": {
+    "p-p": {
+      "legacy_to_flavor_sum_p10_p50_p90": [
+        1.0054867329551487,
+        1.0235856958292098,
+        1.1707318589062345
+      ],
+      "earth_muon_fraction_p10_p50_p90": [
+        0.35808182081020634,
+        0.3607729908092101,
+        0.36413612053033656
+      ],
+      "earth_muon_antineutrino_fraction_p10_p50_p90": [
+        0.48537345173120533,
+        0.49472359081741124,
+        0.49851868622312057
+      ]
+    },
+    "p-He": {
+      "legacy_to_flavor_sum_p10_p50_p90": [
+        1.0063465853922904,
+        1.0265199558770925,
+        1.178224094301582
+      ],
+      "earth_muon_fraction_p10_p50_p90": [
+        0.3583160351959628,
+        0.36093905602700405,
+        0.3641274057251259
+      ],
+      "earth_muon_antineutrino_fraction_p10_p50_p90": [
+        0.48634089784045625,
+        0.4951251532308521,
+        0.49862728995025496
+      ]
+    },
+    "He-p": {
+      "legacy_to_flavor_sum_p10_p50_p90": [
+        1.0051561443126804,
+        1.0231516603780793,
+        1.171079602853987
+      ],
+      "earth_muon_fraction_p10_p50_p90": [
+        0.35803270310328417,
+        0.3606866138568383,
+        0.36345188254291694
+      ],
+      "earth_muon_antineutrino_fraction_p10_p50_p90": [
+        0.4838912431683319,
+        0.49846982090120623,
+        0.5007283281466975
+      ]
+    },
+    "He-He": {
+      "legacy_to_flavor_sum_p10_p50_p90": [
+        1.0060886836052518,
+        1.0259974871001223,
+        1.1775160619517215
+      ],
+      "earth_muon_fraction_p10_p50_p90": [
+        0.358259674351152,
+        0.36084978254176586,
+        0.36344703586839117
+      ],
+      "earth_muon_antineutrino_fraction_p10_p50_p90": [
+        0.4834927847880593,
+        0.49896829532007436,
+        0.50063056219424
+      ]
+    }
+  },
+  "scope": "Controlled comparison of the legacy convention to the sum of four resolved flavors and charges. Oscillations use the averaged vacuum law. The generated file combines muon neutrinos and antineutrinos, with no separation in the public track area.",
+  "generated_payload_sha256": "c73f777035ea6cb55f9768583348d5068095c81aad31227ac08c974733620df6"
+}

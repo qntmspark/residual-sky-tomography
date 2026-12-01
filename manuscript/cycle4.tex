@@ -1,0 +1,121 @@
+\documentclass[fleqn,usenatbib]{mnras}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\hypersetup{hypertexnames=false}
+\graphicspath{{../results/cycle4/}{../results/cycle3/}{../results/cycle2/}}
+\title[Foreground calibration and Galactic transport]{Residual-sky tomography of Galactic emission: foreground calibration and the limits of cosmic-ray transport inference}
+\author[R. Shah]{Rihaan Shah\thanks{E-mail: \href{mailto:rihaan2901@gmail.com}{rihaan2901@gmail.com}. ORCID: \href{https://orcid.org/0009-0001-4672-5483}{0009-0001-4672-5483}.}\\Unaffiliated}
+\date{}
+\pubyear{2026}
+\newcommand{\researchfigure}[3]{%
+\begin{figure*}\centering\includegraphics[width=\textwidth]{#1}
+\caption{#3}\label{fig:#2}\end{figure*}}
+\begin{document}
+\raggedbottom
+\maketitle
+\input{cycle4_values}
+\begin{abstract}
+Galactic cosmic-ray transport and foreground modelling both change the diffuse gamma-ray sky. Using a five-year Pass~8 Fermi Large Area Telescope archive, we test how controlled changes to the cosmic-ray grids, gas conversion and radiation prescription affect the comparison of conventional and radius-dependent diffusion. \CycleFourAbstract{}
+\end{abstract}
+\begin{keywords}
+cosmic rays -- gamma-rays: diffuse background -- neutrinos -- Galaxy: general -- methods: statistical
+\end{keywords}
+
+\section{Introduction}
+
+The physical information in Galactic diffuse emission depends on which spatial and spectral differences survive the observing instrument and nuisance fit. In the GeV range, neutral-pion decay follows cosmic-ray nuclei and atomic and molecular gas, while inverse-Compton and bremsstrahlung emission depends on the electron and positron distribution \citep{AckermannDiffuse,AckermannIEM,Hermes}. Fermi-LAT detects this emission with high statistics \citep{Atwood,PassEight}. Near and above a TeV, LHAASO measures diffuse emission across large sectors of the plane, and measurements at higher energies constrain the rapidly changing cosmic-ray spectrum \citep{LHAASOWC,LHAASOKM,Tibet,CaoKnee,CaoHe}. The IceCube Galactic-plane measurement supplies an independent hadronic probe \citep{IceCubePlane}. A newer 12-year analysis combines event morphologies and reports $5.7\sigma$ Galactic-plane emission under its predefined global test \citep{IceCubePlane2026}.
+
+A radial diffusion law modifies the energy dependence of the cosmic-ray sea across the disc \citep{Evoli,Gaggero,PeVFrontier}. In an angular gamma-ray image its signature covaries with gas-ring columns, the CO conversion, particle injection, the lepton foreground, and the source population \citep{Dame,AckermannIEM,CRSea}. Local AMS-02 and Voyager spectra constrain the particle model near the Sun \citep{AMSProton,AMSHelium,AMSBC,Voyager}. Direct observations above a TeV reveal additional spectral structure in proton and helium fluxes \citep{DampeP,DampeHe,CaletP,CaletHe,Cream}. The conversion of a GeV photon normalization into a multi-TeV signal consequently depends on the extrapolation of the nuclear population.
+
+\citet{Roberts2026} jointly model LHAASO photons and IceCube's measured Galactic-plane neutrinos with diffuse emission, unresolved TeV halos and neutrino sources. Their inference about source populations conditions on that joint template analysis. \citet{Ouyang2026} constrain neutrino emission associated with catalogued WCDA sources through a separate track stacking analysis. \citet{HAWCIce2026} derive a spatial template from HAWC observations of the Galactic Centre and search 12 years of IceCube tracks, reporting a limit approximately twelve times their reference gamma-ray-derived neutrino flux. Other studies use LHAASO spectra to test the emission of the cosmic-ray sea or model unresolved pulsar-wind nebulae and vary the infrared radiation field \citep{CRSea,Das2026}. Our primary observable is the change in the \emph{same} GeV count likelihood as individual foreground inputs are replaced. We use graph diagnostics to examine residual repeatability and physical-model generalization. We compare GeV and TeV intensities in common Galactic sectors and ask which foreground differences a separate public track response can resolve after conditioning.
+
+\section{Controlled production analysis}
+
+\subsection{Particle grids, gas and angular integration}
+
+We compare released grids, independently regenerated grids, and regenerated grids recalibrated against local nuclei. The conventional and radial labels distinguish the diffusion prescriptions in each pair. Within each grid source we hold the LAT response, shared lepton foreground, atomic gas data and radial CO conversion fixed. A separate factorial study varies the CO conversion and permits common or family-specific lepton templates. The controlled grid substitution can still change injection or spatial source assumptions. We therefore report a deviance contrast for each pair conditional on its physical implementation.
+
+The HERMES \citep{Hermes} calculation uses AAfrag nuclear reactions \citep{AAfrag}, both protons and helium, an observer radius of 8.3 kpc, 360 line-of-sight steps, and a $48\times48\times24$ emissivity cache. The finest angular calculation covers the plane; the outer angular bands share the intermediate or coarser grid. Atomic H\,\textsc{i} and molecular H$_2$ use separate refinement levels. Before fitting, we require per-component relative $L^1$ and broad-band prediction shifts below two per cent. We additionally require the full pair contrast to agree in sign after refinement and drift by at most 25 deviance units and ten per cent of its final absolute magnitude. We report both full-region and source-retained criteria. A passed component count tolerance alone can coexist with a material shift in fitted likelihood.
+
+HERMES reads tabulated cylindrical DRAGON2 densities. Manufactured analytic fields and a runtime-data anchor validate the corrected grid origin and radial-domain check. This implementation test pertains to its pinned reader. The code generation provenance of released sky maps is a separate question. Appendix~\ref{sec:verify} describes the fixture and the boundary convention.
+
+\subsection{LAT data and source nuisance fits}
+
+We select 946,703 photons in reconstruction energies 3.16--316 GeV from 7 August 2008 through 15 August 2013. The principal footprint spans $|l|<90^\circ$ and $|b|<12^\circ$ in one-degree Galactic pixels. P8R3 IRFs, empirically matched isotropic spectra, good-time intervals, exposure, the LAT energy dispersion and the version-matched 4FGL-DR4 extended templates are applied with Fermitools 2.5.1 \citep{PassEight,FermiCatalog,Fermitools}. FRONT+BACK and each of the four SOURCE PSF partitions use their own folded count predictions. The joint PSF fit shares the physical components and source amplitudes, with independent isotropic amplitudes. CLEAN overlaps SOURCE and supplies a robustness check. We also compare the two disjoint epochs, three longitude sectors, an off-plane control, the Galactic Centre exclusion and the common source mask.
+
+The fitted counts satisfy $Y_i\sim\mathrm{Poisson}(\mu_i)$, with
+\begin{equation}
+ \begin{aligned}
+ \mu_i &= \sum_j x_{ij}\,a_j,\qquad a_j\geq 0,\\
+ D &= 2\sum_i\left[\mu_i-Y_i+Y_i\log(Y_i/\mu_i)\right].
+ \end{aligned}
+\end{equation}
+Here $x_{ij}$ is the detector prediction from a unit-amplitude component. Eight influential point sources are folded individually and fitted in the principal model. For supported spectral shapes, two nearby slopes supply a positive-mixture bracket. The remaining catalog counts and extended sources are fitted as distinct groups. An epoch transfer fixes the physical coefficients from the training epoch while profiling the target epoch's named sources and isotropic term on its own response.
+
+The shared source-exclusion mask comes from one reference model and precedes comparisons. Independent masked fits optimize the likelihood on the retained pixels. A comparison with the full fit restricted after optimization measures the consequence of refitting. Excluded pixels predicted from a masked fit provide an extrapolation check. The signed contrast is $D_{\rm radial}-D_{\rm conventional}$. Its magnitudes describe these nonnested likelihood comparisons, with no chi-square conversion to a detection significance.
+Figure~\ref{fig:atlas} shows the observed and fitted count fields.
+\CycleFourFigureAtlas{}
+
+\subsection{Physical and foreground sensitivity}
+
+Our first local nuclear calibration uses AMS-02 above 50 GV and a bounded grammage correction informed by B/C. Every third ordered primary bin was held out. Voyager constrains the low-energy continuation. The high-energy follow-up compares local DRAGON2 fluxes per kinetic energy per particle with the published characteristic energies from DAMPE, CALET, CREAM-III and LHAASO. We keep experiments separated because their systematic errors are correlated within instruments and their energy conventions differ. The high-energy recalibration scenarios perturb injection above 1 TeV, train on specified DAMPE bins, and reserve the other experiments for validation. The refined particle grids still have a local positron discrepancy of approximately 83 per cent \citep{AMSPos}. The LAT likelihood therefore retains independent inverse-Compton and bremsstrahlung amplitudes and tests positive mixtures of alternate folded foreground shapes. These observed-profile sensitivity results condition on the chosen alternatives.
+
+The discrepancy experiment uses detector-space Poisson fluctuations about physically motivated alternatives to the best-fitting reference skies. These alternatives interpolate between independently folded CO conversions and between the two released inverse-Compton shapes. Smooth correlated perturbations of the atomic and molecular surface brightness, source leakage and a positive unresolved disc population introduce additional differences. Energy-dependent effective area and an angular smoothing perturbation probe response sensitivity. We refit every mean with the same candidate transport bank. The resulting intervals are sensitivity envelopes for these alternatives. A probability distribution for the true Galactic foreground is unavailable.
+\CycleFourFigureNuclei{}
+
+\section{Spatial residuals and response-conditioned comparisons}
+
+\subsection{Graph diagnostics and group holdout}
+
+The fixed graph bank uses astronomical H\,\textsc{i}, CO and dust tracers on the common count grid \citep{HI4PI,PlanckMaps,Shuman,Hammond}. A graph Laplacian $L$ measures local residual disagreement through $r^\mathsf{T}Lr$. Matched angular controls and longitude-rotated tracer fields test sensitivity to physical alignment. The whitened nuisance design is $X_{ij}=x_{ij}/\sqrt{\mu_i}$ even when $a_j=0$. At a zero amplitude the local variation is one-sided \citep{Chernoff,SelfLiang}. We use exact positivity-constrained Poisson refits and independent null calibration and evaluation draws for empirical reference tails. Descriptive reference standard-deviation units label distances from a simulated distribution.
+
+An independence check cross-correlates the two epochs after separately fitting the gas amplitudes in four energy bands. The bilinear graph measurement retains common residual structure and attenuates the contribution of independent count noise. Repeatability can therefore arise from a foreground or response error shared across epochs. The independent physical-model experiment keeps related propagated configurations in the same group during training, testing and the inner validation of rejection thresholds. Class-centroid separation, within-class spread, acceptance of a separately folded foreground and retained coverage diagnose the causes of failed generalization.
+
+\subsection{Matched photon regions}
+
+We compare LAT and the published WCDA and KM2A diffuse fluxes over $15^\circ<l<125^\circ$ and $125^\circ<l<235^\circ$, each with $|b|<5^\circ$ \citep{LHAASOWC,LHAASOKM}. The mask quadrature evaluates the published source circles over each LAT cell. The final likelihood retains whole LAT pixels above a declared unmasked-area threshold and uses its own PSF, source templates and exposure. This controls the geographic mismatch. Angular leakage and differing unresolved-source detection thresholds can still affect the measurements. The TeV comparison uses published effective energies and repeats the fit under assumed spectral systematic correlations. We report conditions on each survey separately since their energy windows overlap. An upper emissivity scenario rises to 20 per cent above 10 TeV, motivated by the interaction-model comparison of \citet{Vecchiotti2025}. A positive unresolved-population scenario and a variable inverse-Compton contribution test sensitivity to additional emission.
+
+\subsection{IceTracks conditional response}
+
+The public IceTracks response combines the seasonal exposure and joint smearing of direction, reconstructed energy and angular uncertainty \citep{IceCubeTracks}. For total observed count $n_g$ in group $g$ and a normalized predicted signal $s_{gj}$ in RA cell $j$, the fitted conditional probability is
+\begin{equation}
+ p_{gj}(\theta)=\frac{n_g/m+\theta s_{gj}}{n_g+\theta\sum_j s_{gj}}.
+\end{equation}
+The $m$ RA cells are conditional on the observed group total, and $\theta$ parametrizes the expected unconditioned track signal. We use nonnegative multinomial injection, compare independent Monte Carlo integrations after pooling and compare the profile cost with simulation. A conservative order-statistic cut from the calibration ensemble is evaluated on independent draws for the uniform model and specific alternatives to uniform RA and the background-total plug-in. This procedure validates stated strength points and background scenarios. The shape forecast uses the conditional expected log-likelihood ratio.
+
+The charged-pion production yields carry electron and muon entry and charge labels. We compare the legacy HERMES aggregate to their sum and construct a separate Earth muon-neutrino plus antineutrino table with the vacuum-averaged probability $P_{\alpha\beta}=\sum_k |U_{\alpha k}|^2|U_{\beta k}|^2$ \citep{AAfrag,Beacom,NuFit}. Track counts are conditional on the photon-derived hadronic multiplier, the cosmic-ray extrapolation and the public effective-area convention. Our public-track shape and rate forecasts constrain the feasibility of distinguishing morphology under a fixed production scenario. Direct measurement of the Galactic flavor composition requires complementary flavor-sensitive information \citep{Bustamante2026}.
+
+\section{Results}
+\CycleFourResults{}
+\CycleFourFigureWorlds{}
+
+\section{Discussion}
+
+A large count-space preference can survive statistical refitting and still depend on the physical foreground. The relevant comparison changes one chosen part of the forward model while recording which other components and spatial sampling are shared. The independently calibrated nuclear pair limits how strongly the released comparison can be interpreted. A likelihood preference needs to survive the numerical refinement, selection change and allowed foreground differences relevant to that hypothesis. The preserved discordance between observed and simulated recalibration shifts tests the adequacy of the assumed foreground worlds.
+
+Graph residuals diagnose coherent lack of fit. Because a quadratic roughness is direction-insensitive, it can be elevated by several foreground errors with very different causes. Cross-epoch coherence primarily tests whether the structure is repeatable. Matched angular controls and model-level holdouts then determine whether a tracer association identifies a mechanism. The accuracy and rejection rates are conditional on the small groups of propagated models and the specified unknown foreground.
+
+Geographic consistency is a prerequisite for comparing photon multipliers, and it leaves sensitivity to the survey kernels, composition, spectral extrapolation and unresolved populations. The conditional track shape separation is useful for establishing the scale of an independent test. It does not estimate the contribution of individual source classes to the Galactic plane signal. A calibrated absolute multimessenger likelihood would require verified detector likelihood products, source-population treatment and shared modeling uncertainty.
+
+\section*{Acknowledgements}
+
+The author acknowledges the public data, response releases and software provided by the Fermi-LAT, IceCube, LHAASO, AMS-02, Voyager, CALET, DAMPE and CREAM teams, the HEASARC and Harvard Dataverse archives, and the developers of DRAGON2, HERMES and AAfrag. This research used Astropy, NumPy, SciPy and Matplotlib \citep{Astropy,Harris,Virtanen,Hunter}. OpenAI Codex assisted with software implementation, data processing, figure preparation, and editing. The reported numerical results were generated by the archived analysis programs. The author is responsible for the analysis and manuscript.
+
+\section*{Funding and competing interests}
+This research received no specific external funding. The author declares no competing interests.
+
+\section*{Data availability}
+The observation inputs are the public FSSC LAT weekly and response products \citep{FermiArchive}, the IceTracks release \citep{IceTracksData}, the published WCDA and KM2A masks and flux tables, the HERMES model and runtime archives, and the cosmic-ray measurements identified in the analysis manifests. Code, figures, derived detector counts and verification records are maintained in a \href{https://github.com/qntmspark/residual-sky-tomography}{private project repository}. Requests for the derived package can be directed to the corresponding author.
+
+\appendix
+\section{Numerical verification}\label{sec:verify}
+The HERMES fixtures specify the FITS sample coordinates and analytically known constant, linear and nonlinear fields. Bilinear interpolation at cell centres and the runtime proton anchor are evaluated independently. The original and corrected outputs are archived with the affected pin and standalone reproduction instructions. The regression evaluates native energy nodes; on this API off-node access raises. Corrected densities vanish below the minimum radial grid coordinate and outside the upper radial and vertical limits.
+
+The LAT archive stamps each response with its selection, energy-dispersion settings and catalog spectrum provenance. Fitted atlas components carry unit-amplitude designs, count residuals, geometric likelihood masks and conditional covariance. The full-region and source-retained training domains have separate products. A checksummed ledger of the paper's input models, figures and numerical outputs is part of the reproduction package.
+
+\begingroup
+\raggedright
+\input{cycle4_references}
+\endgroup
+\bsp
+\label{lastpage}
+\end{document}

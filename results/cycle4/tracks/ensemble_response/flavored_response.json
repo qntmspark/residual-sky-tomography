@@ -1,0 +1,595 @@
+{
+  "inputs": {
+    "conventional_soft_lower_hi": "3e2013149c70254c3667ffedd74e945db2ab0d81775f001be412d3e65cdd8886",
+    "conventional_soft_lower_h2": "8c00b449b99e1a696c912a74992ba06aeb915cc6f08afbc73ad148fb7965818f",
+    "radial_soft_lower_hi": "dc4691c65741bdf2427404957e207f74e44b7daaa67b76cee2be1e3b74e660d9",
+    "radial_soft_lower_h2": "88b2cafde574b9c14041510086f0c86d757418ae566a6cae33078265dc05edbb",
+    "conventional_soft_central_hi": "89cedc35677e5bba3fbf3c8a98118868f1e33c5a877498102d9e8c4d2dc16321",
+    "conventional_soft_central_h2": "e34d224b7545aec1cf97972056b6885d4f9f604f24f52b3a25b4cf6622d038b4",
+    "radial_soft_central_hi": "698e1bfa51c52d512d52655fbeb9c997dadc7f444c378fdf706d56d014bc45f7",
+    "radial_soft_central_h2": "69b717d13c3327f768e976c08a7eb1fd830943f57138e2224fd4ce922153583a",
+    "conventional_soft_upper_hi": "a7a093396618a0497a29c5af158fbca99de4156787aa18854010793c30fe55a7",
+    "conventional_soft_upper_h2": "f6cf264c5c1518d4e615bc1eba599950fb186070e1031b37eb266c5bbbe75ccc",
+    "radial_soft_upper_hi": "d6dcfc0a0c113b63ce4bd4737a540a0cdf271f17841bb487d8a563fd2624f785",
+    "radial_soft_upper_h2": "360245606b28dd833a6e0ab3860f8c53471723c9fa0835df658689c3ca6fe737"
+  },
+  "strata_log10_true_GeV": [
+    [
+      3.0,
+      4.0
+    ],
+    [
+      4.0,
+      5.0
+    ],
+    [
+      5.0,
+      6.0
+    ]
+  ],
+  "draws_per_stratum_and_detector_class": 140000,
+  "seed": 370519,
+  "integrations": {
+    "0": {
+      "IC40": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139414.31663262856,
+          "nfw": 139414.31663262856,
+          "isotropic": 139414.31663262856,
+          "conventional_soft_lower_hi": 35397.76568042154,
+          "conventional_soft_lower_h2": 4279.191938144193,
+          "radial_soft_lower_hi": 20448.364460938003,
+          "radial_soft_lower_h2": 1835.7540095061015,
+          "conventional_soft_central_hi": 35417.045851673734,
+          "conventional_soft_central_h2": 4280.123652319458,
+          "radial_soft_central_hi": 20442.57341897424,
+          "radial_soft_central_h2": 1834.1859523160115,
+          "conventional_soft_upper_hi": 35436.67546379004,
+          "conventional_soft_upper_h2": 4280.93276497953,
+          "radial_soft_upper_hi": 20435.753968670862,
+          "radial_soft_upper_h2": 1832.4040219910753,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            0.056553719887062114,
+            -0.07988429779613859
+          ],
+          [
+            0.05655371988706212,
+            1.0,
+            0.3393010667289706
+          ],
+          [
+            -0.07988429779613859,
+            0.3393010667289706,
+            1.0
+          ]
+        ]
+      },
+      "IC59": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 1,
+        "importance_ess": {
+          "pi0": 139407.10542985957,
+          "nfw": 139407.10542985957,
+          "isotropic": 139407.10542985957,
+          "conventional_soft_lower_hi": 33017.92114586038,
+          "conventional_soft_lower_h2": 4042.8029790932114,
+          "radial_soft_lower_hi": 18598.89790099978,
+          "radial_soft_lower_h2": 1828.0445323077338,
+          "conventional_soft_central_hi": 33036.07666961619,
+          "conventional_soft_central_h2": 4045.509527249858,
+          "radial_soft_central_hi": 18594.123255861115,
+          "radial_soft_central_h2": 1827.595767316686,
+          "conventional_soft_upper_hi": 33055.12264948757,
+          "conventional_soft_upper_h2": 4048.3521596979535,
+          "radial_soft_upper_hi": 18589.29560167795,
+          "radial_soft_upper_h2": 1827.175176004455,
+          "ngc1068_point": 6999,
+          "ngc1068_narrow": 6999,
+          "ngc1068_extended": 6999
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            0.06295824991646363,
+            -0.013633809529776058
+          ],
+          [
+            0.06295824991646363,
+            0.9999999999999999,
+            0.413849815744369
+          ],
+          [
+            -0.013633809529776058,
+            0.413849815744369,
+            1.0
+          ]
+        ]
+      },
+      "IC79": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 1,
+        "importance_ess": {
+          "pi0": 139414.0477163423,
+          "nfw": 139414.0477163423,
+          "isotropic": 139414.0477163423,
+          "conventional_soft_lower_hi": 31549.95274846108,
+          "conventional_soft_lower_h2": 3691.486666059955,
+          "radial_soft_lower_hi": 16937.574826538803,
+          "radial_soft_lower_h2": 1602.3392055765162,
+          "conventional_soft_central_hi": 31575.68122412697,
+          "conventional_soft_central_h2": 3693.3797683183534,
+          "radial_soft_central_hi": 16937.222525135472,
+          "radial_soft_central_h2": 1601.4486188104113,
+          "conventional_soft_upper_hi": 31600.731572850906,
+          "conventional_soft_upper_h2": 3695.189951212805,
+          "radial_soft_upper_hi": 16935.80808529468,
+          "radial_soft_upper_h2": 1600.4626165292952,
+          "ngc1068_point": 6999,
+          "ngc1068_narrow": 6999,
+          "ngc1068_extended": 6999
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            -0.009399142142877454,
+            0.00861094070945829
+          ],
+          [
+            -0.009399142142877454,
+            1.0,
+            0.03560965221712927
+          ],
+          [
+            0.00861094070945829,
+            0.035609652217129265,
+            1.0
+          ]
+        ]
+      },
+      "IC86": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139412.5480182083,
+          "nfw": 139412.5480182083,
+          "isotropic": 139412.5480182083,
+          "conventional_soft_lower_hi": 32245.807927069327,
+          "conventional_soft_lower_h2": 3761.255516330454,
+          "radial_soft_lower_hi": 17624.48163549556,
+          "radial_soft_lower_h2": 1622.4435172307224,
+          "conventional_soft_central_hi": 32263.68345526541,
+          "conventional_soft_central_h2": 3763.239363746956,
+          "radial_soft_central_hi": 17618.388382709396,
+          "radial_soft_central_h2": 1621.5507709904214,
+          "conventional_soft_upper_hi": 32281.93355566481,
+          "conventional_soft_upper_h2": 3765.24783242868,
+          "radial_soft_upper_hi": 17611.96667943009,
+          "radial_soft_upper_h2": 1620.6078086634932,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            0.9999999999999998,
+            0.004050886866375822,
+            -0.0630024212944385
+          ],
+          [
+            0.004050886866375822,
+            0.9999999999999999,
+            0.4238473559347962
+          ],
+          [
+            -0.0630024212944385,
+            0.42384735593479617,
+            1.0
+          ]
+        ]
+      }
+    },
+    "1": {
+      "IC40": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139457.19023374293,
+          "nfw": 139457.19023374293,
+          "isotropic": 139457.19023374293,
+          "conventional_soft_lower_hi": 30292.1579748455,
+          "conventional_soft_lower_h2": 3461.690243208339,
+          "radial_soft_lower_hi": 13624.159644993886,
+          "radial_soft_lower_h2": 1238.0640044755442,
+          "conventional_soft_central_hi": 30286.630475584145,
+          "conventional_soft_central_h2": 3461.084196033643,
+          "radial_soft_central_hi": 13624.283810038654,
+          "radial_soft_central_h2": 1238.1200583355455,
+          "conventional_soft_upper_hi": 30282.139458951144,
+          "conventional_soft_upper_h2": 3460.5917322772743,
+          "radial_soft_upper_hi": 13624.377546315467,
+          "radial_soft_upper_h2": 1238.1648934134782,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            -0.008198800013543206,
+            -0.12263863301202292
+          ],
+          [
+            -0.008198800013543206,
+            1.0,
+            0.3589253694071113
+          ],
+          [
+            -0.12263863301202291,
+            0.3589253694071113,
+            1.0
+          ]
+        ]
+      },
+      "IC59": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139469.189827733,
+          "nfw": 139469.189827733,
+          "isotropic": 139469.189827733,
+          "conventional_soft_lower_hi": 29805.565886895583,
+          "conventional_soft_lower_h2": 3385.8255383982587,
+          "radial_soft_lower_hi": 12437.448030116526,
+          "radial_soft_lower_h2": 1172.1788569878604,
+          "conventional_soft_central_hi": 29802.51767396882,
+          "conventional_soft_central_h2": 3385.743814700027,
+          "radial_soft_central_hi": 12439.552408935942,
+          "radial_soft_central_h2": 1172.4280553292429,
+          "conventional_soft_upper_hi": 29800.032442637617,
+          "conventional_soft_upper_h2": 3385.6755387762705,
+          "radial_soft_upper_hi": 12441.250493837886,
+          "radial_soft_upper_h2": 1172.6293787092732,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            0.07408070708157324,
+            -0.05534364812104717
+          ],
+          [
+            0.07408070708157324,
+            1.0,
+            0.38760141473407017
+          ],
+          [
+            -0.05534364812104717,
+            0.38760141473407017,
+            1.0
+          ]
+        ]
+      },
+      "IC79": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139478.13892783,
+          "nfw": 139478.13892783,
+          "isotropic": 139478.13892783,
+          "conventional_soft_lower_hi": 28965.576593476857,
+          "conventional_soft_lower_h2": 2981.942491012769,
+          "radial_soft_lower_hi": 11801.667791046328,
+          "radial_soft_lower_h2": 1016.9798147783573,
+          "conventional_soft_central_hi": 28959.99575756404,
+          "conventional_soft_central_h2": 2981.3632556769085,
+          "radial_soft_central_hi": 11801.741864547275,
+          "radial_soft_central_h2": 1016.9691312383088,
+          "conventional_soft_upper_hi": 28955.464850826997,
+          "conventional_soft_upper_h2": 2980.8929434102192,
+          "radial_soft_upper_hi": 11801.796326638636,
+          "radial_soft_upper_h2": 1016.960012780141,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            -0.05814762682232476,
+            -0.04076255965677986
+          ],
+          [
+            -0.05814762682232476,
+            0.9999999999999998,
+            0.04056651862287357
+          ],
+          [
+            -0.040762559656779856,
+            0.04056651862287357,
+            1.0
+          ]
+        ]
+      },
+      "IC86": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139471.6005900259,
+          "nfw": 139471.6005900259,
+          "isotropic": 139471.6005900259,
+          "conventional_soft_lower_hi": 29562.239187690895,
+          "conventional_soft_lower_h2": 3260.867498814263,
+          "radial_soft_lower_hi": 12296.686515264251,
+          "radial_soft_lower_h2": 1139.7400700149792,
+          "conventional_soft_central_hi": 29557.39158934094,
+          "conventional_soft_central_h2": 3260.303858429917,
+          "radial_soft_central_hi": 12297.08312283782,
+          "radial_soft_central_h2": 1139.733727780729,
+          "conventional_soft_upper_hi": 29553.44864973702,
+          "conventional_soft_upper_h2": 3259.8451555544625,
+          "radial_soft_upper_hi": 12297.395606392376,
+          "radial_soft_upper_h2": 1139.7277236144132,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            -0.05153241996926529,
+            -0.12728934046592777
+          ],
+          [
+            -0.05153241996926529,
+            1.0,
+            0.44560951975572144
+          ],
+          [
+            -0.12728934046592777,
+            0.4456095197557215,
+            0.9999999999999999
+          ]
+        ]
+      }
+    },
+    "2": {
+      "IC40": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139531.40002880976,
+          "nfw": 139531.40002880976,
+          "isotropic": 139531.40002880976,
+          "conventional_soft_lower_hi": 23947.134553754167,
+          "conventional_soft_lower_h2": 2505.594585030468,
+          "radial_soft_lower_hi": 7749.360689258211,
+          "radial_soft_lower_h2": 821.6267819968183,
+          "conventional_soft_central_hi": 23945.237686843448,
+          "conventional_soft_central_h2": 2505.4128187786746,
+          "radial_soft_central_hi": 7748.980845072981,
+          "radial_soft_central_h2": 821.5765137109884,
+          "conventional_soft_upper_hi": 23943.691349334964,
+          "conventional_soft_upper_h2": 2505.2646522096284,
+          "radial_soft_upper_hi": 7748.670902132783,
+          "radial_soft_upper_h2": 821.5355167339479,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            -0.06489344139645793,
+            -0.18536024307621057
+          ],
+          [
+            -0.06489344139645793,
+            1.0,
+            0.3551181693729729
+          ],
+          [
+            -0.1853602430762106,
+            0.3551181693729729,
+            1.0
+          ]
+        ]
+      },
+      "IC59": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139528.0121876743,
+          "nfw": 139528.0121876743,
+          "isotropic": 139528.0121876743,
+          "conventional_soft_lower_hi": 22946.699273017133,
+          "conventional_soft_lower_h2": 2510.6513618729928,
+          "radial_soft_lower_hi": 6545.2931010047605,
+          "radial_soft_lower_h2": 791.3544082942105,
+          "conventional_soft_central_hi": 22944.730037256577,
+          "conventional_soft_central_h2": 2510.4309420231507,
+          "radial_soft_central_hi": 6544.866998118028,
+          "radial_soft_central_h2": 791.2969219428805,
+          "conventional_soft_upper_hi": 22943.12493417371,
+          "conventional_soft_upper_h2": 2510.251328781063,
+          "radial_soft_upper_hi": 6544.519526322346,
+          "radial_soft_upper_h2": 791.2500488171132,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            0.9999999999999999,
+            0.11490337030566662,
+            -0.12000532138989924
+          ],
+          [
+            0.11490337030566664,
+            1.0,
+            0.38387217457120043
+          ],
+          [
+            -0.12000532138989924,
+            0.38387217457120043,
+            1.0
+          ]
+        ]
+      },
+      "IC79": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139528.4777490726,
+          "nfw": 139528.4777490726,
+          "isotropic": 139528.4777490726,
+          "conventional_soft_lower_hi": 22768.457122703934,
+          "conventional_soft_lower_h2": 2439.694549937345,
+          "radial_soft_lower_hi": 6449.893523290376,
+          "radial_soft_lower_h2": 807.046658938355,
+          "conventional_soft_central_hi": 22766.7770564638,
+          "conventional_soft_central_h2": 2439.5338527259314,
+          "radial_soft_central_hi": 6449.584330563297,
+          "radial_soft_central_h2": 807.001761100538,
+          "conventional_soft_upper_hi": 22765.407381225967,
+          "conventional_soft_upper_h2": 2439.4028704066786,
+          "radial_soft_upper_hi": 6449.332044237248,
+          "radial_soft_upper_h2": 806.9651467309093,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            -0.06315379031215973,
+            -0.0665326391482463
+          ],
+          [
+            -0.06315379031215973,
+            1.0,
+            0.052526054167261
+          ],
+          [
+            -0.0665326391482463,
+            0.052526054167261,
+            1.0
+          ]
+        ]
+      },
+      "IC86": {
+        "proposal_draws": 140000,
+        "unsupported_draws": 0,
+        "importance_ess": {
+          "pi0": 139523.8306644127,
+          "nfw": 139523.8306644127,
+          "isotropic": 139523.8306644127,
+          "conventional_soft_lower_hi": 22824.216092902443,
+          "conventional_soft_lower_h2": 2455.3363582464463,
+          "radial_soft_lower_hi": 6571.940107138884,
+          "radial_soft_lower_h2": 809.1831720232932,
+          "conventional_soft_central_hi": 22822.192210872698,
+          "conventional_soft_central_h2": 2455.13065651633,
+          "radial_soft_central_hi": 6571.5135987388485,
+          "radial_soft_central_h2": 809.1458275143615,
+          "conventional_soft_upper_hi": 22820.542595305094,
+          "conventional_soft_upper_h2": 2454.9630308871724,
+          "radial_soft_upper_hi": 6571.165721397152,
+          "radial_soft_upper_h2": 809.1153640734809,
+          "ngc1068_point": 7000,
+          "ngc1068_narrow": 7000,
+          "ngc1068_extended": 7000
+        },
+        "actual_joint_cell_sample_correlation": [
+          [
+            1.0,
+            -0.0021072422185588768,
+            -0.16065114433941816
+          ],
+          [
+            -0.0021072422185588768,
+            1.0,
+            0.35284716554405965
+          ],
+          [
+            -0.16065114433941816,
+            0.35284716554405965,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "effective_area_convention": "Use the single public track effective area with Earth muon neutrino plus antineutrino intensity. Detector response does not expose separate charge contributions.",
+  "expected_unit_amplitude_track_counts_by_stratum": {
+    "conventional_soft_lower_hi": [
+      102.0920328721667,
+      29.107400902317295,
+      2.2838966835391794
+    ],
+    "conventional_soft_lower_h2": [
+      136.68955459087726,
+      40.04222300046489,
+      3.367733423490626
+    ],
+    "radial_soft_lower_hi": [
+      113.45463394949408,
+      34.879777396428814,
+      3.3128864543215104
+    ],
+    "radial_soft_lower_h2": [
+      173.988225460238,
+      59.445077791167954,
+      7.14448417180426
+    ],
+    "conventional_soft_central_hi": [
+      104.24033735346299,
+      29.778931343734513,
+      2.3327067490444167
+    ],
+    "conventional_soft_central_h2": [
+      139.56291824102576,
+      40.96614445986188,
+      3.439694443467012
+    ],
+    "radial_soft_central_hi": [
+      115.876935523309,
+      35.69986669272281,
+      3.385861330011781
+    ],
+    "radial_soft_central_h2": [
+      177.72103770767131,
+      60.84138314754813,
+      7.301772890309795
+    ],
+    "conventional_soft_upper_hi": [
+      105.92327374381614,
+      30.342568510611407,
+      2.3736496855907654
+    ],
+    "conventional_soft_upper_h2": [
+      141.81335340218334,
+      41.74162278008057,
+      3.5000567811419883
+    ],
+    "radial_soft_upper_hi": [
+      117.77707812830371,
+      36.387690626782,
+      3.447028224135327
+    ],
+    "radial_soft_upper_h2": [
+      180.6550816089363,
+      62.01248513460571,
+      7.433610114214121
+    ]
+  }
+}
