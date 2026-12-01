@@ -1,7 +1,7 @@
 """Calibrate positive cross-epoch graph tails on simulated independent observations."""
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor
 import json
 from pathlib import Path
 
@@ -26,28 +26,32 @@ def simulate(seed, draws, epochs, operators):
 def run(a):
     names=("calibrated_base","calibrated_radial")
     result={"calibration_draws":a.calibration, "independent_evaluation_draws":a.evaluation,
-            "seed":432290621,"observables":["pixel_product",*OPERATORS],"models":{},
+            "seed":432290621,"independent_rng_blocks_per_phase":2,
+            "observables":["pixel_product",*OPERATORS],"models":{},
             "scope":"One-sided positive cross-power tails relative to independent Poisson data at each "
                     "fitted epoch mean. Each draw refits both epochs with gas amplitudes in four bands. "
                     "Calibration draws define centering and scales. Independent evaluation draws compare a "
                     "maximum over the twelve energy-statistic cells within each physical family. Rank tails "
                     "are conditional on the fitted foreground and are limited by the finite evaluation sample."}
-    seeds=np.random.SeedSequence(result["seed"]).spawn(2*len(names))
+    seeds=iter(np.random.SeedSequence(result["seed"]).spawn(4*len(names)))
     arrays={}
-    with ThreadPoolExecutor(max_workers=a.workers) as pool:
+    with ProcessPoolExecutor(max_workers=a.workers) as pool:
         tasks={}
-        for i,name in enumerate(names):
+        for name in names:
             epochs=[epoch_fit(directory/f"{name}_full.fits") for directory in (a.early,a.late)]
             np.testing.assert_array_equal(epochs[0][-2],epochs[1][-2])
             tags,bank=graph_bank(a.graphs,{"retained":epochs[0][-2]})
             operators=[bank["retained"][tags.index(key)] for key in OPERATORS]
             observed=cross_values([grouping(y-expected)/root
                                    for _,_,y,expected,root,_,_ in epochs],operators)
-            tasks[name]=(observed,pool.submit(simulate,seeds[2*i],a.calibration,epochs,operators),
-                         pool.submit(simulate,seeds[2*i+1],a.evaluation,epochs,operators))
+            phases=[]
+            for draws in (a.calibration,a.evaluation):
+                blocks=(draws//2, draws-draws//2)
+                phases.append([pool.submit(simulate,next(seeds),size,epochs,operators) for size in blocks if size>0])
+            tasks[name]=(observed,*phases)
         for name,(observed,train,validate) in tasks.items():
-            calibration=train.result()
-            evaluation=validate.result()
+            calibration=np.concatenate([work.result() for work in train])
+            evaluation=np.concatenate([work.result() for work in validate])
             centre=calibration.mean(axis=0)
             scale=calibration.std(axis=0,ddof=1)
             standardized=(observed-centre)/scale
@@ -72,7 +76,10 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("early","late","graphs","out"):
         p.add_argument("--"+name,type=Path,required=True)
-    p.add_argument("--calibration",type=int,default=128)
-    p.add_argument("--evaluation",type=int,default=256)
-    p.add_argument("--workers",type=int,default=4)
-    run(p.parse_args())
+    p.add_argument("--calibration",type=int,default=64)
+    p.add_argument("--evaluation",type=int,default=128)
+    p.add_argument("--workers",type=int,default=8)
+    a=p.parse_args()
+    if a.calibration<2 or a.evaluation<1:
+        p.error("Use at least two calibration draws and one evaluation draw")
+    run(a)

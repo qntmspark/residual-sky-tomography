@@ -1,0 +1,477 @@
+[
+  {
+    "citekey": "IceCubePlane",
+    "reference": "https://doi.org/10.1126/science.adc9818",
+    "manuscript_year": "2023",
+    "title": "Observation of high-energy neutrinos from the Galactic plane",
+    "publisher_year": 2023,
+    "registered_first_author": null,
+    "registered_volume": "380",
+    "registered_page": "1338-1343"
+  },
+  {
+    "citekey": "IceCubePlane2026",
+    "reference": "https://arxiv.org/abs/2607.25966",
+    "manuscript_year": "2026",
+    "title": "High-energy neutrino emission from the Milky Way",
+    "first_archive_year": 2026,
+    "registered_first_author": "Abbasi, R."
+  },
+  {
+    "citekey": "AckermannIEM",
+    "reference": "https://arxiv.org/abs/1602.07246",
+    "manuscript_year": "2016",
+    "title": "Development of the Model of Galactic Interstellar Emission for Standard Point-Source Analysis of Fermi Large Area Telescope Data",
+    "first_archive_year": 2016,
+    "registered_first_author": "Acero, F."
+  },
+  {
+    "citekey": "AckermannDiffuse",
+    "reference": "https://doi.org/10.1088/0004-637X/750/1/3",
+    "manuscript_year": "2012",
+    "title": "<i>FERMI</i>\n                    -LAT OBSERVATIONS OF THE DIFFUSE γ-RAY EMISSION: IMPLICATIONS FOR COSMIC RAYS AND THE INTERSTELLAR MEDIUM",
+    "publisher_year": 2012,
+    "registered_first_author": "Ackermann",
+    "registered_volume": "750",
+    "registered_page": "3"
+  },
+  {
+    "citekey": "CaletP",
+    "reference": "https://doi.org/10.1103/PhysRevLett.129.101102",
+    "manuscript_year": "2022",
+    "title": "Observation of Spectral Structures in the Flux of Cosmic-Ray Protons from 50 GeV to 60 TeV with the Calorimetric Electron Telescope on the International Space Station",
+    "publisher_year": 2022,
+    "registered_first_author": "Adriani",
+    "registered_volume": "129",
+    "registered_page": "101102"
+  },
+  {
+    "citekey": "CaletHe",
+    "reference": "https://doi.org/10.1103/PhysRevLett.130.171002",
+    "manuscript_year": "2023",
+    "title": "Direct Measurement of the Cosmic-Ray Helium Spectrum from 40 GeV to 250 TeV with the Calorimetric Electron Telescope on the International Space Station",
+    "publisher_year": 2023,
+    "registered_first_author": "Adriani",
+    "registered_volume": "130",
+    "registered_page": "171002"
+  },
+  {
+    "citekey": "AMSProton",
+    "reference": "https://doi.org/10.1103/PhysRevLett.114.171103",
+    "manuscript_year": "2015",
+    "title": "Precision Measurement of the Proton Flux in Primary Cosmic Rays from Rigidity 1 GV to 1.8 TV with the Alpha Magnetic Spectrometer on the International Space Station",
+    "publisher_year": 2015,
+    "registered_first_author": "Aguilar",
+    "registered_volume": "114",
+    "registered_page": "171103"
+  },
+  {
+    "citekey": "AMSHelium",
+    "reference": "https://doi.org/10.1103/PhysRevLett.115.211101",
+    "manuscript_year": "2015",
+    "title": "Precision Measurement of the Helium Flux in Primary Cosmic Rays of Rigidities 1.9 GV to 3 TV with the Alpha Magnetic Spectrometer on the International Space Station",
+    "publisher_year": 2015,
+    "registered_first_author": "Aguilar",
+    "registered_volume": "115",
+    "registered_page": "211101"
+  },
+  {
+    "citekey": "AMSBC",
+    "reference": "https://doi.org/10.1103/PhysRevLett.117.231102",
+    "manuscript_year": "2016",
+    "title": "Precision Measurement of the Boron to Carbon Flux Ratio in Cosmic Rays from 1.9 GV to 2.6 TV with the Alpha Magnetic Spectrometer on the International Space Station",
+    "publisher_year": 2016,
+    "registered_first_author": "Aguilar",
+    "registered_volume": "117",
+    "registered_page": "231102"
+  },
+  {
+    "citekey": "AMSPos",
+    "reference": "https://doi.org/10.1103/PhysRevLett.122.041102",
+    "manuscript_year": "2019",
+    "title": "Towards Understanding the Origin of Cosmic-Ray Positrons",
+    "publisher_year": 2019,
+    "registered_first_author": "Aguilar",
+    "registered_volume": "122",
+    "registered_page": "041102"
+  },
+  {
+    "citekey": "DampeHe",
+    "reference": "https://arxiv.org/abs/2105.09073",
+    "manuscript_year": "2021",
+    "title": "Measurement of the cosmic ray helium energy spectrum from 70 GeV to 80 TeV with the DAMPE space mission",
+    "first_archive_year": 2021,
+    "registered_first_author": "Alemanno, F."
+  },
+  {
+    "citekey": "DampeP",
+    "reference": "https://arxiv.org/abs/1909.12860",
+    "manuscript_year": "2019",
+    "title": "Measurement of the cosmic-ray proton spectrum from 40 GeV to 100 TeV with the DAMPE satellite",
+    "first_archive_year": 2019,
+    "registered_first_author": "An, Q."
+  },
+  {
+    "citekey": "Astropy",
+    "reference": "https://doi.org/10.3847/1538-4357/ac7c74",
+    "manuscript_year": "2022",
+    "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*",
+    "publisher_year": 2022,
+    "registered_first_author": "The Astropy Collaboration",
+    "registered_volume": "935",
+    "registered_page": "167"
+  },
+  {
+    "citekey": "Atwood",
+    "reference": "https://doi.org/10.1088/0004-637X/697/2/1071",
+    "manuscript_year": "2009",
+    "title": "THE LARGE AREA TELESCOPE ON THE\n                    <i>FERMI GAMMA-RAY SPACE TELESCOPE</i>\n                    MISSION",
+    "publisher_year": 2009,
+    "registered_first_author": "Atwood",
+    "registered_volume": "697",
+    "registered_page": "1071-1102"
+  },
+  {
+    "citekey": "PassEight",
+    "reference": "https://arxiv.org/abs/1303.3514",
+    "manuscript_year": "2013",
+    "title": "Pass 8: Toward the Full Realization of the Fermi-LAT Scientific Potential",
+    "first_archive_year": 2013,
+    "registered_first_author": "Atwood, W."
+  },
+  {
+    "citekey": "FermiCatalog",
+    "reference": "https://arxiv.org/abs/2307.12546",
+    "manuscript_year": "2023",
+    "title": "Fermi Large Area Telescope Fourth Source Catalog Data Release 4 (4FGL-DR4)",
+    "first_archive_year": 2023,
+    "registered_first_author": "Ballet, J."
+  },
+  {
+    "citekey": "Beacom",
+    "reference": "https://doi.org/10.1103/PhysRevD.68.093005",
+    "manuscript_year": "2003",
+    "title": "Measuring flavor ratios of high-energy astrophysical neutrinos",
+    "publisher_year": 2003,
+    "registered_first_author": "Beacom",
+    "registered_volume": "68",
+    "registered_page": "093005"
+  },
+  {
+    "citekey": "Bustamante2026",
+    "reference": "https://arxiv.org/abs/2611.34797",
+    "manuscript_year": "2026",
+    "title": "Measuring the flavor composition of high-energy neutrinos from the Milky Way",
+    "first_archive_year": 2026,
+    "registered_first_author": "Bustamante, Mauricio"
+  },
+  {
+    "citekey": "LHAASOKM",
+    "reference": "https://doi.org/10.1103/PhysRevLett.131.151001",
+    "manuscript_year": "2023",
+    "title": "Measurement of Ultra-High-Energy Diffuse Gamma-Ray Emission of the Galactic Plane from 10 TeV to 1 PeV with LHAASO-KM2A",
+    "publisher_year": 2023,
+    "registered_first_author": "Cao",
+    "registered_volume": "131",
+    "registered_page": "151001"
+  },
+  {
+    "citekey": "CaoAll2024",
+    "reference": "https://doi.org/10.1103/PhysRevLett.132.131002",
+    "manuscript_year": "2024",
+    "title": "Measurements of All-Particle Energy Spectrum and Mean Logarithmic Mass of Cosmic Rays from 0.3 to 30 PeV with LHAASO-KM2A",
+    "publisher_year": 2024,
+    "registered_first_author": "Cao",
+    "registered_volume": "132",
+    "registered_page": "131002"
+  },
+  {
+    "citekey": "CaoKnee",
+    "reference": "https://doi.org/10.1016/j.scib.2025.10.048",
+    "manuscript_year": "2025",
+    "title": "Precise measurements of the cosmic ray proton energy spectrum in the “knee” region",
+    "publisher_year": 2025,
+    "registered_first_author": "Cao",
+    "registered_volume": "70",
+    "registered_page": "4173-4180"
+  },
+  {
+    "citekey": "LHAASOWC",
+    "reference": "https://doi.org/10.1103/PhysRevLett.134.081002",
+    "manuscript_year": "2025",
+    "title": "Measurement of Very-High-Energy Diffuse Gamma-Ray Emissions from the Galactic Plane with LHAASO-WCDA",
+    "publisher_year": 2025,
+    "registered_first_author": "Cao",
+    "registered_volume": "134",
+    "registered_page": "081002"
+  },
+  {
+    "citekey": "Chernoff",
+    "reference": "https://doi.org/10.1214/aoms/1177728725",
+    "manuscript_year": "1954",
+    "title": "On the Distribution of the Likelihood Ratio",
+    "publisher_year": 1954,
+    "registered_first_author": "Chernoff",
+    "registered_volume": "25",
+    "registered_page": "573-578"
+  },
+  {
+    "citekey": "Voyager",
+    "reference": "https://doi.org/10.3847/0004-637X/831/1/18",
+    "manuscript_year": "2016",
+    "title": "GALACTIC COSMIC RAYS IN THE LOCAL INTERSTELLAR MEDIUM: VOYAGER 1 OBSERVATIONS AND MODEL RESULTS",
+    "publisher_year": 2016,
+    "registered_first_author": "Cummings",
+    "registered_volume": "831",
+    "registered_page": "18"
+  },
+  {
+    "citekey": "Dame",
+    "reference": "https://arxiv.org/abs/astro-ph/0009217",
+    "manuscript_year": "2001",
+    "title": "The Milky Way in Molecular Clouds: A New Complete CO Survey",
+    "first_archive_year": 2000,
+    "registered_first_author": "Dame, T. M."
+  },
+  {
+    "citekey": "Das2026",
+    "reference": "https://doi.org/10.3847/2041-8213/ae800f",
+    "manuscript_year": "2026",
+    "title": "TeV–PeV Gamma-Ray and Neutrino Emission in the Galactic Plane",
+    "publisher_year": 2026,
+    "registered_first_author": "Das",
+    "registered_volume": "1005",
+    "registered_page": "L46"
+  },
+  {
+    "citekey": "PeVFrontier",
+    "reference": "https://doi.org/10.1051/0004-6361/202243714",
+    "manuscript_year": "2023",
+    "title": "Galactic diffuse gamma rays meet the PeV frontier",
+    "publisher_year": 2023,
+    "registered_first_author": "De La Torre Luque",
+    "registered_volume": "672",
+    "registered_page": "A58"
+  },
+  {
+    "citekey": "CRSea",
+    "reference": "https://arxiv.org/abs/2502.18268",
+    "manuscript_year": "2025",
+    "title": "The cosmic-ray sea explains the diffuse Galactic gamma-ray and neutrino emission from GeV to PeV",
+    "first_archive_year": 2025,
+    "registered_first_author": "Luque, Pedro De La Torre"
+  },
+  {
+    "citekey": "Hermes",
+    "reference": "https://doi.org/10.1051/0004-6361/202140801",
+    "manuscript_year": "2021",
+    "title": "Simulating the Galactic multi-messenger emissions with HERMES",
+    "publisher_year": 2021,
+    "registered_first_author": "Dundovic",
+    "registered_volume": "653",
+    "registered_page": "A18"
+  },
+  {
+    "citekey": "NuFit",
+    "reference": "https://arxiv.org/abs/2410.05380",
+    "manuscript_year": "2024",
+    "title": "NuFit-6.0: Updated global analysis of three-flavor neutrino oscillations",
+    "first_archive_year": 2024,
+    "registered_first_author": "Esteban, Ivan"
+  },
+  {
+    "citekey": "Evoli",
+    "reference": "https://arxiv.org/abs/1607.07886",
+    "manuscript_year": "2017",
+    "title": "Cosmic-ray propagation with DRAGON2: I. numerical solver and astrophysical ingredients",
+    "first_archive_year": 2016,
+    "registered_first_author": "Evoli, Carmelo"
+  },
+  {
+    "citekey": "Fermitools",
+    "reference": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/software/",
+    "manuscript_year": "2026",
+    "title": "FSSC: Fermi Data : Data Analysis : Online\nDocumentation : Fermi Science Tools: Installation"
+  },
+  {
+    "citekey": "FermiArchive",
+    "reference": "https://fermi.gsfc.nasa.gov/ssc/data/access/lat/",
+    "manuscript_year": "2026",
+    "title": "FSSC: Data : Data & Products"
+  },
+  {
+    "citekey": "Gaggero",
+    "reference": "https://doi.org/10.1103/PhysRevD.91.083012",
+    "manuscript_year": "2015",
+    "title": "Gamma-ray sky points to radial gradients in cosmic-ray transport",
+    "publisher_year": 2015,
+    "registered_first_author": "Gaggero",
+    "registered_volume": "91",
+    "registered_page": "083012"
+  },
+  {
+    "citekey": "Hammond",
+    "reference": "https://doi.org/10.1016/j.acha.2010.04.005",
+    "manuscript_year": "2011",
+    "title": "Wavelets on graphs via spectral graph theory",
+    "publisher_year": 2011,
+    "registered_first_author": "Hammond",
+    "registered_volume": "30",
+    "registered_page": "129-150"
+  },
+  {
+    "citekey": "Harris",
+    "reference": "https://doi.org/10.1038/s41586-020-2649-2",
+    "manuscript_year": "2020",
+    "title": "Array programming with NumPy",
+    "publisher_year": 2020,
+    "registered_first_author": "Harris",
+    "registered_volume": "585",
+    "registered_page": "357-362"
+  },
+  {
+    "citekey": "HAWCIce2026",
+    "reference": "https://arxiv.org/abs/2609.22577v3",
+    "manuscript_year": "2026",
+    "title": "Resolving the Galactic Center Region's Gamma-Ray Emission and Searching for its Neutrino Counterpart with HAWC and IceCube",
+    "first_archive_year": 2026,
+    "registered_first_author": "Alfaro, R."
+  },
+  {
+    "citekey": "HI4PI",
+    "reference": "https://doi.org/10.1051/0004-6361/201629178",
+    "manuscript_year": "2016",
+    "title": "HI4PI: a full-sky H i survey based on EBHIS and GASS",
+    "publisher_year": 2016,
+    "registered_first_author": null,
+    "registered_volume": "594",
+    "registered_page": "A116"
+  },
+  {
+    "citekey": "Hunter",
+    "reference": "https://doi.org/10.1109/MCSE.2007.55",
+    "manuscript_year": "2007",
+    "title": "Matplotlib: A 2D Graphics Environment",
+    "publisher_year": 2007,
+    "registered_first_author": "Hunter",
+    "registered_volume": "9",
+    "registered_page": "90-95"
+  },
+  {
+    "citekey": "IceCubeTracks",
+    "reference": "https://arxiv.org/abs/2605.19040",
+    "manuscript_year": "2026",
+    "title": "IceCube Second Track Data Release IceTracks-DR2: Data from 2008-2022 for Neutrino Source Searches",
+    "first_archive_year": 2026,
+    "registered_first_author": "Abbasi, R."
+  },
+  {
+    "citekey": "IceTracksData",
+    "reference": "https://doi.org/10.7910/DVN/MMIIZA",
+    "manuscript_year": "2026",
+    "title": "IceCube Second Track Data Release IceTracks-DR2: Data from 2008-2022 for Neutrino Source Searches",
+    "publisher_year": 2026
+  },
+  {
+    "citekey": "AAfrag",
+    "reference": "https://arxiv.org/abs/2110.00496",
+    "manuscript_year": "2021",
+    "title": "Energy spectra of secondaries in proton-proton interactions",
+    "first_archive_year": 2021,
+    "registered_first_author": "Koldobskiy, S."
+  },
+  {
+    "citekey": "CaoHe",
+    "reference": "https://doi.org/10.1103/d838-49gt",
+    "manuscript_year": "2026",
+    "title": "Precise Measurement of the Cosmic Ray Helium Spectrum above 0.1 PeV",
+    "publisher_year": 2026,
+    "registered_first_author": "Cao",
+    "registered_volume": "136",
+    "registered_page": "121001"
+  },
+  {
+    "citekey": "Ouyang2026",
+    "reference": "https://arxiv.org/abs/2602.21542",
+    "manuscript_year": "2026",
+    "title": "Constraints on neutrino emission and hadronic flux from 1LHAASO catalog $\\gamma$-ray sources",
+    "first_archive_year": 2026,
+    "registered_first_author": "Ouyang, Xue-Rui"
+  },
+  {
+    "citekey": "PlanckMaps",
+    "reference": "https://doi.org/10.1051/0004-6361/201525967",
+    "manuscript_year": "2016",
+    "title": "<i>Planck</i>2015 results",
+    "publisher_year": 2016,
+    "registered_first_author": null,
+    "registered_volume": "594",
+    "registered_page": "A10"
+  },
+  {
+    "citekey": "Roberts2026",
+    "reference": "https://arxiv.org/abs/2606.14848",
+    "manuscript_year": "2026",
+    "title": "A Multimessenger Analysis of the High-Energy Milky Way: Source Populations Contribute Significantly to IceCube's Galactic Neutrino Flux",
+    "first_archive_year": 2026,
+    "registered_first_author": "Roberts, Alisha"
+  },
+  {
+    "citekey": "SelfLiang",
+    "reference": "https://doi.org/10.1080/01621459.1987.10478472",
+    "manuscript_year": "1987",
+    "title": "Asymptotic Properties of Maximum Likelihood Estimators and Likelihood Ratio Tests under Nonstandard Conditions",
+    "publisher_year": 1987,
+    "registered_first_author": "Self",
+    "registered_volume": "82",
+    "registered_page": "605-610"
+  },
+  {
+    "citekey": "Shuman",
+    "reference": "https://arxiv.org/abs/1211.0053",
+    "manuscript_year": "2013",
+    "title": "The Emerging Field of Signal Processing on Graphs: Extending High-Dimensional Data Analysis to Networks and Other Irregular Domains",
+    "first_archive_year": 2012,
+    "registered_first_author": "Shuman, David I"
+  },
+  {
+    "citekey": "Tibet",
+    "reference": "https://doi.org/10.1103/PhysRevLett.126.141101",
+    "manuscript_year": "2021",
+    "title": "First Detection of sub-PeV Diffuse Gamma Rays from the Galactic Disk: Evidence for Ubiquitous Galactic Cosmic Rays beyond PeV Energies",
+    "publisher_year": 2021,
+    "registered_first_author": "Amenomori",
+    "registered_volume": "126",
+    "registered_page": "141101"
+  },
+  {
+    "citekey": "Virtanen",
+    "reference": "https://doi.org/10.1038/s41592-019-0686-2",
+    "manuscript_year": "2020",
+    "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+    "publisher_year": 2020,
+    "registered_first_author": "Virtanen",
+    "registered_volume": "17",
+    "registered_page": "261-272"
+  },
+  {
+    "citekey": "Vecchiotti2025",
+    "reference": "https://doi.org/10.1088/1475-7516/2025/09/041",
+    "manuscript_year": "2025",
+    "title": "Interpreting the LHAASO Galactic diffuse emission data",
+    "publisher_year": 2025,
+    "registered_first_author": "Vecchiotti",
+    "registered_volume": "2025",
+    "registered_page": "041"
+  },
+  {
+    "citekey": "Cream",
+    "reference": "https://doi.org/10.3847/1538-4357/aa68e4",
+    "manuscript_year": "2017",
+    "title": "Proton and Helium Spectra from the CREAM-III Flight",
+    "publisher_year": 2017,
+    "registered_first_author": "Yoon",
+    "registered_volume": "839",
+    "registered_page": "5"
+  }
+]

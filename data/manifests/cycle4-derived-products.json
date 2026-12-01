@@ -12,28 +12,28 @@
     },
     {
       "file": "manuscript/cycle4.pdf",
-      "bytes": 403882,
-      "sha256": "f022865851993a3d17352d9795909289645c2d9715e6add43dee5f0725379572"
+      "bytes": 404126,
+      "sha256": "e4eee2de998ef0b25b432c6abfad52aea0d42860ac6b606a7f1567c7aeee36c1"
     },
     {
       "file": "manuscript/cycle4.tex",
-      "bytes": 18889,
-      "sha256": "8130f9813a06efa8963c4b398ea7f3cb468ac056a52de903266fbcf339128c11"
+      "bytes": 18922,
+      "sha256": "9a4144506d017c7019926953a7fa7f339ffe4e07fae1023b3abddd4d8c578e36"
     },
     {
       "file": "manuscript/cycle4_references.tex",
-      "bytes": 9047,
-      "sha256": "2a439c2a4aeff223faf0c89eeaa7a6db6493bf774b1b0da1d3fee2f45f6810b3"
+      "bytes": 9067,
+      "sha256": "b97d8318c789a6ca7faff0cd047933d11343497d3f0e933f69b8b0633249e6f3"
     },
     {
       "file": "manuscript/cycle4_values.tex",
-      "bytes": 8858,
-      "sha256": "649aa73a64a67b9e148026487110229f543ebf94f909daf2e848a02c4fa9e8a9"
+      "bytes": 9108,
+      "sha256": "2689af480273d4c66d2e6380fc895de97cb8b5e6707fb00a6571367f07957026"
     },
     {
       "file": "reports/cycle4-claim-evidence.csv",
-      "bytes": 4199,
-      "sha256": "11551e725b3cc080ff5d9847bc049027844beb7247ec6af8fdb08b23e9422b0c"
+      "bytes": 4430,
+      "sha256": "e9345346da3bba262a77d42d3032fa95a7ddc7b398f475c654783c6cbc24c104"
     },
     {
       "file": "reports/cycle4-decision-log.md",
@@ -47,18 +47,18 @@
     },
     {
       "file": "reports/cycle4-gates.md",
-      "bytes": 3365,
-      "sha256": "9f69e577ac843428e5e1dcfb5ddefc280190625cc5f5c9ee26383cfbf074df79"
+      "bytes": 3520,
+      "sha256": "42d13b2b9bc33e43f817dadc730f9050647b78d2340ff4aa673e9b85c0249cfe"
     },
     {
       "file": "reports/cycle4-literature.md",
-      "bytes": 4592,
-      "sha256": "a8797cb69f031e862a6d61bbeb7672da8e21b6616499d278541c863d868cbb63"
+      "bytes": 4874,
+      "sha256": "1dc222f0cf53c7bc65ded02b7bd3199a73ab6bd04a029474abe4fcefb9d6c62a"
     },
     {
       "file": "reports/cycle4-reproduction.md",
-      "bytes": 7799,
-      "sha256": "ce60486248b4e420fe6604868d1eecc79928b5b73548115b5adc9baf91c7cb39"
+      "bytes": 8238,
+      "sha256": "12a59355b3c9710b3aca8cbea5b4a282b6a83122d047782910e2d80df4981a6a"
     },
     {
       "file": "reports/cycle4-supplement.md",
@@ -67,8 +67,8 @@
     },
     {
       "file": "reports/cycle4.md",
-      "bytes": 20089,
-      "sha256": "1a29a28211d4200b747b176b109d76f8c33e28829378caeb92d7a1bc1b01f84a"
+      "bytes": 20367,
+      "sha256": "afe01cb9ec82db13380de35d1476119ea4e66c5c6e5f1e430e266d8960539171"
     },
     {
       "file": "reports/hermes-reproduction-cycle4.md",
@@ -234,6 +234,16 @@
       "file": "results/cycle4/fine_cross_epoch/cross_epoch_graphs.pdf",
       "bytes": 20048,
       "sha256": "871ec6cca651733a20829cf0df77b2bf059cc3eb8a21a3dc7469490f86616cb2"
+    },
+    {
+      "file": "results/cycle4/fine_cross_epoch/cross_epoch_simulation_draws.npz",
+      "bytes": 36374,
+      "sha256": "7a0283fc902bb6b5f06fd79b58063147a6276bfac6730126964f0f0f55936688"
+    },
+    {
+      "file": "results/cycle4/fine_cross_epoch/cross_epoch_tails.json",
+      "bytes": 4345,
+      "sha256": "b6922a6712b6ea3d379e29ccda8dea362c1d0bdba3d7522560269d871015ef35"
     },
     {
       "file": "results/cycle4/foreground_profiles/controlled_attribution.pdf",
@@ -686,6 +696,11 @@
       "sha256": "12de2cd312f826d41c5a25ef28c643e43fb56760d55cad25128513d4df2bf464"
     },
     {
+      "file": "results/cycle4/verification/clean-34b980fbb3b4.json",
+      "bytes": 1849,
+      "sha256": "11e6740351b1cd82ea637ee12a3193a49de95fe47b3b93dde213ecd542c1ff39"
+    },
+    {
       "file": "results/cycle4/verification/clean-cab3f393.json",
       "bytes": 675,
       "sha256": "bb58af2acc13a875ac6c9789bcd1963ce01a2259297fd43d680833caea41ba54"
@@ -694,6 +709,11 @@
       "file": "results/cycle4/verification/python-regressions.log",
       "bytes": 100,
       "sha256": "90281dd309be6521bee9d7a0b68610a680c7c93ebfcb1a937819f132eb3a871f"
+    },
+    {
+      "file": "results/cycle4/verification/reference-metadata.json",
+      "bytes": 17787,
+      "sha256": "ede656fe06c5c5fb278dd4b23150154b613d362093df5e3f8bcc3ab351aec0f9"
     }
   ]
 }

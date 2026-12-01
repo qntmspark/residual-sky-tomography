@@ -1,0 +1,55 @@
+{
+  "earlier_result_products_verified": {
+    "cycle2": 305,
+    "cycle3": 134
+  },
+  "independent_source_refits": {
+    "production": {
+      "source_fits": 24,
+      "maximum_deviance_difference": 3.426393959671259e-05
+    },
+    "source_fine_calibrated": {
+      "source_fits": 8,
+      "maximum_deviance_difference": 3.304614801891148e-05
+    },
+    "selection_resolution_control": {
+      "source_fits": 4,
+      "maximum_deviance_difference": 3.596561145968735e-05
+    },
+    "source_intermediate_calibrated": {
+      "source_fits": 4,
+      "maximum_deviance_difference": 3.173389995936304e-05
+    },
+    "source64_reproduce": {
+      "source_fits": 4,
+      "maximum_deviance_difference": 3.596561145968735e-05
+    }
+  },
+  "independent_observed_foreground_profile_refits": {
+    "profile_fits": 36,
+    "maximum_deviance_difference": 0.0
+  },
+  "reproduced_pooled_250_event_conditional_distance": 0.42165388968605555,
+  "verified_cycle4_artifacts": 139,
+  "scope": "Reproduce conditional track integration summaries and likelihood fits on archived detector predictions. Acquisition, propagation, sky generation and Fermitools folding are upstream stages.",
+  "reproduced_production_gate_counts": {
+    "checked_components": 96,
+    "passing_components": 96,
+    "checked_transport_contrasts": 99,
+    "passing_transport_contrasts": 85
+  },
+  "reproduced_flavor_resolved_physical_rates": {
+    "anchor_models": {
+      "conventional": 209.31723313759662,
+      "radial": 158.70655424268443
+    },
+    "high_energy_ensemble": {
+      "conventional_soft_central": 271.49187135221746,
+      "conventional_soft_lower": 265.78108687152354,
+      "conventional_soft_upper": 276.0464967099598,
+      "radial_soft_central": 228.08308185046576,
+      "radial_soft_lower": 223.18840314572893,
+      "radial_soft_upper": 232.00149863089325
+    }
+  }
+}

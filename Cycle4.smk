@@ -169,7 +169,7 @@ rule epoch_tails:
         early=new/"results/production/early",
         late=new/"results/production/late",
         out=new/"results/fine_cross_epoch",
-    threads: 4
+    threads: 8
     shell:
         "OPENBLAS_NUM_THREADS=1 PYTHONPATH=$PWD/src {python:q} scripts/graph_cycle4_epoch_tails.py "
         "--early {params.early:q} --late {params.late:q} --graphs {input.graphs:q} "

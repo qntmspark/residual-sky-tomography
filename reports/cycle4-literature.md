@@ -17,3 +17,8 @@ count-likelihood transport contrast to foreground and CR-grid
 calibration choices, followed by empirical tests of which residual
 features generalize. The availability of software or public
 observations is a prerequisite for these comparisons.
+
+The 52 reference entries were checked against publisher, collaboration
+or arXiv metadata. The record preserves resolved titles, first authors
+and publication fields where supplied by the registry.
+[Reference metadata audit](../results/cycle4/verification/reference-metadata.json).

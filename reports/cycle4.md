@@ -67,6 +67,7 @@ The joint gas graph and ordinary matched features classify every sample in the r
 
 The noise-suppressed cross-epoch graph statistic is sensitive to coherent Galactic residual structure. The earlier empirical reference used independently simulated calibration and evaluation skies. Coherence can reflect any physical or instrumental error shared across epochs. Descriptive reference standard deviations retain their simulated-distribution meaning.
 At the finest resolution the conventional and radial gas-graph cross-powers in 3.16–10 GeV are 0.344 and 0.347. The angular graph gives 0.448 and 0.449. Agreement between the controls and transport pairs supports repeatable residual structure and leaves its cause unresolved.
+The independently calibrated maximum across the 12 correlated graph-statistic and energy cells has zero exceedances in 128 further draws for each calibrated family. The resulting conditional rank probability is 1/129 for each family, at the resolution of the evaluation sample.
 [Fine independent-epoch graph evidence](../results/cycle4/fine_cross_epoch/) · [Earlier independent-epoch graph evidence](../results/cycle3/cross_epoch_graphs/).
 
 ## Matched GeV and TeV comparisons

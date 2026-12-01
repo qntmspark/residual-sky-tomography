@@ -18,4 +18,5 @@ Matched sky geometry leaves a GeV-to-TeV hadronic multiplier gap,results/cycle4/
 Graph classification generalizes poorly to two provenance groups,results/cycle4/graph_holdout/holdout_geometry.json,Ten physical models across four fully held-out provenance groups
 The stricter graph distance cut trades known coverage for alternate-foreground rejection,results/cycle4/graph_holdout/holdout_geometry.json,Finite independent count draws on one alternate foreground
 Fine-resolution Galactic residual cross-power repeats across independently fitted epochs,results/cycle4/fine_cross_epoch/cross_epoch_graphs.json,Angular and gas graph measurements on source-retained GeV observations
+The observed finest-resolution maximum cross-power exceeds all 128 independent evaluation maxima,results/cycle4/fine_cross_epoch/cross_epoch_tails.json,One-sided conditional rank resolution 1 over 129 within each calibrated family
 HERMES displaced-grid origin is reproducible with a manufactured fixture,results/cycle4/hermes/nonlinear_offset.fits,Standalone implementation regression documented in reports/hermes-reproduction-cycle4.md

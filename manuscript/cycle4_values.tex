@@ -39,6 +39,8 @@ The observed recalibration shift of -2,035.1 lies outside the central 95 per cen
 
 Known-class simulations give a 8.63-point balanced accuracy gain from combining conventional and graph features. The paired 95 per cent interval is 7.14 to 10.06 percentage points. The independent epochs retain coherent lowest-band residual structure under both angular and gas graphs (Figure~\ref{fig:coherence}).
 
+For the fine-resolution epochs, the maximum statistic has conditional rank tails of 0.0078 and 0.0078 across the 12 correlated cells in each family. There are 128 independent reference draws per family, with model amplitudes refit within each draw.
+
 Across held-out provenance groups the nearest-template balanced accuracy spans 50.0\% to 99.4\%. The train-only distance rule accepts the tested unknown sky in 100.0\% to 100.0\% of runs across these folds. The graph and unit-direction controls retain this population dependence (Figure~\ref{fig:holdout}).
 
 The joint gas graph assigns all released and regenerated samples to the conventional class. With the more restrictive training-family threshold, coverage spans 47.2\% to 97.2\% and the tested unknown sky is accepted in 0.0\% of the draws. Unit-direction features recover released-pair accuracy while the regenerated group retains its class collapse.

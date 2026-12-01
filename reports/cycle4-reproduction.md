@@ -108,6 +108,14 @@ forecasts. This check uses the committed detector arrays and tables.
 Regenerating particle grids and Fermitools products uses the native
 workflow above.
 
+An independent export of the fine-response release refit all 24 full
+and retained SOURCE designs with maximum deviance difference
+3.43e-5. It also reproduced all 36 two-year profile fit deviances,
+the component and statistical contrast gate counts, and the physical
+track scenarios. The archive validates the 305 Cycle 2 and 134 Cycle 3
+product hashes.
+[Clean-export verification](../results/cycle4/verification/clean-34b980fbb3b4.json).
+
 Run write_cycle4_tex.py at the repository root. Compile cycle4.tex in
 manuscript with the journal's MNRAS LaTeX class. The generated results
 macros read only archived numerical outputs. Keep the same results tree

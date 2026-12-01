@@ -132,7 +132,7 @@ def graph_rank_tails(folder):
             threshold=((observed-centre)/scale).max()
             p=(1+np.count_nonzero(simulated>=threshold))/(len(simulated)+1)
             np.testing.assert_allclose(p,record["conditional_max_statistic_p_rank"],rtol=1e-12)
-            rates[name]=p
+            rates[name]=float(p)
     return rates
 
 
