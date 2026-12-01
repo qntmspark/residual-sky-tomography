@@ -1,0 +1,17 @@
+{
+  "edisp_bins": 2,
+  "nominal_count_sums": {
+    "isotropic": 30466.502776097506,
+    "bipolar_basis": 6185.0917426038895,
+    "catalog_point": 93893.9905184917,
+    "catalog_extended": 48492.730707074676,
+    "base_min_hadronic_hi": 248957.17392153665,
+    "base_min_hadronic_h2": 468067.40406372224,
+    "base_min_inverse_compton": 57763.279885008524,
+    "base_min_bremsstrahlung": 34896.04465700159,
+    "gamma_optimized_min_hadronic_hi": 255544.4531762856,
+    "gamma_optimized_min_hadronic_h2": 494438.57717275375,
+    "gamma_optimized_min_inverse_compton": 61398.213827942265,
+    "gamma_optimized_min_bremsstrahlung": 54696.63385032909
+  }
+}

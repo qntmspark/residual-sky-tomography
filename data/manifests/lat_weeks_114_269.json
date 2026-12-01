@@ -1,0 +1,2498 @@
+[
+  {
+    "week": 114,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w114_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w114_p305_v001.fits",
+    "bytes": 186842880,
+    "sha256": "15a4ef14e61dd78c2ce1dd5d4683af096b550d40cd384649fa0b0deb98df5165"
+  },
+  {
+    "week": 114,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w114_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w114_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "23ad5a37d501cfad87a035c58af7c82a08d35230cdd4376bad53df72007c8c79"
+  },
+  {
+    "week": 115,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w115_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w115_p305_v001.fits",
+    "bytes": 184576320,
+    "sha256": "3deb6b95cbeca035afd65dd563144a67dbced9a94abf9007e4ba0c0db193bb22"
+  },
+  {
+    "week": 115,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w115_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w115_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "7f3f95021715cb454d77ae721b5740306057320781cd652a7378682f6a89196b"
+  },
+  {
+    "week": 116,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w116_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w116_p305_v001.fits",
+    "bytes": 181278720,
+    "sha256": "e0b9336abfc2cecfb7a1aed46807b90374742dc41fbf5de6773d6517d4f5e751"
+  },
+  {
+    "week": 116,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w116_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w116_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "3593a07e4922a6ce1fc09d9c0e240dfde5d79ce31e500451636714871ccfe264"
+  },
+  {
+    "week": 117,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w117_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w117_p305_v001.fits",
+    "bytes": 204727680,
+    "sha256": "11806fd25dc20dedded78119ac7dd676c7a6a5885db79e5a02e51b8f98ae16e0"
+  },
+  {
+    "week": 117,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w117_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w117_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "ff5fe9bb98f9dfb10e0b0abd4a4e8ddb4a364bdbc9de735beb6de54e543a184a"
+  },
+  {
+    "week": 118,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w118_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w118_p305_v001.fits",
+    "bytes": 185276160,
+    "sha256": "8bda6bc1bd90a653acebf7a77b8ddbe266f0b357198a505759e2d62b55d736a4"
+  },
+  {
+    "week": 118,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w118_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w118_p310_v001.fits",
+    "bytes": 2790720,
+    "sha256": "1329023358966d4e440f108cc630722b27411dd76957575125d8e50d771bbede"
+  },
+  {
+    "week": 119,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w119_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w119_p305_v001.fits",
+    "bytes": 220371840,
+    "sha256": "fe11739253eef1f5a9219e0ac43db6b570f47c52a05080e5b83aa07164cd7386"
+  },
+  {
+    "week": 119,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w119_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w119_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "51a78be593f9f96157a6ffaa47495b91e7223cea579318a3a358b55851d520ad"
+  },
+  {
+    "week": 120,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w120_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w120_p305_v001.fits",
+    "bytes": 190405440,
+    "sha256": "79cc1d27f2f629230b0caddadf1b66bae0df6382fc8f77b7fd6d5cab880a673d"
+  },
+  {
+    "week": 120,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w120_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w120_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "7698f6959c0236186988c45c24a2ee8545bdc9eb5ed55957037b8c26c393444e"
+  },
+  {
+    "week": 121,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w121_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w121_p305_v001.fits",
+    "bytes": 592660800,
+    "sha256": "05d6515065c3b0cae6ed4031b28cd2c9ebb7b7e8353ebf05ad672c6f5f9fec74"
+  },
+  {
+    "week": 121,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w121_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w121_p310_v001.fits",
+    "bytes": 2750400,
+    "sha256": "ccf906e6addd0813d64f3e39610413266900e7262395f2bbd49244535ad4bc6b"
+  },
+  {
+    "week": 122,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w122_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w122_p305_v001.fits",
+    "bytes": 185120640,
+    "sha256": "ba3ec73575cf0871c14f3ab7dc079498441a60491c09a23c86c5c73584a96b0c"
+  },
+  {
+    "week": 122,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w122_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w122_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "7675cb70ba71eff4792eadef3cbd67a5cf1ed26b18b42ebfb8b587e28476a49f"
+  },
+  {
+    "week": 123,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w123_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w123_p305_v001.fits",
+    "bytes": 178672320,
+    "sha256": "e31fb76355cf5b670a598b1c3a9387485a37e3419554b79545ca0bd4594584c7"
+  },
+  {
+    "week": 123,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w123_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w123_p310_v001.fits",
+    "bytes": 2770560,
+    "sha256": "8e8d3393da193fee2028ed8aa501beeec6f2291dde0fe6b7821eab4b015a410b"
+  },
+  {
+    "week": 124,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w124_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w124_p305_v001.fits",
+    "bytes": 239080320,
+    "sha256": "5a17d3f7c9ab11ab3462d1c9e86f9af85e4f1383b86a1918bfbf90cdbe9a3c0a"
+  },
+  {
+    "week": 124,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w124_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w124_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "1c22bf4ed7263a22b4f4822f3e2937a0a8ee4319064a6edc10046e57883feb9c"
+  },
+  {
+    "week": 125,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w125_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w125_p305_v001.fits",
+    "bytes": 259081920,
+    "sha256": "8927c4ddf9c74c5f5e0a7e66568ffea923cc3409886d14bf2e4c53e2873b13dd"
+  },
+  {
+    "week": 125,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w125_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w125_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "737e75eee23ce585a86bf5491e29d85a29326a45729f6a821127ce7b343eb726"
+  },
+  {
+    "week": 126,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w126_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w126_p305_v001.fits",
+    "bytes": 183611520,
+    "sha256": "b4605b54f35506f42051a7181e98c9a0e02a6c740ba8b8a8d08e59c215c2cefd"
+  },
+  {
+    "week": 126,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w126_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w126_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "3aa1d9a080c16b32862bc2cb0243ff7a1d8ce9f6892c2c48d41ecf2c4e1d1be7"
+  },
+  {
+    "week": 127,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w127_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w127_p305_v001.fits",
+    "bytes": 189397440,
+    "sha256": "79f027122dc20c4d2b5cab7df5a5f2e2a2f5c66aa3f008c5287bc251f102c92b"
+  },
+  {
+    "week": 127,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w127_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w127_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "cd9edf31a67e12990980dc03eef09b8120d5954b6da60f321aba2c94da5e4d7c"
+  },
+  {
+    "week": 128,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w128_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w128_p305_v001.fits",
+    "bytes": 188138880,
+    "sha256": "d31f93de12f08b71ecb3e98df6c2c985f15dfa6e0b193edda8d0247ffc98024e"
+  },
+  {
+    "week": 128,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w128_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w128_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "bb7955d3e0b5da716aa63e117f551068ea11c0e7571f2d89cc0d10d1a8389ee7"
+  },
+  {
+    "week": 129,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w129_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w129_p305_v001.fits",
+    "bytes": 186903360,
+    "sha256": "9750d5c325756b07fb3e422a826a0377f8576b24080e3061aa6545351f38f9c2"
+  },
+  {
+    "week": 129,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w129_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w129_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "e6ee83141891792d98a872bd4c394e2f4ef27e686ce18109c8da00a476775f67"
+  },
+  {
+    "week": 130,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w130_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w130_p305_v001.fits",
+    "bytes": 194112000,
+    "sha256": "da7b7e57f2a82d085e51263d7a6aef5b9df5df57b100b444c7487a8f7a445f9c"
+  },
+  {
+    "week": 130,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w130_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w130_p310_v001.fits",
+    "bytes": 2802240,
+    "sha256": "4812e09ad704242a8b2cc8f64993a0caeed5956ed497f941235edf925822dc74"
+  },
+  {
+    "week": 131,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w131_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w131_p305_v001.fits",
+    "bytes": 180489600,
+    "sha256": "59bac145940913fde27441670fb393e917adc4d4d0ca7528d7ce610bd58e4220"
+  },
+  {
+    "week": 131,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w131_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w131_p310_v001.fits",
+    "bytes": 2839680,
+    "sha256": "2eed11cb879a24177bc4acd40deb949ac701f2601056cb32e022ec9859f30eaa"
+  },
+  {
+    "week": 132,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w132_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w132_p305_v001.fits",
+    "bytes": 177776640,
+    "sha256": "0765b6222a4312e56bb78a2765e31a7361e0eac832d52a63018191ba93ed0122"
+  },
+  {
+    "week": 132,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w132_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w132_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "e41aa174f597675f329058b41bcedd51a1dcee2d31f171490cfdb2b123ae2bd8"
+  },
+  {
+    "week": 133,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w133_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w133_p305_v001.fits",
+    "bytes": 179533440,
+    "sha256": "4125339840d3be7390ee73441d410663d011ce0dc1cc122a9729b47052de394a"
+  },
+  {
+    "week": 133,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w133_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w133_p310_v001.fits",
+    "bytes": 2802240,
+    "sha256": "b6b6cdec4491c37d347bc10abfc52cc9e318ef76ac0aeeb0558cbe948d287078"
+  },
+  {
+    "week": 134,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w134_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w134_p305_v001.fits",
+    "bytes": 191033280,
+    "sha256": "c0fccf03c46580a2456926ed478a1557d44baf0720bcc7aa42461ad8eca56607"
+  },
+  {
+    "week": 134,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w134_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w134_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "c1014a317874dcbb362d0117437d24a93336a09c5791cff7eb88a8cbde7b5672"
+  },
+  {
+    "week": 135,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w135_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w135_p305_v001.fits",
+    "bytes": 201179520,
+    "sha256": "9ba545f422bfb505265b9ef78edc230d1a74c4e09eb55d57169e1d25c485ccca"
+  },
+  {
+    "week": 135,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w135_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w135_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "743cfe30163aae2d749859f085867ae5495cba761d71e9f7c52ea098d716c747"
+  },
+  {
+    "week": 136,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w136_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w136_p305_v001.fits",
+    "bytes": 188015040,
+    "sha256": "da28af5298f2fe9bec3265d622fdb5a79bf872586217daaebf9eaf4dd25e562e"
+  },
+  {
+    "week": 136,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w136_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w136_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "0f16a8f490df901c830f89d3a6cec9365793c2f15c93c3a690f030a638c36576"
+  },
+  {
+    "week": 137,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w137_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w137_p305_v001.fits",
+    "bytes": 186577920,
+    "sha256": "2d0916175be67efc14ef743c2210725746faabaf0212c1b134059c13efb3c1f2"
+  },
+  {
+    "week": 137,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w137_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w137_p310_v001.fits",
+    "bytes": 2839680,
+    "sha256": "e0fe660296ca0cbe24985529bfb7603d4ddc6e94383fec6ed8eeae839dd14d40"
+  },
+  {
+    "week": 138,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w138_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w138_p305_v001.fits",
+    "bytes": 200413440,
+    "sha256": "8b0bac878c53569172d12e24cf885a96f71418b72e2603ad300170b7bfc5bac2"
+  },
+  {
+    "week": 138,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w138_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w138_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "9afeab965bc6ef054705a8451a64b6dcca6a0cabdd10b52e91024b3540088a91"
+  },
+  {
+    "week": 139,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w139_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w139_p305_v001.fits",
+    "bytes": 176448960,
+    "sha256": "a9a5fb4d8b30c5cae9531097784760e2b742575bd56ca1dbe34fefbfc9a2f80c"
+  },
+  {
+    "week": 139,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w139_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w139_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "3fc5db55493b2dfeb047d8a9a3f7dc38dc0672a16052a5cb1be3fa4e1556e84b"
+  },
+  {
+    "week": 140,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w140_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w140_p305_v001.fits",
+    "bytes": 177307200,
+    "sha256": "6dc83f6ba3c6aedc45a125e741d5f593809e09f5c861646be76d6835c00913e7"
+  },
+  {
+    "week": 140,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w140_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w140_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "8780c91393aed6bad22dbfc20baecc1c8c64558379a8835e2d115a67dfe91ed6"
+  },
+  {
+    "week": 141,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w141_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w141_p305_v001.fits",
+    "bytes": 213589440,
+    "sha256": "f0f1c9874ba4d004652262b5e1f7082098ca7ed3f2313bb5c0cf1abffebb68fb"
+  },
+  {
+    "week": 141,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w141_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w141_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "008b15905a41f43a8608da2432f9c5cc51820bd815a91d0385a1c674f74998dc"
+  },
+  {
+    "week": 142,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w142_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w142_p305_v001.fits",
+    "bytes": 185823360,
+    "sha256": "8dfe986f7692def04354e2e4eec69807a0872ba28894e4c4b4e5e9ccdc6dc28f"
+  },
+  {
+    "week": 142,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w142_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w142_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "93b0afd7c968a40c2f6712e81108ce01dd76236f1cfbc6fb720f75b0c1ebb34f"
+  },
+  {
+    "week": 143,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w143_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w143_p305_v001.fits",
+    "bytes": 191675520,
+    "sha256": "f7b49a010181e65a6dd92b54afc5a03a73b027e7ccc478388e733b6b6959a4d2"
+  },
+  {
+    "week": 143,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w143_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w143_p310_v001.fits",
+    "bytes": 2761920,
+    "sha256": "93720c9d9ab4c7714595b6ca17d8d74a5dc2ab39e089f42eb5fc6f47d134e396"
+  },
+  {
+    "week": 144,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w144_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w144_p305_v001.fits",
+    "bytes": 185541120,
+    "sha256": "750eb1408adda5556e85136889fd8ee2b60eb02a9719ab9f4f66b6761ef8d8a6"
+  },
+  {
+    "week": 144,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w144_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w144_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "c292b8b51dd6f6468e9d8197093de66b72c6e557901d0abf4dec1775ff0a2616"
+  },
+  {
+    "week": 145,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w145_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w145_p305_v001.fits",
+    "bytes": 193622400,
+    "sha256": "fbd36471e875147a0964b3017a05c0272c6a5e4fa0add568a423c03036908bb1"
+  },
+  {
+    "week": 145,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w145_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w145_p310_v001.fits",
+    "bytes": 2805120,
+    "sha256": "1e3fd9f2f1613085244a4cd733388e445225e6ff143c188908176fd537ad3832"
+  },
+  {
+    "week": 146,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w146_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w146_p305_v001.fits",
+    "bytes": 179968320,
+    "sha256": "7ac967b1722f3b0a58867be852edf5f6013da1da93892f3d2eb8bb068df3a35e"
+  },
+  {
+    "week": 146,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w146_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w146_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "558f7960b83be0879ec7903ded8d957b396568e1f041660242c5c866e1b2df05"
+  },
+  {
+    "week": 147,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w147_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w147_p305_v001.fits",
+    "bytes": 547326720,
+    "sha256": "a04bc66d319600736bf656ac53e955e94f29467b16bddfea75a5e7b2f510da74"
+  },
+  {
+    "week": 147,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w147_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w147_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "0ece5f314023b75a0f71c0fbe6bbbdf6424bf223d3dcb9bcb3061fcd5d5fe962"
+  },
+  {
+    "week": 148,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w148_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w148_p305_v001.fits",
+    "bytes": 175803840,
+    "sha256": "d15b144d0d8cdd23906a4d901043d6481fbf63837ba8038c05dbb0b6b2b2079b"
+  },
+  {
+    "week": 148,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w148_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w148_p310_v001.fits",
+    "bytes": 2793600,
+    "sha256": "232707acf223b8d7146f384bd829ecd3807ea91e39ae3797838bb3129e5531e0"
+  },
+  {
+    "week": 149,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w149_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w149_p305_v001.fits",
+    "bytes": 312387840,
+    "sha256": "7f1173a73542816986200058275594a4a452036b106a9657695e0e57aa6dca85"
+  },
+  {
+    "week": 149,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w149_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w149_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "1b52fe4c5d808e1ff7d856809eeaec3902a85c850072df5522ca43a968f04639"
+  },
+  {
+    "week": 150,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w150_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w150_p305_v001.fits",
+    "bytes": 603633600,
+    "sha256": "ef06c5808f72279f196eec8e9e6453afe6ca2c65cbe14ee5a3ff30912b8489b2"
+  },
+  {
+    "week": 150,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w150_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w150_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "5a834d8cd4bc4b01653797612ea145f0d1ab40ac8d6c8589a13f4dfd5b612317"
+  },
+  {
+    "week": 151,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w151_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w151_p305_v001.fits",
+    "bytes": 187128000,
+    "sha256": "6b511c8f21561a7e702bc33a5ac4014f6ae86859c0eef8b179b83641715da3cd"
+  },
+  {
+    "week": 151,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w151_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w151_p310_v001.fits",
+    "bytes": 2813760,
+    "sha256": "7b741a8a0545481e6b5caba524a4e704926dcd619260925eddee4a7966f76be8"
+  },
+  {
+    "week": 152,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w152_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w152_p305_v001.fits",
+    "bytes": 199085760,
+    "sha256": "611dd0f15f8fdb5a440970e09c23c712baa36d0f3747e7d50acf3ddf00d424c8"
+  },
+  {
+    "week": 152,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w152_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w152_p310_v001.fits",
+    "bytes": 2808000,
+    "sha256": "693de8a77c969d804df3f54dc7d556a449330428ef497894784d051ddf70d040"
+  },
+  {
+    "week": 153,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w153_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w153_p305_v001.fits",
+    "bytes": 183133440,
+    "sha256": "713fad386e0ea5e7403be2f75297af9674eb1bd7f1281ae6b02a8ce47bb42998"
+  },
+  {
+    "week": 153,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w153_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w153_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "dd655e0def243cef37dfef504738143ed91016c6575a031b78a241709f41bbcb"
+  },
+  {
+    "week": 154,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w154_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w154_p305_v001.fits",
+    "bytes": 178920000,
+    "sha256": "fd439d8b1c8c0b98c507a9c92aa5257f3a7c38dc9481170a52cb7430d177eb94"
+  },
+  {
+    "week": 154,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w154_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w154_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "8c78367ee491976eb306dd2813d479624d64ab9281044c50f0aac20e82b08455"
+  },
+  {
+    "week": 155,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w155_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w155_p305_v001.fits",
+    "bytes": 174283200,
+    "sha256": "43cf418e804eff03fc7d0d8cfcc68b8a13e55e71bab118e88f673550700365a9"
+  },
+  {
+    "week": 155,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w155_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w155_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "9e08bc0585c429fbc2b3ac98545d3642ccfa4f8be22b61c591a825408aae9687"
+  },
+  {
+    "week": 156,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w156_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w156_p305_v001.fits",
+    "bytes": 201271680,
+    "sha256": "3aa38bdd05f936681180646ec8b1d82aa79745fa909ca279a0854064caaa766b"
+  },
+  {
+    "week": 156,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w156_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w156_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "fc4148c4c0805f0b4a5e04df1a951a0f975cce1fdd96d0472eb6096598b5fc0f"
+  },
+  {
+    "week": 157,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w157_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w157_p305_v001.fits",
+    "bytes": 185958720,
+    "sha256": "48069c1570362df07c3152f74ee8761066b0aca228e646cbb52e00d0188f3c6d"
+  },
+  {
+    "week": 157,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w157_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w157_p310_v001.fits",
+    "bytes": 2805120,
+    "sha256": "5913dbd6134cf3b99648a3089f511b6f149de250b933f49db341ddb36b29ada4"
+  },
+  {
+    "week": 158,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w158_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w158_p305_v001.fits",
+    "bytes": 189495360,
+    "sha256": "7b00845784b4138a6ff878e970dc951ee7f73ac0709c02904bf1525f6cf6fb3b"
+  },
+  {
+    "week": 158,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w158_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w158_p310_v001.fits",
+    "bytes": 2839680,
+    "sha256": "6cf8b77f55d721a96e09ad1b4c96313c2c526be19373709f18c38940e6a42ef5"
+  },
+  {
+    "week": 159,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w159_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w159_p305_v001.fits",
+    "bytes": 194342400,
+    "sha256": "b45d48dfeef51b0ae3669d2fce95872cdcecb36bac007c126251b531457cd11c"
+  },
+  {
+    "week": 159,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w159_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w159_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "9b84bb70f805057c4433a82c096323a1aba969c2ff4b12840b29544e32deab04"
+  },
+  {
+    "week": 160,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w160_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w160_p305_v001.fits",
+    "bytes": 196231680,
+    "sha256": "1523f4c3102c2c2beb955e5dfb4ec7176cedb96edb3735571dbe10fcb97a271c"
+  },
+  {
+    "week": 160,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w160_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w160_p310_v001.fits",
+    "bytes": 2793600,
+    "sha256": "2766596c542008c3860f7452f5f458ebf577ff59f2353d0d90138377d8ab4693"
+  },
+  {
+    "week": 161,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w161_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w161_p305_v001.fits",
+    "bytes": 177693120,
+    "sha256": "85fc0371f6e1a95652ec0e6084726a84f4148a75531dcb1ce897a7c4d5cc8825"
+  },
+  {
+    "week": 161,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w161_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w161_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "0c6b5f45fa605d610f2b1bbc96a5381ab3f6d06f3314310cc598b859ab079b3a"
+  },
+  {
+    "week": 162,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w162_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w162_p305_v001.fits",
+    "bytes": 204865920,
+    "sha256": "e80098dd910d73320a389cd5c947350f25d9a0bc2c50301b194db2bb1033681e"
+  },
+  {
+    "week": 162,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w162_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w162_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "b8708e8384e5a01ae86d90f862e0feeaa5b37da0bd9a46e81de16fdc4f66f2fe"
+  },
+  {
+    "week": 163,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w163_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w163_p305_v001.fits",
+    "bytes": 176425920,
+    "sha256": "cb3d9bf2288d60722e28e7c6426b5667bb3be302582a609a7c14f76398078157"
+  },
+  {
+    "week": 163,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w163_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w163_p310_v001.fits",
+    "bytes": 2828160,
+    "sha256": "8f49e08775921bed3b7bee614be660e62bbb6368872ae33f081aa657bb98668d"
+  },
+  {
+    "week": 164,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w164_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w164_p305_v001.fits",
+    "bytes": 276569280,
+    "sha256": "72e154b9e4b4b72869a36004828ab3b67604586917679610022272ca945f83ae"
+  },
+  {
+    "week": 164,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w164_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w164_p310_v001.fits",
+    "bytes": 2842560,
+    "sha256": "4cab14f7fc350430ee86d6a30ee7264fb914928d84874d23b1bf4f03dedc9343"
+  },
+  {
+    "week": 165,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w165_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w165_p305_v001.fits",
+    "bytes": 195523200,
+    "sha256": "7861244132e449eab3037a2c732591ee6c399ff3598351e7fbc9f1a40a5ddd2d"
+  },
+  {
+    "week": 165,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w165_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w165_p310_v001.fits",
+    "bytes": 2808000,
+    "sha256": "b49d1ded7ab48cccf3d4cf1b955a5c585faf330506dab9b7613d3ec70f3a696d"
+  },
+  {
+    "week": 166,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w166_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w166_p305_v001.fits",
+    "bytes": 198432000,
+    "sha256": "d7a4dd00c6aa24e744328a1516aa717c6bb8300f5f4bfa63d233e03712696cd3"
+  },
+  {
+    "week": 166,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w166_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w166_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "017a374a5b2ffed834f292b711ad945a71984b43f69caccf86bbf6e510b8c56b"
+  },
+  {
+    "week": 167,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w167_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w167_p305_v001.fits",
+    "bytes": 194918400,
+    "sha256": "f9397d75a0ff5b39c3b3864d64b000eace5022e6fa213f5573df8562fece1dce"
+  },
+  {
+    "week": 167,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w167_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w167_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "9516a12e8ada992c3ad79e6867af5ab5432534d4f945e8d0c40e33703cfea00a"
+  },
+  {
+    "week": 168,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w168_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w168_p305_v001.fits",
+    "bytes": 265622400,
+    "sha256": "1b401a10dac7f7a4b0aee9888f7eddb1342a47897587ac5a0bd22e92637c9d48"
+  },
+  {
+    "week": 168,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w168_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w168_p310_v001.fits",
+    "bytes": 2790720,
+    "sha256": "746927faad55bf096f61820e1e90d98b86258bccdeed92d6327b850958198565"
+  },
+  {
+    "week": 169,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w169_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w169_p305_v001.fits",
+    "bytes": 288288000,
+    "sha256": "4c05530dcd677cc593bd8ad8ada15f480c16321c4a145f5ad183074917c8fffd"
+  },
+  {
+    "week": 169,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w169_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w169_p310_v001.fits",
+    "bytes": 2828160,
+    "sha256": "d88915df85a8799d8b4bb4b91a0ad84317b6877d2a455ac21ec1260db479ab3f"
+  },
+  {
+    "week": 170,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w170_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w170_p305_v001.fits",
+    "bytes": 338924160,
+    "sha256": "bf691dc2095c9b6fe36301d06934d7d74f343cbd261499d0929ad5997502150a"
+  },
+  {
+    "week": 170,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w170_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w170_p310_v001.fits",
+    "bytes": 2813760,
+    "sha256": "6f309c3c1ddfdcbbc1194315412373a5b806624b94d235516c6736a9cd290a8c"
+  },
+  {
+    "week": 171,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w171_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w171_p305_v001.fits",
+    "bytes": 495463680,
+    "sha256": "ce6a73a3225602e445643445481eec24d416352f5b6e91e2c52b3f0a3f1a0799"
+  },
+  {
+    "week": 171,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w171_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w171_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "bdbc443a7ba0278fffafe3c83574e36f53cb911118fac2b84f033adef531fb56"
+  },
+  {
+    "week": 172,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w172_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w172_p305_v001.fits",
+    "bytes": 348618240,
+    "sha256": "7b382adb5fda61687d0d54ac9cd440e8f8897f895f1a403402fd3ac660330d83"
+  },
+  {
+    "week": 172,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w172_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w172_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "50bb794a1dde2a1f585ac6f90a4f03cd4a5a78ffa245e4e552eaf0569da031df"
+  },
+  {
+    "week": 173,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w173_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w173_p305_v001.fits",
+    "bytes": 331856640,
+    "sha256": "b435e8eda867ed25519cdf2d6f61dea41a465a0f8288cd856eaa080085c91a45"
+  },
+  {
+    "week": 173,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w173_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w173_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "67ef05f375b5fed80d96146a06b37edbe4a1de03fcbdcc80252261c43baafc52"
+  },
+  {
+    "week": 174,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w174_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w174_p305_v001.fits",
+    "bytes": 332144640,
+    "sha256": "3fa1544939cf8805abcb0fb942150e0cbe6d828cd1c42df374ae2767608c09c0"
+  },
+  {
+    "week": 174,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w174_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w174_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "f586a9d132a4fb66ab640b724c82e14b6b240b91b5a83c442bdb8bdf80cb586d"
+  },
+  {
+    "week": 175,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w175_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w175_p305_v001.fits",
+    "bytes": 177808320,
+    "sha256": "baf62685b9d4576ee8cff3dfa03c8a79ad5794d9aa954b4e617b029b94e0bcf6"
+  },
+  {
+    "week": 175,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w175_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w175_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "4cb37bbfa582bcccd93d1f7e3a6def8351035fc66e15a9d91f735d25ab302e70"
+  },
+  {
+    "week": 176,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w176_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w176_p305_v001.fits",
+    "bytes": 271716480,
+    "sha256": "f9c177a8bfb7158275724e9b2200c8f8242b8b42ae4cf326fe929b66900ddd57"
+  },
+  {
+    "week": 176,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w176_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w176_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "0301c699ca2c9058e0bb006c72bd161c0998b616c423d7a2165321c254042eb7"
+  },
+  {
+    "week": 177,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w177_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w177_p305_v001.fits",
+    "bytes": 255461760,
+    "sha256": "5f0e717f169b4e26a6ece46258d28089ea9d1900cd78e8a78c410c9c7d933372"
+  },
+  {
+    "week": 177,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w177_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w177_p310_v001.fits",
+    "bytes": 2741760,
+    "sha256": "f7dfa73e790e13bb15bdb4bd6ef3055b7fe6ec69f2606a1aa9cd82021f93c2ed"
+  },
+  {
+    "week": 178,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w178_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w178_p305_v001.fits",
+    "bytes": 178649280,
+    "sha256": "058e3fa0964736c9d0385907f7857107f4ca27f2200dbcfea826f03634880b1a"
+  },
+  {
+    "week": 178,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w178_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w178_p310_v001.fits",
+    "bytes": 2808000,
+    "sha256": "18642866efe73038dbbd5e7503ef7c67f9a82790d8c6f6c438130c907a055530"
+  },
+  {
+    "week": 179,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w179_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w179_p305_v001.fits",
+    "bytes": 184910400,
+    "sha256": "032ed6717ba098df58de91b0ea1459001807cb0431acf5aab939a0ae4f814080"
+  },
+  {
+    "week": 179,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w179_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w179_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "895be4d0dc5b0236d85e8be53479338a4fa8f383f625a24c2c59308605feeace"
+  },
+  {
+    "week": 180,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w180_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w180_p305_v001.fits",
+    "bytes": 189204480,
+    "sha256": "dc8191f356f506725a7e82c27c997a27f2d649bed427d6303823b06868c14f10"
+  },
+  {
+    "week": 180,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w180_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w180_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "f6f8e11bdd4cc3846449800506b405100165d1a04ec2b89a54180d58d67951a2"
+  },
+  {
+    "week": 181,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w181_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w181_p305_v001.fits",
+    "bytes": 194598720,
+    "sha256": "026fa75000d98502f7e16498bd351691c67afbcc3254ded7fd04e6ac242d439a"
+  },
+  {
+    "week": 181,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w181_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w181_p310_v001.fits",
+    "bytes": 2773440,
+    "sha256": "7041547f949541dd373e73f46420e420f85807262010d2cff199ff9744372cd7"
+  },
+  {
+    "week": 182,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w182_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w182_p305_v001.fits",
+    "bytes": 183214080,
+    "sha256": "a4ef01638ce99f6fd6a35ef619a1cc2e7a5b4fbca1723bc4e85eddc0c5da238e"
+  },
+  {
+    "week": 182,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w182_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w182_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "ba2f63316cba0635054507d34f1a03ca8c56044629afcc1d45e8c2388643b8ae"
+  },
+  {
+    "week": 183,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w183_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w183_p305_v001.fits",
+    "bytes": 180864000,
+    "sha256": "ae2de33eb089e04e4049e712be0b0a9b32b4cf60b717171764fd87cb344608cc"
+  },
+  {
+    "week": 183,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w183_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w183_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "c00beaf48d58c2ff6e75ef3045154a3ddd24fdf6b1ab66d43fb34bb2c4f455a9"
+  },
+  {
+    "week": 184,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w184_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w184_p305_v001.fits",
+    "bytes": 183113280,
+    "sha256": "7e7e631355c6668a396b6cbddb35005e707ac59f0b211d0bb036cfd322a4955d"
+  },
+  {
+    "week": 184,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w184_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w184_p310_v001.fits",
+    "bytes": 2839680,
+    "sha256": "b834e8010c581c3261b02a82e55d6180b9f87bd0564182271c0745caa9ea4cc0"
+  },
+  {
+    "week": 185,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w185_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w185_p305_v001.fits",
+    "bytes": 178689600,
+    "sha256": "14434b4264d990434137b4bfe8048fa1399ab6b5f9a86094762031b0ce6499d2"
+  },
+  {
+    "week": 185,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w185_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w185_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "754f4d2177e38482640e8168a0d2b8f5004e49fa21b24a003a24bdd7c22e218b"
+  },
+  {
+    "week": 186,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w186_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w186_p305_v001.fits",
+    "bytes": 196050240,
+    "sha256": "ade261a888bc04065df808fbba457d7c5d2183cb1b78340d8ade4901a913b591"
+  },
+  {
+    "week": 186,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w186_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w186_p310_v001.fits",
+    "bytes": 2787840,
+    "sha256": "8dc97a2f65d336388a4f3c171385ffa63ef80adbc88439b34800e13350e08d48"
+  },
+  {
+    "week": 187,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w187_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w187_p305_v001.fits",
+    "bytes": 186206400,
+    "sha256": "ece97cb3c7d79491b21776ea6898e66350481b5d9eb0d8f3bb98aa9e8453511c"
+  },
+  {
+    "week": 187,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w187_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w187_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "c314b9abacfb27361e7c1a9b309dee2392f8c95b7708cbefe043e882a284dbed"
+  },
+  {
+    "week": 188,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w188_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w188_p305_v001.fits",
+    "bytes": 183925440,
+    "sha256": "8ff754e2b34c85708a60a6e3f1e76d2139c8546b3453314d10e0cf7a8d0661a1"
+  },
+  {
+    "week": 188,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w188_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w188_p310_v001.fits",
+    "bytes": 2793600,
+    "sha256": "4c1c8e5b142432f1c1144fb777f9718a306f0b04c5ae4e3a20c4c5409b0ec2a8"
+  },
+  {
+    "week": 189,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w189_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w189_p305_v001.fits",
+    "bytes": 184466880,
+    "sha256": "b721a5fe75e970d276710e2e66885d9b47eca21a3d37491ba43681c0f3d4ac28"
+  },
+  {
+    "week": 189,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w189_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w189_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "4621faab5b7490e63916d0cf3c7cd35c0b57bdff3d974517a081675e7cc2d1c3"
+  },
+  {
+    "week": 190,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w190_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w190_p305_v001.fits",
+    "bytes": 194100480,
+    "sha256": "aff346f89f4da125f4884bacf35cb44dc77174d3c30665a1805b14264cc6151b"
+  },
+  {
+    "week": 190,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w190_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w190_p310_v001.fits",
+    "bytes": 2833920,
+    "sha256": "715072187f2a544541ffe29e69a736d95651b78406fa6bba90f80817da5a46b8"
+  },
+  {
+    "week": 191,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w191_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w191_p305_v001.fits",
+    "bytes": 180751680,
+    "sha256": "147281dd05032dcd816fa50c8764d42dfd5bb10c74a46e1ecf5b633e7f889a62"
+  },
+  {
+    "week": 191,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w191_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w191_p310_v001.fits",
+    "bytes": 2808000,
+    "sha256": "eda10f8fd073657a053965679eb009f7cdb85c5c8a7938f35ae46defd2f86e82"
+  },
+  {
+    "week": 192,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w192_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w192_p305_v001.fits",
+    "bytes": 197487360,
+    "sha256": "d6a3dc4203b94f3d0a46e93df638a9e4867c6b881384719fbdcdf04113325d86"
+  },
+  {
+    "week": 192,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w192_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w192_p310_v001.fits",
+    "bytes": 2805120,
+    "sha256": "a2e2028aa8b6b3a75adbdca1fa389e0122ce4220da9ff58674885c80b3547963"
+  },
+  {
+    "week": 193,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w193_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w193_p305_v001.fits",
+    "bytes": 179124480,
+    "sha256": "895a48a06c70a9b6fa726adc731388202aeacbef330c5bd71b422f45826ccf5c"
+  },
+  {
+    "week": 193,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w193_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w193_p310_v001.fits",
+    "bytes": 2808000,
+    "sha256": "0c5d3fc9a96e2550299879261f9a10e5217bea9dc52c6fcd47f3fbf4058ef4bc"
+  },
+  {
+    "week": 194,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w194_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w194_p305_v001.fits",
+    "bytes": 182534400,
+    "sha256": "746424fef561747ccab86ef09c4708b79e0867f2b2818a59a6111cf9b548bb67"
+  },
+  {
+    "week": 194,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w194_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w194_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "5ee8654c2411abb78d3844520f6c85af9343c3dc2970f257f8feaed8ef517bb3"
+  },
+  {
+    "week": 195,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w195_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w195_p305_v001.fits",
+    "bytes": 284575680,
+    "sha256": "e54f69561362f19fdf2f8f014a07b3d2f418416c28843b52e19d1b48a75a79e0"
+  },
+  {
+    "week": 195,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w195_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w195_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "0308f5c35fcbff17df4258e9304fe41ea51b382feb8de4cce7ecf0da1165d3ac"
+  },
+  {
+    "week": 196,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w196_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w196_p305_v001.fits",
+    "bytes": 202913280,
+    "sha256": "a3e691f78359fd46d8209c175ea8a763051f33615ea7275d83d01fc0c5e69ef4"
+  },
+  {
+    "week": 196,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w196_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w196_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "2906cb4c5d9bac26c7040e0d6f416ec3c96a99c4fe327041edc9807c3c1023b5"
+  },
+  {
+    "week": 197,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w197_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w197_p305_v001.fits",
+    "bytes": 181892160,
+    "sha256": "9d3079d4199e66628adccf8c641b154de1a73ef4099f5bfa95ba9330f24ef276"
+  },
+  {
+    "week": 197,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w197_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w197_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "122acb940ce3cec1f8179b63cd06d4260189dca6bc24de450bc8a4aee0390c4e"
+  },
+  {
+    "week": 198,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w198_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w198_p305_v001.fits",
+    "bytes": 186168960,
+    "sha256": "92c2520e67d4161d1e21bc6c8a7b9e98ef90457b1bb6e7d7fc95713a8fb6ca7f"
+  },
+  {
+    "week": 198,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w198_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w198_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "fd9e5e94f8bc9213f10d201bca1b9defe5fb0fbb76b206aa07b6d2f3c7f37725"
+  },
+  {
+    "week": 199,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w199_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w199_p305_v001.fits",
+    "bytes": 195713280,
+    "sha256": "b75a7699223458450641b8371893e3809b4b9a09b03686a13235d6fdd79b29af"
+  },
+  {
+    "week": 199,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w199_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w199_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "373da29ae7ab531ee44c055c9bc49a3d9a1a019a789f8141341d77978b181845"
+  },
+  {
+    "week": 200,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w200_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w200_p305_v001.fits",
+    "bytes": 177759360,
+    "sha256": "4e6f389edfb3434f2218cd8937d387d9275fa832b79727062fdf31b7ea26a944"
+  },
+  {
+    "week": 200,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w200_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w200_p310_v001.fits",
+    "bytes": 2773440,
+    "sha256": "2d204a67aa57adf5fb2da67bb77e2680ea14e478a265319c6f58d638d7e82ee3"
+  },
+  {
+    "week": 201,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w201_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w201_p305_v001.fits",
+    "bytes": 178289280,
+    "sha256": "fd8d95a8f0e79ab55363626e2888c0d37036dde40e5c4e1c1b8bbd9b4f054ee5"
+  },
+  {
+    "week": 201,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w201_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w201_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "e168ceb13aad2f092af581ad2510e4f7b5df680f6dd176748fb32eb3ac7b8d73"
+  },
+  {
+    "week": 202,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w202_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w202_p305_v001.fits",
+    "bytes": 215703360,
+    "sha256": "adbe4aafd3689959903050c6b707000714eac3487670df981bdec016e2e84ab5"
+  },
+  {
+    "week": 202,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w202_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w202_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "10a81b705f161a609d4c37f2e41a0862fff94224c76e92290cf2bf05cd41c263"
+  },
+  {
+    "week": 203,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w203_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w203_p305_v001.fits",
+    "bytes": 188458560,
+    "sha256": "79c188b29a8cf3ed48ba6068fa46bd88ffe2619c8dcc2d09e2ada530fb883204"
+  },
+  {
+    "week": 203,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w203_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w203_p310_v001.fits",
+    "bytes": 2828160,
+    "sha256": "be84746443388df014b47c773d4820a35ddff66bf1419cd4279308cd53b84071"
+  },
+  {
+    "week": 204,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w204_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w204_p305_v001.fits",
+    "bytes": 203644800,
+    "sha256": "73e69d26a34a474e18e63e5977cbed55186e16977bf2093334044290a3836471"
+  },
+  {
+    "week": 204,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w204_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w204_p310_v001.fits",
+    "bytes": 2839680,
+    "sha256": "8b55c528ac29b47d8a4f7217fa3254dfbfb2e9838a70efa1ccb53f63bd02d794"
+  },
+  {
+    "week": 205,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w205_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w205_p305_v001.fits",
+    "bytes": 186318720,
+    "sha256": "15176b789b305c5598ddc817f6987869da29886dfa2ac1cdcba75c9d52f24bfa"
+  },
+  {
+    "week": 205,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w205_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w205_p310_v001.fits",
+    "bytes": 2805120,
+    "sha256": "a60d8696b2d6ad87f4688d0656934f900d835c384e2164fcf56f0b4722840c7f"
+  },
+  {
+    "week": 206,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w206_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w206_p305_v001.fits",
+    "bytes": 283861440,
+    "sha256": "588a1cb02718c291c6c476cc90f88aed0aad46bb9f85857cd9fdc932b9d23d8e"
+  },
+  {
+    "week": 206,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w206_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w206_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "2f14e5f8e1204f78841c5c45aeeb3eb29c7e53f00d70c18045205cebae13df87"
+  },
+  {
+    "week": 207,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w207_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w207_p305_v001.fits",
+    "bytes": 234048960,
+    "sha256": "9368ea46a02d5dab9efde4889ec1fa7eb0a610b9ee6aeafba8fd7e8f27dcc03b"
+  },
+  {
+    "week": 207,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w207_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w207_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "c1cf822dd42aa022f1533b75826b158ca810f160787dbfa8c30b536cea71530e"
+  },
+  {
+    "week": 208,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w208_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w208_p305_v001.fits",
+    "bytes": 187505280,
+    "sha256": "f8128b735e5b887c20acf9d753ef6cd9a0311c28a7fd55b0f9f04b5f150f151f"
+  },
+  {
+    "week": 208,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w208_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w208_p310_v001.fits",
+    "bytes": 2793600,
+    "sha256": "2cfa88db75a810b6508efd05fe16a77266a5b1fe04c6f41af85adc93643aacd5"
+  },
+  {
+    "week": 209,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w209_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w209_p305_v001.fits",
+    "bytes": 182275200,
+    "sha256": "500995c7bdd23fc92fa35ab434bfa6d630a4a6ea5849dfb8b502868beaf5fe9e"
+  },
+  {
+    "week": 209,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w209_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w209_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "ae116e9ee3c3d349f5f231e1cb28012a639508fe5e10dff0eaaba62174a8a312"
+  },
+  {
+    "week": 210,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w210_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w210_p305_v001.fits",
+    "bytes": 186114240,
+    "sha256": "86cf63786739bf39cd0e91249ef030709e31835bfd5c730cf86be99895ea4eae"
+  },
+  {
+    "week": 210,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w210_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w210_p310_v001.fits",
+    "bytes": 2833920,
+    "sha256": "631a3e0dcbf8b478677a9157a70f9a527fc99b91287df3043a144eb8e43cea5e"
+  },
+  {
+    "week": 211,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w211_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w211_p305_v001.fits",
+    "bytes": 189043200,
+    "sha256": "50795ecd647a2df5a66bc32dd0b5baa9e48cc74572a5a3af45bab4697d13fdc0"
+  },
+  {
+    "week": 211,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w211_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w211_p310_v001.fits",
+    "bytes": 2805120,
+    "sha256": "67e203a3375fe970cace015d9b3f18aa82270cbef729fa096ea67bc508447b03"
+  },
+  {
+    "week": 212,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w212_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w212_p305_v001.fits",
+    "bytes": 305271360,
+    "sha256": "f84350eb998f8e1a64e0dee7a1d616a8a11431041513a587e062ed232786d401"
+  },
+  {
+    "week": 212,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w212_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w212_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "fa3f6fa84e25004da3f17109b46b76502e376d73801f141c728ebbd1e2c26837"
+  },
+  {
+    "week": 213,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w213_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w213_p305_v001.fits",
+    "bytes": 275230080,
+    "sha256": "78086ecae78bb849fc19a6036684206ab70112a918a8627ae226710814f886ec"
+  },
+  {
+    "week": 213,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w213_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w213_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "04c32e809ee354fda525df64886399ad70de722c06a91f0fa5b79ce35a055860"
+  },
+  {
+    "week": 214,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w214_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w214_p305_v001.fits",
+    "bytes": 342936000,
+    "sha256": "62403aeb0537e62a7d99570214d184461e243a0a9eebc31a986cbeb3c8aa311d"
+  },
+  {
+    "week": 214,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w214_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w214_p310_v001.fits",
+    "bytes": 2741760,
+    "sha256": "265449a16c35373e78da9a3549bf9d20ec60696cb2ecf6f7ca3339a3588ae3b0"
+  },
+  {
+    "week": 215,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w215_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w215_p305_v001.fits",
+    "bytes": 173111040,
+    "sha256": "297fb9fa3e41b8495ebeddffa327585314749ff0ca2311b08a1ca326b5ad275e"
+  },
+  {
+    "week": 215,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w215_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w215_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "84ec6886dbee7f3386a9a6e70c0758f4e22d3bcba45c217827abd6dc2b42d64d"
+  },
+  {
+    "week": 216,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w216_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w216_p305_v001.fits",
+    "bytes": 172353600,
+    "sha256": "091529cfb6c05a17f84b46c621403cc3d1ea229ec1a0489ef41a7afc6b37c671"
+  },
+  {
+    "week": 216,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w216_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w216_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "53c197f8714076a62c79f9b19cb80657b28709913c8ffd12fea11f200e2d8680"
+  },
+  {
+    "week": 217,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w217_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w217_p305_v001.fits",
+    "bytes": 187562880,
+    "sha256": "c2ee6c0478438c24abcdd0c9c95b1f494996fd62ec5affdd81eefec8dfee5b90"
+  },
+  {
+    "week": 217,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w217_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w217_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "8029c14736809507540f784af171a2f5714c082b3daac96ccc8c59af69ef5422"
+  },
+  {
+    "week": 218,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w218_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w218_p305_v001.fits",
+    "bytes": 188072640,
+    "sha256": "a999db56cf6567048f9b89a0d90e88c98a0562a3df14acb7685252e1bf864cd9"
+  },
+  {
+    "week": 218,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w218_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w218_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "c7dd7acead3d798180dbf3556fafb5047f5b6a2ba348798c37a8b3ba52be4ac4"
+  },
+  {
+    "week": 219,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w219_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w219_p305_v001.fits",
+    "bytes": 336853440,
+    "sha256": "dc4a2efeb7fbbf4e8b0133de5a2558d07ad64b02549ad54f670e80826ee05835"
+  },
+  {
+    "week": 219,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w219_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w219_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "aae96a9754de648b3a9a46f1218975507c118a131826cb61f45ba3c4ae60c123"
+  },
+  {
+    "week": 220,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w220_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w220_p305_v001.fits",
+    "bytes": 286274880,
+    "sha256": "0239bcb0a6caca257dd0581dc926e99ac5154b876d215f12c05146b559076a19"
+  },
+  {
+    "week": 220,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w220_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w220_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "4ff9c5cfd72e1b154168359ce4ba942073ba2bdd4ee9688523d771bfd5dca636"
+  },
+  {
+    "week": 221,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w221_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w221_p305_v001.fits",
+    "bytes": 228081600,
+    "sha256": "c15ac19c472d4e8c4ed2258b2c543eb5f29a56952cba9266e2fd1106253bca1f"
+  },
+  {
+    "week": 221,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w221_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w221_p310_v001.fits",
+    "bytes": 2793600,
+    "sha256": "06c5e5f57729fe6166ed5dd602dd7e59c11d4f0e633f1bcb3b275bbad46b5749"
+  },
+  {
+    "week": 222,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w222_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w222_p305_v001.fits",
+    "bytes": 177557760,
+    "sha256": "80db447e376c40f79744bf7fb596d727d42ba77024681c574668ebe945e29994"
+  },
+  {
+    "week": 222,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w222_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w222_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "50348057616eb4a7f722177f0b63b4ffd75ce6315b9509cb7ecb1cfc25d27e69"
+  },
+  {
+    "week": 223,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w223_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w223_p305_v001.fits",
+    "bytes": 175322880,
+    "sha256": "6302603b5fff8ce6676fae0c70200d9d1ce429e3bd8bbba19bca923b5c7304d0"
+  },
+  {
+    "week": 223,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w223_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w223_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "7d09994783bf74172b80400a1482c1d8f365d9a4924fe9ed76ea8ee3aadd4af5"
+  },
+  {
+    "week": 224,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w224_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w224_p305_v001.fits",
+    "bytes": 192312000,
+    "sha256": "38de945d52ee1a9bac0358815366a615695a9c9a063d05165e52c04f7412abef"
+  },
+  {
+    "week": 224,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w224_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w224_p310_v001.fits",
+    "bytes": 2839680,
+    "sha256": "a645bbf54153daf9c733d0fc8d6cda8eaf9791510ffced61368c9abe513a5d0c"
+  },
+  {
+    "week": 225,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w225_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w225_p305_v001.fits",
+    "bytes": 529712640,
+    "sha256": "e3d24189e77d9686fd0dc07c2c1011c32ea34816a977325d431f0a4138db842d"
+  },
+  {
+    "week": 225,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w225_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w225_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "57152f22783b206f5749791d5fed55292f89b93ad81e27330bd8cffa3ab35771"
+  },
+  {
+    "week": 226,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w226_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w226_p305_v001.fits",
+    "bytes": 799885440,
+    "sha256": "41f7cff304a3901b0a5ce9b2f53ebeedb17029d209a6adc4dab6bcc8e5a6f5da"
+  },
+  {
+    "week": 226,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w226_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w226_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "27b47df94b715b0b0e149d6369f9113c92b4e074f74ec8cf3ca7167d01e7670a"
+  },
+  {
+    "week": 227,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w227_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w227_p305_v001.fits",
+    "bytes": 315984960,
+    "sha256": "17ed23dcdfd5a80fbcf16e46a7230d86588923d9aaecccec9c88c3d84fbe6a66"
+  },
+  {
+    "week": 227,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w227_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w227_p310_v001.fits",
+    "bytes": 2802240,
+    "sha256": "b0b8c656b327d89395ed476da4f7fbe009463df2810ca7e7b02fff3f7b8f238c"
+  },
+  {
+    "week": 228,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w228_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w228_p305_v001.fits",
+    "bytes": 209952000,
+    "sha256": "867c0405c9995cd74d98df4d8ca083e7110d6ab456f57186aac3a218dd3f0d17"
+  },
+  {
+    "week": 228,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w228_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w228_p310_v001.fits",
+    "bytes": 2816640,
+    "sha256": "329e55a8b27dc7a8863ce18faef1f58a1ad121d4787434113b2dfca54e6b5f4b"
+  },
+  {
+    "week": 229,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w229_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w229_p305_v001.fits",
+    "bytes": 206593920,
+    "sha256": "b93af89758058102276443af8d25061be8e26a35f2e376114fb6ac6742f23d8d"
+  },
+  {
+    "week": 229,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w229_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w229_p310_v001.fits",
+    "bytes": 2782080,
+    "sha256": "cb12fbc11458b6786a1d3163b22cf50416e1537620789e144b5296e3fb952e1d"
+  },
+  {
+    "week": 230,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w230_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w230_p305_v001.fits",
+    "bytes": 219110400,
+    "sha256": "c9c33a7ff20baa7a0e3a89117ec2977cd1d1a5f3070fe8640853480398596af2"
+  },
+  {
+    "week": 230,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w230_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w230_p310_v001.fits",
+    "bytes": 2831040,
+    "sha256": "569ff544346d5a313fb0e209a47ba708b91dd913bbd07c909d5b62f7133438cd"
+  },
+  {
+    "week": 231,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w231_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w231_p305_v001.fits",
+    "bytes": 211354560,
+    "sha256": "b055708025a5a2c01b62764bdb820c48c300a3b60a020c3f607be8a983a9c62c"
+  },
+  {
+    "week": 231,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w231_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w231_p310_v001.fits",
+    "bytes": 2839680,
+    "sha256": "0a4bf100c9802ba11a4cd97229597c92b535e13f20f2e7c8ea0363306db51f3a"
+  },
+  {
+    "week": 232,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w232_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w232_p305_v001.fits",
+    "bytes": 205344000,
+    "sha256": "302106e458dc4cf51b55b48ed736a0932b10097568bcd6039384c72d9cfdc773"
+  },
+  {
+    "week": 232,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w232_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w232_p310_v001.fits",
+    "bytes": 2805120,
+    "sha256": "db47c6ebd019afe5606fc56096ec732347aee539143f97987c0c4d64cc43c512"
+  },
+  {
+    "week": 233,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w233_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w233_p305_v001.fits",
+    "bytes": 217408320,
+    "sha256": "d3e549d9bc49b0506a15211a61994d0ee234c72f68dfa608acc75273bfbd3492"
+  },
+  {
+    "week": 233,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w233_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w233_p310_v001.fits",
+    "bytes": 2808000,
+    "sha256": "f1fae7e82285fb9e94a2ab7d8cf8a5edb8d03dfe016abfecaafa4c9d4306e9b9"
+  },
+  {
+    "week": 234,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w234_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w234_p305_v001.fits",
+    "bytes": 217589760,
+    "sha256": "0f6134ffc25f2211b56c12bf5566818bfac726afd2c7168ab99b8f30440d1351"
+  },
+  {
+    "week": 234,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w234_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w234_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "cfe670652d0ac8b0aa5227eb0599b44d78ab3439862b14f90928e5d3c8fc5c3c"
+  },
+  {
+    "week": 235,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w235_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w235_p305_v001.fits",
+    "bytes": 220135680,
+    "sha256": "b5f8cd97cf7092b1c12b3d7f6867091e5c4abecb422c89376b2d9856047d43d8"
+  },
+  {
+    "week": 235,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w235_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w235_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "fa9a36cb1c01973175b4b9af67bcd16ba9163bebfc6c5504201dcdde46ae6556"
+  },
+  {
+    "week": 236,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w236_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w236_p305_v001.fits",
+    "bytes": 211374720,
+    "sha256": "d3f7778254eb16b794052dd53187612028a7fea0f443bd3bedddf9aea8003c7d"
+  },
+  {
+    "week": 236,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w236_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w236_p310_v001.fits",
+    "bytes": 2802240,
+    "sha256": "ef76326e4fec6766ff3c6e013c14699dfc12e32e55f1b0f7f5f45690a8374dec"
+  },
+  {
+    "week": 237,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w237_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w237_p305_v001.fits",
+    "bytes": 198221760,
+    "sha256": "4ff26ad3785d202fb0ec208ba850eb34d611f301e8e35d5cf8447194b1a66895"
+  },
+  {
+    "week": 237,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w237_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w237_p310_v001.fits",
+    "bytes": 2664000,
+    "sha256": "6076b5a5dfd97899f9ed144e7c33c37d8daee6ca1e72c119ca92c5646e15aeab"
+  },
+  {
+    "week": 238,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w238_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w238_p305_v001.fits",
+    "bytes": 209188800,
+    "sha256": "5dd9b21a15aec0cd76a9654eb191eb588f7544bc7d39b8a2213de8af2c294439"
+  },
+  {
+    "week": 238,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w238_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w238_p310_v001.fits",
+    "bytes": 2813760,
+    "sha256": "b08c563814b990b3dec51092f1d1fb810551adfc890ad234e39dcd3cf5f8dbfe"
+  },
+  {
+    "week": 239,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w239_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w239_p305_v001.fits",
+    "bytes": 209471040,
+    "sha256": "786d6dba2d4e17f6fcc51bb8464253856e0e097bfa6b44e815fe301e0879259f"
+  },
+  {
+    "week": 239,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w239_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w239_p310_v001.fits",
+    "bytes": 2813760,
+    "sha256": "7b29a131882e19998d1605d7a18daded43f13896a10ce79fb974ea3c96139a83"
+  },
+  {
+    "week": 240,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w240_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w240_p305_v001.fits",
+    "bytes": 214378560,
+    "sha256": "d72564ed88d33b86f482a9b51625e4def83849df4d2e7bcd00304b254813d09e"
+  },
+  {
+    "week": 240,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w240_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w240_p310_v001.fits",
+    "bytes": 2793600,
+    "sha256": "8d110c30262dab5e47010de5bc02487c2e81eb2a50e96247b3c1465a11935c33"
+  },
+  {
+    "week": 241,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w241_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w241_p305_v001.fits",
+    "bytes": 219231360,
+    "sha256": "43cb93be185b85ca8847ed838d0f0188a5b6dc865633f43b01cf14f271b39497"
+  },
+  {
+    "week": 241,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w241_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w241_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "a411fabb51ffd28ba26cc6a2b49bf267f72312cf46652aa5e0cf64bb978da9d8"
+  },
+  {
+    "week": 242,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w242_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w242_p305_v001.fits",
+    "bytes": 213416640,
+    "sha256": "8ed692b46a6eec399b794fc4c821debb927f4e34d462fd44dec885c05c1e67ba"
+  },
+  {
+    "week": 242,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w242_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w242_p310_v001.fits",
+    "bytes": 2793600,
+    "sha256": "f469639f3da1f4e428eb28bdea1d5254793583d165f2addbae90aef42a0276f2"
+  },
+  {
+    "week": 243,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w243_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w243_p305_v001.fits",
+    "bytes": 223698240,
+    "sha256": "a5a1cb651e90c26b7d4728df9767ea7f44a92c350f59e7159d6e478865744965"
+  },
+  {
+    "week": 243,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w243_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w243_p310_v001.fits",
+    "bytes": 2831040,
+    "sha256": "d1b304d4d0e235302819156afb0c88ba7a3d402992d6091ea3caf2fefcf97853"
+  },
+  {
+    "week": 244,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w244_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w244_p305_v001.fits",
+    "bytes": 233591040,
+    "sha256": "8d852769c5c5a7b30289fc427864315c839bcd50c13416d2d1f1323ce6333538"
+  },
+  {
+    "week": 244,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w244_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w244_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "4ae7de71e75ea0b6ba78e4dacf108a43b438ea0317e50ddaa3cdb6feb7aa8f39"
+  },
+  {
+    "week": 245,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w245_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w245_p305_v001.fits",
+    "bytes": 220389120,
+    "sha256": "10f81df2096861847088ee76df192fb0dee8f86869c6532ba33b959b60e4ebca"
+  },
+  {
+    "week": 245,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w245_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w245_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "4c0231c128ac5477cd3c0cce4484eab56f253ae6ba6267c1cb0d112a23bc6476"
+  },
+  {
+    "week": 246,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w246_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w246_p305_v001.fits",
+    "bytes": 213955200,
+    "sha256": "c9ab63350ae6f2862816f0d0390e9a072854cce93a9ed04a538282dc97b30f27"
+  },
+  {
+    "week": 246,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w246_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w246_p310_v001.fits",
+    "bytes": 2796480,
+    "sha256": "a37d54897565e830d2a7b552221e57b3c146188fabd6a2c302329dfddf42ec20"
+  },
+  {
+    "week": 247,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w247_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w247_p305_v001.fits",
+    "bytes": 212011200,
+    "sha256": "1e06526055e6531096409ca040471f8adef40dd069d65d86e699aef239e7428f"
+  },
+  {
+    "week": 247,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w247_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w247_p310_v001.fits",
+    "bytes": 2813760,
+    "sha256": "00553829022eeb6b5b2cd8d6a906703ec92d9020d55c90bb5eb364e6e2c09f26"
+  },
+  {
+    "week": 248,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w248_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w248_p305_v001.fits",
+    "bytes": 460365120,
+    "sha256": "c37665e12e72de71c4329a6e0520e4454954a8e7e4b39d3751e691ed439ac810"
+  },
+  {
+    "week": 248,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w248_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w248_p310_v001.fits",
+    "bytes": 2831040,
+    "sha256": "3cf312257ecc0e7e1031e7e7c90315bc5a7d7a87d4bca354075e17bf99bcfd2e"
+  },
+  {
+    "week": 249,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w249_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w249_p305_v001.fits",
+    "bytes": 377579520,
+    "sha256": "b54f9f89dca899882337b4ad303502dd770825bb91ad962ce4094a745b9633c5"
+  },
+  {
+    "week": 249,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w249_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w249_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "aee27e3f133684c3328b5aa54ad67aa4cc58b8a61a33eb061d6f3cd09cc3bc44"
+  },
+  {
+    "week": 250,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w250_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w250_p305_v001.fits",
+    "bytes": 218194560,
+    "sha256": "1bcb43308f55cee884a6b1ff4447db0f261d276e552d1db4153429354ae7da8b"
+  },
+  {
+    "week": 250,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w250_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w250_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "66bccaabc7f04c87bab28a8b52fe04bbc9c1a22ffff55221d66adbf9c53b930f"
+  },
+  {
+    "week": 251,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w251_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w251_p305_v001.fits",
+    "bytes": 236522880,
+    "sha256": "0f384109c6fe6d6700df7781529fca9e0be7a7ee3a1bb5b660126623745be0dc"
+  },
+  {
+    "week": 251,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w251_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w251_p310_v001.fits",
+    "bytes": 2833920,
+    "sha256": "7268ffc32bb58e88dcbe760e0e8ed70daa385fca373d0e47ae8585b963de3dc3"
+  },
+  {
+    "week": 252,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w252_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w252_p305_v001.fits",
+    "bytes": 227373120,
+    "sha256": "660a8ee3c506225514492c45cce4d378f9711985fd24fd004cb312daf6819bda"
+  },
+  {
+    "week": 252,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w252_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w252_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "852147b53ac49dcefbb3691fc16205582a7e49f36b9dc88084e5e1b9b55ca721"
+  },
+  {
+    "week": 253,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w253_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w253_p305_v001.fits",
+    "bytes": 214951680,
+    "sha256": "99cc7ad86e678d28a4404add9a90f1c637201ff5b47a9465e0b075307b89142b"
+  },
+  {
+    "week": 253,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w253_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w253_p310_v001.fits",
+    "bytes": 2793600,
+    "sha256": "4215ba05ad7daef7061bd2338b4b5d8fbaeda678dfa8664f757eacb668218528"
+  },
+  {
+    "week": 254,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w254_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w254_p305_v001.fits",
+    "bytes": 207126720,
+    "sha256": "3479d458d32746f104f7ecc7651cc03a051a1d5a5e30811657116eb298151a9c"
+  },
+  {
+    "week": 254,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w254_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w254_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "21114b55ca063d5a2af4a8a9b024f36f48c5201c265a70ce4d2bfd07c30d0b9b"
+  },
+  {
+    "week": 255,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w255_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w255_p305_v001.fits",
+    "bytes": 212512320,
+    "sha256": "2bf8a1a5960f0751d71267145e52b2a1d4b5c086a0b678f3838f356226e15980"
+  },
+  {
+    "week": 255,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w255_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w255_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "358938e6bcad8ca6d0ccfd0739c8499f42fba93f1674e297e507fe08a488903f"
+  },
+  {
+    "week": 256,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w256_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w256_p305_v001.fits",
+    "bytes": 230135040,
+    "sha256": "76e03516948b7176d3139c951cc81d896c19b556aefd674f47246dc5f6068488"
+  },
+  {
+    "week": 256,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w256_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w256_p310_v001.fits",
+    "bytes": 2799360,
+    "sha256": "a551691f9720f061a342975c555d50e40ce7f192c20f9215caca56a83fd0b9aa"
+  },
+  {
+    "week": 257,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w257_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w257_p305_v001.fits",
+    "bytes": 250099200,
+    "sha256": "d5e85fbf81aa3cc51c8d4ef00446f3876c2ab7d03fd5aa75721963fd88b50eb1"
+  },
+  {
+    "week": 257,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w257_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w257_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "74ce540977c61479819327eff4797304841ee1861a98d7228ee7ff0fafc8188a"
+  },
+  {
+    "week": 258,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w258_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w258_p305_v001.fits",
+    "bytes": 239163840,
+    "sha256": "f8e67f333aab35343ee33cca5fa0b146b709cd0f3c70a816f7d5f6a729d54049"
+  },
+  {
+    "week": 258,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w258_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w258_p310_v001.fits",
+    "bytes": 2839680,
+    "sha256": "092d7f95f88a02005571452034e8ab4f68a8102f47a540be9080caee9f05ea40"
+  },
+  {
+    "week": 259,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w259_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w259_p305_v001.fits",
+    "bytes": 287755200,
+    "sha256": "f6774cd6cb83816f44e9e45430bca9f4c92fc99270bb8c7ce64f52bb042c4fc0"
+  },
+  {
+    "week": 259,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w259_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w259_p310_v001.fits",
+    "bytes": 2813760,
+    "sha256": "1ff16cfca38acff1bc0930e0e32f92734462278bcccd76a78b084afeb9448d81"
+  },
+  {
+    "week": 260,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w260_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w260_p305_v001.fits",
+    "bytes": 208800000,
+    "sha256": "d6a0352f0933d5cad7a0e9f0b24c26a0760145d7d311945a95a39927eecad8e5"
+  },
+  {
+    "week": 260,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w260_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w260_p310_v001.fits",
+    "bytes": 2790720,
+    "sha256": "147bc7445360805eb953d9f3035add6b71e2cd563c22924f66ef744331b39b06"
+  },
+  {
+    "week": 261,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w261_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w261_p305_v001.fits",
+    "bytes": 206686080,
+    "sha256": "5d492815007905939eefeff229d0d334d95720db586720ac15c859b47bc97445"
+  },
+  {
+    "week": 261,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w261_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w261_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "7192562e1f69e2efa3ddea01a82e5c295b0bd72c4628eaf6e32e495c17b5d941"
+  },
+  {
+    "week": 262,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w262_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w262_p305_v001.fits",
+    "bytes": 235123200,
+    "sha256": "2774b5750748ac9f3005594b6241133f453375f9b1acc58e8f69a4c358a3425d"
+  },
+  {
+    "week": 262,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w262_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w262_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "63d90ec1f03c4fd712be889324ffbcd7ad8f3221a6c373a731b0f7675ea6c5d1"
+  },
+  {
+    "week": 263,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w263_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w263_p305_v001.fits",
+    "bytes": 231367680,
+    "sha256": "ec93bcad3e8e27bc867b07f76b89a11e19f406544826fcc4cb4ae14b0a397266"
+  },
+  {
+    "week": 263,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w263_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w263_p310_v001.fits",
+    "bytes": 2805120,
+    "sha256": "4b5cab005c95075622e901bfb9e3767dab63b4f9ffd02ec2a1d49cb1f54b7c85"
+  },
+  {
+    "week": 264,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w264_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w264_p305_v001.fits",
+    "bytes": 217486080,
+    "sha256": "4c15caf2778825bf1a4271b8d7e7b49bea63b76e1dca0a830d8a235657403e1b"
+  },
+  {
+    "week": 264,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w264_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w264_p310_v001.fits",
+    "bytes": 2833920,
+    "sha256": "6c2cd183dcaeec56907e928f8e2c920ed60ab31cec0f094214b8cbeb5bac49ed"
+  },
+  {
+    "week": 265,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w265_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w265_p305_v001.fits",
+    "bytes": 320440320,
+    "sha256": "7221a4bb458b54f18ecbdf43b92c5fbc0ad8e11e9979880279cb9ea7cb13ef00"
+  },
+  {
+    "week": 265,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w265_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w265_p310_v001.fits",
+    "bytes": 2822400,
+    "sha256": "b1e36b83f7495d3d65c40ec8f8ead5fe90f960f7d00c531d6342663c69e6f0b6"
+  },
+  {
+    "week": 266,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w266_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w266_p305_v001.fits",
+    "bytes": 313326720,
+    "sha256": "1f911c4b2fe7eb954b1c5b128e85bfa66ac4b29863963dcc48cc2e3431f72d38"
+  },
+  {
+    "week": 266,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w266_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w266_p310_v001.fits",
+    "bytes": 2805120,
+    "sha256": "8cefcbcd0f5d821c549eb36c81da4a5e9f883831123ebb9d15e22a7c3a9efaf5"
+  },
+  {
+    "week": 267,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w267_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w267_p305_v001.fits",
+    "bytes": 304381440,
+    "sha256": "6c18e2b002c284f087f66e9629437ec0c437f5106e15ab0603df8b646ffede01"
+  },
+  {
+    "week": 267,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w267_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w267_p310_v001.fits",
+    "bytes": 2810880,
+    "sha256": "e928df24b9fbe3c517ac63c0b368be76137c996d25d6d83de04d3b18e4abba00"
+  },
+  {
+    "week": 268,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w268_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w268_p305_v001.fits",
+    "bytes": 208514880,
+    "sha256": "03cf0392d07fea35a6f96695faf7eab6e2bc29d9f905df518a8fd813f14ff328"
+  },
+  {
+    "week": 268,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w268_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w268_p310_v001.fits",
+    "bytes": 2819520,
+    "sha256": "46e17d8e770b17bf802777ef56fc860fc85d9ab52f4501b4f7a150e7c00d83a0"
+  },
+  {
+    "week": 269,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w269_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w269_p305_v001.fits",
+    "bytes": 212218560,
+    "sha256": "2269d017f94e62326bf38a26ee5078c2737bcdcb731ab53280ff9010ded59554"
+  },
+  {
+    "week": 269,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w269_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w269_p310_v001.fits",
+    "bytes": 2825280,
+    "sha256": "81951702cd8cc10074348cec708296f706ee1ecb65fd70b5984178dda120e979"
+  }
+]

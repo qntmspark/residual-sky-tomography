@@ -1,0 +1,23 @@
+{
+  "resolution_512_area8": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "molecular_nside512_full",
+    "car_pixel_degrees": 0.25,
+    "equal_area_quadrature_per_axis": 8,
+    "max_fractional_intensity_projection_difference": 1.2233278558260174e-05
+  },
+  "resolution_1024_area8": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "molecular_nside1024_full",
+    "car_pixel_degrees": 0.25,
+    "equal_area_quadrature_per_axis": 8,
+    "max_fractional_intensity_projection_difference": 5.7250990270540925e-05
+  },
+  "resolution_1024_area4": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "molecular_nside1024_full",
+    "car_pixel_degrees": 0.25,
+    "equal_area_quadrature_per_axis": 4,
+    "max_fractional_intensity_projection_difference": 0.00035356215815185443
+  }
+}

@@ -1,0 +1,18 @@
+claim,evidence,scope
+Separate masked refits improve the retained likelihood,results/cycle3/lat262/lat_fits.json,Independent optimization on the same fixed retained domain
+Five-year LAT sample includes 946703 photons,results/cycle3/regions/epoch_and_region_checks.json,Early and late voxels add exactly to the combined sample
+Released full- and retained-region fits prefer radial in both epochs,results/cycle3/regions/epoch_and_region_checks.json,Comparisons condition on the released models and fitted nuisance groups
+Calibrated two- and five-year pairs give smaller radial contrasts,results/cycle3/attribution/foreground_attribution.json;results/cycle3/lat262_calibrated/lat_fits.json,Joint local source and diffusion adjustments with a common lepton shape
+Controlled uncalibrated reversal survives CO and lepton changes,results/cycle3/attribution/foreground_attribution.json,Compare fixed radiation and detector models on the two-year photons
+Simulation-world contrast intervals differ,results/cycle3/transport_uncertainty/transport_uncertainty.json,Counts drawn under each fitted physical family
+Independent source treatment matters mainly near bright sources,results/cycle3/bright104/individual_catalog_sources.json;results/cycle3/bright158/individual_catalog_sources.json,Local two-epoch nuisance comparison
+Corrected HERMES recovers reference interpolation and runtime anchor,results/cycle3/hermes/manufactured_grid.json;results/cycle3/hermes/public_anchor.json,Four species and manufactured domain with upstream suite
+Molecular convergence must be judged on folded counts,results/cycle3/attribution/foreground_attribution.json,Prespecified tolerance applies to fixed numerical and physical inputs
+Graph lack of fit survives exact constrained refits,results/cycle3/graphs/base_min/refit_calibration.json;results/cycle3/graphs/gamma_optimized_min/refit_calibration.json,Frequency measured within prespecified scans and null model families
+Physical gas graph alignment is weak on retained sky,results/cycle3/rotations/rotation_controls.json,Rotations supply descriptive controls
+Combined known-class gain does not transfer to grouped transport holdouts,results/cycle3/classification/classifications.json;results/cycle3/model_holdout/physical_group_holdout.json,Distinct classification experiments and uncertainty units
+Right-ascension conditioning weakens transport separation,results/cycle3/tracks/conditional/conditional_tracks.json,Exact conditional injections and assumed exposure
+Unresolved populations reduce the original WCDA normalization mismatch,results/cycle3/populations/population_consistency.json,Stochastic population scenarios and geometric WCDA mask
+KM2A comparison varies with region and assumed weighting,results/cycle3/km2a/km2a_geometry.json,Public mask and supported effective energies below 300 TeV
+Calibrated gamma and track rates retain a substantial LAT-to-TeV amplitude difference,results/cycle3/calibrated_consistency/calibrated_consistency.json,Separate geometric photon windows and the one-third Earth track scenario
+Independent observation splits repeat low-energy structured residuals,results/cycle3/cross_epoch_graphs/cross_epoch_graphs.json,Each epoch has an independent four-band gas fit and conditional reference calculation

@@ -1,0 +1,177 @@
+{
+  "draws_per_detector": 900000,
+  "seed": 19383,
+  "models": {
+    "base_public_input_high": {
+      "emission_fits_sha256": [
+        "ee1702a0aadf89b0decb0737e792e8687fa57dfebd50494c91d13d2d6f20962b",
+        "2050688cd920bfe0d7915baed4e3ff6f627db5fab3b575a4a06619fd353fc615"
+      ],
+      "event_count_for_earth_track_flux_equal_to_table_flux": 119.80575707775225,
+      "event_count_if_table_all_flavor_and_earth_track_fraction_one_third": 39.93525235925075
+    },
+    "base_public_input_high_xco": {
+      "emission_fits_sha256": [
+        "ee1702a0aadf89b0decb0737e792e8687fa57dfebd50494c91d13d2d6f20962b",
+        "4c8886b56b877b00ef1e57f389b342f25f1992ba8cb379507fdf1c5747b4e286"
+      ],
+      "event_count_for_earth_track_flux_equal_to_table_flux": 231.70455274678307,
+      "event_count_if_table_all_flavor_and_earth_track_fraction_one_third": 77.23485091559435
+    },
+    "radial_published_parameters_high": {
+      "emission_fits_sha256": [
+        "aa9c131fedcfae49558238c88a47eccc00f081f7e729ad407bf1811e66d765bd",
+        "44449efd0a66d4b7d62e1a619719c2532be4a12f4739282d28ba75d4b43eef56"
+      ],
+      "event_count_for_earth_track_flux_equal_to_table_flux": 51.35827497650768,
+      "event_count_if_table_all_flavor_and_earth_track_fraction_one_third": 17.119424992169225
+    },
+    "radial_published_parameters_high_xco": {
+      "emission_fits_sha256": [
+        "aa9c131fedcfae49558238c88a47eccc00f081f7e729ad407bf1811e66d765bd",
+        "d95e154efe46cd890360be67013502e1b31e4b6bb3e308c478eacced9b2741dc"
+      ],
+      "event_count_for_earth_track_flux_equal_to_table_flux": 104.27103780226004,
+      "event_count_if_table_all_flavor_and_earth_track_fraction_one_third": 34.75701260075335
+    }
+  },
+  "true_energy_range_GeV": [
+    10000,
+    100000
+  ],
+  "configuration": {
+    "IC40": {
+      "proposal_draws": 900000,
+      "unsupported_draws": 3,
+      "importance_ess": {
+        "pi0": 896512.3234578184,
+        "nfw": 896512.3234578184,
+        "isotropic": 896512.3234578184,
+        "base_public_input_high": 101156.83238737189,
+        "base_public_input_high_xco": 46880.01047354076,
+        "radial_published_parameters_high": 31711.436996164754,
+        "radial_published_parameters_high_xco": 16534.663840611458,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          -0.00743691775679109,
+          -0.12122772983256247
+        ],
+        [
+          -0.00743691775679109,
+          1.0,
+          0.342820799304834
+        ],
+        [
+          -0.12122772983256248,
+          0.342820799304834,
+          0.9999999999999998
+        ]
+      ]
+    },
+    "IC59": {
+      "proposal_draws": 900000,
+      "unsupported_draws": 7,
+      "importance_ess": {
+        "pi0": 896578.5256278461,
+        "nfw": 896578.5256278461,
+        "isotropic": 896578.5256278461,
+        "base_public_input_high": 90597.62449043305,
+        "base_public_input_high_xco": 42633.43395052436,
+        "radial_published_parameters_high": 27047.970753760026,
+        "radial_published_parameters_high_xco": 14679.108477810152,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          0.07746437483448862,
+          -0.05233476149089165
+        ],
+        [
+          0.07746437483448862,
+          1.0,
+          0.3840443430076212
+        ],
+        [
+          -0.052334761490891654,
+          0.3840443430076212,
+          0.9999999999999998
+        ]
+      ]
+    },
+    "IC79": {
+      "proposal_draws": 900000,
+      "unsupported_draws": 1,
+      "importance_ess": {
+        "pi0": 896635.8298884116,
+        "nfw": 896635.8298884116,
+        "isotropic": 896635.8298884116,
+        "base_public_input_high": 90820.63064511814,
+        "base_public_input_high_xco": 42707.04828795147,
+        "radial_published_parameters_high": 27252.3877920635,
+        "radial_published_parameters_high_xco": 14654.250939245389,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          -0.05299518007484737,
+          -0.040799020011056064
+        ],
+        [
+          -0.05299518007484736,
+          0.9999999999999998,
+          0.03677953810493005
+        ],
+        [
+          -0.040799020011056064,
+          0.036779538104930044,
+          1.0
+        ]
+      ]
+    },
+    "IC86": {
+      "proposal_draws": 900000,
+      "unsupported_draws": 0,
+      "importance_ess": {
+        "pi0": 896608.7356403228,
+        "nfw": 896608.7356403228,
+        "isotropic": 896608.7356403228,
+        "base_public_input_high": 92993.78953178396,
+        "base_public_input_high_xco": 43930.97819629558,
+        "radial_published_parameters_high": 27990.18665863142,
+        "radial_published_parameters_high_xco": 15111.179075929193,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          -0.04717599047506029,
+          -0.127124439943991
+        ],
+        [
+          -0.04717599047506029,
+          1.0,
+          0.43632336217948176
+        ],
+        [
+          -0.12712443994399097,
+          0.43632336217948176,
+          1.0
+        ]
+      ]
+    }
+  },
+  "absolute_response_convention": "Integrate the numerical table intensity per GeV per m\u00b2 sr s. Convert public effective area from cm\u00b2 to m\u00b2 and sum elapsed good-time seconds. The event counts specify two conditional flavor conventions and carry no assumption that the table is already a muon track flux."
+}

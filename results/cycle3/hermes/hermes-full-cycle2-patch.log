@@ -1,0 +1,101 @@
+Test project /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes_build
+      Start 26: testPiZeroIntegrator
+      Start 14: testTabulatedCR
+      Start 24: testInteractions
+ 1/32 Test #14: testTabulatedCR ...................   Passed   17.01 sec
+      Start 32: testPixelTimes
+ 2/32 Test #24: testInteractions ..................   Passed   17.40 sec
+      Start 25: testRingModel
+ 3/32 Test #25: testRingModel .....................   Passed   18.56 sec
+      Start 27: testBremsstrahlungIntegrator
+ 4/32 Test #32: testPixelTimes ....................   Passed   20.24 sec
+      Start  1: testPythonImport
+ 5/32 Test  #1: testPythonImport ..................   Passed    6.39 sec
+      Start 29: testInverseComptonIntegrator
+ 6/32 Test #29: testInverseComptonIntegrator ......   Passed    2.24 sec
+      Start 31: testDarkMatter
+ 7/32 Test #31: testDarkMatter ....................   Passed    1.36 sec
+      Start  2: testPythonBindings
+ 8/32 Test  #2: testPythonBindings ................   Passed    0.69 sec
+      Start 11: testSkymap
+ 9/32 Test #11: testSkymap ........................   Passed    0.23 sec
+      Start  6: testCacheTools
+10/32 Test  #6: testCacheTools ....................   Passed    0.45 sec
+      Start 21: testFreeFreeIntegrator
+11/32 Test #21: testFreeFreeIntegrator ............   Passed    0.24 sec
+      Start 28: testPhotonField
+12/32 Test #28: testPhotonField ...................   Passed    0.29 sec
+      Start  4: testCommon
+13/32 Test  #4: testCommon ........................   Passed    0.05 sec
+      Start 18: testDispersionMeasureIntegrator
+14/32 Test #18: testDispersionMeasureIntegrator ...   Passed    0.06 sec
+      Start 23: testSynchroAbsorptionIntegrator
+15/32 Test #23: testSynchroAbsorptionIntegrator ...   Passed    0.06 sec
+      Start 17: testYMW16
+16/32 Test #17: testYMW16 .........................   Passed    0.05 sec
+      Start 22: testMFieldModels
+17/32 Test #22: testMFieldModels ..................   Passed    0.04 sec
+      Start 16: testUheYields
+18/32 Test #16: testUheYields .....................   Passed    0.04 sec
+      Start 19: testRotationMeasureIntegrator
+19/32 Test #19: testRotationMeasureIntegrator .....   Passed    0.08 sec
+      Start 15: testUHECR
+20/32 Test #15: testUHECR .........................   Passed    0.04 sec
+      Start 20: testSynchroIntegrator
+21/32 Test #20: testSynchroIntegrator .............   Passed    0.05 sec
+      Start 10: testIntegrationMethods
+22/32 Test #10: testIntegrationMethods ............   Passed    0.04 sec
+      Start 30: testBreitWheeler
+23/32 Test #30: testBreitWheeler ..................   Passed    0.03 sec
+      Start  5: testNumericalIntegration
+24/32 Test  #5: testNumericalIntegration ..........   Passed    0.01 sec
+      Start  3: testUnits
+25/32 Test  #3: testUnits .........................   Passed    0.01 sec
+      Start  7: testVector3
+26/32 Test  #7: testVector3 .......................   Passed    0.01 sec
+      Start  9: testHEALPix
+27/32 Test  #9: testHEALPix .......................   Passed    0.09 sec
+      Start 12: testFITS
+28/32 Test #12: testFITS ..........................   Passed    0.04 sec
+      Start  8: testGridTools
+29/32 Test  #8: testGridTools .....................   Passed    0.03 sec
+      Start 13: testCosmicRays
+30/32 Test #13: testCosmicRays ....................***Failed    3.60 sec
+Running main() from /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes/lib/gtest/googletest/src/gtest_main.cc
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from CosmicRays
+[ RUN      ] CosmicRays.Dragon2D
+hermes: reading DRAGON2 file /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes_runtime/data/CosmicRays/DRAGON2/d2_base_max.fits.gz
+hermes: info: reading species with Z = 1 A = 1 at HDU = 6
+hermes: info: reading species with Z = 1 A = 1 at HDU = 7
+/home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes/test/testCosmicRays.cpp:18: Failure
+The difference between static_cast<double>(result) and static_cast<double>(2152272.6) is 36461.035823508631, which exceeds 1, where
+static_cast<double>(result) evaluates to 2115811.5641764915,
+static_cast<double>(2152272.6) evaluates to 2152272.6000000001, and
+1 evaluates to 1.
+[  FAILED  ] CosmicRays.Dragon2D (917 ms)
+[ RUN      ] CosmicRays.Dragon3D
+hermes: info: reading species with Z = 1 A = 1 at HDU = 7
+hermes: info: reading species with Z = 1 A = 1 at HDU = 8
+[       OK ] CosmicRays.Dragon3D (2655 ms)
+[----------] 2 tests from CosmicRays (3572 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (3572 ms total)
+[  PASSED  ] 1 test.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] CosmicRays.Dragon2D
+
+ 1 FAILED TEST
+
+31/32 Test #27: testBremsstrahlungIntegrator ......   Passed   18.41 sec
+32/32 Test #26: testPiZeroIntegrator ..............   Passed   56.74 sec
+
+97% tests passed, 1 tests failed out of 32
+
+Total Test time (real) =  56.76 sec
+
+The following tests FAILED:
+	 13 - testCosmicRays (Failed)
+Errors while running CTest

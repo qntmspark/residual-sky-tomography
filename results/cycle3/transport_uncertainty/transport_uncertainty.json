@@ -1,0 +1,63 @@
+{
+  "trials_per_generating_world": 160,
+  "seed_base": 830322,
+  "observed_contrasts": {
+    "released": -1275.2088958999811,
+    "uncalibrated": 1897.8219454543869,
+    "calibrated": -137.28803125675768
+  },
+  "observed_calibration_shift": -2035.1099767111446,
+  "column_order": [
+    "released",
+    "uncalibrated",
+    "calibrated",
+    "calibration_shift"
+  ],
+  "conditional_quantiles": {
+    "released_radial_best_fit": {
+      "released": [
+        -534.3379570376455,
+        -442.6864860588357,
+        -378.8729169161801
+      ],
+      "uncalibrated": [
+        798.4128803638692,
+        944.1678448035091,
+        1094.2010342040664
+      ],
+      "calibrated": [
+        -73.64582094589313,
+        30.809621476597385,
+        138.95604404962742
+      ],
+      "calibration_shift": [
+        -1011.3845776133624,
+        -906.179137034771,
+        -799.7941895538273
+      ]
+    },
+    "calibrated_radial_best_fit": {
+      "released": [
+        367.7858469672772,
+        440.8224041608337,
+        528.6032983049547
+      ],
+      "uncalibrated": [
+        -398.16178508941084,
+        -263.47917771016,
+        -140.44182623651741
+      ],
+      "calibrated": [
+        -913.0039537160367,
+        -799.1054286029648,
+        -690.4703351960816
+      ],
+      "calibration_shift": [
+        -650.7363903607824,
+        -531.8779133704666,
+        -435.3730261698929
+      ]
+    }
+  },
+  "scope": "Conditional sampling variability under two different data-fitted count means. All transport contrasts in a draw use the same events. Quantiles are sensitivity intervals for these generating models rather than calibrated deviance significance."
+}

@@ -1,0 +1,27 @@
+{
+  "photon_profile": {
+    "trial_base_xco": {
+      "lat_photon_hadronic_multiplier": 0.762133519285794,
+      "conditional_delta_deviance_1_interval": [
+        0.7548497850842162,
+        0.7694315509022238
+      ],
+      "conditional_delta_deviance_3p84_interval": [
+        0.7478738802179283,
+        0.7764481303058275
+      ]
+    },
+    "trial_radial_xco": {
+      "lat_photon_hadronic_multiplier": 0.4827990007465031,
+      "conditional_delta_deviance_1_interval": [
+        0.4774943967370816,
+        0.4881146284314025
+      ],
+      "conditional_delta_deviance_3p84_interval": [
+        0.47241454585526405,
+        0.4932258054885824
+      ]
+    }
+  },
+  "scope": "Profile statistical intervals conditional on the released data, fixed model shapes and grouped source treatment."
+}

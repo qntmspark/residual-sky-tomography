@@ -1,0 +1,135 @@
+{
+  "input_density_sha256": "35decd22dc4fdab8a986e959f321e9c4eafc1cf0dbb5d285f18b0c5287291393",
+  "nside": 512,
+  "energy_GeV": [
+    1.0,
+    1.77827941,
+    3.1622776602,
+    5.6234132519,
+    10.0,
+    17.7827941004,
+    31.6227766017,
+    56.234132519,
+    100.0,
+    177.827941004,
+    316.227766017,
+    562.34132519,
+    1000.0
+  ],
+  "cross_section": "aafrag",
+  "observer_radius_kpc": 8.3,
+  "attenuate_hadronic_gamma": false,
+  "cache_grid": [
+    48,
+    48,
+    24
+  ],
+  "hadronic_brems_los_steps": 360,
+  "requested_channels": [
+    "hadronic_h2"
+  ],
+  "co_profile": "published_2023",
+  "xco_by_native_ring_1e20_per_K_km_s": [
+    1.8,
+    1.8,
+    1.8,
+    3.5,
+    3.5,
+    4.0,
+    4.5,
+    7.5,
+    7.5,
+    7.5,
+    8.0,
+    8.0
+  ],
+  "runtime_seconds": 454.0967544550076,
+  "channels": {
+    "hadronic_h2": {
+      "file": "hadronic_h2_energy_cube.fits",
+      "sha256": "1922871247a52e8cd60b63c6ea09af728789c506356f597b0bd30ae1653bbc1f",
+      "spectral_layers": [
+        {
+          "energy_GeV": 1.0,
+          "mean": 0.012413577554014768,
+          "maximum": 9.439888954162598,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 1.77827941,
+          "mean": 0.004097711991739121,
+          "maximum": 3.1158876419067383,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 3.1622776602,
+          "mean": 0.0010655720440550197,
+          "maximum": 0.8099054098129272,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 5.6234132519,
+          "mean": 0.00025839164645171433,
+          "maximum": 0.19618229568004608,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 10.0,
+          "mean": 5.698150124577205e-05,
+          "maximum": 0.04319203272461891,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 17.7827941004,
+          "mean": 1.2013897003919957e-05,
+          "maximum": 0.009092247113585472,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 31.6227766017,
+          "mean": 2.5110592247990408e-06,
+          "maximum": 0.0018977704457938671,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 56.234132519,
+          "mean": 5.347215362410324e-07,
+          "maximum": 0.0004036609607283026,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 100.0,
+          "mean": 1.1736445602676221e-07,
+          "maximum": 8.85176777956076e-05,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 177.827941004,
+          "mean": 2.6285314791145397e-08,
+          "maximum": 1.9810573576251045e-05,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 316.227766017,
+          "mean": 5.9378015011388825e-09,
+          "maximum": 4.472688033274608e-06,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 562.34132519,
+          "mean": 1.3368719399679638e-09,
+          "maximum": 1.006535626402183e-06,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        },
+        {
+          "energy_GeV": 1000.0,
+          "mean": 2.9843978510473655e-10,
+          "maximum": 2.2460093873633014e-07,
+          "units": "GeV^-1 m^-2 s^-1 sr^-1"
+        }
+      ]
+    }
+  },
+  "hermes_version": "-128-NOTFOUND",
+  "neutrino_convention": "Production summed according to selected interaction table; flavor-specific Earth flux is not inferred here."
+}

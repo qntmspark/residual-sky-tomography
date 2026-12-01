@@ -1,0 +1,499 @@
+{
+  "class_order": [
+    "baseline",
+    "source",
+    "transport",
+    "leptonic",
+    "halo",
+    "foreground",
+    "mixed"
+  ],
+  "methods": {
+    "bank": {
+      "confidence_margin_threshold": 0.158654216441726,
+      "balanced_accuracy": 0.4717261904761905,
+      "coverage": 0.7925595238095238,
+      "accuracy_among_accepted": 0.5951933909125047,
+      "precision": [
+        0.5992844364937389,
+        0.623342175066313,
+        0.5,
+        0.6430446194225722,
+        0.7473460721868365,
+        0.42905405405405406,
+        0.5043731778425656
+      ],
+      "recall": [
+        0.6979166666666666,
+        0.4895833333333333,
+        0.24583333333333332,
+        0.5104166666666666,
+        0.7333333333333333,
+        0.26458333333333334,
+        0.36041666666666666
+      ],
+      "confusion": [
+        [
+          335,
+          0,
+          0,
+          1,
+          48,
+          3,
+          11,
+          82
+        ],
+        [
+          20,
+          235,
+          2,
+          102,
+          15,
+          0,
+          44,
+          62
+        ],
+        [
+          43,
+          0,
+          118,
+          1,
+          7,
+          135,
+          32,
+          144
+        ],
+        [
+          15,
+          81,
+          1,
+          245,
+          24,
+          0,
+          39,
+          75
+        ],
+        [
+          51,
+          0,
+          0,
+          1,
+          352,
+          0,
+          5,
+          71
+        ],
+        [
+          39,
+          0,
+          99,
+          1,
+          3,
+          127,
+          39,
+          172
+        ],
+        [
+          56,
+          61,
+          16,
+          30,
+          22,
+          31,
+          173,
+          91
+        ]
+      ],
+      "per_class_accuracy_after_detection": [
+        0.375,
+        0.5925925925925926,
+        0.2737819025522042,
+        0.5742574257425742,
+        0.6666666666666666,
+        0.2899543378995434,
+        0.4421052631578947
+      ],
+      "held_out_multiclass_brier": 0.5945407897358539,
+      "validation_softmax_temperature": 1.0299492387472802,
+      "selective_curve": [
+        {
+          "coverage": 1.0,
+          "balanced_accuracy": 0.5547619047619048,
+          "accuracy_among_accepted": 0.5547619047619048
+        },
+        {
+          "coverage": 0.8443452380952381,
+          "balanced_accuracy": 0.4913690476190476,
+          "accuracy_among_accepted": 0.5819527670074022
+        },
+        {
+          "coverage": 0.694047619047619,
+          "balanced_accuracy": 0.4261904761904762,
+          "accuracy_among_accepted": 0.614065180102916
+        },
+        {
+          "coverage": 0.49851190476190477,
+          "balanced_accuracy": 0.32500000000000007,
+          "accuracy_among_accepted": 0.6519402985074627
+        },
+        {
+          "coverage": 0.3744047619047619,
+          "balanced_accuracy": 0.2550595238095238,
+          "accuracy_among_accepted": 0.6812400635930048
+        },
+        {
+          "coverage": 0.22529761904761905,
+          "balanced_accuracy": 0.15833333333333335,
+          "accuracy_among_accepted": 0.702774108322325
+        },
+        {
+          "coverage": 0.11458333333333333,
+          "balanced_accuracy": 0.08452380952380953,
+          "accuracy_among_accepted": 0.7376623376623377
+        }
+      ],
+      "unknown_alternate_foreground_assigned_fraction": 0.725,
+      "unknown_alternate_foreground_assignment": [
+        0.34375,
+        0.0,
+        0.0,
+        0.004166666666666667,
+        0.30833333333333335,
+        0.008333333333333333,
+        0.06041666666666667,
+        0.275
+      ]
+    },
+    "graph": {
+      "confidence_margin_threshold": 0.18399716453553125,
+      "balanced_accuracy": 0.5229166666666667,
+      "coverage": 0.7755952380952381,
+      "accuracy_among_accepted": 0.6742133537989256,
+      "precision": [
+        0.5513361462728551,
+        0.8064516129032258,
+        0.44660194174757284,
+        0.9966666666666667,
+        0.7161862527716186,
+        0.4294478527607362,
+        0.6645161290322581
+      ],
+      "recall": [
+        0.8166666666666667,
+        0.78125,
+        0.19166666666666668,
+        0.6229166666666667,
+        0.6729166666666667,
+        0.14583333333333334,
+        0.42916666666666664
+      ],
+      "confusion": [
+        [
+          392,
+          0,
+          0,
+          0,
+          34,
+          0,
+          0,
+          54
+        ],
+        [
+          2,
+          375,
+          0,
+          0,
+          0,
+          0,
+          83,
+          20
+        ],
+        [
+          108,
+          0,
+          92,
+          0,
+          15,
+          69,
+          3,
+          193
+        ],
+        [
+          17,
+          0,
+          8,
+          299,
+          55,
+          12,
+          14,
+          75
+        ],
+        [
+          62,
+          0,
+          0,
+          0,
+          323,
+          1,
+          0,
+          94
+        ],
+        [
+          95,
+          0,
+          101,
+          0,
+          7,
+          70,
+          4,
+          203
+        ],
+        [
+          35,
+          90,
+          5,
+          1,
+          17,
+          11,
+          206,
+          115
+        ]
+      ],
+      "per_class_accuracy_after_detection": [
+        0.75,
+        0.9148148148148149,
+        0.21345707656612528,
+        0.7772277227722773,
+        0.6363636363636364,
+        0.1598173515981735,
+        0.45263157894736844
+      ],
+      "held_out_multiclass_brier": 0.5527439880292474,
+      "validation_softmax_temperature": 1.0663788748276277,
+      "selective_curve": [
+        {
+          "coverage": 0.9988095238095238,
+          "balanced_accuracy": 0.6092261904761905,
+          "accuracy_among_accepted": 0.6099523241954709
+        },
+        {
+          "coverage": 0.8675595238095238,
+          "balanced_accuracy": 0.5601190476190476,
+          "accuracy_among_accepted": 0.6456260720411664
+        },
+        {
+          "coverage": 0.7193452380952381,
+          "balanced_accuracy": 0.5005952380952381,
+          "accuracy_among_accepted": 0.6959040132395532
+        },
+        {
+          "coverage": 0.5095238095238095,
+          "balanced_accuracy": 0.39672619047619045,
+          "accuracy_among_accepted": 0.7786214953271028
+        },
+        {
+          "coverage": 0.3693452380952381,
+          "balanced_accuracy": 0.3044642857142857,
+          "accuracy_among_accepted": 0.8243352135374697
+        },
+        {
+          "coverage": 0.23273809523809524,
+          "balanced_accuracy": 0.2050595238095238,
+          "accuracy_among_accepted": 0.881074168797954
+        },
+        {
+          "coverage": 0.1255952380952381,
+          "balanced_accuracy": 0.11696428571428573,
+          "accuracy_among_accepted": 0.9312796208530806
+        }
+      ],
+      "unknown_alternate_foreground_assigned_fraction": 0.70625,
+      "unknown_alternate_foreground_assignment": [
+        0.5916666666666667,
+        0.0,
+        0.0,
+        0.0,
+        0.016666666666666666,
+        0.0,
+        0.09791666666666667,
+        0.29375
+      ]
+    },
+    "combined": {
+      "confidence_margin_threshold": 0.32799011577808823,
+      "balanced_accuracy": 0.5580357142857143,
+      "coverage": 0.7556547619047619,
+      "accuracy_among_accepted": 0.7384797164237888,
+      "precision": [
+        0.7111111111111111,
+        0.8301075268817204,
+        0.4968152866242038,
+        0.9806629834254144,
+        0.827354260089686,
+        0.39908256880733944,
+        0.6153846153846154
+      ],
+      "recall": [
+        0.8,
+        0.8041666666666667,
+        0.1625,
+        0.7395833333333334,
+        0.76875,
+        0.18125,
+        0.45
+      ],
+      "confusion": [
+        [
+          384,
+          0,
+          0,
+          0,
+          21,
+          3,
+          2,
+          70
+        ],
+        [
+          1,
+          386,
+          0,
+          5,
+          4,
+          0,
+          51,
+          33
+        ],
+        [
+          39,
+          0,
+          78,
+          0,
+          5,
+          111,
+          23,
+          224
+        ],
+        [
+          16,
+          1,
+          0,
+          355,
+          29,
+          0,
+          28,
+          51
+        ],
+        [
+          25,
+          0,
+          0,
+          0,
+          369,
+          0,
+          8,
+          78
+        ],
+        [
+          40,
+          0,
+          73,
+          1,
+          1,
+          87,
+          23,
+          255
+        ],
+        [
+          35,
+          78,
+          6,
+          1,
+          17,
+          17,
+          216,
+          110
+        ]
+      ],
+      "per_class_accuracy_after_detection": [
+        0.25,
+        0.9296296296296296,
+        0.18097447795823665,
+        0.8861386138613861,
+        0.6666666666666666,
+        0.19863013698630136,
+        0.49122807017543857
+      ],
+      "held_out_multiclass_brier": 0.45359430549186475,
+      "validation_softmax_temperature": 1.2382645181886227,
+      "selective_curve": [
+        {
+          "coverage": 0.9994047619047619,
+          "balanced_accuracy": 0.6619047619047619,
+          "accuracy_among_accepted": 0.6622989874925551
+        },
+        {
+          "coverage": 0.8419642857142857,
+          "balanced_accuracy": 0.5952380952380951,
+          "accuracy_among_accepted": 0.7069635913750442
+        },
+        {
+          "coverage": 0.694047619047619,
+          "balanced_accuracy": 0.531547619047619,
+          "accuracy_among_accepted": 0.7658662092624356
+        },
+        {
+          "coverage": 0.512797619047619,
+          "balanced_accuracy": 0.4383928571428571,
+          "accuracy_among_accepted": 0.8549042367962856
+        },
+        {
+          "coverage": 0.37023809523809526,
+          "balanced_accuracy": 0.3282738095238096,
+          "accuracy_among_accepted": 0.8866559485530546
+        },
+        {
+          "coverage": 0.2300595238095238,
+          "balanced_accuracy": 0.20922619047619048,
+          "accuracy_among_accepted": 0.9094437257438551
+        },
+        {
+          "coverage": 0.12261904761904761,
+          "balanced_accuracy": 0.11488095238095239,
+          "accuracy_among_accepted": 0.9368932038834952
+        }
+      ],
+      "unknown_alternate_foreground_assigned_fraction": 0.7020833333333333,
+      "unknown_alternate_foreground_assignment": [
+        0.4583333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.125,
+        0.004166666666666667,
+        0.11458333333333333,
+        0.29791666666666666
+      ]
+    }
+  },
+  "paired_bootstrap": {
+    "combined_minus_bank": {
+      "difference": 0.08630952380952381,
+      "percentile_95": [
+        0.07142857142857142,
+        0.1005952380952381
+      ],
+      "draws": 4000,
+      "resampling_unit": "physical sky within class"
+    },
+    "combined_minus_graph": {
+      "difference": 0.03511904761904762,
+      "percentile_95": [
+        0.021130952380952382,
+        0.04880952380952381
+      ],
+      "draws": 4000,
+      "resampling_unit": "physical sky within class"
+    }
+  },
+  "scope": "Cycle 2 seeds, feature banks and approximate synthetic signal response. Separate frozen unknown-class experiment with an alternate folded HERMES foreground."
+}

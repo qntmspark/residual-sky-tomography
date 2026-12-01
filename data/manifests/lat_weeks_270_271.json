@@ -1,0 +1,34 @@
+[
+  {
+    "week": 270,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w270_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w270_p305_v001.fits",
+    "bytes": 229481280,
+    "sha256": "1763e2398c2b939ba4e235516b43b82e4bb4f3f695f51078514151cba3dc77dd"
+  },
+  {
+    "week": 270,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w270_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w270_p310_v001.fits",
+    "bytes": 2664000,
+    "sha256": "c744fea6c498e97556fdbd6ebf08d5f2640812349899e7c5d9fcc4fe43941849"
+  },
+  {
+    "week": 271,
+    "kind": "photon",
+    "file": "lat_photon_weekly_w271_p305_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/photon/lat_photon_weekly_w271_p305_v001.fits",
+    "bytes": 218024640,
+    "sha256": "bf493de348e3c5c127a739410b8f77f0290993cb3cf09a2d374213711df2d68c"
+  },
+  {
+    "week": 271,
+    "kind": "spacecraft",
+    "file": "lat_spacecraft_weekly_w271_p310_v001.fits",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/lat/weekly/spacecraft/lat_spacecraft_weekly_w271_p310_v001.fits",
+    "bytes": 2836800,
+    "sha256": "f951cd0f53fd803eadc08445e5b7bcd5ba4d492650b91cba91ac96098f866b4f"
+  }
+]

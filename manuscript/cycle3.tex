@@ -1,0 +1,146 @@
+\documentclass[fleqn,usenatbib]{mnras}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\hypersetup{hypertexnames=false}
+\graphicspath{{../results/cycle3/}{../results/cycle2/}}
+\title[Foreground attribution and Galactic identifiability]{Foreground attribution and identifiability in Galactic multimessenger emission}
+\author[Working research draft]{Author list and affiliations pending}
+\date{Working research article, 30 November 2026}
+\pubyear{2026}
+\newcommand{\researchfigure}[3]{%
+\begin{figure*}\centering\includegraphics[width=\textwidth]{#1}
+\caption{#3}\label{fig:#2}\end{figure*}}
+\begin{document}
+\maketitle
+\input{cycle3_results}
+\begin{abstract}
+Galactic transport models can differ in their predicted diffuse emission in the same sky regions where gas, leptons and unresolved sources introduce systematic uncertainty. We controlled the particle-grid provenance, molecular-gas conversion and inverse-Compton foreground in Fermi Large Area Telescope count-space comparisons and tested graph residuals under constrained Poisson refits. \CycleThreeAbstract{}
+\end{abstract}
+\begin{keywords}
+cosmic rays -- gamma-rays: diffuse background -- neutrinos -- Galaxy: general -- methods: statistical
+\end{keywords}
+
+\section{Introduction}
+
+Diffuse photons from the Galactic plane probe hadronic interactions with gas and the scattering and bremsstrahlung of cosmic-ray electrons. The Fermi Large Area Telescope (LAT) measures the GeV distribution across the Galactic disc \citep{Atwood,AckermannDiffuse,AckermannIEM}. At higher energies LHAASO measures appreciable diffuse emission and a spectral softening in the inner plane \citep{LHAASOKM,LHAASOWC}. Tibet AS$\gamma$ extends direct comparisons into the sub-PeV regime \citep{Tibet,FangMurase}. The IceCube Galactic-plane detection provides a species-sensitive comparison because neutrino production tracks hadronic interactions \citep{IceCubePlane}. Quantitative comparison requires survey masks, energy response, background conventions and a shared particle model.
+
+Locally measured primary nuclei and secondary-to-primary ratios constrain transport near the Sun \citep{AMSProton,AMSHelium,AMSBC,Voyager}. Directly measured proton and helium spectral structure above a TeV constrains any extrapolation of GeV-calibrated models \citep{DampeP,DampeHe}. The inferred spectrum elsewhere depends on the radial diffusion prescription and source distribution \citep{Evoli,Gaggero,PeVFrontier}. A radial change can harden the inner-Galaxy spectrum and alter the relative weights of gas rings at fixed photon energy. Gas conversion, electron normalization and foreground resolution can create related changes in reconstructed photon space \citep{AckermannIEM,Hermes,CRSea}. At TeV energies a source mask also leaves flux from unresolved remnants, pulsar wind nebulae and extended TeV halos \citep{HGPS,Cataldo,Vecchiotti,HAWCHalos}. A fitted normalization for a single diffuse family can therefore mix errors that have different physical origins.
+
+We ask which changes drive the ordering of conventional and radial transport models, whether graph measurements add physical discrimination beyond a matched template bank, and which differences survive detector response and conditional neutrino background estimation. We address these questions with controlled substitutions in a common instrument likelihood, exact nuisance refits, held-out morphology experiments and conditional track forecasts. The interpretation emphasizes transport-attribution limits and observable shape differences.
+
+\section{LAT data and likelihood}
+
+\subsection{Event selection and count prediction}
+
+The LAT sample uses Pass~8 SOURCE front- and back-converting events with a maximum zenith angle of $90^\circ$. Events satisfy positive data quality and nominal LAT configuration \citep{PassEight}, and are binned on a $180\times24$ Galactic CAR grid with one-degree cells. Sixteen logarithmic reconstructed energy bins span 3.16--316 GeV. The numerical analysis uses a 105-degree extraction cone and source support outside the fitted rectangle. The published comparison uses the matched P8R3 SOURCE V3 response and version-matched 4FGL DR4 XML and extended templates \citep{Atwood,FermiPerformance,FermiCatalog}. The response uses weekly pointing histories, the appropriate livetime cube, energy-dependent exposure and PSF, and energy dispersion with two padded bins on either end. The matched empirical isotropic spectrum uses its customary dispersion setting. A separate count and exposure check uses the disjoint SOURCE PSF quartiles and the matched CLEAN response. Independent tiles near three representative longitudes check the forward fold for structured atomic, molecular and inverse-Compton maps.
+
+For reconstructed voxel $i$ and component $\alpha$, let $T_{i\alpha}$ be the expected count for unit normalization. It is nonnegative and includes the instrument response. We fit
+\begin{equation}
+ Y_i\sim{\rm Pois}(\mu_i),\qquad
+ \mu_i=\sum_\alpha a_\alpha T_{i\alpha},\qquad a_\alpha\geq0 .
+\end{equation}
+The principal design has eight columns for atomic and molecular hadronic emission, inverse Compton, bremsstrahlung, isotropic flux, a broad bipolar nuisance, and grouped point and extended sources. The bipolar basis has a geometric shape and serves as a foreground nuisance. Individual point-source fits replace selected catalog counts with individual forward-folded spectra. For a subset we bracket the original spectral slope and fit positive mixtures of the two folded alternatives.
+
+We freeze the source mask using a nominal point-plus-extended source fraction above 0.60 in the first 12 reconstructed energy bins, dilated by one pixel. We export the full-region fit and an independently optimized source-retained fit, including the nuisance derivatives at unit amplitude. The latter predicts the excluded sky without fitting those counts. The three comparisons of interest are restricted full-region residuals, residuals evaluated where the masked fit was optimized, and out-of-region predictions from the masked fit. These comparisons reuse data in known ways and have distinct interpretations.
+
+\subsection{Conditional optimization and detector identifiability}
+
+The Poisson objective is minimized in normalized column coordinates and checked against constrained stationarity. Subtracting the saturated-model term leaves the correct deviance and improves numerical resolution near an optimum. The unconstrained derivative is $T_{i\alpha}$ even when the fitted component amplitude is zero. For a positive mean $\mu$, the whitened nuisance matrix is $X_{i\alpha}=T_{i\alpha}/\sqrt{\mu_i}$. When all amplitudes are interior, the local information for a contrast $s$ is
+\begin{equation}
+ I_{\rm eff}=s^{\mathsf T}(I-XX^+)s .
+\end{equation}
+We use normalized singular vectors to compute the span. At a zero coefficient, the perturbation in that coefficient belongs to a one-sided tangent cone \citep{Chernoff,SelfLiang}. We test unconstrained projection, cone-constrained least squares, and exact positivity-constrained Poisson refitting with the same noise seeds.
+
+For fixed means, the count-space Kullback--Leibler divergence is
+\begin{equation}
+ D_{\rm KL}(\mu\Vert\nu)=
+ \sum_i\left[\mu_i\ln(\mu_i/\nu_i)+\nu_i-\mu_i\right] .
+\end{equation}
+If the means agree voxel by voxel, every statistic of those counts has the same distribution under both models. An independent instrument can contribute only the divergence that survives its own response and nuisance treatment. This observation motivates diagnostic checks and physical-model holdouts even when a fitted contrast is numerically large.
+
+\section{Physical calculation and attribution design}
+
+We use conventional and radius-dependent DRAGON2 cosmic-ray distributions. The local transport comparison uses nuclei measured above 50 GV and secondary-to-primary data above 25 GeV per nucleon. Charged-particle checks at these energies limit sensitivity to solar modulation. Separate low-energy checks use the overlapping Voyager intervals. A bounded source correction estimates normalization and slope adjustments to the local proton and helium spectra with every third ordered bin held out. Applying the adjustments to the injection file and rerunning DRAGON2 tests their effect on the actual propagated grid. A grammage-motivated update of the diffusion normalization addresses the boron-to-carbon mismatch. We retain the independent electron and positron discrepancies in assessing the photon shapes. High-energy positron data motivate allowing a separate source term before drawing physical conclusions from lepton residuals \citep{AMSPos}.
+
+The HERMES line-of-sight calculation uses a cylindrical particle grid, atomic and molecular gas rings, an observer radius of 8.3 kpc, and a common radiation and interaction implementation \citep{Hermes,PeVFrontier,AAfrag}. The photon predictions separate pion emission, inverse Compton and bremsstrahlung. Hadronic gamma rays and neutrinos share the underlying proton and helium populations. Pair-production attenuation enters the high-energy photon calculations. The molecular conversion compares a constant $X_{\rm CO}$ against the published profile applied to the native rings. The molecular emission is sensitive to the angular structure of the underlying CO survey \citep{Dame}. Expected counts are produced by the same LAT response in both cases.
+
+In the main factorial experiment we pair conventional and radial grids for each combination of particle-grid provenance, CO conversion, and common or family-specific leptonic components. One comparison holds the leptonic design equal to the released conventional model. The design profiles each physical component amplitude. A limited shape profile adds the two CO-conversion maps with nonnegative coefficients, while retaining independent atomic and other foreground columns. The resulting comparison tests a specific uncertainty span. More flexible spatial foregrounds would require independent physical constraints.
+
+We test molecular angular convergence for fixed particle and CO inputs from NSIDE 64 through 1024, holding the cache, line-of-sight settings and response fixed. We compare the folded count cubes, their energy-band totals and fitted likelihoods. The finer calculation retains the $0.25^\circ$ CAR projection and native gas data. We compare bilinear centre sampling and equal-area pixel quadratures to distinguish resolution effects from reprojection effects. The prespecified tolerance is 2 per cent in relative count-space $L^1$ and in each band total. The regression on the HERMES cylindrical grid uses manufactured constant, linear and nonlinear fields and a separately interpolated public runtime grid. It tests energy nodes, central and edge cells, spatial rotations, four particle species and domain handling. The full upstream suite is evaluated with a re-derived legacy anchor.
+
+\section{Graph residual calibration and validation}
+
+We form weighted graph Laplacians on the common sky grid using H\,\textsc{i}, CO and dust tracers \citep{HI4PI,PlanckMaps,Shuman,Hammond}. The comparison graphs share candidate edges and angular separation bins. Longitude-shift controls retain tracer structure while changing alignment and are reweighted to match angular and degree totals. The principal residual statistics retain the original quadratic roughness and its spectral, localized and cross-split extensions.
+
+For a centred Gaussian error $\epsilon$ with covariance $C$ and residual mean $m$, the quadratic statistic $q=(m+\epsilon)^{\mathsf T}L(m+\epsilon)$ has
+\begin{align}
+ \mathbb E q&=\mathrm{tr}(LC)+m^{\mathsf T}Lm,\\
+ \mathrm{var}(q)&=2\mathrm{tr}(LCLC)+4m^{\mathsf T}LCLm.
+\end{align}
+The coherent mean contributes quadratically to roughness and linearly to a correctly directed matched score. For independent Poisson time splits the analogous bilinear form reduces additive noise bias when their fitted quantities are held fixed. Shared sky inputs and nuisance estimates still introduce correlations. Observational tests use Poisson simulations rather than Gaussian tail approximations.
+
+For each fitted foreground we generate independent calibration and evaluation count samples. Each realization receives full and masked constrained Poisson fits and is scored in all declared views. We estimate graph-and-band centring and scaling from the calibration set. The maximum over graphs, four broad energy bands and the fitted or extrapolated regions is evaluated in the separate sample. We account for the two frozen foreground choices with a Bonferroni factor and report the finite-tail precision. Standardized residual distances are descriptive. A separate robustness run frees atomic and molecular amplitudes in four energy bands, and another generates an alternative foreground to test misspecification. We measure independent early--late pixel and graph cross-power after separate fits with the four-band gas freedom. Each epoch is simulated and refitted under its own count prediction.
+
+The mechanism-classification study retains the previous development, validation and held-out skies. It estimates temperature and abstention thresholds on validation, then evaluates precision, recall, accuracy among assignments and paired bootstrap uncertainty. A different folded foreground supplies a separate unknown-class challenge. We also test complete held-out physically generated model pairs, separating variability between configurations from the conditional variability due to simulated observations.
+
+\section{Photon consistency and conditional neutrino response}
+
+The WCDA comparison averages the high-energy intensities through the published geometric survey mask and evaluates them at the tabulated effective energies \citep{LHAASOWC}. Our population sensitivity scenario draws age-dependent SNR and PeVatron populations and distinct PWN and TeV-halo phases, with stochastic luminosities, spectral cutoffs and angular extents. The aggregate pulsar-powered luminosity is anchored to an HGPS population estimate \citep{HGPS,Cataldo,Vecchiotti}. We vary source populations and approximate flux thresholds with their stated assumptions. The KM2A comparison instead uses its own 232 source circles and longitude sectors \citep{LHAASOKM}. We evaluate the intensity at the effective energies and repeat the calculation with top-hat weights over reconstructed bins that fall inside the model support. The tabulated bin edges only approximate an energy weighting. Full collaboration migration and covariance are unavailable for these comparisons.
+
+For IceTracks-DR2, we integrate the public effective areas, seasonal livetimes and joint reconstructed energy, direction and angular-uncertainty cells \citep{IceCubeTracks}. Independent Monte Carlo integrations assess finite-response uncertainty. In a right-ascension group $g$ with fixed observed total and background total $B_g$, the conditional allocation probability in bin $j$ is
+\begin{equation}
+ p_{gj}(\theta)=\frac{B_g/m+\theta s_{gj}}
+                       {B_g+\theta\sum_j s_{gj}} .
+\end{equation}
+Here $m$ is the number of RA bins and $s_{gj}$ is a positive normalized signal prediction. This probability stays nonnegative at all strengths. We draw exact multinomial injections and check the coverage of a finite grid of likelihood-ratio cuts using separate simulations. We compare conditional model probabilities through the expected log-likelihood ratio. The absolute-intensity scenario uses
+\begin{equation}
+ N_\mu = a_{\rm had}\sum_d t_d
+ \int A_{{\rm eff},d}(E,\delta)\, f_\mu\,
+ I_{\nu}(E,\hat n)\,\mathrm{d}E\,\mathrm{d}\Omega ,
+\end{equation}
+where $d$ labels detector seasons, $t_d$ is their livetime and $a_{\rm had}$ is the profiled photon amplitude. The effective areas are converted from cm$^2$ to m$^2$ before multiplying the HERMES intensities. We use a one-third Earth track-flavour scenario motivated by averaged mixing of pion-decay fluxes \citep{Beacom}, conditional on interpreting the HERMES production table as all-flavour. The runtime table exposes projectile and target cross sections without separate species labels. Flavour and charge uncertainties, heavy nuclei and the high-energy extrapolation are outside the photon-only profile interval. It remains distinct from a diffuse likelihood fit or a multiplication of overlapping collaboration releases.
+
+\section{Results}
+\CycleThreeResults{}
+
+\CycleThreeFigures{}
+
+\section{Discussion}
+
+Our main transport contrast depends on the physical particle-grid inputs after controlling the common radiation and detector calculations. The released and regenerated distributions therefore support different inferences even when examined in a common framework. The CO conversion interaction changes the magnitude across grid sets. The new local calibration changes the regenerated ordering under the common-lepton design, with a substantially smaller radial preference than in the released pair. A stronger transport measurement requires constraints on both the source parameters and angular foreground errors relative to that smaller contrast.
+
+Large observed graph roughness establishes structured foreground lack of fit under the tested detector-space means. The control ranks and the dependence on spectral freedom provide direct context about physical alignment. Quadratic energy is well suited to detecting structured deviations in an uncertain direction. It is less discriminating when multiple mechanisms change the same count-space modes. Classification on independent simulations shows empirical limitations even when the exact generating model is known to the experimenter.
+
+The neutrino test constrains shape through a detector response and a conditional background model. Fixing right-ascension group totals removes potentially informative declination and energy rate differences together with uncertain background normalization. Under the tested photon normalization, the track count and conditional contrast remain small. Survey covariance, source populations and the high-energy cosmic-ray extrapolation dominate the physical interpretation.
+
+\section{Conclusions}
+
+The strongest conclusion is the foreground dependence of apparent transport preference. Controlled comparisons support this dependence across gas conversion, lepton and resolution choices with a documented change of ordering between particle-grid sets. Constrained refits improve the correctness of the residual calibration, with source-region extrapolations carrying qualitatively different information. Neither graph scores nor the present conditional track sensitivity independently establishes the physical origin of the remaining diffuse structure.
+
+\section*{Data availability}
+The project records the public LAT, HERMES, AMS, Voyager, LHAASO and IceTracks input releases and checksums. The analysis code, numerical summaries, derived atlases, and manuscript are maintained in the accompanying research repository. Author information, disclosure statements and distribution permissions require confirmation before public submission.
+
+\appendix
+\section{Numerical verification and archive}
+
+The archived atlases export the unit-amplitude response matrices and
+both spatial selections on the same reconstructed Galactic grid.
+Independent early and late photon counts add exactly in each
+reconstructed voxel. The period-specific selection and livetime
+metadata are stored separately from the signed, Pearson and
+deviance residuals. Each atlas contains fitted parameters and their
+conditional covariance. Checksums cover all derived products.
+
+The manufactured HERMES tests compare the corrected reader to direct
+bilinear interpolation of stored FITS values at five native kinetic
+energy nodes per fixture. The reader API uses node energies. Its
+off-node behavior is tested separately. The radial and vertical
+bracketing points used to reconstruct the changed upstream regression
+are recorded with the unit conversion. This validation identifies a
+pinned implementation result and leaves the generation provenance
+of individual public sky products to be established.
+
+\clearpage
+\input{cycle3_references}
+\bsp
+\label{lastpage}
+\end{document}

@@ -1,0 +1,116 @@
+{
+  "model_groups": {
+    "released": [
+      "released_base",
+      "released_radial"
+    ],
+    "regenerated": [
+      "original_base",
+      "original_radial"
+    ],
+    "transport_variants": [
+      "trial_base_halo_low",
+      "trial_radial_diffusion_low"
+    ],
+    "source_gradient_variants": [
+      "trial_base_lorimer",
+      "trial_radial_slope_high"
+    ]
+  },
+  "observations_per_held_out_model": 320,
+  "per_held_out_group": {
+    "released": {
+      "matched": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.0,
+        "balanced_accuracy": 0.5
+      },
+      "angular": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.0,
+        "balanced_accuracy": 0.5
+      },
+      "joint_gas": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.0,
+        "balanced_accuracy": 0.5
+      }
+    },
+    "regenerated": {
+      "matched": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.0,
+        "balanced_accuracy": 0.5
+      },
+      "angular": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.0,
+        "balanced_accuracy": 0.5
+      },
+      "joint_gas": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.0,
+        "balanced_accuracy": 0.5
+      }
+    },
+    "transport_variants": {
+      "matched": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.959375,
+        "balanced_accuracy": 0.9796875
+      },
+      "angular": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.7,
+        "balanced_accuracy": 0.85
+      },
+      "joint_gas": {
+        "conventional_recall": 0.9375,
+        "radial_recall": 1.0,
+        "balanced_accuracy": 0.96875
+      }
+    },
+    "source_gradient_variants": {
+      "matched": {
+        "conventional_recall": 0.959375,
+        "radial_recall": 1.0,
+        "balanced_accuracy": 0.9796875
+      },
+      "angular": {
+        "conventional_recall": 1.0,
+        "radial_recall": 0.996875,
+        "balanced_accuracy": 0.9984375
+      },
+      "joint_gas": {
+        "conventional_recall": 0.484375,
+        "radial_recall": 1.0,
+        "balanced_accuracy": 0.7421875
+      }
+    }
+  },
+  "paired_comparison_with_conventional": {
+    "angular": {
+      "group_mean_difference": -0.027734375000000002,
+      "four_group_resampling_interval": [
+        -0.09726562500000001,
+        0.014062499999999999
+      ],
+      "fixed_model_observation_resampling_interval": [
+        -0.034765624999999994,
+        -0.02109375
+      ]
+    },
+    "joint_gas": {
+      "group_mean_difference": -0.062109374999999994,
+      "four_group_resampling_interval": [
+        -0.17812499999999998,
+        0.0
+      ],
+      "fixed_model_observation_resampling_interval": [
+        -0.0703125,
+        -0.05390625
+      ]
+    }
+  },
+  "scope": "Eight distinct astrophysical models. Four paired model groups, each evaluated after holding out both joint-provenance cases in that group. The four-group interval describes the sampled scenario range. These folds share a detector and common nonhadronic backgrounds."
+}

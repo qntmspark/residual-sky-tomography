@@ -1,0 +1,16 @@
+{
+  "solar_position_R_kpc": 8.3,
+  "zero_height_grid_node_kpc": 0.0,
+  "bounding_radii_kpc": [
+    8.200000000000001,
+    8.4
+  ],
+  "flux_at_bounding_radii": [
+    8347.226165771484,
+    7827.173675537109
+  ],
+  "linear_interpolated_flux": 8087.199920654297,
+  "density_expected": 2115811.5641764933,
+  "hermes_corrected_density": 2115811.5641764915,
+  "units_in_Cpp": "m^-3 J^-1"
+}

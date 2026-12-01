@@ -83,3 +83,13 @@ The [Cycle 2 research record](reports/cycle2.md) describes the production
 LAT fits, DRAGON2–HERMES model generation, held-out graph experiments
 and reconstructed neutrino response. The [Cycle 2 reproduction guide](reports/cycle2-reproduction.md)
 documents the environments, workflow and original foreground calculations.
+
+## Cycle 3 research
+
+The [research report](reports/cycle3.md) summarizes the five-year Fermi-LAT
+atlas, controlled diffuse-foreground experiments, constrained graph
+calibration and conditional multimessenger checks. The
+[working MNRAS manuscript](manuscript/cycle3.pdf),
+[reproduction guide](reports/cycle3-reproduction.md) and
+[claim-evidence matrix](reports/cycle3-claim-evidence.csv) link to the
+archival results and numerical tests.

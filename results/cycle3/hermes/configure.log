@@ -1,0 +1,23 @@
+-- Build Type: Release
+-- Use --as-needed linker flags!
+-- HERMES runtime data: /home/gulzs/.local/share/residual-sky-tomography/cycle2/software/hermes_runtime/data
+CMake Deprecation Warning at lib/gtest/googletest/CMakeLists.txt:56 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Found Python3: /home/gulzs/.local/share/residual-sky-tomography/mamba/envs/neutrinos/bin/python3.12 (found version "3.12.16") found components: Interpreter
+-- Found Python3: /home/gulzs/.local/share/residual-sky-tomography/mamba/envs/neutrinos/bin/python3.12 (found version "3.12.16") found components: Interpreter Development Development.Module Development.Embed
+-- found version string 4.6
+-- Hermes version: 1.1.0-no-git
+Units dimensionality check enabled.
+-- pybind11 v3.0.4
+-- Performing Test HAS_FLTO_AUTO
+-- Performing Test HAS_FLTO_AUTO - Success
+-- Configuring done (14.5s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/gulzs/.local/share/residual-sky-tomography/cycle3/hermes/build

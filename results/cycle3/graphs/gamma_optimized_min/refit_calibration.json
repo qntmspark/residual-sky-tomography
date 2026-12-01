@@ -1,0 +1,353 @@
+{
+  "atlas": "gamma_optimized_min_full.fits",
+  "spectral_nuisance": "global",
+  "calibration_draws": 256,
+  "independent_evaluation_draws": 1024,
+  "seeds": {
+    "calibration": 91933,
+    "evaluation": 29487
+  },
+  "graph_family": [
+    "angular",
+    "atomic",
+    "burkert",
+    "catalog_density",
+    "dust",
+    "effective_total",
+    "einasto",
+    "high_xco",
+    "joint_gas",
+    "molecular",
+    "nfw",
+    "shift_+137",
+    "shift_+33",
+    "shift_+55",
+    "shift_+91",
+    "shift_-133",
+    "shift_-29",
+    "shift_-51",
+    "shift_-87"
+  ],
+  "views": [
+    [
+      "full",
+      "full"
+    ],
+    [
+      "full",
+      "retained"
+    ],
+    [
+      "masked",
+      "retained"
+    ],
+    [
+      "masked",
+      "excluded"
+    ]
+  ],
+  "component_names": [
+    "hadronic_hi",
+    "hadronic_h2",
+    "inverse_compton",
+    "bremsstrahlung",
+    "isotropic",
+    "bipolar_basis",
+    "catalog_point",
+    "catalog_extended"
+  ],
+  "exact_refit_inactive_fractions": {
+    "full": [
+      0.0,
+      0.0,
+      0.0,
+      0.5166015625,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "masked": [
+      0.0,
+      0.0,
+      0.0,
+      0.51953125,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "maximum_poisson_kkt_error": 8.806016989385075e-08,
+  "methods": {
+    "poisson": {
+      "exceedances": 0,
+      "maximum_over_views_graphs_and_energy": 363.6256087112934,
+      "within_foreground_empirical_tail": 0.000975609756097561,
+      "binomial_upper_95_percent": 0.0029212446353880273,
+      "bonferroni_across_frozen_foregrounds": 0.001951219512195122,
+      "view_summary": {
+        "full_full": {
+          "joint_gas_roughness": [
+            1.7405029485737635,
+            1.2672579994422553,
+            1.280061802369788,
+            1.4340133532343562
+          ],
+          "standardized_excess_descriptive": [
+            31.004078577946,
+            11.567215063310876,
+            10.10458653618575,
+            8.662149411522865
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "full_retained": {
+          "joint_gas_roughness": [
+            1.4354798866306575,
+            1.2128851706127923,
+            1.2745863245529163,
+            1.4332246085694833
+          ],
+          "standardized_excess_descriptive": [
+            17.805008832925168,
+            8.65998644942732,
+            9.733232801792294,
+            8.224412708544437
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "masked_retained": {
+          "joint_gas_roughness": [
+            1.4021706911479737,
+            1.201838680916011,
+            1.2734895962389607,
+            1.433785916937536
+          ],
+          "standardized_excess_descriptive": [
+            16.47687349337312,
+            8.210427598855263,
+            9.692402776840405,
+            8.235032864987602
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "masked_excluded": {
+          "joint_gas_roughness": [
+            37.790204563112106,
+            5.236331868957602,
+            1.7160841308892107,
+            1.684187489380905
+          ],
+          "standardized_excess_descriptive": [
+            338.23442071526614,
+            35.82713109413451,
+            5.3569157394973725,
+            3.438440391062533
+          ],
+          "rank_among_longitude_alignments_descriptive": 1
+        }
+      }
+    },
+    "linear_all": {
+      "exceedances": 0,
+      "maximum_over_views_graphs_and_energy": 321.7673163522545,
+      "within_foreground_empirical_tail": 0.000975609756097561,
+      "binomial_upper_95_percent": 0.0029212446353880273,
+      "bonferroni_across_frozen_foregrounds": 0.001951219512195122,
+      "view_summary": {
+        "full_full": {
+          "joint_gas_roughness": [
+            1.7461087995750453,
+            1.2760314766448657,
+            1.2825254584758758,
+            1.4349858343079949
+          ],
+          "standardized_excess_descriptive": [
+            31.240315478006767,
+            11.946615155806505,
+            10.193198304171517,
+            8.681685115683907
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "full_retained": {
+          "joint_gas_roughness": [
+            1.4451089847700163,
+            1.2237215360768885,
+            1.277409900373318,
+            1.4341464278686527
+          ],
+          "standardized_excess_descriptive": [
+            18.200723542200453,
+            9.099327406066235,
+            9.832951248474247,
+            8.24209000650107
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "masked_retained": {
+          "joint_gas_roughness": [
+            1.408426912211203,
+            1.2056501391090562,
+            1.272884758843401,
+            1.433342039689709
+          ],
+          "standardized_excess_descriptive": [
+            16.735217263708385,
+            8.364625568752228,
+            9.671551720263801,
+            8.226616341519394
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "masked_excluded": {
+          "joint_gas_roughness": [
+            33.628839160019766,
+            4.752683814836148,
+            1.6497287568854784,
+            1.678030968368018
+          ],
+          "standardized_excess_descriptive": [
+            300.08159813358355,
+            31.730094950274626,
+            4.861032350845589,
+            3.4082287080939433
+          ],
+          "rank_among_longitude_alignments_descriptive": 1
+        }
+      }
+    },
+    "tangent_cone": {
+      "exceedances": 0,
+      "maximum_over_views_graphs_and_energy": 341.08499147740963,
+      "within_foreground_empirical_tail": 0.000975609756097561,
+      "binomial_upper_95_percent": 0.0029212446353880273,
+      "bonferroni_across_frozen_foregrounds": 0.001951219512195122,
+      "view_summary": {
+        "full_full": {
+          "joint_gas_roughness": [
+            1.740502941061561,
+            1.267258000407081,
+            1.2800618027812372,
+            1.4340133532595265
+          ],
+          "standardized_excess_descriptive": [
+            31.00394883961588,
+            11.56721381727083,
+            10.104583813800966,
+            8.662146585306532
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "full_retained": {
+          "joint_gas_roughness": [
+            1.4354798968887048,
+            1.2128851730284929,
+            1.2745863251942526,
+            1.4332246086692588
+          ],
+          "standardized_excess_descriptive": [
+            17.80498886091802,
+            8.659970301800943,
+            9.733231296747054,
+            8.224412087080145
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "masked_retained": {
+          "joint_gas_roughness": [
+            1.4007053313260769,
+            1.2003150656061956,
+            1.2725275030805294,
+            1.4333533905849414
+          ],
+          "standardized_excess_descriptive": [
+            16.416763291458185,
+            8.148695828519461,
+            9.658569626651778,
+            8.226778435165693
+          ],
+          "rank_among_longitude_alignments_descriptive": 9
+        },
+        "masked_excluded": {
+          "joint_gas_roughness": [
+            35.56313645425812,
+            5.014613086796024,
+            1.6858106037827822,
+            1.680903951816499
+          ],
+          "standardized_excess_descriptive": [
+            317.7197893594945,
+            33.94369267367359,
+            5.130886831474772,
+            3.422345387840237
+          ],
+          "rank_among_longitude_alignments_descriptive": 1
+        }
+      }
+    }
+  },
+  "approximation_discrepancy": {
+    "linear_all": {
+      "median_absolute_difference_in_poisson_null_sd_units": 8.574096743677137e-05,
+      "95th_percentile_difference_by_view_and_energy": [
+        [
+          0.0063498151506741,
+          0.0028255398474867975,
+          0.0013265143102329732,
+          0.00037004055347006636
+        ],
+        [
+          0.006639856433460154,
+          0.002763664114551485,
+          0.0014033589633726548,
+          0.00036985078944884995
+        ],
+        [
+          0.006739164573546616,
+          0.0030775819959053654,
+          0.0016480866508633042,
+          0.0004622928009728051
+        ],
+        [
+          0.034014876038374844,
+          0.008623534663513356,
+          0.0030686097342589305,
+          0.0010155436704970605
+        ]
+      ]
+    },
+    "tangent_cone": {
+      "median_absolute_difference_in_poisson_null_sd_units": 1.5274208795236536e-05,
+      "95th_percentile_difference_by_view_and_energy": [
+        [
+          0.00014923342861832036,
+          7.739745135870524e-05,
+          3.684399959011552e-05,
+          1.2001940194297981e-05
+        ],
+        [
+          0.0001172845281807118,
+          5.390387380038985e-05,
+          3.504407726316078e-05,
+          1.0279250691853569e-05
+        ],
+        [
+          0.00018962280902514166,
+          0.00013392277973912797,
+          9.658231644621662e-05,
+          3.519803448134865e-05
+        ],
+        [
+          0.007758857479760355,
+          0.0010519460824007423,
+          0.0003284487512375512,
+          0.00010100315910817647
+        ]
+      ]
+    }
+  },
+  "misspecification_stress": null,
+  "scope": "Conditional parametric scan at the full-region fitted null, with a fixed residual variance scale. Maximum over all declared graphs, energy groups and fit/score regions per method. Bonferroni covers the number of frozen foreground fits supplied at the command line. The Poisson scan is primary; the linear and cone scans are approximation diagnostics."
+}

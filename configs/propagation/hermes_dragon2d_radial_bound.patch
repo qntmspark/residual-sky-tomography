@@ -1,0 +1,5 @@
+--- a/src/cosmicrays/Dragon2D.cpp
++++ b/src/cosmicrays/Dragon2D.cpp
+@@ -57 +57 @@
+-	if (rho > rmax) return QPDensityPerEnergy(0);
++	if (rho < rmin || rho > rmax) return QPDensityPerEnergy(0);

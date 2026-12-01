@@ -1,0 +1,26 @@
+{
+  "calibrated_base_hi": {
+    "input": "hadronic_hi_energy_cube.fits",
+    "emission_case": "calibrated_base",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.0009552678459162633
+  },
+  "calibrated_base_h2": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "calibrated_base",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.006361912306565798
+  },
+  "calibrated_radial_hi": {
+    "input": "hadronic_hi_energy_cube.fits",
+    "emission_case": "calibrated_radial",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.0017350264309755614
+  },
+  "calibrated_radial_h2": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "calibrated_radial",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.009527173187905857
+  }
+}

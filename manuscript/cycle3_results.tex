@@ -1,0 +1,59 @@
+\newcommand{\CycleThreeAbstract}{The principal atlas contains 946,703 selected photons. Holding response and radiation fixed gives radial-minus-conventional deviances from -1,361 to -1,230 for released particle grids and +1,898 to +3,346 for regenerated grids. The NSIDE 128 molecular prediction differs from NSIDE 256 by 5.28\% in folded count shape. Paired graph and template features improve balanced classification by 8.63 percentage points in the known-class simulation. The conditional neutrino models reach a three-unit Asimov distance at about 912 equal added track events under the radial CO scenario. The fit ordering is sensitive to the particle grids, and localized interpretation requires stronger foreground convergence. The independently recalibrated five-year comparison has radial-minus-conventional deviance -232, and the mean grouped transport holdout difference for the gas graph is -6.21 percentage points.}
+\newcommand{\CycleThreeResults}{\subsection{Observations and source treatments}
+
+The primary count cube contains 946,703 photons and 1,532.2 days of selected good time. Figure~\ref{fig:lat} displays the observed sky and its full-region fit. In the two-year baseline the retained-sky deviance changes from 63,210.3 to 61,992.0 after refitting on the retained sky. The excluded-region cost changes from 5,794.5 to 10,339.2, reflecting an extrapolation beyond the data fitted in the latter model. In a separate two-year fit, the grouped point-source cost of 69,004.8 drops to 68,507.4 after freeing eight individual normalizations and to 68,502.2 with the available spectral brackets.
+
+Freeing individual amplitudes in the independent late epoch reduces the cost by 361.9. The released five-year pair gives contrasts of -2,602.2 and -1,787.0 for the full and retained fits. The released radial member lowers the retained-region deviance in both epochs by 708.0 and 1,082.2. The off-plane control changes sign (Figure~\ref{fig:regions}). The independently calibrated pair gives five-year contrasts of -231.9 and -441.7 under a common lepton template.
+
+\subsection{Physical attribution and angular convergence}
+
+The manufactured-domain test recovered 24,360 in-domain values with at most 9.2e-08 fractional error. The out-of-domain fixture returns zero. Figure~\ref{fig:particles} shows representative two-dimensional cosmic-ray structure from the executed transport models. Figure~\ref{fig:attribution} compares count-space pairs.
+
+Within the shared-lepton foreground, changing the CO conversion moves the released transport contrast from -1,360.8 to -1,275.2. It moves the regenerated contrast from 2,762.0 to 1,897.8. The change in the CO effect between these grid sources is -949.8 deviance units. The sign remains distinct across the matched-lepton and masked fits. The CO-sampling experiment changes the NSIDE 64 and 128 expected counts by 15.05\% and 5.28\% in relative count-space L1 against NSIDE 256. These exceed the predeclared tolerance.
+
+NSIDE 256 versus 512 yields a 2.13\% folded difference with each broad-bin total agreeing within 0.25\%.
+
+NSIDE 512 versus 1024 yields a 2.00\% folded difference for the conventional molecular template at fixed LOS and cache settings.
+
+Equal-area CAR averaging lowers the folded NSIDE 512 to 1024 difference to 1.191\%. At fixed NSIDE 1024, changing the equal-area quadrature from four to eight subpixels per axis changes the count cube by 0.330\%. This controlled conventional molecular component satisfies the two per cent gate. The main transport pairs retain their separately documented angular sampling.
+
+Profiling a positive CO-shape mixture leaves full-region transport contrasts of -1,275.2 and +2,014.5 for the released and regenerated grids.
+
+The independently adjusted propagated pair with common leptons gives a full-region contrast of -137.3.
+
+The radial rerun gives held-out median absolute residuals of 0.58\% for protons and 2.62\% for helium. The leptonic models retain separate local calibration errors.
+
+\subsection{Refitted graph tests and classification}
+
+Neither released foreground has any evaluation exceedance in 1,024 draws of the maximum calibrated Poisson scan. The empirical within-family tail reaches 0.0009756 and the one-sided binomial upper rate is 0.002921. The two-family adjusted empirical value is 0.001951. The physical graph ranks near the lower end of the retained-sky alignment comparison, while the excluded source region is badly predicted by the masked fit. Giving both gas components independent energy-band amplitudes reduces the high-energy descriptive excess to 0.45 and 0.75 null standard deviations. Figure~\ref{fig:graphs} shows the refit comparison.
+
+Known-class balanced accuracy is 47.17\% for conventional features and 55.80\% for their combination with graph features. The paired difference has a 95 per cent interval of +7.14 to +10.06 percentage points. The combined classifier still assigns 70.2\% of unknown-foreground realizations. The coverage--accuracy comparison is shown in Figure~\ref{fig:classification}.
+
+In the eight-configuration holdout, the jointly traced graph changes mean accuracy by -6.21 percentage points, with a four-group resampling range of -17.81 to +0.00.
+
+The joint-gas cross-power in the independent retained epochs ranges from -0.9 to 24.0 and -1.1 to 24.3 conditional reference SD units in the released conventional and radial cases. The angular graph is evaluated on the same independently refitted residuals (Figure~\ref{fig:cross}).
+
+\subsection{Conditional track inference and photon consistency}
+
+The public track calculation conditions on 1,643,355 selected events. At 250 equal added events, the radial-CO morphologies have conditional Asimov distance 0.92. The distance reaches three at about 912 events under the assumed response. For the LAT-derived photon multipliers and a one-third Earth track-flavor scenario, the 10--100 TeV count expectations are 58.86 and 16.78. Finite Monte Carlo and source and flavor assumptions enter this modeled rate; the conditional track fit itself uses a separate signal parameter. Figure~\ref{fig:tracks} compares the profiles and forecasts.
+
+For the conventional original WCDA model, the no-population hadronic multiplier of 1.56 becomes 1.37 at the median of the stochastic population scenarios. Figure~\ref{fig:pop} shows their spectral contributions.
+
+The original geometric KM2A inner-region comparison gives effective-energy multipliers of 1.64 and 3.64 for the conventional and radial models (Figure~\ref{fig:km2a}). The geometrical bin integration and assumed covariance give conditional weighting sensitivities.
+
+Conditional interval coverage spans 86.4\%--92.0\% over the tested truths and 800 independent evaluation draws per truth and panel. Coverage for the conventional 50-event injection falls below the nominal 90 per cent. Both conditional likelihood maxima are at zero on the tested grid.
+
+The refined high-energy models transfer the five-year LAT normalization into 49.4 and 39.9 expected track events, with conditional distance 0.09 and 0.10 after optimizing the alternative normalization. Figure~\ref{fig:consistent} compares the separate photon fits and their conditional rates.}
+\newcommand{\CycleThreeFigures}{\researchfigure{lat262/lat_residual_atlas.pdf}{lat}{Archival LAT counts, Base Min fitted counts, channel-centre exposure and signed deviance. The four reconstructed energy groups each span half a decade.}
+\researchfigure{physical/cosmic_ray_spatial.pdf}{particles}{Executed proton transport. Left panels show differential density across the disc and halo near 10 TeV. Right panels show local flux as a function of radius and energy.}
+\researchfigure{attribution/foreground_attribution.pdf}{attribution}{Controlled radial-minus-conventional deviance and molecular map convergence. Every factorial pair shares the reconstructed response. The right panel compares the molecular shape differences between the labeled resolution pairs.}
+\researchfigure{graphs/base_min/refit_calibration.pdf}{graphs}{Graph roughness in the retained sky under full and independently masked fits. Displayed standard deviations are units of the empirical reference distribution.}
+\researchfigure{classification/classifications.pdf}{classification}{Selective accuracy and held-out recall from frozen physical simulations. Lower coverage reflects additional abstention.}
+\researchfigure{tracks/conditional/conditional_tracks.pdf}{tracks}{Conditional Asimov separation and observed track profiles. The horizontal axes use expected unconditioned track events as the signal parameter.}
+\researchfigure{populations/population_consistency.pdf}{pop}{Unresolved source population scenarios through the public WCDA geometric mask. Bands span the 10th to 90th percentiles of the population realizations.}
+\researchfigure{regions/epoch_and_region_checks.pdf}{regions}{Released transport differences in independent observing periods and fixed Galactic regions. The combined view reuses both epochs.}
+\researchfigure{model_holdout/physical_group_holdout.pdf}{holdout}{Grouped physical-model holdouts using eight DRAGON2--HERMES configurations and a common LAT response.}
+\researchfigure{cross_epoch_graphs/cross_epoch_graphs.pdf}{cross}{Early--late residual cross-power using disjoint photons. Each reference sample independently refits the two epochs with four gas-amplitude bands. The ordinate is descriptive.}
+\researchfigure{tracks/conditional/track_morphology.pdf}{morph}{Changes in track shape from true direction through reconstruction and right-ascension conditioning. Both templates have 250 equal assumed unconditioned events.}
+\researchfigure{km2a/km2a_geometry.pdf}{km2a}{Published KM2A flux measurements and model spectra through the official geometric source exclusions. Dashed curves apply the fitted effective-energy scale over the original modeled support.}
+\researchfigure{calibrated_consistency/calibrated_consistency.pdf}{consistent}{Hadronic intensity scales required by the separate photon instruments and modeled IceTracks yields. The track uncertainties propagate conditional LAT profile costs.}}

@@ -1,0 +1,110 @@
+{
+  "coordinates_match": true,
+  "observed_counts_match_exactly": true,
+  "centers_Galactic_deg": [
+    [
+      -60,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      60,
+      0
+    ]
+  ],
+  "tiles": {
+    "-60": {
+      "base_min_hadronic_hi": {
+        "count_l1": 0.004107198663367068,
+        "band_relative_total_difference": [
+          0.004214663449528144,
+          -0.0023388435878135463,
+          -0.004761949689198118,
+          -0.006363594593428112
+        ]
+      },
+      "base_min_hadronic_h2": {
+        "count_l1": 0.005115022672874334,
+        "band_relative_total_difference": [
+          0.004121428163840922,
+          -0.002347606909131093,
+          -0.004763648485310941,
+          -0.006364054566424959
+        ]
+      },
+      "base_min_inverse_compton": {
+        "count_l1": 0.003981385458053365,
+        "band_relative_total_difference": [
+          0.004063390087198008,
+          -0.002436450675618301,
+          -0.005464505699961622,
+          -0.008116615258626848
+        ]
+      }
+    },
+    "0": {
+      "base_min_hadronic_hi": {
+        "count_l1": 1.4881101324330211e-06,
+        "band_relative_total_difference": [
+          1.1430156026867088e-06,
+          4.1573461138768177e-07,
+          1.0563180137577192e-07,
+          5.909466055727803e-09
+        ]
+      },
+      "base_min_hadronic_h2": {
+        "count_l1": 2.509615502319315e-06,
+        "band_relative_total_difference": [
+          1.8311671830821842e-06,
+          6.272000302822627e-07,
+          1.7612284922896402e-07,
+          1.4780838197083763e-08
+        ]
+      },
+      "base_min_inverse_compton": {
+        "count_l1": 1.3841410826670573e-06,
+        "band_relative_total_difference": [
+          1.530742524453748e-06,
+          5.386295736844958e-07,
+          1.5376067599855108e-07,
+          9.861712608931988e-09
+        ]
+      }
+    },
+    "60": {
+      "base_min_hadronic_hi": {
+        "count_l1": 0.0004852827960047905,
+        "band_relative_total_difference": [
+          0.00014195323018730992,
+          0.0011197530706358867,
+          0.0019159642217126596,
+          0.0027212184679181414
+        ]
+      },
+      "base_min_hadronic_h2": {
+        "count_l1": 0.0011266030113416031,
+        "band_relative_total_difference": [
+          0.00015183489557406876,
+          0.0011206607906694185,
+          0.0019161274409867568,
+          0.0027212746839563443
+        ]
+      },
+      "base_min_inverse_compton": {
+        "count_l1": 0.00041947393578467627,
+        "band_relative_total_difference": [
+          0.00013393208148408276,
+          0.0011630497223239803,
+          0.0021778757141834187,
+          0.0034704040495715863
+        ]
+      }
+    }
+  },
+  "interior_trim_each_side_degrees": 4,
+  "count_l1_tolerance": 0.015,
+  "scope": "Unit response checks on the same observing window. No sum of overlapping likelihoods."
+}

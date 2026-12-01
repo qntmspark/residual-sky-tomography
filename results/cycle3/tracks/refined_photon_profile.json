@@ -1,0 +1,27 @@
+{
+  "photon_profile": {
+    "calibrated_base": {
+      "lat_photon_hadronic_multiplier": 0.8475625950169527,
+      "conditional_delta_deviance_1_interval": [
+        0.8428921700824377,
+        0.8522380412927462
+      ],
+      "conditional_delta_deviance_3p84_interval": [
+        0.8384149733132668,
+        0.8567290503810225
+      ]
+    },
+    "calibrated_radial": {
+      "lat_photon_hadronic_multiplier": 0.5690314351479488,
+      "conditional_delta_deviance_1_interval": [
+        0.5657774093233697,
+        0.5722892100457778
+      ],
+      "conditional_delta_deviance_3p84_interval": [
+        0.5626583634751113,
+        0.5754188225498971
+      ]
+    }
+  },
+  "scope": "Profile statistical intervals conditional on the released data, fixed model shapes and grouped source treatment."
+}

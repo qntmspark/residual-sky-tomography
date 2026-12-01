@@ -1,0 +1,681 @@
+{
+  "verification": {
+    "atlas_files": 24,
+    "emission_run_recipes": 19,
+    "native_emission_fits": 31,
+    "exact_epoch_pixel_addition": true,
+    "verified_cycle2_products": 305
+  },
+  "products": [
+    {
+      "file": "data/manifests/lat_weeks_114_269.json",
+      "bytes": 102339,
+      "sha256": "65fbde0ac3358bf2ed6ce6e30e2f43fc70d8a5f992a11b743a2e5a1e3d9561bb"
+    },
+    {
+      "file": "data/manifests/lat_weeks_270_271.json",
+      "bytes": 1315,
+      "sha256": "e20ec62a67f411e203c04b50b3dca415458c0ffd321f1d21442588cf60a89cb6"
+    },
+    {
+      "file": "manuscript/cycle3.pdf",
+      "bytes": 594940,
+      "sha256": "187c49344fc76c2f06d7c9169d022e5e1568836b39360b79daf3e34f21ab88b5"
+    },
+    {
+      "file": "results/cycle3/attribution/foreground_attribution.json",
+      "bytes": 32762,
+      "sha256": "451061d1a1a9aea5c8edd6175ba5b107c49b7672fdf852b4ce7ba0d831bb589a"
+    },
+    {
+      "file": "results/cycle3/attribution/foreground_attribution.pdf",
+      "bytes": 20011,
+      "sha256": "c190569ae179ec0fc9724abd96a7a2efade15b9f5397f3dc8699f83bbcf2c561"
+    },
+    {
+      "file": "results/cycle3/attribution/projections/projection.json",
+      "bytes": 3685,
+      "sha256": "aaa4c1266851d11e0feb23b5cfedc1a7c8f8c520289dbee72e03fdfd721e146b"
+    },
+    {
+      "file": "results/cycle3/attribution/projections/projection_resolution_1024.json",
+      "bytes": 232,
+      "sha256": "59527a9188bc612f1dd6291b74f5e55e8f3f81114155fcdb2572e0f816a88dde"
+    },
+    {
+      "file": "results/cycle3/attribution/projections/projection_resolution_512.json",
+      "bytes": 231,
+      "sha256": "1a6f569bc2e5dfa82645bdf907b4ce4a87245a967734c0d682891a21f02e1efe"
+    },
+    {
+      "file": "results/cycle3/attribution/projections/projection_resolution_512_area8.json",
+      "bytes": 832,
+      "sha256": "c64ce3215cd583faee386ea4344fc6fd7ce763561a397c8aa1f8219e6d2b18f1"
+    },
+    {
+      "file": "results/cycle3/attribution/projections/projection_subset.json",
+      "bytes": 897,
+      "sha256": "06080778dd10704ff47ebb415783c1c39e9cdfc641549e40ea004f58294d0504"
+    },
+    {
+      "file": "results/cycle3/bright104/individual_catalog_sources.json",
+      "bytes": 7657,
+      "sha256": "7af912da781b5bf23df0802b8610acf2dd95cdcbdeb35717e41ddd23b6b11455"
+    },
+    {
+      "file": "results/cycle3/bright158/individual_catalog_sources.json",
+      "bytes": 7729,
+      "sha256": "0225bc0dcb34b45898c9d3b234d303a0fd426f2e00ea9367cf58081bd547e3a0"
+    },
+    {
+      "file": "results/cycle3/calibrated_consistency/calibrated_consistency.json",
+      "bytes": 31320,
+      "sha256": "faf9d7259c2950254bee05eb41337054255f88372ecd4ad7ac4487ba225c460b"
+    },
+    {
+      "file": "results/cycle3/calibrated_consistency/calibrated_consistency.pdf",
+      "bytes": 18238,
+      "sha256": "bc78efbe4971a263f7448077e420456246cf70a61bb79ce67a9bf58ad1c7b6b5"
+    },
+    {
+      "file": "results/cycle3/classification/classifications.json",
+      "bytes": 11172,
+      "sha256": "2187409a0a6f10ac4978c2f335406e7e79692afa0b24fa0ed9296712a197c784"
+    },
+    {
+      "file": "results/cycle3/classification/classifications.pdf",
+      "bytes": 18677,
+      "sha256": "216ba7f714402d3cb322fa7cc9dc96be08cadd2c4f6f631d4404dcd0687a4631"
+    },
+    {
+      "file": "results/cycle3/convergence/molecular_convergence.json",
+      "bytes": 28245,
+      "sha256": "ae0f01b198db0cf3117e57878861a089f60b5f8c93a02ca8f66d25efa87df801"
+    },
+    {
+      "file": "results/cycle3/convergence/molecular_convergence.pdf",
+      "bytes": 28739,
+      "sha256": "0a3f7ac9cfe09423c2ec36138b6f9447ad2fe8c1cde4beb9901d820dbc9e7e3a"
+    },
+    {
+      "file": "results/cycle3/cross_epoch_graphs/cross_epoch_graphs.json",
+      "bytes": 5467,
+      "sha256": "528071db3ed5f068d7fd5d66b224effe6d2d7a0eb8a856f5c987b77226aacfb3"
+    },
+    {
+      "file": "results/cycle3/cross_epoch_graphs/cross_epoch_graphs.pdf",
+      "bytes": 20068,
+      "sha256": "2166ab839513c14b909d6870a45e285aa73f94861e27734c2958a181bf71c24b"
+    },
+    {
+      "file": "results/cycle3/emission/calibrated_base/emission_summary.json",
+      "bytes": 6204,
+      "sha256": "18d9386c650e2e1d132ce8af56fd5a5a1ef17fbfd4b02045b69cfb545fda0a4a"
+    },
+    {
+      "file": "results/cycle3/emission/calibrated_radial/emission_summary.json",
+      "bytes": 6205,
+      "sha256": "5ceadbb3aac388fc7b63875a16423393f480ea11bb2f58aed73afc7171837ef5"
+    },
+    {
+      "file": "results/cycle3/emission/molecular_nside1024_full/emission_summary.json",
+      "bytes": 3583,
+      "sha256": "0005832c8102668579940f21ce8a785262fcaaeeeafbf94112b76787c160a929"
+    },
+    {
+      "file": "results/cycle3/emission/molecular_nside128/emission_summary.json",
+      "bytes": 3586,
+      "sha256": "3e5ac9b2e917fbe7c01fc1f0f2f4cdd4139945dc8289bea464b20948cc5b54a6"
+    },
+    {
+      "file": "results/cycle3/emission/molecular_nside256/emission_summary.json",
+      "bytes": 1564,
+      "sha256": "bd82a7dd16d4ef87e800594a5c7d21757972778f2d250a629450734ec4b2e5ac"
+    },
+    {
+      "file": "results/cycle3/emission/molecular_nside256_full/emission_summary.json",
+      "bytes": 3583,
+      "sha256": "f9722bc9de0da1eb7087abbfae39fa78a8764fc5c4d41e5f4d93a085525653cb"
+    },
+    {
+      "file": "results/cycle3/emission/molecular_nside512_full/emission_summary.json",
+      "bytes": 3588,
+      "sha256": "a8aace8fa6f8e67cbe06a4fbaa40302d05e4ccb7a26515f7f1bbb6103ec65031"
+    },
+    {
+      "file": "results/cycle3/emission/molecular_nside64/emission_summary.json",
+      "bytes": 3584,
+      "sha256": "81020258d826eb48c348f55896db4a734cdb8281a779981720c68b70e580dc3c"
+    },
+    {
+      "file": "results/cycle3/emission/molecular_radial128/emission_summary.json",
+      "bytes": 3583,
+      "sha256": "4a959479a52795b044eb88ef6b0c6ba5c4b67d1087c08cbf79e1f76b927a0ebc"
+    },
+    {
+      "file": "results/cycle3/emission/original_base_constant/emission_summary.json",
+      "bytes": 6027,
+      "sha256": "91de3a9343ef6f58ad193bfc4fa112af85060a629f655f0d32e606306bcad7df"
+    },
+    {
+      "file": "results/cycle3/emission/original_base_radialco/emission_summary.json",
+      "bytes": 3586,
+      "sha256": "cb1b28c9321e8fffef1a277ea47b96e0bbd7f6802ab5812d78cf34eea027332e"
+    },
+    {
+      "file": "results/cycle3/emission/original_radial_constant/emission_summary.json",
+      "bytes": 6023,
+      "sha256": "241d7fab8d787a7c443d014e47dd4e72c211f6bee24fc3ffd6df2449f62f08be"
+    },
+    {
+      "file": "results/cycle3/emission/original_radial_radialco/emission_summary.json",
+      "bytes": 3586,
+      "sha256": "71c45b31543a3c28b4f8c5e8f55811da8c80749513682578b476d98962cb5a2c"
+    },
+    {
+      "file": "results/cycle3/emission/refined_high_conventional/emission_summary.json",
+      "bytes": 11546,
+      "sha256": "4d9f71a430b5509c26c59ad8e1d1153404835e10b7f41ad8e3f7312c68e5cf1b"
+    },
+    {
+      "file": "results/cycle3/emission/refined_high_radial/emission_summary.json",
+      "bytes": 11551,
+      "sha256": "cda591c1d576a26390e0317fb008b6bb0b1cdddc52459cf1c14ff3d09fe47017"
+    },
+    {
+      "file": "results/cycle3/emission/released_base_constant/emission_summary.json",
+      "bytes": 6022,
+      "sha256": "efe7ae3368823a324ba6957cd59bab760cfa5fc5939176ed7c6472c8360d9ea9"
+    },
+    {
+      "file": "results/cycle3/emission/released_base_radialco/emission_summary.json",
+      "bytes": 3583,
+      "sha256": "8a26229d52d7bf08ab83c88e9c447c56677e05ae10b4e11a8d0429a2140ce778"
+    },
+    {
+      "file": "results/cycle3/emission/released_radial_constant/emission_summary.json",
+      "bytes": 6026,
+      "sha256": "3d4ca0c8f3fea2376cb9be5cf2492402f93a3de5a35454489af78a0148809c00"
+    },
+    {
+      "file": "results/cycle3/emission/released_radial_radialco/emission_summary.json",
+      "bytes": 3584,
+      "sha256": "69c1a02e2adbff6fec6d62b511b9a34b8a25399bdb80a653bdded9fa243143a5"
+    },
+    {
+      "file": "results/cycle3/graphs/base_min/refit_calibration.json",
+      "bytes": 9964,
+      "sha256": "cf3d73c855b4e4744d852f7eb8edc58927e1ae959b4e5eccd6996877f7b30528"
+    },
+    {
+      "file": "results/cycle3/graphs/base_min/refit_calibration.pdf",
+      "bytes": 19397,
+      "sha256": "63bd31a039f1c05f88274266b15514799e5b01bd14d2e6ce7677466f49a2c2e9"
+    },
+    {
+      "file": "results/cycle3/graphs/base_min/refit_scan_numerics.npz",
+      "bytes": 6904130,
+      "sha256": "bca94dc9c763ff769f4986d5142e325395b250a0daa5454c318e2f9012ae5b05"
+    },
+    {
+      "file": "results/cycle3/graphs/gamma_optimized_min/refit_calibration.json",
+      "bytes": 9761,
+      "sha256": "26c6dfe7380a7f20ae07edecd8a2252a1d40d0cd0789c00f3d89e2e41dcd66b3"
+    },
+    {
+      "file": "results/cycle3/graphs/gamma_optimized_min/refit_calibration.pdf",
+      "bytes": 19362,
+      "sha256": "782cf3f71f19c731ff2b5f8721b95e167ee6fe131067a2aba7079f526878dc65"
+    },
+    {
+      "file": "results/cycle3/graphs/gamma_optimized_min/refit_scan_numerics.npz",
+      "bytes": 6942271,
+      "sha256": "2cb004f4059c158f36f329f84ec3b4df5ccf1bbd416bd8328022d6a2f7eeb308"
+    },
+    {
+      "file": "results/cycle3/graphs/hadronic_bands/refit_calibration.json",
+      "bytes": 10062,
+      "sha256": "234194fec50ccbca6611d74b90e3a784f3640e33f9a56c11d735ec75d16a9424"
+    },
+    {
+      "file": "results/cycle3/graphs/hadronic_bands/refit_calibration.pdf",
+      "bytes": 19353,
+      "sha256": "3c715ce3f6baf9e2d93fbe2931bdf1dea8330d9e5c75fdc5868cea09fc6bf660"
+    },
+    {
+      "file": "results/cycle3/graphs/hadronic_bands/refit_scan_numerics.npz",
+      "bytes": 1919723,
+      "sha256": "0380d3a47a6ad4bc4d4b74bcc0af6c8ee5792ba74d8f45e18e9937ed156ee5f9"
+    },
+    {
+      "file": "results/cycle3/hermes/build.log",
+      "bytes": 12349,
+      "sha256": "d482f8d03a24d80fd80e3940c0b957fccfab9826814972fa56ce33caff8dfede"
+    },
+    {
+      "file": "results/cycle3/hermes/configure.log",
+      "bytes": 1275,
+      "sha256": "5ced037c13f19acb973d051412630b0f5b879c02781453cfd8876bddb8394d0e"
+    },
+    {
+      "file": "results/cycle3/hermes/ctest.log",
+      "bytes": 3584,
+      "sha256": "78f3e0fcb0899ccb9f709ae3a1cce29fb279348d5c39552b9c61e522a26e81ee"
+    },
+    {
+      "file": "results/cycle3/hermes/hermes-full-cycle2-patch.log",
+      "bytes": 5130,
+      "sha256": "7f5ee53d3c9fbcc32ed46cffba2fd74213106ccbee0fa82114bfb2822175fafc"
+    },
+    {
+      "file": "results/cycle3/hermes/hermes_corrected.json",
+      "bytes": 23936,
+      "sha256": "631567d1decae43d9c35f54644fb1a9611f6df25614da2be25aa7772cb77b0d5"
+    },
+    {
+      "file": "results/cycle3/hermes/hermes_installed.json",
+      "bytes": 23702,
+      "sha256": "4acefaee329d4055f35f1f9d75abd4a56f36ad91baf1bbd8b58cd7c4b2125298"
+    },
+    {
+      "file": "results/cycle3/hermes/manufactured_grid.json",
+      "bytes": 23874,
+      "sha256": "0991f096f0aefc2712660345b9cc0f5bb51a04fc2f0a0002ddcb7e0efc66cf7b"
+    },
+    {
+      "file": "results/cycle3/hermes/public_anchor.json",
+      "bytes": 384,
+      "sha256": "a5bf7a086344cc02c766eeb4243cf175c6b7b8920a278304e7f2e43a0d4236e7"
+    },
+    {
+      "file": "results/cycle3/km2a/km2a_geometry.csv",
+      "bytes": 3905,
+      "sha256": "6870300df912915129926fc58b909675ad1bf9dabb8d71c0f670119f2bac9252"
+    },
+    {
+      "file": "results/cycle3/km2a/km2a_geometry.json",
+      "bytes": 10887,
+      "sha256": "d8a769626d265841d61b19a58de18cce96f2ad6ccd36bf6fcc495e4a0e9a389c"
+    },
+    {
+      "file": "results/cycle3/km2a/km2a_geometry.pdf",
+      "bytes": 19272,
+      "sha256": "cfa8060e5c4cbe0a6efc8a5e0416bd557bf1cc7842048584789dfd1c96110c38"
+    },
+    {
+      "file": "results/cycle3/lat104/base_min_full.fits",
+      "bytes": 6396480,
+      "sha256": "2173d683a4487758ea610351650ed3bdf7a84492c29d3b7d0bc1eddfe507f80c"
+    },
+    {
+      "file": "results/cycle3/lat104/base_min_masked.fits",
+      "bytes": 6396480,
+      "sha256": "3913e6f9a7126ca436c8b71ba1dec965c8d1a3a3e09326eb59cb0e0dc6093e2f"
+    },
+    {
+      "file": "results/cycle3/lat104/gamma_optimized_min_full.fits",
+      "bytes": 6396480,
+      "sha256": "0f02a4fae9527ceb4cfdd5b8bfb4f465da2fae4af59ec825fd7620a469513cb3"
+    },
+    {
+      "file": "results/cycle3/lat104/gamma_optimized_min_masked.fits",
+      "bytes": 6396480,
+      "sha256": "1914ece02809120bb45318142e4f4944506414963067172141d8f2cb4bde461c"
+    },
+    {
+      "file": "results/cycle3/lat104/lat_fits.json",
+      "bytes": 48792,
+      "sha256": "58340254da4369ff156805866cdea8390d6a923cc5ee8cb65a1fb970a34001b7"
+    },
+    {
+      "file": "results/cycle3/lat104/lat_foreground_components.pdf",
+      "bytes": 55619,
+      "sha256": "df211ee7981e7d5828b2d426c9b782ed159cb74514a9f8398383c0fbeb94d0e0"
+    },
+    {
+      "file": "results/cycle3/lat104/lat_residual_atlas.pdf",
+      "bytes": 120885,
+      "sha256": "41bb0ac3bb63f3c75fe502389828c1427c8f892e44598d97cff1539116ecffb2"
+    },
+    {
+      "file": "results/cycle3/lat104_original/lat_fits.json",
+      "bytes": 47165,
+      "sha256": "b4a5eeec01146ada4cb1f589e44091552eb4684e2d38715eab2e702cd0af31cd"
+    },
+    {
+      "file": "results/cycle3/lat104_original/lat_foreground_components.pdf",
+      "bytes": 53193,
+      "sha256": "cf401d96394fc1df5f8910833d4f2d44645558b75968e504947f13050d7da9d7"
+    },
+    {
+      "file": "results/cycle3/lat104_original/lat_residual_atlas.pdf",
+      "bytes": 120497,
+      "sha256": "95a5e98e9a786c4135eff171ff9a2d343427be3163c2a1a8236cbc7ec48d56c7"
+    },
+    {
+      "file": "results/cycle3/lat104_original/trial_base_full.fits",
+      "bytes": 6396480,
+      "sha256": "571eb5a1a68a1ff7e295052b4f872de8b84d9f687e8dfad82a072a5f76b1c473"
+    },
+    {
+      "file": "results/cycle3/lat104_original/trial_base_masked.fits",
+      "bytes": 6396480,
+      "sha256": "73042533ce0d608425775078e51417ade5a4d5f4e956f9b2827ea27a677382c0"
+    },
+    {
+      "file": "results/cycle3/lat104_original/trial_radial_full.fits",
+      "bytes": 6396480,
+      "sha256": "7aeb08462b4f6ac044266efc43a62ffcf0405658256d79e46cb43b995e8f1399"
+    },
+    {
+      "file": "results/cycle3/lat104_original/trial_radial_masked.fits",
+      "bytes": 6396480,
+      "sha256": "e6300664e0e75e830c7b57b84d3e7f124d65dd0132fc440e892af6d986610313"
+    },
+    {
+      "file": "results/cycle3/lat104_xco/lat_fits.json",
+      "bytes": 48804,
+      "sha256": "3115d9d46ebd2aae15cd9a4e63f872ff6e1e42130c3609c89f04fc029af068ad"
+    },
+    {
+      "file": "results/cycle3/lat104_xco/lat_foreground_components.pdf",
+      "bytes": 55457,
+      "sha256": "cd832b5253c35745a95da16340103705114c5c0475a46d6733b217c1a1419129"
+    },
+    {
+      "file": "results/cycle3/lat104_xco/lat_residual_atlas.pdf",
+      "bytes": 120811,
+      "sha256": "4dc79c6eb882cb143a4dedf530b257cf061a03dc781e271a4aeceaf4e140b416"
+    },
+    {
+      "file": "results/cycle3/lat104_xco/trial_base_xco_full.fits",
+      "bytes": 6396480,
+      "sha256": "96106b91a85a1edf34c928ba7ee0a642c72c9a7dfa6df534321906c8c547d447"
+    },
+    {
+      "file": "results/cycle3/lat104_xco/trial_base_xco_masked.fits",
+      "bytes": 6396480,
+      "sha256": "91c434fc0666c577ea59e595b688dc2cb694590151fd310f0b6d0de58f967f54"
+    },
+    {
+      "file": "results/cycle3/lat104_xco/trial_radial_xco_full.fits",
+      "bytes": 6396480,
+      "sha256": "b0197baffbd31e4d09002c3e9d26821780c1973fe967bcd93273a75b4aeb0dc6"
+    },
+    {
+      "file": "results/cycle3/lat104_xco/trial_radial_xco_masked.fits",
+      "bytes": 6396480,
+      "sha256": "ca32fbb0c44be135fe2e92f4f4b8a9d2210a2dd51736d9da8721a7e9bddeedc3"
+    },
+    {
+      "file": "results/cycle3/lat158_late/base_min_full.fits",
+      "bytes": 6482880,
+      "sha256": "3eb9812528038ab73b4cdac24d9fd8316e5c419943fc138828aabc60a54b11f1"
+    },
+    {
+      "file": "results/cycle3/lat158_late/base_min_masked.fits",
+      "bytes": 6482880,
+      "sha256": "cc691f49c7ed2b55df5fe8aa32e5e0468a3e0b78b81e4ce2d0d07f72ee0ad641"
+    },
+    {
+      "file": "results/cycle3/lat158_late/forward_fold.json",
+      "bytes": 650,
+      "sha256": "2cb767fcda7b11c86bf298dda79fa04ed1dbc5a45d949d1dba33258bc0be1b04"
+    },
+    {
+      "file": "results/cycle3/lat158_late/gamma_optimized_min_full.fits",
+      "bytes": 6482880,
+      "sha256": "10858499e5b4cf0680d498895cec5c9c8bab628932668f1ac029481fc60c8b0f"
+    },
+    {
+      "file": "results/cycle3/lat158_late/gamma_optimized_min_masked.fits",
+      "bytes": 6482880,
+      "sha256": "32a696fca2d259dc154da796697c7601b4bcdb522bb1148462ae0f560d087ea0"
+    },
+    {
+      "file": "results/cycle3/lat158_late/lat_fits.json",
+      "bytes": 48865,
+      "sha256": "af24c705811481da7d2f9d10329de3c8ba9f2283f69e5638c665a09818e6eec2"
+    },
+    {
+      "file": "results/cycle3/lat158_late/lat_foreground_components.pdf",
+      "bytes": 55891,
+      "sha256": "9a4c51e5ef34f8f178e87f5916cace15ab20c6b3779bfad9e1437bb4f5d2e733"
+    },
+    {
+      "file": "results/cycle3/lat158_late/lat_residual_atlas.pdf",
+      "bytes": 122790,
+      "sha256": "ee79b4270bb246dac98a33ad4677440477543361f47526ec448aa2deff081430"
+    },
+    {
+      "file": "results/cycle3/lat158_late_observation.json",
+      "bytes": 1379,
+      "sha256": "976dcd3213d973fa92a4c1604582ee4942340a9c08e97f3cedd290cbabf12295"
+    },
+    {
+      "file": "results/cycle3/lat262/base_min_full.fits",
+      "bytes": 6667200,
+      "sha256": "d83ac0dc60a8fbb7a5277be23eaac61b8b6574b77d34054db982c09bfcad1be2"
+    },
+    {
+      "file": "results/cycle3/lat262/base_min_masked.fits",
+      "bytes": 6667200,
+      "sha256": "82d612a36cee1722c9f554400d257374587687facd663e65f6415f0abb52f8d8"
+    },
+    {
+      "file": "results/cycle3/lat262/forward_fold.json",
+      "bytes": 652,
+      "sha256": "e409ccacbca30b47df8d85c3a769693056febf91ef09c9b235d3293f620d89f6"
+    },
+    {
+      "file": "results/cycle3/lat262/gamma_optimized_min_full.fits",
+      "bytes": 6667200,
+      "sha256": "f4b83a5f97932259eef523a207a77df22a6bf4ff0e9ac5af299bf080953ce28d"
+    },
+    {
+      "file": "results/cycle3/lat262/gamma_optimized_min_masked.fits",
+      "bytes": 6667200,
+      "sha256": "24b03d9cf40ba8c30fd207f624f67cb7915cdc1158de6b338f15c9aba076edff"
+    },
+    {
+      "file": "results/cycle3/lat262/lat_fits.json",
+      "bytes": 48871,
+      "sha256": "4ab207988b6fa0927cc1f1a190f1066e5547c070793c9efa319fdeb1dcf44898"
+    },
+    {
+      "file": "results/cycle3/lat262/lat_foreground_components.pdf",
+      "bytes": 55071,
+      "sha256": "a3688afabc83a0810e475374ebb742539491788107b7075977442675ba584b25"
+    },
+    {
+      "file": "results/cycle3/lat262/lat_residual_atlas.pdf",
+      "bytes": 120329,
+      "sha256": "f04b7120b238ba670df624b67619cd3acc3caa40dd4292273243a4704485d1da"
+    },
+    {
+      "file": "results/cycle3/lat262_calibrated/calibrated_base_full.fits",
+      "bytes": 6667200,
+      "sha256": "2218d3ea9062c862c8e97631e975febd5e76249e4ab6c95e57d05dfb15f56bdd"
+    },
+    {
+      "file": "results/cycle3/lat262_calibrated/calibrated_base_masked.fits",
+      "bytes": 6667200,
+      "sha256": "209e4fa2dcc051d69891b6c38cd2435573d23cdb936a126f1fd33c3b8c1bc2f5"
+    },
+    {
+      "file": "results/cycle3/lat262_calibrated/calibrated_radial_full.fits",
+      "bytes": 6667200,
+      "sha256": "4b368850a78f2ec29b032bbf3c4417392525d97feaf4fbd32fb4cfd5a05f732c"
+    },
+    {
+      "file": "results/cycle3/lat262_calibrated/calibrated_radial_masked.fits",
+      "bytes": 6667200,
+      "sha256": "707908081af1e3b58cc1847c7ccae058794cc6b2eb06ee4de54b7efcbdc7fffd"
+    },
+    {
+      "file": "results/cycle3/lat262_calibrated/lat_fits.json",
+      "bytes": 50711,
+      "sha256": "717e29dde111c5d36a557aa251f821bd07bca3426d20c184632cb8f0f5d4e774"
+    },
+    {
+      "file": "results/cycle3/lat262_calibrated/lat_foreground_components.pdf",
+      "bytes": 54809,
+      "sha256": "097a237768dfce8d3fc35fd0a3f15cb6483bc5fbc21140c5ef873d19ec50570f"
+    },
+    {
+      "file": "results/cycle3/lat262_calibrated/lat_residual_atlas.pdf",
+      "bytes": 120501,
+      "sha256": "37b49dec39217104b60b8db41421f10c115f1c84e056406bfd676ee3073303a0"
+    },
+    {
+      "file": "results/cycle3/lat262_observation.json",
+      "bytes": 1382,
+      "sha256": "1db510a56ee24a88f6cd2e7ae62e23468c79d67c971c0938d2525bb27cb1baa2"
+    },
+    {
+      "file": "results/cycle3/model_holdout/physical_group_holdout.json",
+      "bytes": 3060,
+      "sha256": "d8a86f5c93e1ab814463add53a281b7243de43ab8263183e6ef72cf9b85ea9e4"
+    },
+    {
+      "file": "results/cycle3/model_holdout/physical_group_holdout.pdf",
+      "bytes": 12971,
+      "sha256": "90088775c0eb1cfcf9bae9e907a04f01a6a28f4781865e27b49ec225644681c5"
+    },
+    {
+      "file": "results/cycle3/populations/population_consistency.json",
+      "bytes": 6496,
+      "sha256": "83bd89b2a11a4b8f1b21c24a33cfec8d64a6fe1d72859460a1ecb2fd62a59d44"
+    },
+    {
+      "file": "results/cycle3/populations/population_consistency.pdf",
+      "bytes": 19504,
+      "sha256": "ebe11108d0a5091d80dbefd600f96d21ba5f885f41e890bed18c0e8ee5ae3a02"
+    },
+    {
+      "file": "results/cycle3/propagation/calibrated_propagation.json",
+      "bytes": 26537,
+      "sha256": "a2a2dc8d4c72942d7020b4da1e1dd62d923d03a315e6a517f4d1f64a0b4ddc60"
+    },
+    {
+      "file": "results/cycle3/propagation/calibrated_propagation.pdf",
+      "bytes": 18532,
+      "sha256": "d028afcb62507eba451ee2e8f9feff273db2d6f161436903b8b4ec5a682a8d8a"
+    },
+    {
+      "file": "results/cycle3/propagation_refined/calibrated_propagation.json",
+      "bytes": 27184,
+      "sha256": "2f0db9be12e86e0cdca51d25df6cdb688abee27c8b71cd75183fc52097686c06"
+    },
+    {
+      "file": "results/cycle3/propagation_refined/calibrated_propagation.pdf",
+      "bytes": 19102,
+      "sha256": "94d7d07b0bbdc530b74f5685f77eafb1e1617ae70865cf2c57f9da8a8e30bb4b"
+    },
+    {
+      "file": "results/cycle3/regions/epoch_and_region_checks.json",
+      "bytes": 16765,
+      "sha256": "660bf3600a65bb9f51e79cd3597a413154ff15cea1845ba001713f2cf27a20ac"
+    },
+    {
+      "file": "results/cycle3/regions/epoch_and_region_checks.pdf",
+      "bytes": 13742,
+      "sha256": "d1bd8f04482446f31188277c0c587676b1132ccdad1e42fbcc4026c04a76d83a"
+    },
+    {
+      "file": "results/cycle3/response_tiles/tile_validation.json",
+      "bytes": 2881,
+      "sha256": "acaa4103a0ea16e0e34383f6f43c2ef56769e2908808bd3c82671a4d8cd72b1d"
+    },
+    {
+      "file": "results/cycle3/rotations/rotation_controls.json",
+      "bytes": 21540,
+      "sha256": "0bc70c36ed73f8b6994ae0e2174fbc458e476a62f1b3aed56e087a2241d81cae"
+    },
+    {
+      "file": "results/cycle3/rotations/rotation_controls.pdf",
+      "bytes": 17224,
+      "sha256": "84698b72d0fb8c1dc3c7cfbcb3b01376a86c2aef5335c4627e117dff7627433e"
+    },
+    {
+      "file": "results/cycle3/selections/lat_selection_checks.json",
+      "bytes": 4986,
+      "sha256": "86b671b1ea3f92555765f9b880e50c7ab2312daf258b0558c6d395ee34cc67bf"
+    },
+    {
+      "file": "results/cycle3/tracks/conditional/conditional_tracks.json",
+      "bytes": 16557,
+      "sha256": "73cfb37ea4ace019a95df36280be797b3e29c458d5c95a8087aa69815b5edfad"
+    },
+    {
+      "file": "results/cycle3/tracks/conditional/conditional_tracks.pdf",
+      "bytes": 19966,
+      "sha256": "f0968dadc3724c8f743f196ea691d65c3e856bac93c979c7f85e179664848b54"
+    },
+    {
+      "file": "results/cycle3/tracks/conditional/lat_hadronic_profile.json",
+      "bytes": 796,
+      "sha256": "b89929a84eb4071fa64e435fefb18b16d7c118cb9dfbf6de48de074196e8e26a"
+    },
+    {
+      "file": "results/cycle3/tracks/conditional/track_morphology.pdf",
+      "bytes": 82638,
+      "sha256": "0d34a195dc917990bc4038911ddc24f76f19d9658fd60a92c07b9a7734beaf28"
+    },
+    {
+      "file": "results/cycle3/tracks/refined_photon_profile.json",
+      "bytes": 798,
+      "sha256": "ffaecddf65aaf382d8cc4807cdefa81f5342904281f89e2cbfd3f0c6a5173908"
+    },
+    {
+      "file": "results/cycle3/tracks/refined_response/track_response.json",
+      "bytes": 4424,
+      "sha256": "74bdb17bef72d138231f99b90d8b50c8f65c3cb024a279bd91585dafff8dd6eb"
+    },
+    {
+      "file": "results/cycle3/tracks/refined_response/track_response.npz",
+      "bytes": 4005899,
+      "sha256": "8d813727d5054c197097594931d719340818acf8b33fb2f176cd2bb9c510cd8a"
+    },
+    {
+      "file": "results/cycle3/tracks/response_large/track_response.json",
+      "bytes": 5834,
+      "sha256": "c19382c83022814491ce6c2ee738c4cd685da5f138ae1cfcea439d31cd809880"
+    },
+    {
+      "file": "results/cycle3/tracks/response_large/track_response.npz",
+      "bytes": 8771395,
+      "sha256": "13c6a0fab54fc1dd74d04bc20725ec90eb363a78731370c7fda2cf46bc5b3fd0"
+    },
+    {
+      "file": "results/cycle3/tracks/response_small/track_response.json",
+      "bytes": 5847,
+      "sha256": "6cc9bc9ed5df180d27a302e3d09edc4ec08f6a62b2286d3e88c377854058fbba"
+    },
+    {
+      "file": "results/cycle3/tracks/response_small/track_response.npz",
+      "bytes": 7605613,
+      "sha256": "70e60603c83d9f0d2dd2631f9b732d041e98c22a5520f3b9dfa8b687bb6fac94"
+    },
+    {
+      "file": "results/cycle3/transport_uncertainty/contrast_bootstrap.npz",
+      "bytes": 9612,
+      "sha256": "dc52879461bd1645ced3f3348a3ca66d47aba546a2fc2e8235026bb451c1e7a3"
+    },
+    {
+      "file": "results/cycle3/transport_uncertainty/transport_uncertainty.json",
+      "bytes": 1659,
+      "sha256": "d762aca3ead4c13e3372cc237c645df82dba7513fce7ce89d062f0bb08ddde4f"
+    },
+    {
+      "file": "results/cycle3/transport_uncertainty/transport_uncertainty.pdf",
+      "bytes": 13192,
+      "sha256": "830468fd89767652f88beda50e614e4d672bb3eb11acd137727006719dd093d4"
+    },
+    {
+      "file": "results/cycle3/verification.json",
+      "bytes": 308,
+      "sha256": "a40396fd6afdbbfc8c247c93793bed72a228bcce981e6a1280e5d8e13de358e4"
+    }
+  ]
+}

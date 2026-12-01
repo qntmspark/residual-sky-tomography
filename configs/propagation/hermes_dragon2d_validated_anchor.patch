@@ -1,0 +1,5 @@
+--- a/test/testCosmicRays.cpp
++++ b/test/testCosmicRays.cpp
+@@ -19 +19 @@
+-	            static_cast<double>(2152272.6), 1);
++	            static_cast<double>(2115811.56417649), 1);

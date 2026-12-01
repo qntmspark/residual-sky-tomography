@@ -1,0 +1,153 @@
+{
+  "draws_per_detector": 350000,
+  "seed": 630418,
+  "models": {
+    "calibrated_base": {
+      "emission_fits_sha256": [
+        "4dda2ba21069542e3f6a621e3e39b088dd0ac79ffa3ce48d7ae80befa609a55b",
+        "e4dddfeecedec32bb4ac274b76624522d26fdb593d99462f27cb616b4b4a91e1"
+      ],
+      "event_count_for_earth_track_flux_equal_to_table_flux": 174.89954337201183,
+      "event_count_if_table_all_flavor_and_earth_track_fraction_one_third": 58.29984779067061
+    },
+    "calibrated_radial": {
+      "emission_fits_sha256": [
+        "c08b5f553b920de4219808c9f2f3b15a21d26b6de50b480e9fb52a0f4960512d",
+        "9d073e010eb79621e41b15ecc1ee3b4b649e649d96dd2e1aed7ce1c410540e42"
+      ],
+      "event_count_for_earth_track_flux_equal_to_table_flux": 210.3480962968237,
+      "event_count_if_table_all_flavor_and_earth_track_fraction_one_third": 70.11603209894123
+    }
+  },
+  "true_energy_range_GeV": [
+    10000,
+    100000
+  ],
+  "configuration": {
+    "IC40": {
+      "proposal_draws": 350000,
+      "unsupported_draws": 2,
+      "importance_ess": {
+        "pi0": 348641.2605817677,
+        "nfw": 348641.2605817677,
+        "isotropic": 348641.2605817677,
+        "calibrated_base": 27328.450643881446,
+        "calibrated_radial": 10264.232304435238,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          -0.010681724178840259,
+          -0.12087180078241043
+        ],
+        [
+          -0.010681724178840259,
+          0.9999999999999998,
+          0.34632081603635223
+        ],
+        [
+          -0.12087180078241043,
+          0.34632081603635223,
+          1.0
+        ]
+      ]
+    },
+    "IC59": {
+      "proposal_draws": 350000,
+      "unsupported_draws": 0,
+      "importance_ess": {
+        "pi0": 348669.934200603,
+        "nfw": 348669.934200603,
+        "isotropic": 348669.934200603,
+        "calibrated_base": 23604.757139780588,
+        "calibrated_radial": 8133.226160614896,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          0.9999999999999998,
+          0.07940149780615584,
+          -0.050561898339512676
+        ],
+        [
+          0.07940149780615584,
+          0.9999999999999998,
+          0.3831102000004475
+        ],
+        [
+          -0.05056189833951268,
+          0.3831102000004475,
+          1.0
+        ]
+      ]
+    },
+    "IC79": {
+      "proposal_draws": 350000,
+      "unsupported_draws": 0,
+      "importance_ess": {
+        "pi0": 348695.3530420751,
+        "nfw": 348695.3530420751,
+        "isotropic": 348695.3530420751,
+        "calibrated_base": 25717.90830685984,
+        "calibrated_radial": 9083.941972347193,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          1.0,
+          -0.05670526776945003,
+          -0.04096418781011712
+        ],
+        [
+          -0.05670526776945003,
+          0.9999999999999998,
+          0.03708447125922352
+        ],
+        [
+          -0.04096418781011711,
+          0.03708447125922352,
+          1.0
+        ]
+      ]
+    },
+    "IC86": {
+      "proposal_draws": 350000,
+      "unsupported_draws": 0,
+      "importance_ess": {
+        "pi0": 348678.0686083651,
+        "nfw": 348678.0686083651,
+        "isotropic": 348678.0686083651,
+        "calibrated_base": 24867.861675561173,
+        "calibrated_radial": 8603.488310704626,
+        "ngc1068_point": 15000,
+        "ngc1068_narrow": 15000,
+        "ngc1068_extended": 15000
+      },
+      "actual_joint_cell_sample_correlation": [
+        [
+          0.9999999999999999,
+          -0.04717030797671749,
+          -0.13112632833790283
+        ],
+        [
+          -0.04717030797671749,
+          1.0,
+          0.4288339991120473
+        ],
+        [
+          -0.13112632833790283,
+          0.4288339991120473,
+          1.0
+        ]
+      ]
+    }
+  },
+  "absolute_response_convention": "Integrate the numerical table intensity per GeV per m\u00b2 sr s. Convert public effective area from cm\u00b2 to m\u00b2 and sum elapsed good-time seconds. The event counts specify two conditional flavor conventions and carry no assumption that the table is already a muon track flux."
+}

@@ -1,0 +1,6 @@
+{
+  "project_pytest": {"passed": 24, "failed": 0, "hermes_binding_enabled": true},
+  "upstream_hermes_ctest": {"passed": 32, "failed": 0, "commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16"},
+  "cycle3_snakemake_cached_dry_run": "DAG resolved against the native cache",
+  "cycle2_products_preserved": 305
+}

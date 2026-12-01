@@ -1,0 +1,8 @@
+{
+  "resolution_1024": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "molecular_nside1024_full",
+    "car_pixel_degrees": 0.25,
+    "max_fractional_intensity_projection_difference": 0.0011060468899077858
+  }
+}

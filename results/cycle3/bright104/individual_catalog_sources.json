@@ -1,0 +1,221 @@
+{
+  "selected_sources": [
+    {
+      "name": "4FGL J1709.7-4429",
+      "longitude_deg": -16.90119834597016,
+      "latitude_deg": -2.6866574734512154,
+      "group": "catalog_point",
+      "size_deg": 0.0,
+      "test_statistic": 186137.1026596753,
+      "tag": "source_00",
+      "spectrum_type": "PLSuperExpCutoff4",
+      "spectral_bracket": [
+        "source_00_hard",
+        "source_00_soft"
+      ]
+    },
+    {
+      "name": "4FGL J1057.9-5227",
+      "longitude_deg": -74.01312439795237,
+      "latitude_deg": 6.646349490404306,
+      "group": "catalog_point",
+      "size_deg": 0.0,
+      "test_statistic": 88469.18124230858,
+      "tag": "source_01",
+      "spectrum_type": "PLSuperExpCutoff4",
+      "spectral_bracket": [
+        "source_01_hard",
+        "source_01_soft"
+      ]
+    },
+    {
+      "name": "4FGL J2021.1+3651",
+      "longitude_deg": 75.22907256002257,
+      "latitude_deg": 0.10907758965797243,
+      "group": "catalog_point",
+      "size_deg": 0.0,
+      "test_statistic": 43441.81212416664,
+      "tag": "source_02",
+      "spectrum_type": "PLSuperExpCutoff4",
+      "spectral_bracket": [
+        "source_02_hard",
+        "source_02_soft"
+      ]
+    },
+    {
+      "name": "4FGL J1833.6-2103",
+      "longitude_deg": 12.166452277508874,
+      "latitude_deg": -5.70481193842393,
+      "group": "catalog_point",
+      "size_deg": 0.0,
+      "test_statistic": 41487.98410846852,
+      "tag": "source_03",
+      "spectrum_type": "LogParabola",
+      "spectral_bracket": [
+        "source_03_hard",
+        "source_03_soft"
+      ]
+    },
+    {
+      "name": "4FGL J1809.8-2332",
+      "longitude_deg": 7.390939405304092,
+      "latitude_deg": -1.9970315495368545,
+      "group": "catalog_point",
+      "size_deg": 0.0,
+      "test_statistic": 35732.10948992055,
+      "tag": "source_04",
+      "spectrum_type": "PLSuperExpCutoff4"
+    },
+    {
+      "name": "4FGL J0904.9-5734",
+      "longitude_deg": -83.88107541708604,
+      "latitude_deg": -7.035809303225804,
+      "group": "catalog_point",
+      "size_deg": 0.0,
+      "test_statistic": 31588.620997559745,
+      "tag": "source_05",
+      "spectrum_type": "LogParabola"
+    },
+    {
+      "name": "4FGL J1028.5-5819",
+      "longitude_deg": -74.92936598298922,
+      "latitude_deg": -0.49183304381641446,
+      "group": "catalog_point",
+      "size_deg": 0.0,
+      "test_statistic": 21466.963528602384,
+      "tag": "source_06",
+      "spectrum_type": "PLSuperExpCutoff4"
+    },
+    {
+      "name": "4FGL J2021.5+4026",
+      "longitude_deg": 78.22840683764274,
+      "latitude_deg": 2.0817834917111417,
+      "group": "catalog_point",
+      "size_deg": 0.0,
+      "test_statistic": 21263.12104706373,
+      "tag": "source_07",
+      "spectrum_type": "PLSuperExpCutoff4"
+    }
+  ],
+  "source_neighborhood_threshold_degrees": 1.4,
+  "observed_count": 390096,
+  "tested_foreground": "base_min",
+  "models": {
+    "catalog_groups": {
+      "deviance": 69004.82225273177,
+      "scales": {
+        "hadronic_hi": 2.048810934170494,
+        "hadronic_h2": 0.4285698001531948,
+        "inverse_compton": 1.1685018908101337,
+        "bremsstrahlung": 0.0,
+        "isotropic": 1.1203805796077697,
+        "bipolar_basis": 2.087499044055837,
+        "catalog_point": 1.1156142135001854,
+        "catalog_extended": 0.3835892774942922
+      },
+      "conditional_scale_sd": {
+        "hadronic_hi": 0.014164519635841468,
+        "hadronic_h2": 0.003927568122779221,
+        "inverse_compton": 0.039064247769688976,
+        "bremsstrahlung": 0.0,
+        "isotropic": 0.056512733995817306,
+        "bipolar_basis": 0.07693804348002847,
+        "catalog_point": 0.00956843676864664,
+        "catalog_extended": 0.00782763122108852
+      },
+      "source_neighborhood_deviance": 1318.3640689473305,
+      "other_sky_deviance": 67686.45818378443
+    },
+    "individual_fixed_shape": {
+      "deviance": 68507.39373802078,
+      "scales": {
+        "hadronic_hi": 2.0381495938706506,
+        "hadronic_h2": 0.4231062599459522,
+        "inverse_compton": 1.1703937497017762,
+        "bremsstrahlung": 0.0,
+        "isotropic": 1.1396242502679044,
+        "bipolar_basis": 2.058491315276747,
+        "catalog_point": 1.207383825115885,
+        "catalog_extended": 0.3738537631480558,
+        "source_00": 0.9754145977300487,
+        "source_01": 0.9894718273923786,
+        "source_02": 1.0513060138604386,
+        "source_03": 0.3760168338634673,
+        "source_04": 1.0466069913954616,
+        "source_05": 0.10547237140061182,
+        "source_06": 0.9828074341653267,
+        "source_07": 1.401627650782473
+      },
+      "conditional_scale_sd": {
+        "hadronic_hi": 0.014191467394313336,
+        "hadronic_h2": 0.003953151830532353,
+        "inverse_compton": 0.03909716689128253,
+        "bremsstrahlung": 0.0,
+        "isotropic": 0.05657287836615217,
+        "bipolar_basis": 0.07693327983541622,
+        "catalog_point": 0.012757339457758895,
+        "catalog_extended": 0.007810672570984573,
+        "source_00": 0.02009601800734744,
+        "source_01": 0.05989305046651026,
+        "source_02": 0.04290286322748633,
+        "source_03": 0.049393696420797904,
+        "source_04": 0.04471405398146876,
+        "source_05": 0.04187421934815861,
+        "source_06": 0.07367845021695577,
+        "source_07": 0.04438903184468469
+      },
+      "source_neighborhood_deviance": 881.0284420535809,
+      "other_sky_deviance": 67626.3652959672
+    },
+    "individual_bracketed_shape": {
+      "deviance": 68502.19288848211,
+      "scales": {
+        "hadronic_hi": 2.038225589487396,
+        "hadronic_h2": 0.42308088101091257,
+        "inverse_compton": 1.170624662695463,
+        "bremsstrahlung": 0.0,
+        "isotropic": 1.1388009329318178,
+        "bipolar_basis": 2.0580056507967632,
+        "catalog_point": 1.207436166158832,
+        "catalog_extended": 0.3738374421150556,
+        "source_00_hard": 0.6073987702967524,
+        "source_00_soft": 0.3147462379814421,
+        "source_01_hard": 0.8393360301549189,
+        "source_01_soft": 0.0,
+        "source_02_hard": 0.7584971594513408,
+        "source_02_soft": 0.20151334381619357,
+        "source_03_hard": 0.27966311283148815,
+        "source_03_soft": 0.0,
+        "source_04": 1.046605207020794,
+        "source_05": 0.10548820670276696,
+        "source_06": 0.9828089217998104,
+        "source_07": 1.4016594107273388
+      },
+      "conditional_scale_sd": {
+        "hadronic_hi": 0.014191420977926387,
+        "hadronic_h2": 0.003953144426769792,
+        "inverse_compton": 0.03909637384783664,
+        "bremsstrahlung": 0.0,
+        "isotropic": 0.0565713574765178,
+        "bipolar_basis": 0.07693101762952319,
+        "catalog_point": 0.01275745411609509,
+        "catalog_extended": 0.007810585742747563,
+        "source_00_hard": 0.1476725664286932,
+        "source_00_soft": 0.19600582895362445,
+        "source_01_hard": 0.05075632138720769,
+        "source_01_soft": 0.0,
+        "source_02_hard": 0.37109950878925546,
+        "source_02_soft": 0.49298295122741514,
+        "source_03_hard": 0.03657477273198681,
+        "source_03_soft": 0.0,
+        "source_04": 0.04471405575621136,
+        "source_05": 0.04187440593907956,
+        "source_06": 0.07367836298804885,
+        "source_07": 0.04438927771839786
+      },
+      "source_neighborhood_deviance": 875.9934728857069,
+      "other_sky_deviance": 67626.1994155964
+    }
+  },
+  "scope": "Rank catalog candidates by catalog test statistic in the fit window. Remove their individually folded nominal maps from the common point-source group. Bracketed amplitudes mix two physically folded spectra with continuous nonnegative coefficients."
+}

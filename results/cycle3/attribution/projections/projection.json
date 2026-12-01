@@ -1,0 +1,98 @@
+{
+  "released_base_hi": {
+    "input": "hadronic_hi_energy_cube.fits",
+    "emission_case": "released_base_constant",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.0009999348536208208
+  },
+  "released_base_h2_const": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "released_base_constant",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.01000031150387859
+  },
+  "released_base_h2_radco": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "released_base_radialco",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.006707586551972788
+  },
+  "released_radial_hi": {
+    "input": "hadronic_hi_energy_cube.fits",
+    "emission_case": "released_radial_constant",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.0013267826227728596
+  },
+  "released_radial_h2_const": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "released_radial_constant",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.012535978610401344
+  },
+  "released_radial_h2_radco": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "released_radial_radialco",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.008562366544460742
+  },
+  "original_base_hi": {
+    "input": "hadronic_hi_energy_cube.fits",
+    "emission_case": "original_base_constant",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.0009532951668443923
+  },
+  "original_base_h2_const": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "original_base_constant",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.009336085841853636
+  },
+  "original_base_h2_radco": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "original_base_radialco",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.00635292595641912
+  },
+  "original_radial_hi": {
+    "input": "hadronic_hi_energy_cube.fits",
+    "emission_case": "original_radial_constant",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.0017146029427176357
+  },
+  "original_radial_h2_const": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "original_radial_constant",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.013149520914370938
+  },
+  "original_radial_h2_radco": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "original_radial_radialco",
+    "car_pixel_degrees": 0.5,
+    "max_fractional_intensity_projection_difference": 0.009457865483038397
+  },
+  "resolution_64": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "molecular_nside64",
+    "car_pixel_degrees": 0.25,
+    "max_fractional_intensity_projection_difference": 0.0014387935125779183
+  },
+  "resolution_128": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "molecular_nside128",
+    "car_pixel_degrees": 0.25,
+    "max_fractional_intensity_projection_difference": 0.001686967941952111
+  },
+  "resolution_256": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "molecular_nside256_full",
+    "car_pixel_degrees": 0.25,
+    "max_fractional_intensity_projection_difference": 9.486778254053085e-05
+  },
+  "resolution_radial128": {
+    "input": "hadronic_h2_energy_cube.fits",
+    "emission_case": "molecular_radial128",
+    "car_pixel_degrees": 0.25,
+    "max_fractional_intensity_projection_difference": 0.002945698756419368
+  }
+}
