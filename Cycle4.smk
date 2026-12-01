@@ -21,8 +21,10 @@ rule all:
         new/"results/graph_holdout/holdout_geometry.json",
         new/"results/tracks/conditional_validation.json",
         new/"results/nuclei/nuclear_ensemble.json",
+        new/"results/nuclei/nuclear_knee_shape.json",
         new/"results/tracks/track_photon_scenarios.json",
         new/"results/tev_ensemble/tev_nuclear_scenarios.json",
+        new/"results/fine_cross_epoch/cross_epoch_tails.json",
 
 
 rule acquire_additional:
@@ -141,3 +143,34 @@ rule high_energy:
     threads: 4
     shell:
         "RST_RESEARCH_PYTHON={python:q} bash scripts/run_cycle4_high_energy.sh {root:q} {archive:q}"
+
+
+rule knee_shape:
+    input:
+        rules.nuclei.output,
+    output:
+        new/"results/nuclei/nuclear_knee_shape.json",
+    params:
+        anchors=prior/"propagation_refined",
+        cases=new/"nuclei_ensemble",
+        out=new/"results/nuclei",
+    shell:
+        "OPENBLAS_NUM_THREADS=1 PYTHONPATH=$PWD/src {python:q} scripts/cr_cycle4_knee.py "
+        "--anchors {params.anchors:q} --ensemble {params.cases:q} --out {params.out:q}"
+
+
+rule epoch_tails:
+    input:
+        rules.production.output[0],
+        graphs="results/cycle2/graphs",
+    output:
+        new/"results/fine_cross_epoch/cross_epoch_tails.json",
+    params:
+        early=new/"results/production/early",
+        late=new/"results/production/late",
+        out=new/"results/fine_cross_epoch",
+    threads: 4
+    shell:
+        "OPENBLAS_NUM_THREADS=1 PYTHONPATH=$PWD/src {python:q} scripts/graph_cycle4_epoch_tails.py "
+        "--early {params.early:q} --late {params.late:q} --graphs {input.graphs:q} "
+        "--out {params.out:q} --workers {threads}"

@@ -1,0 +1,19 @@
+{
+  "earlier_result_products_verified": {
+    "cycle2": 305,
+    "cycle3": 134
+  },
+  "independent_source_refits": {
+    "source64_reproduce": {
+      "source_fits": 4,
+      "maximum_deviance_difference": 3.596561145968735e-05
+    }
+  },
+  "independent_observed_foreground_profile_refits": {
+    "profile_fits": 36,
+    "maximum_deviance_difference": 0.0
+  },
+  "reproduced_pooled_250_event_conditional_distance": 0.42165388968605555,
+  "verified_cycle4_artifacts": 96,
+  "scope": "Reproduce conditional track integration summaries and likelihood fits on archived detector predictions. Acquisition, propagation, sky generation and Fermitools folding are upstream stages."
+}

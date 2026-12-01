@@ -20,9 +20,11 @@ def factory(a):
     epoch=read(here,"source_epoch_control/production_likelihood.json")
     particles=read(here,"nuclei/nuclear_validation.json")
     ensemble=read(here,"nuclei/nuclear_ensemble.json")
+    knee=read(here,"nuclei/nuclear_knee_shape.json")
     uncertainty=read(here,"discrepancy/foreground_worlds.json")
     profile=read(here,"foreground_profiles/observed_nuisance_profile.json")
     graphs=read(here,"graph_holdout/holdout_geometry.json")
+    epoch_tails=read(here,"fine_cross_epoch/cross_epoch_tails.json")
     conditioning=read(here,"tracks/conditional_validation.json")
     photon_stages=("matched","matched_intermediate_calibrated","matched_resolution_control")
     photon_dir=next((name for name in photon_stages if (here/name/"matched_photons.json").exists()),None)
@@ -54,11 +56,26 @@ def factory(a):
                 r"the full and retained sky (Figure~\ref{fig:robust}).")
         family=contrast.get("calibrated",{}).get("full")
         if family:
-            abstract.append(f"The five-year recalibrated contrast is {family['nside1024']:+,.0f} at the finer level, "
-                            f"with an absolute refinement drift of {family['absolute_drift']:.1f}.")
+            abstract.append(f"The five-year recalibrated full-region contrast is {family['nside1024']:+,.0f} "
+                            f"and fails the pre-set relative refinement tolerance.")
             section(f"The five-year calibrated pair's full-region contrast drift is "
                     f"{family['absolute_drift']:.1f} deviance units. "
                     f"It {'meets' if family['passes'] else 'misses'} the combined sign and drift criterion.")
+            retained=contrast["calibrated"]["retained"]
+            section(f"The source-retained calibrated contrast changes from {retained['nside512']:+,.1f} to "
+                    f"{retained['nside1024']:+,.1f}. "
+                    f"It {'meets' if retained['passes'] else 'misses'} the same gate.")
+        if production:
+            r=contrast["original"]["full"]
+            section(f"The released full-region comparison and all three retained-region comparisons meet "
+                    f"the frozen likelihood criteria. The original-grid full-region change of "
+                    f"{r['absolute_drift']:.1f} exceeds the 25-unit absolute tolerance.")
+            c=contrast["calibrated"]
+            section(f"The finest Galactic Centre exclusion gives {c['no_center']['nside1024']:+,.1f}. "
+                    f"The central-longitude sector gives {c['inner']['nside1024']:+,.1f}. "
+                    f"Grouped and nominal individual source treatments give "
+                    f"{c['source_model_sensitivity']['grouped']:+,.1f} and "
+                    f"{c['source_model_sensitivity']['individual']:+,.1f} in the full-region calibrated fit.")
         checks=[w for cc in summary["component_convergence"].values() for w in cc.values()]
         if checks:
             section(f"The five-year component relative L1 differences range from "
@@ -91,6 +108,13 @@ def factory(a):
                 compare.append(f"{k.replace('_',' ')} {result:+,.1f}")
             section("The calibrated full-region selection contrasts are "+", ".join(compare)
                     +(" using the inherited angular control." if not production else "."))
+            if production:
+                section(f"The two disjoint full-region epochs give "
+                        f"{active['early']['contrasts']['calibrated']['full']['nside1024']:+,.1f} and "
+                        f"{active['late']['contrasts']['calibrated']['full']['nside1024']:+,.1f}. "
+                        f"The retained joint-PSF and CLEAN contrasts are "
+                        f"{active['PSF_joint']['contrasts']['calibrated']['retained']['nside1024']:+,.1f} and "
+                        f"{active['CLEAN']['contrasts']['calibrated']['retained']['nside1024']:+,.1f}.")
         cross=(production or fine or intermediate or selections or epoch or {}).get("results",{}).get("cross_epoch",{})
         if cross:
             obs=cross["calibrated_base"]
@@ -149,6 +173,13 @@ def factory(a):
         section(f"The {len(cases)} new high-energy-injection runs give held-out DAMPE proton median absolute errors "
                 f"from {min(errs):.1%} to {max(errs):.1%}. Independent CALET, CREAM and air-shower results "
                 "remain necessary to assess the portability of the correction.")
+    if knee:
+        lo,hi=knee["fitted_interval_slopes"]
+        rises=[v["fractional_mean_log_mass_change_0p3_to_3_PeV"] for k,v in knee["models"].items() if "_soft_" in k]
+        section(f"The published all-particle knee shape steepens from {lo:.2f} to {hi:.2f} over the tested "
+                f"log-energy intervals, while our total nuclear spectra harden. The six new grids increase "
+                f"the local mean log mass by {min(rises):.1%} to {max(rises):.1%} from 0.3 to 3 PeV, "
+                r"where the published estimate declines by approximately 24 per cent \citep{CaoAll2024}.")
     if uncertainty:
         source=uncertainty["scenarios"]["released_radial_combined"]
         lo,median,hi=source["shift_quantiles"]
@@ -176,6 +207,13 @@ def factory(a):
     if not (here/coherence).exists():
         coherence="cross_epoch_graphs/cross_epoch_graphs.pdf"
     figure(coherence,"coherence","Independent-epoch residual cross-power after separate foreground refits. Vertical scales report descriptive units of the conditional reference distribution.")
+    if epoch_tails:
+        vals=list(epoch_tails["models"].values())
+        section(f"For the fine-resolution epochs, the maximum statistic has conditional rank tails "
+                f"of {vals[0]['conditional_max_statistic_p_rank']:.4f} and "
+                f"{vals[1]['conditional_max_statistic_p_rank']:.4f} across the 12 correlated cells "
+                f"in each family. There are {epoch_tails['independent_evaluation_draws']} independent "
+                "reference draws per family, with model amplitudes refit within each draw.")
     if graphs:
         geo=graphs["results"]["matched"]
         rates=[r["balanced_accuracy"] for r in geo.values()]

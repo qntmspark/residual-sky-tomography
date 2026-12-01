@@ -30,10 +30,11 @@ with the patches in configs/propagation and use
 build. The anchor patch changes a legacy regression value to the
 result derived independently from its two adjacent FITS nodes.
 Run the entire upstream suite with CTest. The archived patched
-build passes 32 of 32 tests. The Cycle 4 concurrent rerun passed
-31 of 32, with one dispersion-measure pixel timing benchmark above
-its wall-time threshold. Repeating the timing target separately
-passed. The interpolation and physical tests passed in the first run.
+build passes 32 of 32 tests. The first Cycle 4 concurrent rerun
+passed 31 of 32, with one dispersion-measure pixel timing benchmark
+above its wall-time threshold. Repeating that target separately
+passed. The complete closure run passed all 32.
+[Cycle 4 CTest log](../results/cycle4/hermes/ctest-closure.log).
 
 The fixture generator is part of this project's source. HERMES is
 GPL-3.0 and should be acquired and built under its upstream license.

@@ -1,0 +1,9 @@
+{
+  "both_used_official_gtsrcmaps_and_gtmodel": true,
+  "known_batch": "catalog_point_00",
+  "flat_counts_total_reference": 30339.848987216486,
+  "flat_counts_total_joined": 30339.848987216486,
+  "maximum_voxel_abs_difference": 0.0,
+  "counts_relative_l1": 0.0,
+  "completed_joined_batch": "catalog_point_02"
+}

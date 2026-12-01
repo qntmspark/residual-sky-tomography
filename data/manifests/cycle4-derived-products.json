@@ -12,28 +12,28 @@
     },
     {
       "file": "manuscript/cycle4.pdf",
-      "bytes": 397129,
-      "sha256": "9fe6b48a265650fe37cf07bf083bb6c73de1e396e15737a7fd75a098690dfdd5"
+      "bytes": 403882,
+      "sha256": "f022865851993a3d17352d9795909289645c2d9715e6add43dee5f0725379572"
     },
     {
       "file": "manuscript/cycle4.tex",
-      "bytes": 18781,
-      "sha256": "466af458933c53cff80a7288966e6a14d5832488ee295a70ff095dbb8df6ddb4"
+      "bytes": 18889,
+      "sha256": "8130f9813a06efa8963c4b398ea7f3cb468ac056a52de903266fbcf339128c11"
     },
     {
       "file": "manuscript/cycle4_references.tex",
-      "bytes": 8866,
-      "sha256": "84fbb02e3bbc038ca95d3cac7a244df4a9a0860bb4031061340b7e8fbfd55fea"
+      "bytes": 9047,
+      "sha256": "2a439c2a4aeff223faf0c89eeaa7a6db6493bf774b1b0da1d3fee2f45f6810b3"
     },
     {
       "file": "manuscript/cycle4_values.tex",
-      "bytes": 7718,
-      "sha256": "7a4b76a5ea4fa799b998001a4f6ccf1f56a102a924733e43c9026159b4874e24"
+      "bytes": 8858,
+      "sha256": "649aa73a64a67b9e148026487110229f543ebf94f909daf2e848a02c4fa9e8a9"
     },
     {
       "file": "reports/cycle4-claim-evidence.csv",
-      "bytes": 3091,
-      "sha256": "4d646e229bb6ad545492a8ff00bf5944abfa5baf6d07be249b145124f58b3e1f"
+      "bytes": 4199,
+      "sha256": "11551e725b3cc080ff5d9847bc049027844beb7247ec6af8fdb08b23e9422b0c"
     },
     {
       "file": "reports/cycle4-decision-log.md",
@@ -42,13 +42,13 @@
     },
     {
       "file": "reports/cycle4-editor-letter.md",
-      "bytes": 1404,
-      "sha256": "644a2dbde9adc52cdcc8e829a2541ec76e639b20da4508709ac1260b6b2d709a"
+      "bytes": 1546,
+      "sha256": "a4f0dc605c40f742f724deade0f67cc3c5a8f81870d0ead79c918de1e975b470"
     },
     {
       "file": "reports/cycle4-gates.md",
-      "bytes": 2988,
-      "sha256": "f478072bb93d475f3056a1d09d36ff4be37ed0c477fe40a24b9113eb8de27c46"
+      "bytes": 3365,
+      "sha256": "9f69e577ac843428e5e1dcfb5ddefc280190625cc5f5c9ee26383cfbf074df79"
     },
     {
       "file": "reports/cycle4-literature.md",
@@ -57,23 +57,33 @@
     },
     {
       "file": "reports/cycle4-reproduction.md",
-      "bytes": 7519,
-      "sha256": "533beaa3bf9b60e4acc7c674ac469a597123d0692f7b8f5b043df88d7907bdd3"
+      "bytes": 7799,
+      "sha256": "ce60486248b4e420fe6604868d1eecc79928b5b73548115b5adc9baf91c7cb39"
     },
     {
       "file": "reports/cycle4-supplement.md",
-      "bytes": 2119,
-      "sha256": "8e7c6f4d91bdce20a658df4e05d52e70362f34da864ffdc1ddf297dfd5ef46e3"
+      "bytes": 2511,
+      "sha256": "f66e91e60f4a4a40df0a4534c75496576edb8b160039e88a0d72de782c28e3d0"
     },
     {
       "file": "reports/cycle4.md",
-      "bytes": 15949,
-      "sha256": "b1d8d1fe2aeae9ec119670c696074781a0e57d77510d9421af91154f9a66af22"
+      "bytes": 20089,
+      "sha256": "1a29a28211d4200b747b176b109d76f8c33e28829378caeb92d7a1bc1b01f84a"
     },
     {
       "file": "reports/hermes-reproduction-cycle4.md",
-      "bytes": 2544,
-      "sha256": "ec55cec518a4d20f8144019e3be7b7208e598d20921632f39adf756845e33923"
+      "bytes": 2587,
+      "sha256": "4742d545d64e589cf98eb63a3cac8efccda5c2a0fcf56326fceb1e8052702f22"
+    },
+    {
+      "file": "results/cycle4/control_cross_epoch/cross_epoch_graphs.json",
+      "bytes": 5488,
+      "sha256": "698f62f35eb77a62f4c13f40e2608ab43bc4a72eedbe4961fcfd7c7e4993a194"
+    },
+    {
+      "file": "results/cycle4/control_cross_epoch/cross_epoch_graphs.pdf",
+      "bytes": 19961,
+      "sha256": "fc7c944bed8123a419fc6391473017dde8426724b0eb34b31e541c721f0a3de1"
     },
     {
       "file": "results/cycle4/discrepancy/foreground_worlds.json",
@@ -151,6 +161,16 @@
       "sha256": "2079e347d0882c311bb15fd7c43b2673a97461bc958bf20698abb1de86c06a8f"
     },
     {
+      "file": "results/cycle4/emission/original_radial_1024/hadronic_h2_emission.json",
+      "bytes": 6036,
+      "sha256": "ce8024be61d13ff74d0e4c8f065c7c546af7970fed234c8260b09ffd96abb494"
+    },
+    {
+      "file": "results/cycle4/emission/original_radial_1024/hadronic_hi_emission.json",
+      "bytes": 6035,
+      "sha256": "3558f38acfb19950375908521aced2c075906a689adfce24ddf248cd2d2e4d0e"
+    },
+    {
       "file": "results/cycle4/emission/original_radial_512/hadronic_h2_emission.json",
       "bytes": 4613,
       "sha256": "a6949b60b11906ba8e9137247f8cb7e92c4e1f2ad6edbf32da68d48acbf677ca"
@@ -161,14 +181,59 @@
       "sha256": "77c3f931c06152d8c32a576943d586674d0ef32da08f74af94a14d1fa8d675b2"
     },
     {
+      "file": "results/cycle4/emission/released_base_1024/hadronic_h2_emission.json",
+      "bytes": 6031,
+      "sha256": "4ea259a1f673bb126354517db273fe6078d7be8694f54ba93bc183058d3ca409"
+    },
+    {
+      "file": "results/cycle4/emission/released_base_1024/hadronic_hi_emission.json",
+      "bytes": 6032,
+      "sha256": "0bbef36830c88268b5683caab9a5adaf43afd387d092bb94be1b626b6e649268"
+    },
+    {
       "file": "results/cycle4/emission/released_base_512/hadronic_h2_emission.json",
       "bytes": 4609,
       "sha256": "011d8ee44237b0c9498400ce491d6b505e22a7ac82c537be567b09d40425c81b"
     },
     {
+      "file": "results/cycle4/emission/released_base_512/hadronic_hi_emission.json",
+      "bytes": 4610,
+      "sha256": "b852a527c6977baf1ece769ef6d0906188b9099b5b75332b655c2e5662708590"
+    },
+    {
+      "file": "results/cycle4/emission/released_radial_1024/hadronic_h2_emission.json",
+      "bytes": 6037,
+      "sha256": "3ee57325671a2a1a29a555bc99c9ab76cd51beaf915eff70cdc4167733d175e7"
+    },
+    {
+      "file": "results/cycle4/emission/released_radial_1024/hadronic_hi_emission.json",
+      "bytes": 6037,
+      "sha256": "434b8d264bffd3b25478e2a554f5ad0540ca50ea226a5004988f092e4862e54f"
+    },
+    {
+      "file": "results/cycle4/emission/released_radial_512/hadronic_h2_emission.json",
+      "bytes": 4610,
+      "sha256": "6433a1b3f046f55af5a002eaab691bfc3e406b49f407a7594f4cd46cc7172049"
+    },
+    {
+      "file": "results/cycle4/emission/released_radial_512/hadronic_hi_emission.json",
+      "bytes": 4610,
+      "sha256": "ad1936b06ce8234bdf8e6241ba72cf87394cdf043c81d3204ba6b03e9ee3e218"
+    },
+    {
       "file": "results/cycle4/figures/lat_robustness.pdf",
-      "bytes": 20812,
-      "sha256": "adfa13a58fd9be900fec0d080cd50213c9a5b9a389f1608477ac51f700e863d0"
+      "bytes": 24622,
+      "sha256": "8329a39b9831c9d1e1ea74f4f5998954eff8bb7de19a9f5a9c8764c78f7a8b83"
+    },
+    {
+      "file": "results/cycle4/fine_cross_epoch/cross_epoch_graphs.json",
+      "bytes": 5483,
+      "sha256": "d987a81d550d497e1f6e1fbb98e1b6408408beab39af647e749979998db4e292"
+    },
+    {
+      "file": "results/cycle4/fine_cross_epoch/cross_epoch_graphs.pdf",
+      "bytes": 20048,
+      "sha256": "871ec6cca651733a20829cf0df77b2bf059cc3eb8a21a3dc7469490f86616cb2"
     },
     {
       "file": "results/cycle4/foreground_profiles/controlled_attribution.pdf",
@@ -204,6 +269,11 @@
       "file": "results/cycle4/graph_holdout/holdout_geometry.pdf",
       "bytes": 21131,
       "sha256": "a39c4564a974c6224e9e0b80320426807fdd51b62cde6c4b510c4db2b08aafe9"
+    },
+    {
+      "file": "results/cycle4/hermes/ctest-closure.log",
+      "bytes": 3502,
+      "sha256": "93340a2dfab734cd2a7574d68ee9482f709f566aff7924fe46a23767571b7b56"
     },
     {
       "file": "results/cycle4/hermes/nonlinear_offset.fits",
@@ -256,6 +326,21 @@
       "sha256": "20a0efadf11ec9fd5a9fbbf6dfbaf5183d0d2070468d66fc2c8071ec50c5c432"
     },
     {
+      "file": "results/cycle4/matched/matched_photons.json",
+      "bytes": 135502,
+      "sha256": "6064593f737a8a980f7ac1e6fcd7ef4bb617c4f694c9d0aa211c0396443e1a9b"
+    },
+    {
+      "file": "results/cycle4/matched/matched_photons.pdf",
+      "bytes": 17696,
+      "sha256": "4091b36264171323d55b473bb2ee02077a2ffa675d3c42051d6091d18b780a41"
+    },
+    {
+      "file": "results/cycle4/matched/matched_spectra.pdf",
+      "bytes": 27024,
+      "sha256": "fe34ce85ab55351ac418c97d89bac31667862e82afbcbae4adeeca6fd89bcac0"
+    },
+    {
       "file": "results/cycle4/matched_intermediate_calibrated/matched_photons.json",
       "bytes": 135485,
       "sha256": "ed9d546056a00729301deed77207ace4f75836c352741e91cccbdf90caf4e9f1"
@@ -291,6 +376,16 @@
       "sha256": "7d1c158a3ddc359899f5201c1113ba4fee622b078cdc091d1857cc6f7f3c9336"
     },
     {
+      "file": "results/cycle4/nuclei/nuclear_knee_shape.json",
+      "bytes": 63957,
+      "sha256": "e1e391d4977f311380d4f3c28fa1c9dcb9350c49e7ef13d0e84539c38569b6e0"
+    },
+    {
+      "file": "results/cycle4/nuclei/nuclear_knee_shape.pdf",
+      "bytes": 31043,
+      "sha256": "2317c634c38b7541ac114ac634c042774496862670f025f2cc230d7c76a1b231"
+    },
+    {
       "file": "results/cycle4/nuclei/nuclear_validation.json",
       "bytes": 39694,
       "sha256": "49c85b99293b5c41b97ffbcd3167f072ad2cf3daca6b7260eb72857fb24ef042"
@@ -306,6 +401,11 @@
       "sha256": "83cb0e5760e39489167ebcdce870a4527ef6e10c01996e7aa226f6fb68ae6840"
     },
     {
+      "file": "results/cycle4/observations/clean_joined_source_maps.json",
+      "bytes": 311,
+      "sha256": "e3b643df28163f3d4959d6314dad77466382a1714839c220e5eaf516cb5957bb"
+    },
+    {
       "file": "results/cycle4/observations/inner/observation.json",
       "bytes": 606,
       "sha256": "e13ca9e7b85657f5060b344a68097e5c9ca042df7b51351a54e8884bdf89fece"
@@ -314,6 +414,56 @@
       "file": "results/cycle4/observations/outer/observation.json",
       "bytes": 607,
       "sha256": "f2ec41a0f2b8883ce3f5c89bd6abebfc7cba156493822557fa564a74be79b29d"
+    },
+    {
+      "file": "results/cycle4/observations/production_response_inventory.json",
+      "bytes": 187657,
+      "sha256": "ffea7501bec0d092904e5d69b683b75e11ff1e1274e0f9fb4f43009ff6499bd6"
+    },
+    {
+      "file": "results/cycle4/production/calibrated_base_full.fits",
+      "bytes": 13374720,
+      "sha256": "88f88bde7ebe28862009a6be2805669e9e79b0858abb13a735e6922ccc90ad5e"
+    },
+    {
+      "file": "results/cycle4/production/calibrated_base_retained.fits",
+      "bytes": 13374720,
+      "sha256": "adc560dcb17b85bc4b34f12a290093f29719600d67b6a7217792a8973ae9a265"
+    },
+    {
+      "file": "results/cycle4/production/calibrated_radial_full.fits",
+      "bytes": 13374720,
+      "sha256": "dc523966daec8653a56559eef40cf6f3570ebd92317c2e0a2d5cd61ed67d21ea"
+    },
+    {
+      "file": "results/cycle4/production/calibrated_radial_retained.fits",
+      "bytes": 13374720,
+      "sha256": "101101b942a3eeae78fc8e8df85d47e8e3365aaf3be8f19eb87424b6e8a0495c"
+    },
+    {
+      "file": "results/cycle4/production/lat_foreground_components.pdf",
+      "bytes": 55232,
+      "sha256": "ae73d2b39014d58791c8c2b34672524e6ffb6dbd31a496d35b5f38ce9133d623"
+    },
+    {
+      "file": "results/cycle4/production/lat_residual_atlas.pdf",
+      "bytes": 121002,
+      "sha256": "f083a87d8f26e113ecbaaa19f1712ed5a3c47f936306b7671fc9530d7fb80d87"
+    },
+    {
+      "file": "results/cycle4/production/production_contrasts.pdf",
+      "bytes": 16996,
+      "sha256": "e2c6401b5e375f57dd0170f2c9c93f018fbc0a7f4832dac1a70d699033874655"
+    },
+    {
+      "file": "results/cycle4/production/production_likelihood.json",
+      "bytes": 984410,
+      "sha256": "6b007b6d1bd4b4a1231c9c5b7c3d445aca0a93c1c9b756ecdace68ab3da02fb4"
+    },
+    {
+      "file": "results/cycle4/production/source_response_bank.npz",
+      "bytes": 9872481,
+      "sha256": "03d9d2a18dd31354291605e196df5b6d32f34333577976c1e56639bf044cb08d"
     },
     {
       "file": "results/cycle4/psf_resolution_control/production_contrasts.pdf",
@@ -329,6 +479,36 @@
       "file": "results/cycle4/psf_resolution_control/source_response_bank.npz",
       "bytes": 4748764,
       "sha256": "891c717616a18231586af34ac76ee2f9af48da4de4af070ac88f833e92bc867a"
+    },
+    {
+      "file": "results/cycle4/selection_fine_calibrated/production_contrasts.pdf",
+      "bytes": 14797,
+      "sha256": "29db6894d14a25404a10ffbafb848cefdfaffeb20fcba0d43b064e07018e1711"
+    },
+    {
+      "file": "results/cycle4/selection_fine_calibrated/production_likelihood.json",
+      "bytes": 123655,
+      "sha256": "3cad8788d0dc8066f025b346a58d44e182d2a1aa5309e889e001f1b16398b1ba"
+    },
+    {
+      "file": "results/cycle4/selection_resolution_control/production_contrasts.pdf",
+      "bytes": 15550,
+      "sha256": "9b2960dc7899b34c52ee7eb2d8c215e19740ab2bc599bb2f41b77db736b6ccbb"
+    },
+    {
+      "file": "results/cycle4/selection_resolution_control/production_likelihood.json",
+      "bytes": 169894,
+      "sha256": "879e6cfad134ec332a6fd149a1959afe9b27dd2674e6a1d3e6cbfceb89f338ed"
+    },
+    {
+      "file": "results/cycle4/selection_resolution_control/source_response_bank.npz",
+      "bytes": 4748764,
+      "sha256": "891c717616a18231586af34ac76ee2f9af48da4de4af070ac88f833e92bc867a"
+    },
+    {
+      "file": "results/cycle4/shared_response/selection_validation.json",
+      "bytes": 24743,
+      "sha256": "c2ddb6fda159a08d71bb7f20c8c7ede4b358557b2f7c7f43c9864aa06e5f1dcb"
     },
     {
       "file": "results/cycle4/source64_reproduce/production_contrasts.pdf",
@@ -389,6 +569,31 @@
       "file": "results/cycle4/source_epoch_control/production_likelihood.json",
       "bytes": 94763,
       "sha256": "4d7ae7e0e6871f517955d3d0d831284ad838d71ddd06d8e8c7ea57852f1c1a16"
+    },
+    {
+      "file": "results/cycle4/source_fine_calibrated/lat_foreground_components.pdf",
+      "bytes": 55232,
+      "sha256": "c78d81b7848b1a91e9bd66e4fee75c94e5b0bd765abe2a46648154bfb875fd10"
+    },
+    {
+      "file": "results/cycle4/source_fine_calibrated/lat_residual_atlas.pdf",
+      "bytes": 121002,
+      "sha256": "0b11da6e29409a7c3f6bf54e0a6a9c4bef41c2a605ca69882ae1a69cf6f3250f"
+    },
+    {
+      "file": "results/cycle4/source_fine_calibrated/production_contrasts.pdf",
+      "bytes": 13372,
+      "sha256": "a98b40861c165682e07c2b18f7cc4f9668f8e743f220dd3f70d450034a24b67f"
+    },
+    {
+      "file": "results/cycle4/source_fine_calibrated/production_likelihood.json",
+      "bytes": 207398,
+      "sha256": "51e3f04f8acc9668ed51073da1d221fa74b249f36f83d0529d6304a10e6bbb86"
+    },
+    {
+      "file": "results/cycle4/source_fine_calibrated/source_response_bank.npz",
+      "bytes": 5773816,
+      "sha256": "2c9c1c5aef3a69099367d7cfe5654f02e0b508b1346deabc461631cc99db2f1b"
     },
     {
       "file": "results/cycle4/source_intermediate_calibrated/production_contrasts.pdf",
@@ -479,6 +684,16 @@
       "file": "results/cycle4/tracks/track_photon_scenarios.pdf",
       "bytes": 17946,
       "sha256": "12de2cd312f826d41c5a25ef28c643e43fb56760d55cad25128513d4df2bf464"
+    },
+    {
+      "file": "results/cycle4/verification/clean-cab3f393.json",
+      "bytes": 675,
+      "sha256": "bb58af2acc13a875ac6c9789bcd1963ce01a2259297fd43d680833caea41ba54"
+    },
+    {
+      "file": "results/cycle4/verification/python-regressions.log",
+      "bytes": 100,
+      "sha256": "90281dd309be6521bee9d7a0b68610a680c7c93ebfcb1a937819f132eb3a871f"
     }
   ]
 }

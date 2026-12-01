@@ -352,4 +352,8 @@ if __name__=="__main__":
     p.add_argument("--cases",nargs="+",choices=CASES,default=CASES)
     p.add_argument("--nside",type=int,nargs="+",choices=(64,512,1024),default=[512,1024])
     p.add_argument("--atlas-level",type=int,choices=(64,512,1024),default=1024)
-    run(p.parse_args())
+    arguments=p.parse_args()
+    if len(arguments.nside)>1 and (len(arguments.nside)!=2 or set(arguments.nside)!={512,1024}):
+        p.error("Use one angular level or the frozen comparison between 512 and 1024")
+    arguments.nside=sorted(arguments.nside)
+    run(arguments)

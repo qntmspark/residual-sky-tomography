@@ -61,6 +61,8 @@ def run(args):
         ax.set_axisbelow(True)
     axes[0].set(yticks=np.arange(len(selected)),yticklabels=[k.replace("_"," ") for k,_ in selected],
                 title="Observing selections")
+    if any(len(record)>1 for _,record in selected):
+        axes[0].set_xscale("symlog",linthresh=160.)
     axes[1].set(yticks=np.arange(len(region_names)),
                 yticklabels=["Full","Source-retained","Centre excluded","West","Central longitude","East","Off plane"],
                 title="Five-year calibrated pair")

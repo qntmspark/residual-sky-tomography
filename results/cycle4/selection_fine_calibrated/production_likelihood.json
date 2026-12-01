@@ -1,0 +1,3611 @@
+{
+  "results": {
+    "PSF0": {
+      "fits": {
+        "calibrated_base": {
+          "512": {
+            "full": {
+              "selected_photons": 235194,
+              "deviance": 58015.62207306631,
+              "scales": {
+                "hadronic_hi": 2.5478801355857077,
+                "hadronic_h2": 0.514458159424134,
+                "inverse_compton": 1.0975376241804309,
+                "bremsstrahlung": 0.0,
+                "isotropic": 1.0253888698156002,
+                "bipolar_basis": 1.9217687602299725,
+                "catalog_point_remainder": 1.3114400229077237,
+                "catalog_extended": 0.3044258571982476,
+                "source_00_hard": 0.22168694452906829,
+                "source_00_soft": 0.8410489173707394,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.1043971706222606,
+                "source_02_hard": 0.9687402750776873,
+                "source_02_soft": 0.031933135642148315,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8851933963854121,
+                "source_04": 1.074097178711552,
+                "source_05": 0.18051162282267622,
+                "source_06": 1.2221209721708781,
+                "source_07": 1.7447363603127437
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 5.5031005932954305e-08,
+              "predicted_counts_by_band": [
+                198622.84674907842,
+                31211.577062721968,
+                4581.43592381953,
+                778.1432272981776
+              ],
+              "windowed_count_power": [
+                [
+                  3805731132.9521155,
+                  8585012857.072225,
+                  11420136722.818413,
+                  5532977293.543381,
+                  1684196995.4715748,
+                  18098986.74384729
+                ],
+                [
+                  84294511.5510577,
+                  190919907.36882678,
+                  269479720.09589696,
+                  150186160.78341204,
+                  37628609.949497834,
+                  248245.83081370493
+                ],
+                [
+                  1614550.8058302905,
+                  3588094.494839341,
+                  5188258.578468858,
+                  3115002.7311669467,
+                  688369.0345783253,
+                  3816.9412192179107
+                ],
+                [
+                  40907.101563052864,
+                  88967.06685999745,
+                  135201.3738988128,
+                  91312.17326859674,
+                  30674.547192799248,
+                  354.70397346350165
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 215490,
+              "deviance": 53290.44769667695,
+              "scales": {
+                "hadronic_hi": 2.4763500096172733,
+                "hadronic_h2": 0.47059819145899595,
+                "inverse_compton": 1.3140844973631745,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.9841609797439624,
+                "bipolar_basis": 1.7490632985691055,
+                "catalog_point_remainder": 1.3517915925109936,
+                "catalog_extended": 1.049318161427207,
+                "source_00_hard": 0.0,
+                "source_00_soft": 1.698151448986294,
+                "source_01_hard": 0.12704312100255652,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.0,
+                "source_02_soft": 1.5303406151309074,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8399170001524046,
+                "source_04": 0.68393656677218,
+                "source_05": 1.0211163779082526,
+                "source_06": 0.8823034338267095,
+                "source_07": 3.7722972351356137
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.0075442157453763e-07,
+              "predicted_counts_by_band": [
+                203410.67088149308,
+                32120.117076631064,
+                4840.5676422376055,
+                858.6726133711385
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 235194,
+              "deviance": 58055.355564426034,
+              "scales": {
+                "hadronic_hi": 2.5509539617480534,
+                "hadronic_h2": 0.5114411545546899,
+                "inverse_compton": 1.103825230097862,
+                "bremsstrahlung": 0.0,
+                "isotropic": 1.0176501465208996,
+                "bipolar_basis": 1.915985793868524,
+                "catalog_point_remainder": 1.3163603575494367,
+                "catalog_extended": 0.30451999360602877,
+                "source_00_hard": 0.21831374927236324,
+                "source_00_soft": 0.8439403708404939,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.1055773090137735,
+                "source_02_hard": 0.9743855742261375,
+                "source_02_soft": 0.02556949190828439,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8836339461025781,
+                "source_04": 1.0763997170811035,
+                "source_05": 0.18288052273575522,
+                "source_06": 1.2244260087772163,
+                "source_07": 1.7395902483516104
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.0694854721362695e-07,
+              "predicted_counts_by_band": [
+                198635.42691968492,
+                31202.592939886003,
+                4578.5789606382505,
+                777.4059804402913
+              ],
+              "windowed_count_power": [
+                [
+                  3802007416.971126,
+                  8577758180.873846,
+                  11407646512.57971,
+                  5550699981.945049,
+                  1695999161.0420945,
+                  18022048.512988586
+                ],
+                [
+                  84161280.8477307,
+                  190649052.6282541,
+                  269040064.16971207,
+                  150666479.2302957,
+                  38152145.893587664,
+                  247355.4855245523
+                ],
+                [
+                  1611129.623518869,
+                  3581671.4903977625,
+                  5179100.7804451855,
+                  3125194.2926333714,
+                  702513.7749272597,
+                  3874.5970973341578
+                ],
+                [
+                  40803.025020976835,
+                  88802.88118591778,
+                  135014.5077677999,
+                  91635.13878278434,
+                  31109.890632095103,
+                  356.8114958611416
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.25824727512206225
+            },
+            "retained": {
+              "selected_photons": 215490,
+              "deviance": 53330.94807331687,
+              "scales": {
+                "hadronic_hi": 2.478708471804268,
+                "hadronic_h2": 0.46786091619748466,
+                "inverse_compton": 1.321987292720363,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.9771259894836555,
+                "bipolar_basis": 1.7431229170019824,
+                "catalog_point_remainder": 1.354855625833976,
+                "catalog_extended": 1.049732399387494,
+                "source_00_hard": 0.0,
+                "source_00_soft": 1.700840811310751,
+                "source_01_hard": 0.14321466360863816,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.0,
+                "source_02_soft": 1.5328328065337908,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8159278694663034,
+                "source_04": 0.6843005953677795,
+                "source_05": 1.0760018867586494,
+                "source_06": 0.8764170581958567,
+                "source_07": 3.752658041935444
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.0731294152756775e-07,
+              "predicted_counts_by_band": [
+                203412.77675797488,
+                32112.49488095467,
+                4838.064457296121,
+                857.9720317070795
+              ]
+            }
+          }
+        },
+        "calibrated_radial": {
+          "512": {
+            "full": {
+              "selected_photons": 235194,
+              "deviance": 57941.88858090858,
+              "scales": {
+                "hadronic_hi": 2.406825483673334,
+                "hadronic_h2": 0.3186990411323389,
+                "inverse_compton": 0.7882218867575383,
+                "bremsstrahlung": 1.1621349215631822,
+                "isotropic": 1.3175809495300002,
+                "bipolar_basis": 1.9383151487724697,
+                "catalog_point_remainder": 1.3035814689013634,
+                "catalog_extended": 0.3066973271667812,
+                "source_00_hard": 0.19126045060602062,
+                "source_00_soft": 0.8808467287690991,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.1055962872482585,
+                "source_02_hard": 1.0600502779263108,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8905771179895408,
+                "source_04": 1.0763244173442796,
+                "source_05": 0.18347752208687937,
+                "source_06": 1.3313075679490485,
+                "source_07": 1.8223395288122342
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 4.659425491484283e-08,
+              "predicted_counts_by_band": [
+                197678.71905644194,
+                31765.101654418555,
+                4880.481662238433,
+                869.6991168217073
+              ],
+              "windowed_count_power": [
+                [
+                  3951926761.2247405,
+                  8936528640.14737,
+                  11940410536.924719,
+                  5704593439.84795,
+                  1687385816.9628778,
+                  18161788.674480118
+                ],
+                [
+                  98164828.37243102,
+                  221966970.9965193,
+                  315541471.23037004,
+                  174701380.8969704,
+                  40373486.94599401,
+                  247448.88179472147
+                ],
+                [
+                  2286006.033130643,
+                  5066623.010773928,
+                  7422789.801717209,
+                  4466969.337452069,
+                  891961.7580725371,
+                  3790.7279783739677
+                ],
+                [
+                  71082.88350668411,
+                  154248.72663672062,
+                  234231.85639540327,
+                  154265.7163082174,
+                  41252.41805649218,
+                  353.80118384359554
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 215490,
+              "deviance": 53171.00720455638,
+              "scales": {
+                "hadronic_hi": 2.3116383159941436,
+                "hadronic_h2": 0.2826753449746337,
+                "inverse_compton": 1.0400054775172336,
+                "bremsstrahlung": 1.3182948364498996,
+                "isotropic": 1.2765115927735124,
+                "bipolar_basis": 1.7632179564325887,
+                "catalog_point_remainder": 1.3138618821620953,
+                "catalog_extended": 1.032635228363385,
+                "source_00_hard": 0.0,
+                "source_00_soft": 1.703415677401237,
+                "source_01_hard": 0.13995185699393245,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.4235975232300591,
+                "source_02_soft": 1.3026090183447439,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.869313286511268,
+                "source_04": 0.7152182499748166,
+                "source_05": 1.2074673110207563,
+                "source_06": 1.5072673130868703,
+                "source_07": 4.772603441021306
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 5.940017213145613e-08,
+              "predicted_counts_by_band": [
+                203100.19819422066,
+                32517.833429205813,
+                5085.838535428719,
+                936.7296838554378
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 235194,
+              "deviance": 57981.32969165203,
+              "scales": {
+                "hadronic_hi": 2.407883449835143,
+                "hadronic_h2": 0.3153620457747705,
+                "inverse_compton": 0.7953487379633121,
+                "bremsstrahlung": 1.1802900520973287,
+                "isotropic": 1.3113742189837152,
+                "bipolar_basis": 1.931842847242028,
+                "catalog_point_remainder": 1.307061900021401,
+                "catalog_extended": 0.30685432742847407,
+                "source_00_hard": 0.18726945357888405,
+                "source_00_soft": 0.8842442669325007,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.1067196131572188,
+                "source_02_hard": 1.0602462340323846,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8881496146300173,
+                "source_04": 1.0769934901128837,
+                "source_05": 0.18572410991582725,
+                "source_06": 1.3319509777657457,
+                "source_07": 1.8173861436559133
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.2014252240777943e-07,
+              "predicted_counts_by_band": [
+                197703.70758689498,
+                31746.47629595419,
+                4875.314570137303,
+                868.5046677322989
+              ],
+              "windowed_count_power": [
+                [
+                  3948218292.697095,
+                  8929566408.398268,
+                  11930463014.4037,
+                  5727919716.034995,
+                  1698724364.255741,
+                  18067784.148857582
+                ],
+                [
+                  97919470.99984895,
+                  221453843.826636,
+                  314809737.5130231,
+                  175290976.4419954,
+                  40957501.108411044,
+                  247749.9839559173
+                ],
+                [
+                  2278230.599386749,
+                  5051006.950237713,
+                  7401922.53195319,
+                  4479945.746108283,
+                  911978.3363047555,
+                  3957.4459454591242
+                ],
+                [
+                  70810.31545551763,
+                  153747.74700578395,
+                  233642.55400218387,
+                  154760.86432405005,
+                  41990.97683124961,
+                  362.6493070887384
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.2658533322966732
+            },
+            "retained": {
+              "selected_photons": 215490,
+              "deviance": 53209.417852369465,
+              "scales": {
+                "hadronic_hi": 2.3121752120125816,
+                "hadronic_h2": 0.2796755690100459,
+                "inverse_compton": 1.0487979304904154,
+                "bremsstrahlung": 1.3363348172788367,
+                "isotropic": 1.2705707114196378,
+                "bipolar_basis": 1.7570563632734257,
+                "catalog_point_remainder": 1.3148173270883878,
+                "catalog_extended": 1.033164980372135,
+                "source_00_hard": 0.0,
+                "source_00_soft": 1.7067960717827073,
+                "source_01_hard": 0.15502902357273007,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.4284351905048378,
+                "source_02_soft": 1.2975975928695573,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8385436703960232,
+                "source_04": 0.7012186400965273,
+                "source_05": 1.253983782206366,
+                "source_06": 1.497526270378376,
+                "source_07": 4.748474344557949
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.7036813078622033e-07,
+              "predicted_counts_by_band": [
+                203105.02229949762,
+                32500.562775696166,
+                5081.088266595308,
+                935.5759793524694
+              ]
+            }
+          }
+        }
+      },
+      "contrasts": {
+        "calibrated": {
+          "full": {
+            "nside512": -73.73349215773487,
+            "nside1024": -74.02587277400744,
+            "absolute_drift": 0.29238061627256684,
+            "relative_drift": 0.003949708464298308,
+            "same_sign": true,
+            "passes": true
+          },
+          "retained": {
+            "nside512": -119.44049212057143,
+            "nside1024": -121.530220947403,
+            "absolute_drift": 2.0897288268315606,
+            "relative_drift": 0.017195137230401097,
+            "same_sign": true,
+            "passes": true
+          }
+        }
+      },
+      "component_convergence": {
+        "calibrated_base": {
+          "hadronic_hi": {
+            "relative_l1": 0.006460038266535277,
+            "relative_band_totals": [
+              -0.00037534152308230616,
+              -0.00036796477735452296,
+              -0.000365796312739843,
+              -0.000360636697103024
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.008182260782560373,
+            "relative_band_totals": [
+              0.00010552556882881222,
+              0.0001047204116750296,
+              0.00010592062794194344,
+              0.00010201257092665721
+            ],
+            "passes": true
+          }
+        },
+        "calibrated_radial": {
+          "hadronic_hi": {
+            "relative_l1": 0.007347313899329226,
+            "relative_band_totals": [
+              -0.0005332541910970333,
+              -0.0006072405986482099,
+              -0.0007239515748553758,
+              -0.0008520306924694497
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.008407958613621216,
+            "relative_band_totals": [
+              5.875408124314871e-05,
+              3.333311253600589e-05,
+              -8.219354376708702e-08,
+              -4.136553723503159e-05
+            ],
+            "passes": true
+          }
+        }
+      }
+    },
+    "PSF1": {
+      "fits": {
+        "calibrated_base": {
+          "512": {
+            "full": {
+              "selected_photons": 247667,
+              "deviance": 58025.6677427727,
+              "scales": {
+                "hadronic_hi": 2.557111787518817,
+                "hadronic_h2": 0.5035487473358006,
+                "inverse_compton": 1.160203774815595,
+                "bremsstrahlung": 0.0,
+                "isotropic": 1.0182869464001247,
+                "bipolar_basis": 2.072684409417085,
+                "catalog_point_remainder": 1.1543931922534767,
+                "catalog_extended": 0.36159938339816367,
+                "source_00_hard": 0.6359846946069793,
+                "source_00_soft": 0.26780494400465754,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.2413363052687436,
+                "source_02_hard": 0.8485261002277377,
+                "source_02_soft": 0.11819280700690193,
+                "source_03_hard": 0.47070986817028304,
+                "source_03_soft": 0.03921765759036356,
+                "source_04": 0.9682534605768152,
+                "source_05": 0.1433510580682487,
+                "source_06": 1.0595466603354438,
+                "source_07": 1.2789054953958965
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.1876897865021887e-07,
+              "predicted_counts_by_band": [
+                210660.7519964088,
+                31948.70951543923,
+                4351.4704049720995,
+                706.0816363497515
+              ],
+              "windowed_count_power": [
+                [
+                  3869896212.888097,
+                  9230951525.744308,
+                  13711470300.918623,
+                  8669804376.384964,
+                  4030858924.0672803,
+                  44029486.67308282
+                ],
+                [
+                  82601449.94511499,
+                  193783539.63287294,
+                  288051756.86411273,
+                  178875903.4945023,
+                  65706334.86099723,
+                  714037.1694625268
+                ],
+                [
+                  1367172.7542045333,
+                  3146879.282561254,
+                  4778557.613330148,
+                  3093349.0797911743,
+                  891099.2728460118,
+                  9954.475002489819
+                ],
+                [
+                  32548.396558203378,
+                  73145.95312477737,
+                  117719.67420224429,
+                  89074.72319469899,
+                  39862.637725821885,
+                  669.2451327887795
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 224933,
+              "deviance": 53397.90476891704,
+              "scales": {
+                "hadronic_hi": 2.4849150913077844,
+                "hadronic_h2": 0.473583187966254,
+                "inverse_compton": 1.3200786871731938,
+                "bremsstrahlung": 0.0,
+                "isotropic": 1.0144713831385488,
+                "bipolar_basis": 1.9227150977137208,
+                "catalog_point_remainder": 1.2324493076771936,
+                "catalog_extended": 0.8890129541405919,
+                "source_00_hard": 1.5464088865637116,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.0,
+                "source_02_soft": 1.3326630902582326,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.780980400151259,
+                "source_04": 0.0,
+                "source_05": 5.112190653530433,
+                "source_06": 3.938046549979831,
+                "source_07": 27.172250597448592
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                false,
+                true,
+                false,
+                true,
+                false,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.6834064117701134e-07,
+              "predicted_counts_by_band": [
+                232475.5579571655,
+                33486.07840458492,
+                4579.428551941429,
+                768.868077606357
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 247667,
+              "deviance": 58069.28860723993,
+              "scales": {
+                "hadronic_hi": 2.563123573904714,
+                "hadronic_h2": 0.49971715950525586,
+                "inverse_compton": 1.165336965423297,
+                "bremsstrahlung": 0.0,
+                "isotropic": 1.0030757718002625,
+                "bipolar_basis": 2.0674238164174703,
+                "catalog_point_remainder": 1.1582182880205432,
+                "catalog_extended": 0.3617133833374992,
+                "source_00_hard": 0.6336923770770302,
+                "source_00_soft": 0.2692548378679977,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.2419757809847252,
+                "source_02_hard": 0.8542111651321765,
+                "source_02_soft": 0.11147911710552587,
+                "source_03_hard": 0.4740541625554883,
+                "source_03_soft": 0.034167427978014704,
+                "source_04": 0.9703787441133751,
+                "source_05": 0.14476677077763928,
+                "source_06": 1.0648916559517165,
+                "source_07": 1.2743141427306182
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.4124629656093634e-12,
+              "predicted_counts_by_band": [
+                210676.75819591183,
+                31937.367478844324,
+                4347.726205004195,
+                705.1481202365187
+              ],
+              "windowed_count_power": [
+                [
+                  3864592330.6531706,
+                  9219100582.145472,
+                  13687455815.403088,
+                  8694705373.407028,
+                  4059167299.982932,
+                  43729667.29465759
+                ],
+                [
+                  82448649.33655281,
+                  193445757.58491662,
+                  287410817.5023401,
+                  179363040.5697652,
+                  66513172.10132477,
+                  712927.3013540021
+                ],
+                [
+                  1363999.4824087836,
+                  3140458.785051093,
+                  4767804.266969204,
+                  3101729.6153071253,
+                  907910.6405686209,
+                  10126.071508507031
+                ],
+                [
+                  32461.366339357282,
+                  72997.82392845007,
+                  117511.4104463176,
+                  89330.93227419912,
+                  40306.47114455338,
+                  673.8559061375535
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.45791867172193723
+            },
+            "retained": {
+              "selected_photons": 224933,
+              "deviance": 53444.65892935513,
+              "scales": {
+                "hadronic_hi": 2.4906943982872582,
+                "hadronic_h2": 0.46997821187380573,
+                "inverse_compton": 1.3265254667834583,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.9992486733236647,
+                "bipolar_basis": 1.9173743191979828,
+                "catalog_point_remainder": 1.2342486446983731,
+                "catalog_extended": 0.8888070516261198,
+                "source_00_hard": 1.479266543323557,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.0,
+                "source_02_soft": 1.3081367759559757,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.7512983914977098,
+                "source_04": 0.0,
+                "source_05": 5.954266757270085,
+                "source_06": 3.756036688592975,
+                "source_07": 27.078807099362695
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                false,
+                true,
+                false,
+                true,
+                false,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 7.729529364654264e-14,
+              "predicted_counts_by_band": [
+                232330.4132131918,
+                33475.41011396631,
+                4578.384941984733,
+                768.3081909303356
+              ]
+            }
+          }
+        },
+        "calibrated_radial": {
+          "512": {
+            "full": {
+              "selected_photons": 247667,
+              "deviance": 58002.29033692142,
+              "scales": {
+                "hadronic_hi": 2.360740228170906,
+                "hadronic_h2": 0.3013236621503521,
+                "inverse_compton": 0.8342933890257145,
+                "bremsstrahlung": 1.5723157643598855,
+                "isotropic": 1.4642387967329815,
+                "bipolar_basis": 2.131478646996345,
+                "catalog_point_remainder": 1.1525245372965431,
+                "catalog_extended": 0.37060823593899717,
+                "source_00_hard": 0.6301876918772766,
+                "source_00_soft": 0.27543700778014846,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.2424386146070185,
+                "source_02_hard": 0.9662005372433013,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.4377294836427269,
+                "source_03_soft": 0.1040570123987487,
+                "source_04": 0.9712119806658085,
+                "source_05": 0.14578555686809283,
+                "source_06": 1.0959140494649908,
+                "source_07": 1.3016992505378515
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.4892835579470522e-07,
+              "predicted_counts_by_band": [
+                209988.83175896993,
+                32292.938436883684,
+                4599.897936469366,
+                785.334924211708
+              ],
+              "windowed_count_power": [
+                [
+                  4052541377.3437963,
+                  9665351187.58418,
+                  14394083172.30939,
+                  8946699609.307667,
+                  4046081167.9961967,
+                  44520266.44087958
+                ],
+                [
+                  94824201.30714682,
+                  220979772.1803887,
+                  329256254.2168172,
+                  202634972.21600825,
+                  69037274.0053083,
+                  719624.518772584
+                ],
+                [
+                  1887517.0570103938,
+                  4294671.453327174,
+                  6549681.765665352,
+                  4228097.109321332,
+                  1094896.5655936052,
+                  10159.852862321659
+                ],
+                [
+                  54854.24689602262,
+                  121521.40625261549,
+                  192666.4135587989,
+                  139329.3740966702,
+                  49967.16914152667,
+                  688.7015117143045
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 224933,
+              "deviance": 53273.529331521866,
+              "scales": {
+                "hadronic_hi": 2.2784245144863537,
+                "hadronic_h2": 0.2774961008037516,
+                "inverse_compton": 1.0213135173311314,
+                "bremsstrahlung": 1.628127040212551,
+                "isotropic": 1.4516654116712033,
+                "bipolar_basis": 1.9758960947129542,
+                "catalog_point_remainder": 1.214040948382419,
+                "catalog_extended": 0.8925836532434239,
+                "source_00_hard": 2.0516719378441555,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.3047098376366388,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8938464451443058,
+                "source_04": 0.0,
+                "source_05": 6.658740555076376,
+                "source_06": 4.3284702137443265,
+                "source_07": 35.237502925403355
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.2118397608018887e-07,
+              "predicted_counts_by_band": [
+                238437.9849480831,
+                34051.682303184105,
+                4806.159778611145,
+                841.3595810022873
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 247667,
+              "deviance": 58043.59908854644,
+              "scales": {
+                "hadronic_hi": 2.3639556056097573,
+                "hadronic_h2": 0.29710587479294936,
+                "inverse_compton": 0.8398864135430172,
+                "bremsstrahlung": 1.5955512025705292,
+                "isotropic": 1.4515835481217017,
+                "bipolar_basis": 2.125516344778074,
+                "catalog_point_remainder": 1.1553297229532085,
+                "catalog_extended": 0.37086380041015166,
+                "source_00_hard": 0.6277091424656797,
+                "source_00_soft": 0.2769720763543844,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.2430242924793453,
+                "source_02_hard": 0.9663322686862912,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.4417895860943177,
+                "source_03_soft": 0.09760079716759092,
+                "source_04": 0.9726546367636765,
+                "source_05": 0.14715390921948215,
+                "source_06": 1.0989713243877435,
+                "source_07": 1.2974077483061197
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.0383565170093544e-07,
+              "predicted_counts_by_band": [
+                210021.39766527503,
+                32268.364533370193,
+                4593.345028044769,
+                783.8980750899532
+              ],
+              "windowed_count_power": [
+                [
+                  4046712649.6805234,
+                  9652905114.000061,
+                  14372439338.142424,
+                  8979419063.971426,
+                  4071440731.3119593,
+                  44246188.333979025
+                ],
+                [
+                  94512074.79190196,
+                  220285775.786161,
+                  328128814.3837038,
+                  203134997.84379697,
+                  69877389.96094461,
+                  725198.5367830803
+                ],
+                [
+                  1879199.2449974578,
+                  4276934.938945376,
+                  6522735.675444897,
+                  4235226.734391215,
+                  1117541.933338315,
+                  10610.429851209825
+                ],
+                [
+                  54587.84613929002,
+                  120995.70273565725,
+                  191938.1343441835,
+                  139608.23741154277,
+                  50693.24877786929,
+                  706.9940668307684
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.4453786904059749
+            },
+            "retained": {
+              "selected_photons": 224933,
+              "deviance": 53316.022856637814,
+              "scales": {
+                "hadronic_hi": 2.281321936846149,
+                "hadronic_h2": 0.2734813789110109,
+                "inverse_compton": 1.0282157945945694,
+                "bremsstrahlung": 1.6531516556053854,
+                "isotropic": 1.4388889321677607,
+                "bipolar_basis": 1.9701451633690232,
+                "catalog_point_remainder": 1.2144431944247622,
+                "catalog_extended": 0.8925458322569507,
+                "source_00_hard": 1.9531896286330217,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.2866637690862976,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.8542932470467972,
+                "source_04": 0.0,
+                "source_05": 7.337587225625559,
+                "source_06": 4.121524899586816,
+                "source_07": 35.00056452618813
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.9470023223682508e-07,
+              "predicted_counts_by_band": [
+                238128.29353937658,
+                34013.26172380132,
+                4801.363881948317,
+                840.1814416411576
+              ]
+            }
+          }
+        }
+      },
+      "contrasts": {
+        "calibrated": {
+          "full": {
+            "nside512": -23.377405851279036,
+            "nside1024": -25.689518693485297,
+            "absolute_drift": 2.312112842206261,
+            "relative_drift": 0.0900021860974997,
+            "same_sign": true,
+            "passes": true
+          },
+          "retained": {
+            "nside512": -124.37543739517423,
+            "nside1024": -128.63607271731598,
+            "absolute_drift": 4.260635322141752,
+            "relative_drift": 0.033121621580477704,
+            "same_sign": true,
+            "passes": true
+          }
+        }
+      },
+      "component_convergence": {
+        "calibrated_base": {
+          "hadronic_hi": {
+            "relative_l1": 0.009210577211413457,
+            "relative_band_totals": [
+              -0.000351708801862928,
+              -0.0003496218261212042,
+              -0.0003494609584906522,
+              -0.0003482766292110683
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.011331124627165196,
+            "relative_band_totals": [
+              8.322961142759792e-05,
+              8.418445265276844e-05,
+              8.625390826039862e-05,
+              8.58550933906778e-05
+            ],
+            "passes": true
+          }
+        },
+        "calibrated_radial": {
+          "hadronic_hi": {
+            "relative_l1": 0.010342236071316294,
+            "relative_band_totals": [
+              -0.0004946780787852134,
+              -0.0005699247029353655,
+              -0.0006818926673103632,
+              -0.000812342297488918
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.011520682507452404,
+            "relative_band_totals": [
+              4.028853897489092e-05,
+              1.9085833634771657e-05,
+              -1.049697797706581e-05,
+              -4.6289744124732465e-05
+            ],
+            "passes": true
+          }
+        }
+      }
+    },
+    "PSF2": {
+      "fits": {
+        "calibrated_base": {
+          "512": {
+            "full": {
+              "selected_photons": 230641,
+              "deviance": 58276.72902257082,
+              "scales": {
+                "hadronic_hi": 2.62033221078088,
+                "hadronic_h2": 0.5029193462551875,
+                "inverse_compton": 1.0778249046088575,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.8979992515171379,
+                "bipolar_basis": 2.1200341366825755,
+                "catalog_point_remainder": 1.1555872678774806,
+                "catalog_extended": 0.40678124164541335,
+                "source_00_hard": 0.4495495581761675,
+                "source_00_soft": 0.5065321079925328,
+                "source_01_hard": 0.816671466779132,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.36978719662958104,
+                "source_02_soft": 0.5881680528807445,
+                "source_03_hard": 0.5152701240716949,
+                "source_03_soft": 0.04844796901754152,
+                "source_04": 1.0852922859280052,
+                "source_05": 0.1935700806841267,
+                "source_06": 1.1156809899454903,
+                "source_07": 1.2077453959138031
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.4168825928372613e-07,
+              "predicted_counts_by_band": [
+                195417.7731918989,
+                29819.73519920873,
+                4657.39573004593,
+                746.0946044123476
+              ],
+              "windowed_count_power": [
+                [
+                  3302395930.1765537,
+                  7952970401.553212,
+                  12021578126.471329,
+                  7909289922.158045,
+                  4234020316.403164,
+                  54648704.60824671
+                ],
+                [
+                  71773290.01184733,
+                  169908195.33191928,
+                  256127049.10528556,
+                  161680477.37985486,
+                  62705102.539075874,
+                  799010.6482159676
+                ],
+                [
+                  1579671.2925307848,
+                  3682605.7431131904,
+                  5700622.136890475,
+                  3795640.336395789,
+                  1188520.203370869,
+                  16116.105274697715
+                ],
+                [
+                  38046.15366664489,
+                  86859.32393649167,
+                  143644.6834244156,
+                  114801.53248327425,
+                  56136.63037202767,
+                  1025.4568789929515
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 209077,
+              "deviance": 53856.60412211864,
+              "scales": {
+                "hadronic_hi": 2.560936901914939,
+                "hadronic_h2": 0.4738266266784903,
+                "inverse_compton": 1.2175407557884912,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.9041436180411145,
+                "bipolar_basis": 1.9858317393705591,
+                "catalog_point_remainder": 1.2247162401969804,
+                "catalog_extended": 0.8663191216274055,
+                "source_00_hard": 4.275754872532436,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 2.0266991764154465,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 4.2450508809653025,
+                "source_05": 42.27796111373866,
+                "source_06": 0.8355703582137277,
+                "source_07": 134.1420092024242
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.7321944153193884e-12,
+              "predicted_counts_by_band": [
+                292641.60017914727,
+                34804.62619725639,
+                5069.769172534632,
+                828.9824414170157
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 230641,
+              "deviance": 58321.8528072711,
+              "scales": {
+                "hadronic_hi": 2.627397179561261,
+                "hadronic_h2": 0.49880086293504783,
+                "inverse_compton": 1.0825984530133659,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.8794317282656104,
+                "bipolar_basis": 2.1164960858763804,
+                "catalog_point_remainder": 1.159332781698089,
+                "catalog_extended": 0.40691108675811466,
+                "source_00_hard": 0.4482713505833081,
+                "source_00_soft": 0.506735870762978,
+                "source_01_hard": 0.8171868346189838,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.37594480063389096,
+                "source_02_soft": 0.581041364309161,
+                "source_03_hard": 0.517893914813876,
+                "source_03_soft": 0.045004830315692496,
+                "source_04": 1.0873417143120476,
+                "source_05": 0.19522262485672148,
+                "source_06": 1.1220377668152155,
+                "source_07": 1.2035042632407824
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 8.926148516266006e-08,
+              "predicted_counts_by_band": [
+                195433.92425001587,
+                29808.62559238082,
+                4653.249129979746,
+                745.1924264831864
+              ],
+              "windowed_count_power": [
+                [
+                  3297877456.809852,
+                  7942624384.259556,
+                  11999296641.897165,
+                  7932397901.071143,
+                  4262249369.1180367,
+                  54302696.349627234
+                ],
+                [
+                  71643652.16980228,
+                  169615907.8512045,
+                  255553592.98692456,
+                  162131726.50338346,
+                  63458716.661460176,
+                  800540.2196251365
+                ],
+                [
+                  1576206.1113289152,
+                  3675354.2861777884,
+                  5688090.052211975,
+                  3806256.259363693,
+                  1208954.9861226133,
+                  16419.92684834794
+                ],
+                [
+                  37952.68702640658,
+                  86691.89648654472,
+                  143401.53021117437,
+                  115133.02352693767,
+                  56679.01419228674,
+                  1033.295559653362
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.5591745554307778
+            },
+            "retained": {
+              "selected_photons": 209077,
+              "deviance": 53904.0649683727,
+              "scales": {
+                "hadronic_hi": 2.5682483074897853,
+                "hadronic_h2": 0.46987139228537994,
+                "inverse_compton": 1.2231874476364568,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.8850131726090829,
+                "bipolar_basis": 1.9824530708908328,
+                "catalog_point_remainder": 1.226167594932698,
+                "catalog_extended": 0.8658401221532276,
+                "source_00_hard": 4.069682469430338,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.9613247423688667,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 4.187754462699025,
+                "source_05": 46.02911384705016,
+                "source_06": 0.23361013475552786,
+                "source_07": 133.72651255805815
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.6378179881288086e-07,
+              "predicted_counts_by_band": [
+                292253.219845648,
+                34820.44864323341,
+                5079.988568634051,
+                830.1892321489274
+              ]
+            }
+          }
+        },
+        "calibrated_radial": {
+          "512": {
+            "full": {
+              "selected_photons": 230641,
+              "deviance": 58361.72277567898,
+              "scales": {
+                "hadronic_hi": 2.3866445260403264,
+                "hadronic_h2": 0.29519962916520665,
+                "inverse_compton": 0.7553516772200529,
+                "bremsstrahlung": 1.7833688403215584,
+                "isotropic": 1.406660567787926,
+                "bipolar_basis": 2.1599040362870077,
+                "catalog_point_remainder": 1.1548346677930752,
+                "catalog_extended": 0.41751222150755224,
+                "source_00_hard": 0.4464889703818532,
+                "source_00_soft": 0.5105852659330673,
+                "source_01_hard": 0.8176686472117429,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.4926268238997917,
+                "source_02_soft": 0.4543046123996406,
+                "source_03_hard": 0.48936229951028304,
+                "source_03_soft": 0.09993117074861116,
+                "source_04": 1.0881259216009296,
+                "source_05": 0.1956803705258836,
+                "source_06": 1.1397940642981899,
+                "source_07": 1.2245065215375928
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.2228609573247864e-07,
+              "predicted_counts_by_band": [
+                194888.61553347448,
+                30033.07085294513,
+                4897.0650035353465,
+                822.2366809548763
+              ],
+              "windowed_count_power": [
+                [
+                  3459011322.3834014,
+                  8325113311.836188,
+                  12614125741.841251,
+                  8148418517.692305,
+                  4243814512.531874,
+                  55133906.431538604
+                ],
+                [
+                  81545781.9585953,
+                  191580340.74050912,
+                  289124114.5619392,
+                  180654503.5831515,
+                  65405375.42508008,
+                  808538.6269760191
+                ],
+                [
+                  2143007.568473921,
+                  4928336.0943049025,
+                  7633704.789639149,
+                  5035767.0961952815,
+                  1415518.9921726421,
+                  16521.762883447005
+                ],
+                [
+                  62257.26695618216,
+                  139698.20548246568,
+                  226144.69098753575,
+                  170390.76893330258,
+                  67673.9049128247,
+                  1060.256395845072
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 209077,
+              "deviance": 53835.965871556145,
+              "scales": {
+                "hadronic_hi": 2.3190042533598465,
+                "hadronic_h2": 0.2729637087688689,
+                "inverse_compton": 0.9213108507562814,
+                "bremsstrahlung": 1.804449213582811,
+                "isotropic": 1.4053006068983176,
+                "bipolar_basis": 2.017821076733112,
+                "catalog_point_remainder": 1.2105207950315404,
+                "catalog_extended": 0.8727416433020565,
+                "source_00_hard": 6.15713034876623,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 2.4832356420267714,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 3.997670260163246,
+                "source_05": 47.24968639645696,
+                "source_06": 1.3751007680751528,
+                "source_07": 169.48454525986787
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 3.740991698830346e-13,
+              "predicted_counts_by_band": [
+                318094.0291171831,
+                36109.2239941271,
+                5317.638336640786,
+                901.662822162872
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 230641,
+              "deviance": 58397.25515828167,
+              "scales": {
+                "hadronic_hi": 2.3912407186872664,
+                "hadronic_h2": 0.2904896847499633,
+                "inverse_compton": 0.7595515825165724,
+                "bremsstrahlung": 1.8094602183305835,
+                "isotropic": 1.3898970145141276,
+                "bipolar_basis": 2.155919031671735,
+                "catalog_point_remainder": 1.1576192519135475,
+                "catalog_extended": 0.417799786016729,
+                "source_00_hard": 0.4448106839817726,
+                "source_00_soft": 0.5112063268108896,
+                "source_01_hard": 0.8181251138679864,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.49774836649392123,
+                "source_02_soft": 0.44783612272179185,
+                "source_03_hard": 0.492514838815194,
+                "source_03_soft": 0.09552020249715609,
+                "source_04": 1.0896723205250096,
+                "source_05": 0.19724160466148605,
+                "source_06": 1.1435848645958542,
+                "source_07": 1.2205535236904823
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.6136803474990015e-13,
+              "predicted_counts_by_band": [
+                194923.12109641155,
+                30007.746149863946,
+                4889.422996082291,
+                820.709757632128
+              ],
+              "windowed_count_power": [
+                [
+                  3453659648.3438573,
+                  8313628481.478864,
+                  12593193986.69853,
+                  8177348879.317627,
+                  4267819957.1267514,
+                  54853245.26696979
+                ],
+                [
+                  81257467.1224734,
+                  190932024.97508824,
+                  288047838.4852571,
+                  181043642.21194676,
+                  66154393.68338511,
+                  818092.8260159582
+                ],
+                [
+                  2133023.853094238,
+                  4906514.76621764,
+                  7599679.268234803,
+                  5042572.682460221,
+                  1441848.2081452725,
+                  17252.26622971365
+                ],
+                [
+                  61946.29715161711,
+                  139058.13961503288,
+                  225224.18320454372,
+                  170686.5250823176,
+                  68511.87710095137,
+                  1088.0737942858045
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.5310717365994344
+            },
+            "retained": {
+              "selected_photons": 209077,
+              "deviance": 53872.890407147184,
+              "scales": {
+                "hadronic_hi": 2.3235597303166164,
+                "hadronic_h2": 0.2684205989824102,
+                "inverse_compton": 0.9265032959212296,
+                "bremsstrahlung": 1.8327168525699853,
+                "isotropic": 1.3881351357729694,
+                "bipolar_basis": 2.014138822860949,
+                "catalog_point_remainder": 1.2107228412306716,
+                "catalog_extended": 0.8724448167247741,
+                "source_00_hard": 5.800324690205216,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 2.426546255190159,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 3.7810188333634462,
+                "source_05": 50.24972262171575,
+                "source_06": 0.6924033282001341,
+                "source_07": 168.11717703911822
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 6.508389747278409e-14,
+              "predicted_counts_by_band": [
+                316684.9430461468,
+                36039.822134984,
+                5320.049690824426,
+                901.7725009906355
+              ]
+            }
+          }
+        }
+      },
+      "contrasts": {
+        "calibrated": {
+          "full": {
+            "nside512": 84.99375310815958,
+            "nside1024": 75.40235101056896,
+            "absolute_drift": 9.591402097590617,
+            "relative_drift": 0.12720295811792676,
+            "same_sign": true,
+            "passes": false
+          },
+          "retained": {
+            "nside512": -20.63825056249334,
+            "nside1024": -31.17456122551812,
+            "absolute_drift": 10.536310663024778,
+            "relative_drift": 0.3379778334907315,
+            "same_sign": true,
+            "passes": false
+          }
+        }
+      },
+      "component_convergence": {
+        "calibrated_base": {
+          "hadronic_hi": {
+            "relative_l1": 0.009920897705693002,
+            "relative_band_totals": [
+              -0.0003483568068528497,
+              -0.0003488243227288605,
+              -0.0003488486447039413,
+              -0.0003489625958198612
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.012213072668323352,
+            "relative_band_totals": [
+              7.895796473988373e-05,
+              7.742579815485938e-05,
+              7.900789587787073e-05,
+              8.048569737215017e-05
+            ],
+            "passes": true
+          }
+        },
+        "calibrated_radial": {
+          "hadronic_hi": {
+            "relative_l1": 0.011105816118826453,
+            "relative_band_totals": [
+              -0.0004886089785389063,
+              -0.000568547683012236,
+              -0.0006794492172806978,
+              -0.000811026262884293
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.012399702263139986,
+            "relative_band_totals": [
+              3.7352283489903194e-05,
+              1.4558044406594103e-05,
+              -1.3799930279917352e-05,
+              -4.747046256900361e-05
+            ],
+            "passes": true
+          }
+        }
+      }
+    },
+    "PSF3": {
+      "fits": {
+        "calibrated_base": {
+          "512": {
+            "full": {
+              "selected_photons": 233201,
+              "deviance": 57770.43967650953,
+              "scales": {
+                "hadronic_hi": 2.6173641983570954,
+                "hadronic_h2": 0.506623055404684,
+                "inverse_compton": 1.2160631733717278,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.9696656258116266,
+                "bipolar_basis": 2.0490402014023226,
+                "catalog_point_remainder": 1.1514077288422198,
+                "catalog_extended": 0.4136650908297919,
+                "source_00_hard": 0.272732389674225,
+                "source_00_soft": 0.7403369036172808,
+                "source_01_hard": 0.780311607848657,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.2059312896875228,
+                "source_02_soft": 0.9884262687004329,
+                "source_03_hard": 0.45773583702466925,
+                "source_03_soft": 0.0,
+                "source_04": 0.9789205038652479,
+                "source_05": 0.12948306384025463,
+                "source_06": 1.0868018667400008,
+                "source_07": 1.2403829008656855
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 4.96055903494592e-13,
+              "predicted_counts_by_band": [
+                198291.95194204268,
+                29734.606928256213,
+                4484.057943074411,
+                690.3831866239373
+              ],
+              "windowed_count_power": [
+                [
+                  3359512624.9334555,
+                  8092171777.341258,
+                  12230775891.125515,
+                  8238583657.807906,
+                  4871196473.853197,
+                  73734361.26013628
+                ],
+                [
+                  70711279.56004138,
+                  167238299.0166631,
+                  251131863.357008,
+                  158056363.50823355,
+                  62512072.96988034,
+                  881577.8380017284
+                ],
+                [
+                  1465379.319245034,
+                  3410555.2569471514,
+                  5240841.824566933,
+                  3476689.665072423,
+                  1073475.4123856924,
+                  14797.503992158337
+                ],
+                [
+                  33255.733612784024,
+                  76107.99055338002,
+                  125100.78390033351,
+                  101486.84234888955,
+                  49366.38267768748,
+                  871.9182118360037
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 211132,
+              "deviance": 53306.75278039943,
+              "scales": {
+                "hadronic_hi": 2.54278286862911,
+                "hadronic_h2": 0.48007539615333755,
+                "inverse_compton": 1.3917238948398019,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.9458907092131629,
+                "bipolar_basis": 1.8926461089670372,
+                "catalog_point_remainder": 1.2295752401860944,
+                "catalog_extended": 0.8355079874917982,
+                "source_00_hard": 1.0458874628130816,
+                "source_00_soft": 0.0,
+                "source_01_hard": 133.9269946778363,
+                "source_01_soft": 0.0,
+                "source_02_hard": 3.121639401017696,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 5.160857467233891,
+                "source_05": 0.0,
+                "source_06": 55.17681661769439,
+                "source_07": 2530.6809325655536
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                false,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true
+              ],
+              "projected_gradient": 3.357447388252583e-13,
+              "predicted_counts_by_band": [
+                1828223.8187528667,
+                80928.21659867957,
+                4897.8870389753,
+                736.304687769695
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 233201,
+              "deviance": 57837.18047022723,
+              "scales": {
+                "hadronic_hi": 2.6227757512836423,
+                "hadronic_h2": 0.5028553198677784,
+                "inverse_compton": 1.2228290273037374,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.9538477177298089,
+                "bipolar_basis": 2.042716847325275,
+                "catalog_point_remainder": 1.1551555995043101,
+                "catalog_extended": 0.41363052168427883,
+                "source_00_hard": 0.2727845498286266,
+                "source_00_soft": 0.7388876291648159,
+                "source_01_hard": 0.7809026106403033,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.21245702765208568,
+                "source_02_soft": 0.9810628963685224,
+                "source_03_hard": 0.45851299611053054,
+                "source_03_soft": 0.0,
+                "source_04": 0.9807916509269418,
+                "source_05": 0.13097379046589666,
+                "source_06": 1.09318836845988,
+                "source_07": 1.2369342307966005
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 8.358587605779796e-08,
+              "predicted_counts_by_band": [
+                198306.8419747417,
+                29724.770223469997,
+                4479.966017288121,
+                689.422708239304
+              ],
+              "windowed_count_power": [
+                [
+                  3355467582.177574,
+                  8082334895.926233,
+                  12208312841.384573,
+                  8263601465.819181,
+                  4902348762.740092,
+                  73311870.77643524
+                ],
+                [
+                  70595655.57559918,
+                  166967952.72169334,
+                  250587709.8543525,
+                  158519636.34924972,
+                  63293152.96574541,
+                  884832.413783016
+                ],
+                [
+                  1462308.454417934,
+                  3404076.8115139348,
+                  5229566.675201663,
+                  3486321.851728415,
+                  1090892.5653339573,
+                  14939.298060986923
+                ],
+                [
+                  33172.185718533285,
+                  75960.62613624315,
+                  124884.43841607687,
+                  101755.75560174875,
+                  49790.380941544005,
+                  876.5118980435544
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.6074056448672929
+            },
+            "retained": {
+              "selected_photons": 211132,
+              "deviance": 53378.04757004164,
+              "scales": {
+                "hadronic_hi": 2.548467807832423,
+                "hadronic_h2": 0.4764504035246497,
+                "inverse_compton": 1.399237382982063,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.92951343965891,
+                "bipolar_basis": 1.8865168543832742,
+                "catalog_point_remainder": 1.2312119849218124,
+                "catalog_extended": 0.834815874901324,
+                "source_00_hard": 1.8304121201461914,
+                "source_00_soft": 0.0,
+                "source_01_hard": 138.4621078352604,
+                "source_01_soft": 0.0,
+                "source_02_hard": 2.9169543691522573,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 4.912713511579937,
+                "source_05": 0.0,
+                "source_06": 52.40707226029908,
+                "source_07": 2521.934815392671
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                false,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true
+              ],
+              "projected_gradient": 1.4266507690402083e-12,
+              "predicted_counts_by_band": [
+                1824590.0481866691,
+                80836.36230021204,
+                4894.826984803451,
+                735.2152778384051
+              ]
+            }
+          }
+        },
+        "calibrated_radial": {
+          "512": {
+            "full": {
+              "selected_photons": 233201,
+              "deviance": 57802.44516716557,
+              "scales": {
+                "hadronic_hi": 2.362504674771911,
+                "hadronic_h2": 0.29271011850767564,
+                "inverse_compton": 0.8928569649063123,
+                "bremsstrahlung": 1.989785527590272,
+                "isotropic": 1.5110101465449604,
+                "bipolar_basis": 2.1081016557540293,
+                "catalog_point_remainder": 1.149897380468794,
+                "catalog_extended": 0.42347162736222954,
+                "source_00_hard": 0.27456754326435423,
+                "source_00_soft": 0.7379601420834234,
+                "source_01_hard": 0.7813940104444893,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.3007726847428151,
+                "source_02_soft": 0.8841079624627626,
+                "source_03_hard": 0.4596427430973903,
+                "source_03_soft": 0.0,
+                "source_04": 0.9824810214868022,
+                "source_05": 0.13203897510656648,
+                "source_06": 1.1027222514394133,
+                "source_07": 1.2529564230042347
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.161808185215753e-07,
+              "predicted_counts_by_band": [
+                197918.32183957798,
+                29826.172360226254,
+                4696.884550530485,
+                759.6199935570794
+              ],
+              "windowed_count_power": [
+                [
+                  3519690232.2469254,
+                  8472795962.6982,
+                  12839251454.476278,
+                  8472252741.22399,
+                  4862010419.950623,
+                  73957882.73886216
+                ],
+                [
+                  79502537.73188049,
+                  186447910.00135443,
+                  280073998.7317163,
+                  174512144.9629574,
+                  64736852.86133053,
+                  890142.6754176645
+                ],
+                [
+                  1950989.2404118255,
+                  4474903.345670534,
+                  6878934.296770593,
+                  4523826.795692769,
+                  1260365.6472730248,
+                  15232.401074944191
+                ],
+                [
+                  53077.22908439809,
+                  119168.80027016705,
+                  191868.62810389735,
+                  146521.2199377112,
+                  58578.019959883364,
+                  902.061736946417
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 211132,
+              "deviance": 53238.82563318923,
+              "scales": {
+                "hadronic_hi": 2.3030520903787,
+                "hadronic_h2": 0.2791578434180122,
+                "inverse_compton": 1.093635829101142,
+                "bremsstrahlung": 1.8069894161206508,
+                "isotropic": 1.452875613524399,
+                "bipolar_basis": 1.9404879072730463,
+                "catalog_point_remainder": 1.2158338885144997,
+                "catalog_extended": 0.8365268691377812,
+                "source_00_hard": 0.0,
+                "source_00_soft": 0.0,
+                "source_01_hard": 137.60924748100499,
+                "source_01_soft": 0.0,
+                "source_02_hard": 4.07670091214366,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 3.733477125596426,
+                "source_05": 0.0,
+                "source_06": 57.3597999320648,
+                "source_07": 3054.606665875024
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                true,
+                false,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true
+              ],
+              "projected_gradient": 1.588469998087174e-07,
+              "predicted_counts_by_band": [
+                2153208.638234768,
+                91058.62791516293,
+                5147.873517167648,
+                802.8726890605124
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 233201,
+              "deviance": 57862.84630895054,
+              "scales": {
+                "hadronic_hi": 2.3641321996346614,
+                "hadronic_h2": 0.2881452667891906,
+                "inverse_compton": 0.8999503948177413,
+                "bremsstrahlung": 2.024487887303919,
+                "isotropic": 1.4985786660656455,
+                "bipolar_basis": 2.100949220835705,
+                "catalog_point_remainder": 1.1527084728280752,
+                "catalog_extended": 0.42361377477708495,
+                "source_00_hard": 0.2742978311926007,
+                "source_00_soft": 0.7368567429194854,
+                "source_01_hard": 0.7819234594571941,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.30600453639695935,
+                "source_02_soft": 0.8776700783999657,
+                "source_03_hard": 0.4604339511666533,
+                "source_03_soft": 0.0,
+                "source_04": 0.9838877089205954,
+                "source_05": 0.13344497188590956,
+                "source_06": 1.1063145005285162,
+                "source_07": 1.2497296398021922
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.3913180480331147e-07,
+              "predicted_counts_by_band": [
+                197957.31375650057,
+                29797.390410786782,
+                4688.385936278429,
+                757.9024190084062
+              ],
+              "windowed_count_power": [
+                [
+                  3514703669.898089,
+                  8461557875.777584,
+                  12818212816.099213,
+                  8503641499.012314,
+                  4887978467.520075,
+                  73673526.84811187
+                ],
+                [
+                  79189473.11441587,
+                  185728334.60709772,
+                  278888840.8330977,
+                  174829076.62340534,
+                  65496549.0005226,
+                  902534.7553645632
+                ],
+                [
+                  1940416.2590745632,
+                  4451526.489330149,
+                  6842802.556648676,
+                  4526944.362575466,
+                  1281493.526097606,
+                  15680.259624429254
+                ],
+                [
+                  52759.64500593921,
+                  118510.6249749072,
+                  190925.1902012663,
+                  146675.44304413183,
+                  59212.6689654743,
+                  921.8891421352934
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.5702616320844496
+            },
+            "retained": {
+              "selected_photons": 211132,
+              "deviance": 53303.1691538726,
+              "scales": {
+                "hadronic_hi": 2.3044131145389635,
+                "hadronic_h2": 0.2746176003232712,
+                "inverse_compton": 1.1015752455264503,
+                "bremsstrahlung": 1.8466627852088406,
+                "isotropic": 1.4403661782844008,
+                "bipolar_basis": 1.9337146298748948,
+                "catalog_point_remainder": 1.2163564955749495,
+                "catalog_extended": 0.8361615809587016,
+                "source_00_hard": 0.0,
+                "source_00_soft": 0.0,
+                "source_01_hard": 141.50720790065975,
+                "source_01_soft": 0.0,
+                "source_02_hard": 3.8984898663382914,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 2.91142071312293,
+                "source_05": 0.0,
+                "source_06": 54.06975181057011,
+                "source_07": 3032.136771183636
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                true,
+                false,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true
+              ],
+              "projected_gradient": 1.749511138752573e-13,
+              "predicted_counts_by_band": [
+                2139028.862032936,
+                90503.9199253519,
+                5134.435348998999,
+                800.9597014451324
+              ]
+            }
+          }
+        }
+      },
+      "contrasts": {
+        "calibrated": {
+          "full": {
+            "nside512": 32.00549065603991,
+            "nside1024": 25.665838723311026,
+            "absolute_drift": 6.339651932728884,
+            "relative_drift": 0.2470073937997159,
+            "same_sign": true,
+            "passes": false
+          },
+          "retained": {
+            "nside512": -67.92714721019729,
+            "nside1024": -74.87841616904188,
+            "absolute_drift": 6.951268958844594,
+            "relative_drift": 0.09283408109423343,
+            "same_sign": true,
+            "passes": true
+          }
+        }
+      },
+      "component_convergence": {
+        "calibrated_base": {
+          "hadronic_hi": {
+            "relative_l1": 0.010356089576129247,
+            "relative_band_totals": [
+              -0.0003453757111550048,
+              -0.00034478545042029016,
+              -0.00034657398392008086,
+              -0.00034812024637085703
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.012811877731876697,
+            "relative_band_totals": [
+              7.546911940328032e-05,
+              7.611548222570709e-05,
+              7.790113187989345e-05,
+              7.94065429049266e-05
+            ],
+            "passes": true
+          }
+        },
+        "calibrated_radial": {
+          "hadronic_hi": {
+            "relative_l1": 0.01156357060479272,
+            "relative_band_totals": [
+              -0.0004835049932518223,
+              -0.0005598767237964984,
+              -0.0006730776561640907,
+              -0.0008063677553931483
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.01299188871040503,
+            "relative_band_totals": [
+              3.4656120942275985e-05,
+              1.3880230440857705e-05,
+              -1.430371458115825e-05,
+              -4.746552843184203e-05
+            ],
+            "passes": true
+          }
+        }
+      }
+    },
+    "CLEAN": {
+      "fits": {
+        "calibrated_base": {
+          "512": {
+            "full": {
+              "selected_photons": 923768,
+              "deviance": 84348.1778727557,
+              "scales": {
+                "hadronic_hi": 2.6455365791598315,
+                "hadronic_h2": 0.4930032088772816,
+                "inverse_compton": 1.1971450037619165,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.7221487006727861,
+                "bipolar_basis": 2.0496211016047683,
+                "catalog_point_remainder": 1.1720125027391801,
+                "catalog_extended": 0.36362489750942645,
+                "source_00_hard": 0.43455690102871464,
+                "source_00_soft": 0.5343299216515615,
+                "source_01_hard": 0.38126885307200875,
+                "source_01_soft": 0.6044394731576491,
+                "source_02_hard": 0.5085930682924643,
+                "source_02_soft": 0.5490103593892594,
+                "source_03_hard": 0.3857866998230347,
+                "source_03_soft": 0.1811973150336751,
+                "source_04": 1.0376995413080394,
+                "source_05": 0.16015742226754023,
+                "source_06": 1.1088813240923518,
+                "source_07": 1.3482730125166922
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.6023278911436253e-13,
+              "predicted_counts_by_band": [
+                789770.2350697007,
+                114746.93787761909,
+                16728.516099867007,
+                2522.3109527617567
+              ],
+              "windowed_count_power": [
+                [
+                  54948659364.788216,
+                  130142322015.99042,
+                  190020057439.68414,
+                  117263669371.59013,
+                  56316674977.06068,
+                  700487516.1412451
+                ],
+                [
+                  1092999960.860485,
+                  2555236161.536413,
+                  3768322390.5311,
+                  2310612039.48929,
+                  815445238.985762,
+                  8927765.872392364
+                ],
+                [
+                  21482997.14643556,
+                  49327110.855764486,
+                  74414698.12186171,
+                  47912977.125546776,
+                  13564509.900969336,
+                  147913.87803482672
+                ],
+                [
+                  474875.5626021738,
+                  1065853.1960089942,
+                  1705981.4041099108,
+                  1284027.6955009077,
+                  552466.2346107754,
+                  8950.12902386512
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 839532,
+              "deviance": 74558.74524544617,
+              "scales": {
+                "hadronic_hi": 2.5691981978047442,
+                "hadronic_h2": 0.4612003390323062,
+                "inverse_compton": 1.3713648444654303,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.7199229595841597,
+                "bipolar_basis": 1.890206371096982,
+                "catalog_point_remainder": 1.2418126843360564,
+                "catalog_extended": 0.8944952954878591,
+                "source_00_hard": 1.7383895979174666,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.8913366136187326,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.13645651795498628,
+                "source_04": 1.387894259441977,
+                "source_05": 0.0,
+                "source_06": 2.72029327120119,
+                "source_07": 14.333118241589474
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true
+              ],
+              "projected_gradient": 8.297903967768697e-08,
+              "predicted_counts_by_band": [
+                840102.1325274731,
+                119113.48163112439,
+                17532.0674647289,
+                2742.9903162897467
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 923768,
+              "deviance": 84560.07110052559,
+              "scales": {
+                "hadronic_hi": 2.6512932952956723,
+                "hadronic_h2": 0.48916546835206415,
+                "inverse_compton": 1.2040601348783628,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.7045109267358856,
+                "bipolar_basis": 2.0434629442670427,
+                "catalog_point_remainder": 1.1760642310105132,
+                "catalog_extended": 0.36373166000623514,
+                "source_00_hard": 0.4321552716272034,
+                "source_00_soft": 0.5358150120466266,
+                "source_01_hard": 0.3900660565781982,
+                "source_01_soft": 0.5930868824452046,
+                "source_02_hard": 0.5142398345005185,
+                "source_02_soft": 0.5424414854898009,
+                "source_03_hard": 0.3894156153141471,
+                "source_03_soft": 0.17535373234051047,
+                "source_04": 1.0397025435923974,
+                "source_05": 0.16194679779353402,
+                "source_06": 1.114373785411813,
+                "source_07": 1.3436760518939546
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.661535594246084e-07,
+              "predicted_counts_by_band": [
+                789823.8677561614,
+                114707.9330749721,
+                16715.796810928325,
+                2520.409184979685
+              ],
+              "windowed_count_power": [
+                [
+                  54884416356.73641,
+                  129994475341.66283,
+                  189701528315.14548,
+                  117640069233.93248,
+                  56719732469.0627,
+                  695815216.3292718
+                ],
+                [
+                  1091196200.3707733,
+                  2551164224.2743034,
+                  3760357816.7457085,
+                  2317835317.339505,
+                  826280246.9012896,
+                  8934122.924957098
+                ],
+                [
+                  21436810.069237195,
+                  49233396.05525913,
+                  74256719.45666905,
+                  48063649.47673457,
+                  13833606.299586931,
+                  151140.14544969387
+                ],
+                [
+                  473628.9515724267,
+                  1063769.7212886964,
+                  1703164.6825314239,
+                  1288203.0934245056,
+                  559056.6857651104,
+                  9023.446343524183
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.9782045802377433
+            },
+            "retained": {
+              "selected_photons": 839532,
+              "deviance": 74781.72849098247,
+              "scales": {
+                "hadronic_hi": 2.574840272108787,
+                "hadronic_h2": 0.4575783976116962,
+                "inverse_compton": 1.3794357571660425,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.7023488793939452,
+                "bipolar_basis": 1.8842358569723494,
+                "catalog_point_remainder": 1.2437151104193565,
+                "catalog_extended": 0.8943115173614459,
+                "source_00_hard": 1.752146794696333,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.8785129559329028,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.07792869364545306,
+                "source_04": 1.3661726755510284,
+                "source_05": 0.0,
+                "source_06": 2.601034684636528,
+                "source_07": 14.26172353049236
+              },
+              "active": [
+                true,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true
+              ],
+              "projected_gradient": 1.2649016022394817e-07,
+              "predicted_counts_by_band": [
+                839831.762150745,
+                119062.73875496315,
+                17518.640762106348,
+                2740.780377650859
+              ]
+            }
+          }
+        },
+        "calibrated_radial": {
+          "512": {
+            "full": {
+              "selected_photons": 923768,
+              "deviance": 84488.41675840938,
+              "scales": {
+                "hadronic_hi": 2.4280700493505183,
+                "hadronic_h2": 0.2937052959571308,
+                "inverse_compton": 0.854789764310487,
+                "bremsstrahlung": 1.5837906220010298,
+                "isotropic": 1.2697133333659882,
+                "bipolar_basis": 2.1014788040954726,
+                "catalog_point_remainder": 1.169865649335689,
+                "catalog_extended": 0.3716063698326596,
+                "source_00_hard": 0.42581193472726714,
+                "source_00_soft": 0.5462037515702376,
+                "source_01_hard": 0.3908523602553188,
+                "source_01_soft": 0.5917084266183874,
+                "source_02_hard": 0.6581653653214753,
+                "source_02_soft": 0.39135215598964396,
+                "source_03_hard": 0.3516242979295717,
+                "source_03_soft": 0.24911794324946174,
+                "source_04": 1.0411328010588023,
+                "source_05": 0.1617781671696402,
+                "source_06": 1.1464296763136337,
+                "source_07": 1.3760745620581583
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 1.984408305914104e-07,
+              "predicted_counts_by_band": [
+                787376.2787313542,
+                115969.92012016004,
+                17651.808780291714,
+                2770.0492031803024
+              ],
+              "windowed_count_power": [
+                [
+                  57400727043.76993,
+                  136051509512.01039,
+                  199611157222.99106,
+                  121299241789.31822,
+                  56540591112.2087,
+                  706157066.3723463
+                ],
+                [
+                  1252006662.0730155,
+                  2909780964.57337,
+                  4308801171.078461,
+                  2619759377.101689,
+                  857173425.9213687,
+                  8978865.292022135
+                ],
+                [
+                  29541250.295091715,
+                  67107256.90023478,
+                  101808164.05322076,
+                  65282673.17701962,
+                  16602551.549533105,
+                  149747.74590390347
+                ],
+                [
+                  793901.0437930038,
+                  1757702.0310542532,
+                  2773850.2761708014,
+                  1992362.0759381966,
+                  690584.4745836721,
+                  9151.424692274371
+                ]
+              ]
+            },
+            "retained": {
+              "selected_photons": 839532,
+              "deviance": 74286.72917386964,
+              "scales": {
+                "hadronic_hi": 2.3483174361800936,
+                "hadronic_h2": 0.2712943463057918,
+                "inverse_compton": 1.0597286908988828,
+                "bremsstrahlung": 1.5629717067698246,
+                "isotropic": 1.2499456111956662,
+                "bipolar_basis": 1.9323432587549136,
+                "catalog_point_remainder": 1.2222803060673495,
+                "catalog_extended": 0.8919459087380316,
+                "source_00_hard": 1.8503132293375506,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 2.376809237286716,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.29545488967280725,
+                "source_04": 1.3943670418464007,
+                "source_05": 0.0,
+                "source_06": 4.011497471868912,
+                "source_07": 17.93097333290296
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true
+              ],
+              "projected_gradient": 6.68199578356338e-08,
+              "predicted_counts_by_band": [
+                848552.6926984276,
+                120519.88446063793,
+                18363.186268906044,
+                2966.0993602702247
+              ]
+            }
+          },
+          "1024": {
+            "full": {
+              "selected_photons": 923768,
+              "deviance": 84683.70872122093,
+              "scales": {
+                "hadronic_hi": 2.43081231769202,
+                "hadronic_h2": 0.2892594241761868,
+                "inverse_compton": 0.8620859294547207,
+                "bremsstrahlung": 1.611743771704914,
+                "isotropic": 1.2543619595817284,
+                "bipolar_basis": 2.094684148015541,
+                "catalog_point_remainder": 1.1728393751751331,
+                "catalog_extended": 0.3718774310201285,
+                "source_00_hard": 0.4231234478778458,
+                "source_00_soft": 0.5478806461129497,
+                "source_01_hard": 0.39939201853430695,
+                "source_01_soft": 0.5806347393938981,
+                "source_02_hard": 0.6634745395736525,
+                "source_02_soft": 0.38442258302989596,
+                "source_03_hard": 0.3560031761780072,
+                "source_03_soft": 0.24171970274967647,
+                "source_04": 1.0423239321174422,
+                "source_05": 0.16348018040932857,
+                "source_06": 1.1494013361246689,
+                "source_07": 1.371682401917106
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "projected_gradient": 7.153091611410162e-08,
+              "predicted_counts_by_band": [
+                787507.2631685189,
+                115870.53703784673,
+                17624.71454919288,
+                2765.4664717017386
+              ],
+              "windowed_count_power": [
+                [
+                  57326069208.44795,
+                  135888647295.27892,
+                  199315599558.74182,
+                  121777301642.38623,
+                  56898485041.74652,
+                  702069261.6083449
+                ],
+                [
+                  1247697602.6456854,
+                  2900053481.8972855,
+                  4292869153.516332,
+                  2626111718.7585735,
+                  868279376.7935683,
+                  9080429.72697189
+                ],
+                [
+                  29402128.568375282,
+                  66806774.61492293,
+                  101348668.41474672,
+                  65383494.88490596,
+                  16956099.33089283,
+                  157645.1800590768
+                ],
+                [
+                  789716.4389859573,
+                  1749341.272312931,
+                  2762218.672089177,
+                  1996088.3714870876,
+                  700989.0637003301,
+                  9427.790904258618
+                ]
+              ],
+              "max_abs_voxel_deviance_residual_change": 0.9366201194049797
+            },
+            "retained": {
+              "selected_photons": 839532,
+              "deviance": 74488.11424160979,
+              "scales": {
+                "hadronic_hi": 2.3507285423396675,
+                "hadronic_h2": 0.2670572073073825,
+                "inverse_compton": 1.068399710314316,
+                "bremsstrahlung": 1.5931160673101246,
+                "isotropic": 1.234559385729279,
+                "bipolar_basis": 1.9260189373567145,
+                "catalog_point_remainder": 1.222720015671331,
+                "catalog_extended": 0.892043829558481,
+                "source_00_hard": 1.8598990410381169,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 2.3649431798997083,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.2203025558681596,
+                "source_04": 1.3133151777513021,
+                "source_05": 0.0,
+                "source_06": 3.857336865933298,
+                "source_07": 17.804600459572317
+              },
+              "active": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true
+              ],
+              "projected_gradient": 1.0930962971757163e-07,
+              "predicted_counts_by_band": [
+                848075.4997035482,
+                120391.30433022315,
+                18334.757089053055,
+                2961.156041787416
+              ]
+            }
+          }
+        }
+      },
+      "contrasts": {
+        "calibrated": {
+          "full": {
+            "nside512": 140.23888565368543,
+            "nside1024": 123.63762069534278,
+            "absolute_drift": 16.601264958342654,
+            "relative_drift": 0.13427357195145373,
+            "same_sign": true,
+            "passes": false
+          },
+          "retained": {
+            "nside512": -272.0160715765378,
+            "nside1024": -293.6142493726802,
+            "absolute_drift": 21.59817779614241,
+            "relative_drift": 0.07355970577820344,
+            "same_sign": true,
+            "passes": true
+          }
+        }
+      },
+      "component_convergence": {
+        "calibrated_base": {
+          "hadronic_hi": {
+            "relative_l1": 0.009276395938317994,
+            "relative_band_totals": [
+              -0.00035495315353877607,
+              -0.0003521594986273285,
+              -0.0003524289226108085,
+              -0.0003517819658868123
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.011479403504395823,
+            "relative_band_totals": [
+              8.582559323536316e-05,
+              8.517394369709823e-05,
+              8.698424138571215e-05,
+              8.71347631557343e-05
+            ],
+            "passes": true
+          }
+        },
+        "calibrated_radial": {
+          "hadronic_hi": {
+            "relative_l1": 0.010412019635033758,
+            "relative_band_totals": [
+              -0.0004993603251918289,
+              -0.0005752284873907659,
+              -0.0006888343871590747,
+              -0.0008214842581090583
+            ],
+            "passes": true
+          },
+          "hadronic_h2": {
+            "relative_l1": 0.011679323949032247,
+            "relative_band_totals": [
+              4.287917376677963e-05,
+              1.9913478705688398e-05,
+              -9.790212083009184e-06,
+              -4.582486851826191e-05
+            ],
+            "passes": true
+          }
+        }
+      }
+    },
+    "PSF_joint": {
+      "fits": {
+        "calibrated_base": {
+          "512": {
+            "full": {
+              "deviance": 232287.13323064853,
+              "scales": {
+                "hadronic_hi": 2.590832185283783,
+                "hadronic_h2": 0.5070835367212919,
+                "inverse_compton": 1.1382127565661428,
+                "bremsstrahlung": 0.0,
+                "bipolar_basis": 2.0473573550659574,
+                "catalog_point_remainder": 1.178420221599142,
+                "catalog_extended": 0.3746035588357999,
+                "source_00_hard": 0.4082416537194226,
+                "source_00_soft": 0.56915248076667,
+                "source_01_hard": 0.3908776790610321,
+                "source_01_soft": 0.6021329386885428,
+                "source_02_hard": 0.5612178780076482,
+                "source_02_soft": 0.475916583168889,
+                "source_03_hard": 0.3406219759941881,
+                "source_03_soft": 0.27591999793606864,
+                "source_04": 1.02171737534446,
+                "source_05": 0.15902851575453214,
+                "source_06": 1.1079614076105675,
+                "source_07": 1.3311897416419747,
+                "isotropic_PSF0": 0.9353419738092456,
+                "isotropic_PSF1": 0.9097021933841369,
+                "isotropic_PSF2": 0.9185882541505573,
+                "isotropic_PSF3": 1.1579812390063895
+              },
+              "selected_photons": 946703
+            },
+            "retained": {
+              "deviance": 213985.7079005261,
+              "scales": {
+                "hadronic_hi": 2.5223068125270665,
+                "hadronic_h2": 0.4753336248766891,
+                "inverse_compton": 1.3040854004659985,
+                "bremsstrahlung": 0.0,
+                "bipolar_basis": 1.8957151942560513,
+                "catalog_point_remainder": 1.2487552146144898,
+                "catalog_extended": 0.9023737032164796,
+                "source_00_hard": 0.0,
+                "source_00_soft": 1.699528280465055,
+                "source_01_hard": 0.07499612197941292,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.0,
+                "source_02_soft": 1.5739839999766603,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.683408151365234,
+                "source_04": 0.6972681979083457,
+                "source_05": 0.6686928682859117,
+                "source_06": 1.4696805793554406,
+                "source_07": 4.574731893219098,
+                "isotropic_PSF0": 0.9096735535127286,
+                "isotropic_PSF1": 0.9003112237684877,
+                "isotropic_PSF2": 0.9225870753961942,
+                "isotropic_PSF3": 1.1436351604100654
+              },
+              "selected_photons": 860632
+            }
+          },
+          "1024": {
+            "full": {
+              "deviance": 232483.31531713327,
+              "scales": {
+                "hadronic_hi": 2.596355027947911,
+                "hadronic_h2": 0.503372913877433,
+                "inverse_compton": 1.1439517893489817,
+                "bremsstrahlung": 0.0,
+                "bipolar_basis": 2.0421677704515515,
+                "catalog_point_remainder": 1.1823706560614946,
+                "catalog_extended": 0.37468799040656753,
+                "source_00_hard": 0.40661660501702246,
+                "source_00_soft": 0.569790919303044,
+                "source_01_hard": 0.398718883648241,
+                "source_01_soft": 0.5920420292003696,
+                "source_02_hard": 0.5673064314144173,
+                "source_02_soft": 0.4689038979982608,
+                "source_03_hard": 0.3440985610633886,
+                "source_03_soft": 0.27033725313509976,
+                "source_04": 1.023809004984221,
+                "source_05": 0.16068253088086706,
+                "source_06": 1.1135383927317604,
+                "source_07": 1.3268681576707189,
+                "isotropic_PSF0": 0.9236775886885684,
+                "isotropic_PSF1": 0.8950963883378317,
+                "isotropic_PSF2": 0.9031621062788869,
+                "isotropic_PSF3": 1.1424468680334905
+              },
+              "selected_photons": 946703
+            },
+            "retained": {
+              "deviance": 214192.35030753515,
+              "scales": {
+                "hadronic_hi": 2.5277487775076506,
+                "hadronic_h2": 0.4718153629188492,
+                "inverse_compton": 1.3109621266348896,
+                "bremsstrahlung": 0.0,
+                "bipolar_basis": 1.890578753238665,
+                "catalog_point_remainder": 1.2506286163818374,
+                "catalog_extended": 0.9020306270583881,
+                "source_00_hard": 0.0,
+                "source_00_soft": 1.7014642962739313,
+                "source_01_hard": 0.09048446576966644,
+                "source_01_soft": 0.0,
+                "source_02_hard": 0.0,
+                "source_02_soft": 1.565064038961467,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.6577616980767087,
+                "source_04": 0.6980730900907551,
+                "source_05": 0.7211978161423743,
+                "source_06": 1.4313553898555489,
+                "source_07": 4.55921058069401,
+                "isotropic_PSF0": 0.8978762710078435,
+                "isotropic_PSF1": 0.8855233301287229,
+                "isotropic_PSF2": 0.9071563284739408,
+                "isotropic_PSF3": 1.1280684379922317
+              },
+              "selected_photons": 860632
+            }
+          }
+        },
+        "calibrated_radial": {
+          "512": {
+            "full": {
+              "deviance": 232334.76241827756,
+              "scales": {
+                "hadronic_hi": 2.381090958396997,
+                "hadronic_h2": 0.3014877795198332,
+                "inverse_compton": 0.8159805187569196,
+                "bremsstrahlung": 1.6503635720928032,
+                "bipolar_basis": 2.092819486143305,
+                "catalog_point_remainder": 1.1758387426548287,
+                "catalog_extended": 0.3829995059903863,
+                "source_00_hard": 0.4020962590569465,
+                "source_00_soft": 0.5772789591465605,
+                "source_01_hard": 0.4025796347938852,
+                "source_01_soft": 0.5872258161278913,
+                "source_02_hard": 0.7105422640610994,
+                "source_02_soft": 0.3163246222684028,
+                "source_03_hard": 0.3068302934970198,
+                "source_03_soft": 0.34247192719610636,
+                "source_04": 1.024771194731141,
+                "source_05": 0.16138746579676047,
+                "source_06": 1.1439493494270885,
+                "source_07": 1.357060208734256,
+                "isotropic_PSF0": 1.3035793942708382,
+                "isotropic_PSF1": 1.3716578215418036,
+                "isotropic_PSF2": 1.3884586381518866,
+                "isotropic_PSF3": 1.645827606238559
+              },
+              "selected_photons": 946703
+            },
+            "retained": {
+              "deviance": 213665.84424693586,
+              "scales": {
+                "hadronic_hi": 2.3038452683493866,
+                "hadronic_h2": 0.2772404967481433,
+                "inverse_compton": 1.0101412338552138,
+                "bremsstrahlung": 1.6815060043753647,
+                "bipolar_basis": 1.9335447052737653,
+                "catalog_point_remainder": 1.2293853348345078,
+                "catalog_extended": 0.9049725261713444,
+                "source_00_hard": 0.0,
+                "source_00_soft": 1.7140094034743067,
+                "source_01_hard": 0.08992963248977708,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.4779082982861536,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.7545126314202127,
+                "source_04": 0.6998400556992331,
+                "source_05": 0.8706004728982683,
+                "source_06": 1.9752574362295638,
+                "source_07": 5.363106032598198,
+                "isotropic_PSF0": 1.2696850614202104,
+                "isotropic_PSF1": 1.353102336299057,
+                "isotropic_PSF2": 1.3830597689672566,
+                "isotropic_PSF3": 1.6219760360362787
+              },
+              "selected_photons": 860632
+            }
+          },
+          "1024": {
+            "full": {
+              "deviance": 232512.7014541064,
+              "scales": {
+                "hadronic_hi": 2.3838377391007577,
+                "hadronic_h2": 0.29724126425841707,
+                "inverse_compton": 0.8219397561334415,
+                "bremsstrahlung": 1.6760912943705557,
+                "bipolar_basis": 2.086983941465269,
+                "catalog_point_remainder": 1.1787362489713855,
+                "catalog_extended": 0.38322508011178297,
+                "source_00_hard": 0.4001555289006026,
+                "source_00_soft": 0.5781804731363778,
+                "source_01_hard": 0.410158964876105,
+                "source_01_soft": 0.5774221830174106,
+                "source_02_hard": 0.7160077171355907,
+                "source_02_soft": 0.3093387081471739,
+                "source_03_hard": 0.3110458951771807,
+                "source_03_soft": 0.3353947135422144,
+                "source_04": 1.026119403445187,
+                "source_05": 0.16295931108507533,
+                "source_06": 1.1471070624038644,
+                "source_07": 1.3529519592193233,
+                "isotropic_PSF0": 1.2939494780274567,
+                "isotropic_PSF1": 1.3594034792027567,
+                "isotropic_PSF2": 1.375315986677273,
+                "isotropic_PSF3": 1.6327469331469058
+              },
+              "selected_photons": 946703
+            },
+            "retained": {
+              "deviance": 213848.10218548303,
+              "scales": {
+                "hadronic_hi": 2.3063873871324727,
+                "hadronic_h2": 0.2731935610661121,
+                "inverse_compton": 1.017277371319903,
+                "bremsstrahlung": 1.7087337014161448,
+                "bipolar_basis": 1.9280472963214852,
+                "catalog_point_remainder": 1.2298465977237796,
+                "catalog_extended": 0.9047921823550734,
+                "source_00_hard": 0.0,
+                "source_00_soft": 1.7158731192833405,
+                "source_01_hard": 0.10385728267762102,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.4700120154916063,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.7224574984299638,
+                "source_04": 0.6803574431009627,
+                "source_05": 0.9134375779000035,
+                "source_06": 1.9242560249479572,
+                "source_07": 5.336266793844429,
+                "isotropic_PSF0": 1.2599423051562424,
+                "isotropic_PSF1": 1.340612433988907,
+                "isotropic_PSF2": 1.3698403014032392,
+                "isotropic_PSF3": 1.6087995755928008
+              },
+              "selected_photons": 860632
+            }
+          }
+        }
+      },
+      "contrasts": {
+        "calibrated": {
+          "full": {
+            "nside512": 47.62918762903428,
+            "nside1024": 29.386136973131215,
+            "absolute_drift": 18.243050655903062,
+            "relative_drift": 0.620804656038435,
+            "same_sign": true,
+            "passes": false
+          },
+          "retained": {
+            "nside512": -319.8636535902333,
+            "nside1024": -344.2481220521149,
+            "absolute_drift": 24.384468461881625,
+            "relative_drift": 0.0708339912401617,
+            "same_sign": true,
+            "passes": true
+          }
+        }
+      }
+    }
+  },
+  "configuration": {
+    "design": "Frozen before production counts were fit",
+    "models": [
+      "released_base",
+      "released_radial",
+      "original_base",
+      "original_radial",
+      "calibrated_base",
+      "calibrated_radial"
+    ],
+    "comparisons": [
+      "SOURCE",
+      "PSF0",
+      "PSF1",
+      "PSF2",
+      "PSF3",
+      "PSF_joint",
+      "CLEAN"
+    ],
+    "molecular_nside": [
+      512,
+      1024
+    ],
+    "atomic_nside": [
+      128,
+      256
+    ],
+    "native_plane_half_width_deg": 26.0,
+    "molecular_finest_plane_half_width_deg": 8.0,
+    "atomic_finest_plane_half_width_deg": 10.0,
+    "car_deg": 0.25,
+    "subpixels_per_axis": 8,
+    "component_relative_l1_max": 0.02,
+    "component_band_total_fraction_max": 0.02,
+    "contrast_absolute_drift_max": 25.0,
+    "contrast_relative_drift_max": 0.1,
+    "contrast_gate": "Absolute and relative drift both pass, and sign is unchanged. Relative drift uses the final absolute contrast. Sign and scale refer to fixed count domains and nuisance freedom."
+  },
+  "scope": "Each single selection independently fits the data. Only the joint PSF fit sums disjoint observations. CLEAN and SOURCE overlap. Positive spectral-bracket mixtures and individual bright-source terms are applied in the production contrasts. Cross-epoch source and isotropic terms are profiled at the target."
+}

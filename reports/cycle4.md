@@ -25,6 +25,19 @@ The directly measured change associated with local nuclear recalibration is −2
 The frozen component gate requires each detector-space relative L1 difference and reconstructed energy-band change to be at most 2 per cent. The pair contrast must retain its sign and move by at most 25 deviance units and 10 per cent of the final absolute contrast. The adaptive comparison changes H I from NSIDE 128 to 256 within ten degrees of the plane and H₂ from 512 to 1024 within eight degrees. The intermediate shoulders extend to 25 degrees and are shared. Both levels use the same NSIDE 64 exterior. The CAR projection uses an equal-area 8 by 8 quadrature at 0.25 degrees. Angular powers, absolute count differences, fit amplitudes and the likelihood contrasts are distinct diagnostics.
 [Frozen configuration](../configs/cycle4/production.json) · [Radiation recipes](../results/cycle4/emission/) · [Reused molecular layers](../results/cycle4/foreground_reuse.json).
 
+The complete bank contains 24 checked hadronic projection recipes, covering both components at both angular levels for each of the six physical grids. All 96 component comparisons across the eight individual LAT selections and epochs meet both count criteria. For five-year SOURCE, the prediction L1 differences are 0.894–1.194 per cent. Across all selections the maximum is 1.326 per cent. Of 54 full- and retained-domain likelihood comparisons, 43 meet the frozen contrast criterion. Including the separate regional controls, 85 of 99 pass.
+
+| Five-year SOURCE pair | Full intermediate | Full finest | Full gate | Retained intermediate | Retained finest | Retained gate |
+|---|---:|---:|---|---:|---:|---|
+| Released | −3039.91 | −3054.61 | Pass | −2409.71 | −2429.38 | Pass |
+| Independently regenerated | +4944.98 | +4972.99 | Absolute drift 28.01 exceeds 25 | +3676.59 | +3697.55 | Pass |
+| Locally recalibrated | +27.30 | +8.95 | Relative drift 205 per cent exceeds 10 per cent | −387.37 | −410.79 | Pass |
+
+The finest calibrated SOURCE comparison is +484.43 with the Galactic Centre excluded. It gives +667.33 west, −1566.18 at central longitudes, +1064.49 east and +13.11 off the plane. Finest early and late full-region contrasts remain opposite at −18.12 and +18.58. The finest full PSF quartile contrasts are −74.03, −25.69, +75.40 and +25.67. Their joint comparison gives +29.39 full and −344.25 retained. CLEAN gives +123.64 full and −293.61 retained. The weak calibrated full-region contrast fails in the joint quartiles and CLEAN. Finest conventional epoch transfer costs 78.10 deviance units early to late and 54.91 late to early. The radial costs are 97.94 and 69.18.
+
+The quartiles partition the 946,703 SOURCE photons exactly, and CLEAN retains 923,768. Independently refolding the shared SOURCE IC, bremsstrahlung and catalog extended shapes reproduces the archived arrays. The sums of the four PSF-specific folded IC, bremsstrahlung and extended count arrays differ from FRONT+BACK by 0.060, 1.202 and 2.120 per cent in relative L1. The independently folded points differ by 1.079 per cent. The fold tool recovered the final large CLEAN catalog batch from its original Fermitools source map partitions and reproduced a completed reference batch voxel by voxel.
+[Production likelihoods and convergence](../results/cycle4/production/production_likelihood.json) · [Shared response check](../results/cycle4/shared_response/) · [CLEAN fold verification](../results/cycle4/observations/clean_joined_source_maps.json).
+
 The independently folded NSIDE 64 control gives −231.96 and −519.96 for the five-year full and source-retained contrasts. The Galactic Centre cut gives +169.25, and the west, central longitude and east sectors give +569.43, −1725.60 and +929.41. The off-plane contrast is +21.89. The full early and late contrasts are −137.31 and −104.04. The full-region penalty for transferring conventional amplitudes is 76.29 early-to-late and 53.65 late-to-early. The radial penalties are 98.45 and 69.54. Both transfers profile the named sources and isotropic amplitude in the target on its independent response.
 [Independent response and epoch control](../results/cycle4/source_epoch_control/production_likelihood.json).
 
@@ -41,6 +54,9 @@ The preserved Cycle 3 calibration uses AMS-02 proton, helium and B/C information
 Six DRAGON2 runs vary the softening scale for both transport prescriptions, train on two-thirds of the high-energy DAMPE bins and reserve every third ordered bin and all other measurements. The held-out proton median absolute discrepancies fall from 15.6 and 17.0 per cent to 4.8–6.3 per cent across the new grids, with four held-out points per case. Helium remains near or below 2.9 per cent in five held-out bins. The proton knee discrepancies remain 72.7–75.1 per cent and the helium knee differences span 19.0–20.4 per cent. External CALET proton comparisons are close to 6 per cent, while CREAM proton performance degrades in the refitted examples. The original local positron discrepancy of approximately 83 per cent remains. The six models test selected high-energy injection choices with fixed transport laws. They sample neither an inferred propagation posterior nor the full knee model space.
 [Nuclear data and checksums](../results/cycle4/nuclei/nuclear_validation.json) · [Six propagated models and held-out data](../results/cycle4/nuclei/nuclear_ensemble.json) · [High-energy radiation recipes](../results/cycle4/high_emission/).
 
+The local all-nuclei spectra also miss the independent LHAASO all-particle knee shape. Normalizing each curve at 1 PeV and using the same log-energy intervals, the published fitted shape steepens from −2.74 over 0.5–2 PeV to −3.10 over 5–10 PeV. The propagated models instead harden. The six injection scenarios predict a 28.7–31.0 per cent increase in mean logarithmic nuclear mass from 0.3 to 3 PeV where the published measurement reports an approximately 24 per cent decline. This comparison uses the published all-particle fitted shape and quoted composition trend.
+[Shape reproduction and comparison](../results/cycle4/nuclei/nuclear_knee_shape.json) · [LHAASO all-particle and composition measurement](https://doi.org/10.1103/PhysRevLett.132.131002).
+
 ## Graph identifiability
 
 The earlier known-class comparison gains 8.63 percentage points in balanced accuracy from combining graph and conventional template features, with a paired 95 per cent interval of 7.14–10.06 points. The earlier physical group holdout gave a −6.21 point difference for the joint gas graph relative to conventional features. Cycle 4 keeps the regenerated and recalibrated models in one provenance group. It compares ten physical cases in four complete model-level folds, with centroids and nuisance-projected feature geometry, matched angular smoothing and graph regularization strength checks.
@@ -50,7 +66,8 @@ The joint gas graph and ordinary matched features classify every sample in the r
 [Held-out geometry, accuracy, abstention and repeat-count intervals](../results/cycle4/graph_holdout/holdout_geometry.json).
 
 The noise-suppressed cross-epoch graph statistic is sensitive to coherent Galactic residual structure. The earlier empirical reference used independently simulated calibration and evaluation skies. Coherence can reflect any physical or instrumental error shared across epochs. Descriptive reference standard deviations retain their simulated-distribution meaning.
-[Independent-epoch graph evidence](../results/cycle3/cross_epoch_graphs/).
+At the finest resolution the conventional and radial gas-graph cross-powers in 3.16–10 GeV are 0.344 and 0.347. The angular graph gives 0.448 and 0.449. Agreement between the controls and transport pairs supports repeatable residual structure and leaves its cause unresolved.
+[Fine independent-epoch graph evidence](../results/cycle4/fine_cross_epoch/) · [Earlier independent-epoch graph evidence](../results/cycle3/cross_epoch_graphs/).
 
 ## Matched GeV and TeV comparisons
 
@@ -59,6 +76,9 @@ The newly binned all-longitude LAT archive gives 653,346 photons in the 70 degre
 
 The intermediate angular bank gives 0.252 and 0.225 in the inner WCDA geometry and 0.328 and 0.306 in the outer WCDA geometry. Its outer KM2A multipliers are 0.336 and 0.315, compared with 2.405 and 2.736 from KM2A. The intermediate and older fits therefore differ in the inferred GeV hadronic contribution while retaining a gap in every tested comparison.
 [Intermediate matched spectra and likelihoods](../results/cycle4/matched_intermediate_calibrated/).
+
+At the finest level the corresponding inner WCDA LAT multipliers are 0.252 and 0.224, compared with 2.024 and 1.688 in WCDA. The outer KM2A values are 0.338 and 0.317 in LAT versus 2.405 and 2.736 in KM2A. The gap persists with genuinely matched geography and remains sensitive to survey-specific source and foreground treatment.
+[Fine matched spectra and likelihoods](../results/cycle4/matched/).
 
 The six independent high-energy injection scenarios move the TeV profiles materially. Their inner WCDA hadronic multipliers span 1.38–1.43 and 1.02–1.05 for the conventional and radial families. The outer KM2A values span 2.21–2.30 and 2.34–2.44. The comparisons vary the WCDA lepton shape amplitude, the correlation of published systematic errors and the KM2A top-hat weighting over reconstructed energies. They preserve the p/He composition and use AAfrag with photon attenuation throughout. The earlier unresolved-source population exercise is archived and supplies an additional explicit scenario. The public survey products cannot identify common unresolved-source samples or recover complete cross-survey covariances.
 [Nuclear and energy-weighting scenarios](../results/cycle4/tev_ensemble/) · [Unresolved-population exercise](../results/cycle3/populations/).
@@ -77,4 +97,4 @@ Across four p/He channels, the legacy HERMES table divided by the sum of explici
 ## Publication and verification
 
 The MNRAS paper centers on controlled foreground dependence and uses the track and spectral comparisons to delimit interpretation. Its author information, funder and competing-interest declarations follow the confirmed authorship details. The methods and acknowledgements identify the public data, software and AI use. The repository and technical issue reproduction package remain private.
-[Compiled manuscript](../manuscript/cycle4.pdf) · [LaTeX source](../manuscript/cycle4.tex) · [Literature positioning](cycle4-literature.md) · [Independent reproduction](cycle4-reproduction.md) · [HERMES regression](hermes-reproduction-cycle4.md).
+[Compiled manuscript](../manuscript/cycle4.pdf) · [LaTeX source](../manuscript/cycle4.tex) · [Scientific acceptance](cycle4-gates.md) · [Literature positioning](cycle4-literature.md) · [Independent reproduction](cycle4-reproduction.md) · [HERMES regression](hermes-reproduction-cycle4.md).

@@ -76,3 +76,18 @@ def test_fixed_contribution_refit_matches_poisson_stationarity(scripts):
     np.testing.assert_allclose(fit.scale,[10.,0.],rtol=1e-6)
     assert fit.deviance<1e-9
     assert fit.active.tolist()==[True,False]
+
+
+def test_split_lat_source_maps_preserve_response_and_source_extensions(scripts,tmp_path):
+    from astropy.io import fits
+    from lat_cycle4_fold import merge_source_map_parts
+
+    response=tmp_path/"source_maps.fits"
+    fits.HDUList([fits.PrimaryHDU(np.ones((2,2))),fits.ImageHDU(name="EBOUNDS")]).writeto(response)
+    parts=[tmp_path/f"source_maps.fits_{i}.fits" for i in range(2)]
+    for i,source in enumerate(parts):
+        fits.HDUList([fits.PrimaryHDU(),fits.ImageHDU(np.full((2,2),i+3),name=f"source_{i}")]).writeto(source)
+    target=merge_source_map_parts(response,parts,tmp_path/"joined.fits")
+    with fits.open(target) as h:
+        assert [part.name for part in h]==["PRIMARY","EBOUNDS","SOURCE_0","SOURCE_1"]
+        np.testing.assert_array_equal(h["SOURCE_1"].data,np.full((2,2),4))

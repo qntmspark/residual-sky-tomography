@@ -2,6 +2,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack
 import hashlib
 import json
 import os
@@ -18,6 +19,23 @@ from lat_cycle3_selections import SELECTIONS
 
 EVENTS = {"SOURCE": (128, 3, "P8R3_SOURCE_V3"), **SELECTIONS}
 CATALOG = ("catalog_point", "catalog_extended", "isotropic", "bipolar_basis")
+
+
+def merge_source_map_parts(response, parts, destination):
+    """Present the Fermitools split source HDUs as a single input to gtmodel."""
+    with ExitStack() as stack:
+        base=stack.enter_context(fits.open(response))
+        objects=list(base)
+        for path in parts:
+            block=stack.enter_context(fits.open(path))
+            objects.extend(block[1:])
+        names=[h.name for h in objects]
+        if len(set(names))!=len(names):
+            raise ValueError("Duplicate extensions in split Fermitools source maps")
+        temp=destination.with_name(destination.stem+"-partial.fits")
+        fits.HDUList(objects).writeto(temp,overwrite=True)
+        temp.replace(destination)
+    return destination
 
 
 def fold(observation, out, xml, name, selection):
@@ -48,11 +66,15 @@ def fold_locked(observation, work, xml, name, selection):
     params = {"expcube": observation / "livetime.fits", "bexpmap": observation / "exposure.fits",
               "irfs": irfs, "edisp_bins": 2, "evtype": evtype}
     if not valid_fits(pred, "GTI"):
-        if not valid_fits(response, "EBOUNDS") or not valid_fits(response, ET.parse(xml).find("source").get("name")):
+        parts=sorted(work.glob(f"{response.name}_*.fits"))
+        if not valid_fits(response,"EBOUNDS") or (not parts and
+                not valid_fits(response,ET.parse(xml).find("source").get("name"))):
             tool("gtsrcmaps", work, scfile="NONE", cmap=observation/"counts.fits", srcmdl=xml,
                  outfile=response, ptsrc="yes", convol="yes", psfcorr="yes",
                  resample="no" if name.startswith("catalog_extended") else "yes", **params)
-        tool("gtmodel", work, srcmaps=response, srcmdl=xml, outfile=pred,
+            parts=sorted(work.glob(f"{response.name}_*.fits"))
+        source_maps=merge_source_map_parts(response,parts,work/"source_maps_joined.fits") if parts else response
+        tool("gtmodel", work, srcmaps=source_maps, srcmdl=xml, outfile=pred,
              outtype="CCUBE", convol="yes", psfcorr="yes", **params)
     mu = fits.getdata(pred)
     if mu.shape != fits.getdata(observation / "counts.fits").shape or not np.all(np.isfinite(mu)):

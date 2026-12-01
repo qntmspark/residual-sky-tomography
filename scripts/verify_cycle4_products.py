@@ -7,9 +7,10 @@ from pathlib import Path
 
 import numpy as np
 
+from dr2_cycle4_scenarios import collect, distance
 from dr2_cycle4_validation import prepare
 from lat_cycle4_profile import variants
-from lat_cycle4_production import fit_one, supported_fit
+from lat_cycle4_production import contrast_gate, fit_one, supported_fit
 from residual_sky.cycle3_tracks import conditional_kl
 
 
@@ -72,6 +73,69 @@ def central_profiles(folder):
     return {"profile_fits":cases,"maximum_deviance_difference":worst}
 
 
+def production_gates(folder):
+    production=json.loads((folder/"production_likelihood.json").read_text())
+    config=production["configuration"]
+    components=[]
+    contrasts=[]
+    for entry in production["results"].values():
+        for gas in entry.get("component_convergence",{}).values():
+            for report in gas.values():
+                good=(report["relative_l1"]<=config["component_relative_l1_max"] and
+                      max(abs(x) for x in report["relative_band_totals"])<=config["component_band_total_fraction_max"])
+                if good!=report["passes"]:
+                    raise ValueError("Production component gate does not reproduce")
+                components.append(good)
+        for family in entry.get("contrasts",{}).values():
+            for report in family.values():
+                if "nside512" in report:
+                    new=contrast_gate(report["nside512"],report["nside1024"],config)
+                    if new!=report:
+                        raise ValueError("Production contrast gate does not reproduce")
+                    contrasts.append(new["passes"])
+    return {"checked_components":len(components),"passing_components":sum(components),
+            "checked_transport_contrasts":len(contrasts),"passing_transport_contrasts":sum(contrasts)}
+
+
+def physical_tracks(folder):
+    reference=json.loads((folder/"track_photon_scenarios.json").read_text())
+    scaling=reference["photon_scaling"]
+    rates={}
+    for file,key in (("response_82034","anchor_models"),("ensemble_response","high_energy_ensemble")):
+        total,models,record,_=collect(folder/file/"flavored_response.npz",scaling)
+        rates[key]={}
+        for label,v in record.items():
+            actual=v["expected_tracks_1_1000_TeV"]
+            expected=reference[key][label]
+            np.testing.assert_allclose(actual,expected["expected_tracks_1_1000_TeV"],rtol=1e-9)
+            case,_,variant=label.partition("_")
+            alternate="radial" if case=="conventional" else "conventional"
+            if variant:
+                alternate+="_"+variant
+            np.testing.assert_allclose(distance(total,models[label],models[alternate]),
+                                       expected["alternative_transport_profiled_asimov_distance"],atol=1e-8)
+            rates[key][label]=actual
+    return rates
+
+
+def graph_rank_tails(folder):
+    summary=json.loads((folder/"cross_epoch_tails.json").read_text())
+    rates={}
+    with np.load(folder/"cross_epoch_simulation_draws.npz") as draws:
+        for name,record in summary["models"].items():
+            calibration=draws[name+"_calibration"]
+            evaluation=draws[name+"_evaluation"]
+            observed=np.asarray(record["observed_cross_power"])
+            centre=calibration.mean(axis=0)
+            scale=calibration.std(axis=0,ddof=1)
+            simulated=((evaluation-centre)/scale).max(axis=(1,2))
+            threshold=((observed-centre)/scale).max()
+            p=(1+np.count_nonzero(simulated>=threshold))/(len(simulated)+1)
+            np.testing.assert_allclose(p,record["conditional_max_statistic_p_rank"],rtol=1e-12)
+            rates[name]=p
+    return rates
+
+
 MANIFEST=Path("data/manifests/cycle4-derived-products.json")
 
 
@@ -105,7 +169,7 @@ def run(a):
     cycle=rooted/"results/cycle4"
     selected={}
     for path in ("production","source_fine_calibrated","selection_resolution_control",
-                 "source_epoch_control","source64_reproduce"):
+                 "source_intermediate_calibrated","source64_reproduce"):
         stage=cycle/path
         if (stage/"source_response_bank.npz").exists():
             selected[path]=central_fits(stage)
@@ -125,6 +189,11 @@ def run(a):
          "verified_cycle4_artifacts":verified,
          "scope":"Reproduce conditional track integration summaries and likelihood fits on archived detector predictions. "
                  "Acquisition, propagation, sky generation and Fermitools folding are upstream stages."}
+    if (cycle/"production/production_likelihood.json").exists():
+        out["reproduced_production_gate_counts"]=production_gates(cycle/"production")
+        out["reproduced_flavor_resolved_physical_rates"]=physical_tracks(cycle/"tracks")
+    if (cycle/"fine_cross_epoch/cross_epoch_tails.json").exists():
+        out["reproduced_cross_epoch_conditional_rank_tails"]=graph_rank_tails(cycle/"fine_cross_epoch")
     if a.report:
         a.report.write_text(json.dumps(out,indent=2)+"\n")
     print(json.dumps(out,indent=2))
