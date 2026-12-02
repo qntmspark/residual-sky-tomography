@@ -1,0 +1,179 @@
+{
+  "early": {
+    "maximum_coalition_objective_difference": 3.0930095817893744e-08,
+    "maximum_differential_shapley_difference": 1.126079496316379e-08
+  },
+  "late": {
+    "maximum_coalition_objective_difference": 1.8844730220735073e-08,
+    "maximum_differential_shapley_difference": 1.2691657502728049e-08
+  },
+  "refinement_maximum_contrast_difference": 1.2259988579899073e-08,
+  "paired_independent_refit": {
+    "early": {
+      "values": {
+        "full": {
+          "photons": 390096,
+          "profiles": {
+            "physical_mixture": {
+              "nside512": -5.6683580498356605,
+              "nside1024": -13.672207101684762,
+              "absolute_drift": 8.003849051849102,
+              "relative_drift": 0.5854101676724034,
+              "same_sign": true,
+              "passes": false,
+              "maximum_independent_refit_cell_drift": 0.00023767899078563914
+            },
+            "gas_and_spectral": {
+              "nside512": 400.9272028379346,
+              "nside1024": 387.88183362051495,
+              "absolute_drift": 13.045369217419648,
+              "relative_drift": 0.03363232842243036,
+              "same_sign": true,
+              "passes": true,
+              "maximum_independent_refit_cell_drift": 2.0592233140881433e-08
+            }
+          }
+        },
+        "retained": {
+          "photons": 354978,
+          "profiles": {
+            "physical_mixture": {
+              "nside512": -167.4804381884751,
+              "nside1024": -178.8441483836359,
+              "absolute_drift": 11.36371019516082,
+              "relative_drift": 0.06353973723973734,
+              "same_sign": true,
+              "passes": true,
+              "maximum_independent_refit_cell_drift": 0.00012305412997903886
+            },
+            "gas_and_spectral": {
+              "nside512": 198.90210486008436,
+              "nside1024": 185.28085413625377,
+              "absolute_drift": 13.621250723830599,
+              "relative_drift": 0.07351677423622875,
+              "same_sign": true,
+              "passes": true,
+              "maximum_independent_refit_cell_drift": 0.00015585978988497118
+            }
+          }
+        }
+      },
+      "maximum_closure": 1.4722445484949276e-11,
+      "maximum_projected_gradient": 1.9005443398316972e-07,
+      "maximum_nominal_difference_from_cycle4": 1.6826597857289016e-06,
+      "maximum_independent_global_drift": 7.10667791281594e-08,
+      "maximum_recorded_coefficients_cell_drift": 7.105427357601002e-15,
+      "component_drift": {
+        "base": {
+          "relative_l1": 0.012373727760795988,
+          "relative_band_totals": [
+            0.00012313106351991994,
+            0.00012244048554224026,
+            0.00012100530598629726,
+            0.00012092514012721429
+          ]
+        },
+        "radial": {
+          "relative_l1": 0.013022775106634204,
+          "relative_band_totals": [
+            0.0002040482904127874,
+            0.00024353804559271318,
+            0.00029675361133364915,
+            0.0003567746657187835
+          ]
+        }
+      },
+      "SHA256": {
+        "response_bank.npz": "2f19aceae6f43926421d794627311036a92974518115473c40f4e6b48169f330",
+        "local_deviance.npz": "ccbe9d0a167330efdd2142bcc598a3f8932516fed7dfc145160e6d15b5fc161e",
+        "profile.json": "ab84fba4e5c341d466bc21e6e696a997adb3f9a3e4fb84c9fbe2656057f998ae"
+      }
+    },
+    "late": {
+      "values": {
+        "full": {
+          "photons": 556607,
+          "profiles": {
+            "physical_mixture": {
+              "nside512": 56.040654331751284,
+              "nside1024": 39.252827845470165,
+              "absolute_drift": 16.78782648628112,
+              "relative_drift": 0.42768451109742045,
+              "same_sign": true,
+              "passes": false,
+              "maximum_independent_refit_cell_drift": 0.00018479272485905085
+            },
+            "gas_and_spectral": {
+              "nside512": 535.716372199895,
+              "nside1024": 517.5842232534633,
+              "absolute_drift": 18.1321489464317,
+              "relative_drift": 0.03503226746838515,
+              "same_sign": true,
+              "passes": true,
+              "maximum_independent_refit_cell_drift": 6.354006298892045e-08
+            }
+          }
+        },
+        "retained": {
+          "photons": 505654,
+          "profiles": {
+            "physical_mixture": {
+              "nside512": -164.4618626499214,
+              "nside1024": -184.28623738894385,
+              "absolute_drift": 19.82437473902246,
+              "relative_drift": 0.10757382113772437,
+              "same_sign": true,
+              "passes": false,
+              "maximum_independent_refit_cell_drift": 3.9150923846875685e-05
+            },
+            "gas_and_spectral": {
+              "nside512": 276.02605317203415,
+              "nside1024": 258.60391154448007,
+              "absolute_drift": 17.422141627554083,
+              "relative_drift": 0.06736998494532617,
+              "same_sign": true,
+              "passes": true,
+              "maximum_independent_refit_cell_drift": 0.00021973446281720044
+            }
+          }
+        }
+      },
+      "maximum_closure": 1.546140993013978e-11,
+      "maximum_projected_gradient": 1.8000959448228782e-07,
+      "maximum_nominal_difference_from_cycle4": 5.590118234977126e-07,
+      "maximum_independent_global_drift": 2.0021730051666964e-08,
+      "maximum_recorded_coefficients_cell_drift": 1.4210854715202004e-14,
+      "component_drift": {
+        "base": {
+          "relative_l1": 0.012341212602835343,
+          "relative_band_totals": [
+            0.00013576945951715647,
+            0.00013566062300118437,
+            0.00013437387233448906,
+            0.00013435336574709643
+          ]
+        },
+        "radial": {
+          "relative_l1": 0.012977774606477501,
+          "relative_band_totals": [
+            0.00021118676994509684,
+            0.0002483765080723192,
+            0.00029924389865647257,
+            0.00035606456739237696
+          ]
+        }
+      },
+      "SHA256": {
+        "response_bank.npz": "364baede199e1adc5f8ba8614bdbe6e4dbe9cb2ee74016790f7e9e6ee179b949",
+        "local_deviance.npz": "d6f512066521e2074bd3f6228b816c6c0adc4672fd8b4263f6df1dbce6bc04f8",
+        "profile.json": "0d72e06a2f15ba85d2997fa47ff3b0c47db35660000b2721bc42ce75b2717bd2"
+      }
+    },
+    "early_plus_late_counts_equal_five_year_SOURCE_in_each_bin": true,
+    "all_tied_and_four_band_profiles_independently_refitted": true,
+    "independent_refit_cell_tolerance": 0.002
+  },
+  "figure_3_regenerated": true,
+  "portable_regressions": "22 passed in 89.92s (0:01:29)",
+  "archive_sha256": "c5db03793494ce2946903bb3c41ed13b380dcd80b0ffacccb07d5aebc22516f7"
+}

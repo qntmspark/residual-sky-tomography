@@ -1,0 +1,440 @@
+{
+  "scope": "Native central-tier check on the same late SOURCE likelihood cells.",
+  "baseline_level": 1024,
+  "new_level": 2048,
+  "additional_bank_sha256": "d86dd7e1179aa0fb9ba7d213ccc9935e55ec3deb781fd36045dd24822cc90ad2",
+  "components": {
+    "base_hi": {
+      "relative_l1": 0.0021972417094260725,
+      "relative_band_totals": [
+        0.000364393598602645,
+        0.0003645907387601543,
+        0.0003637456216778022,
+        0.00036336372827864156
+      ],
+      "passes_two_percent": true
+    },
+    "base_h2": {
+      "relative_l1": 0.003398616739082072,
+      "relative_band_totals": [
+        -0.00023384003862081225,
+        -0.00023051902874162948,
+        -0.00023282354811457833,
+        -0.00023249077423090488
+      ],
+      "passes_two_percent": true
+    },
+    "base_constant_co": {
+      "relative_l1": 0.004014538001658874,
+      "relative_band_totals": [
+        -0.0006693658298156599,
+        -0.000663613194741652,
+        -0.0006664871851481425,
+        -0.0006654500820545066
+      ],
+      "passes_two_percent": true
+    },
+    "radial_hi": {
+      "relative_l1": 0.002584544584234057,
+      "relative_band_totals": [
+        0.0004491428545579104,
+        0.0004925997233205988,
+        0.0005477952123845469,
+        0.0006098907347565162
+      ],
+      "passes_two_percent": true
+    },
+    "radial_h2": {
+      "relative_l1": 0.0035547258441588495,
+      "relative_band_totals": [
+        -0.00034127197647370347,
+        -0.0003940136031742465,
+        -0.0004745665402537787,
+        -0.0005632805595770506
+      ],
+      "passes_two_percent": true
+    },
+    "radial_constant_co": {
+      "relative_l1": 0.004376127988867748,
+      "relative_band_totals": [
+        -0.0008852534531008943,
+        -0.000985246564977885,
+        -0.0011281064264808272,
+        -0.0012789272645002407
+      ],
+      "passes_two_percent": true
+    }
+  },
+  "domains": {
+    "full": {
+      "photons": 556607,
+      "profiles": {
+        "physical_mixture": {
+          "contrast": {
+            "absolute_drift": 17.57271650705661,
+            "relative_drift": 0.8105454917992363,
+            "same_sign": true,
+            "passes": false,
+            "previous": 39.252827845470165,
+            "refined": 21.680111338413553
+          },
+          "closure": 1.318767317570746e-11,
+          "models": {
+            "conventional": {
+              "deviance_previous": 72564.18518774727,
+              "deviance_refined": 72536.38827086458,
+              "deviance_shift": -27.796916882682126,
+              "deviance_relative_shift": 0.0003832134125410709,
+              "kkt": 5.019406752665615e-13,
+              "direct_kkt": 5.019620309350847e-13,
+              "direct_deviance": 72536.38827086457,
+              "active_parameters": 19,
+              "amplitudes": {
+                "hadronic_hi": 2.631721413431364,
+                "hadronic_h2": 0.46435113514671855,
+                "constant_co": 0.13153190837626436,
+                "inverse_compton": 1.1999652840534438,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.8390467764356058,
+                "bipolar_basis": 2.0110779540159345,
+                "catalog_point_remainder": 1.1346249693919526,
+                "catalog_extended": 0.37932962341459936,
+                "source_00_hard": 0.3565863110983329,
+                "source_00_soft": 0.6267656384633671,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.1048349815166705,
+                "source_02_hard": 0.5269843556231204,
+                "source_02_soft": 0.5304225314651505,
+                "source_03_hard": 0.1510782308170585,
+                "source_03_soft": 0.8810525714354864,
+                "source_04": 1.0492717026333986,
+                "source_05": 0.19829704611058901,
+                "source_06": 1.1434792875046222,
+                "source_07": 1.2731147242484324,
+                "alternate_ic": 0.0
+              }
+            },
+            "radial": {
+              "deviance_previous": 72603.43801559274,
+              "deviance_refined": 72558.068382203,
+              "deviance_shift": -45.36963338973874,
+              "deviance_relative_shift": 0.0006252872272005932,
+              "kkt": 2.8261598570279943e-13,
+              "direct_kkt": 2.825593933317764e-13,
+              "direct_deviance": 72558.068382203,
+              "active_parameters": 19,
+              "amplitudes": {
+                "hadronic_hi": 2.3899369114616094,
+                "hadronic_h2": 0.2883361417217137,
+                "constant_co": 0.0,
+                "inverse_compton": 0.8814373137664591,
+                "bremsstrahlung": 1.8157078319941111,
+                "isotropic": 1.3038640855372783,
+                "bipolar_basis": 2.0550661341949823,
+                "catalog_point_remainder": 1.1370462997581539,
+                "catalog_extended": 0.38706383789228743,
+                "source_00_hard": 0.34970157608172725,
+                "source_00_soft": 0.6356737372909977,
+                "source_01_hard": 0.0,
+                "source_01_soft": 1.1070244753715457,
+                "source_02_hard": 0.6880175227979228,
+                "source_02_soft": 0.3497314689463008,
+                "source_03_hard": 0.11722757458578643,
+                "source_03_soft": 0.9498634679874246,
+                "source_04": 1.0543798996458145,
+                "source_05": 0.20154284415389132,
+                "source_06": 1.1668433929428716,
+                "source_07": 1.2951730911931927,
+                "alternate_ic": 0.0
+              }
+            }
+          }
+        },
+        "gas_and_spectral": {
+          "contrast": {
+            "absolute_drift": 17.57731998950476,
+            "relative_drift": 0.035154154622192325,
+            "same_sign": true,
+            "passes": true,
+            "previous": 517.5842232534633,
+            "refined": 500.0069032639585
+          },
+          "closure": -5.115907697472721e-12,
+          "models": {
+            "conventional": {
+              "deviance_previous": 70585.0802921331,
+              "deviance_refined": 70559.92046064182,
+              "deviance_shift": -25.15983149128442,
+              "deviance_relative_shift": 0.000356573977507791,
+              "kkt": 2.3249377563556524e-10,
+              "direct_kkt": 2.324938497366482e-10,
+              "direct_deviance": 70559.92046064182,
+              "active_parameters": 30,
+              "amplitudes": {
+                "hadronic_hi_band1": 2.4402975791368435,
+                "hadronic_hi_band2": 2.810273437880896,
+                "hadronic_hi_band3": 3.745163065198188,
+                "hadronic_hi_band4": 4.293662020774327,
+                "hadronic_h2_band1": 0.24762499064840818,
+                "hadronic_h2_band2": 0.3146600860579115,
+                "hadronic_h2_band3": 0.47647188465015516,
+                "hadronic_h2_band4": 0.8745131473639466,
+                "constant_co_band1": 0.4300883416330348,
+                "constant_co_band2": 0.47925622890998126,
+                "constant_co_band3": 0.9121414405381963,
+                "constant_co_band4": 1.6574286628758954,
+                "inverse_compton": 1.435504910359238,
+                "bremsstrahlung": 2.202190576763312,
+                "isotropic": 0.33938387073260534,
+                "bipolar_basis": 1.7785696567431493,
+                "catalog_point_remainder": 1.148987424071524,
+                "catalog_extended": 0.35329337897148627,
+                "source_00_hard": 0.3426649130706571,
+                "source_00_soft": 0.6438556502101888,
+                "source_01_hard": 0.012596255147234944,
+                "source_01_soft": 1.0963690559976054,
+                "source_02_hard": 0.5631144680936392,
+                "source_02_soft": 0.4845369333736099,
+                "source_03_hard": 0.1392698703272661,
+                "source_03_soft": 0.8998393909406579,
+                "source_04": 1.058732850265745,
+                "source_05": 0.2065852559098305,
+                "source_06": 1.1227269289249602,
+                "source_07": 1.2860378507413284,
+                "alternate_ic": 0.0
+              }
+            },
+            "radial": {
+              "deviance_previous": 71102.66451538657,
+              "deviance_refined": 71059.92736390578,
+              "deviance_shift": -42.73715148078918,
+              "deviance_relative_shift": 0.0006014240805781785,
+              "kkt": 5.054758993982382e-12,
+              "direct_kkt": 5.054785318169292e-12,
+              "direct_deviance": 71059.92736390576,
+              "active_parameters": 27,
+              "amplitudes": {
+                "hadronic_hi_band1": 2.1625714831061207,
+                "hadronic_hi_band2": 2.45827000885293,
+                "hadronic_hi_band3": 3.21048173130555,
+                "hadronic_hi_band4": 3.632181149275232,
+                "hadronic_h2_band1": 0.13069186769065638,
+                "hadronic_h2_band2": 0.24599484780155245,
+                "hadronic_h2_band3": 0.3610801953248423,
+                "hadronic_h2_band4": 0.6047732480696737,
+                "constant_co_band1": 0.19434784236983108,
+                "constant_co_band2": 0.0,
+                "constant_co_band3": 0.0,
+                "constant_co_band4": 0.0,
+                "inverse_compton": 1.1372894823116342,
+                "bremsstrahlung": 4.039427538359113,
+                "isotropic": 0.9148680735904684,
+                "bipolar_basis": 1.8237684286767362,
+                "catalog_point_remainder": 1.1565085849437886,
+                "catalog_extended": 0.36420267740131357,
+                "source_00_hard": 0.3401036700068518,
+                "source_00_soft": 0.647424936818656,
+                "source_01_hard": 0.03567148410167425,
+                "source_01_soft": 1.0667589571446754,
+                "source_02_hard": 0.7169880406437233,
+                "source_02_soft": 0.2996650066832488,
+                "source_03_hard": 0.10877235530910409,
+                "source_03_soft": 0.9643445907277127,
+                "source_04": 1.0669219932481582,
+                "source_05": 0.2104561136469953,
+                "source_06": 1.129812113142765,
+                "source_07": 1.2954091540947414,
+                "alternate_ic": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "retained": {
+      "photons": 505654,
+      "profiles": {
+        "physical_mixture": {
+          "contrast": {
+            "absolute_drift": 16.473683929318213,
+            "relative_drift": 0.08205663670889121,
+            "same_sign": true,
+            "passes": true,
+            "previous": -184.28623738894385,
+            "refined": -200.75992131826206
+          },
+          "closure": -9.038103598868474e-12,
+          "models": {
+            "conventional": {
+              "deviance_previous": 65516.763263333654,
+              "deviance_refined": 65490.50619669616,
+              "deviance_shift": -26.257066637495882,
+              "deviance_relative_shift": 0.00040092935850327097,
+              "kkt": 1.868535201692032e-13,
+              "direct_kkt": 1.86813419995485e-13,
+              "direct_deviance": 65490.506196696166,
+              "active_parameters": 14,
+              "amplitudes": {
+                "hadronic_hi": 2.5602723945755006,
+                "hadronic_h2": 0.41633469454319916,
+                "constant_co": 0.19438632005823345,
+                "inverse_compton": 1.3705197552557669,
+                "bremsstrahlung": 0.0,
+                "isotropic": 0.8400296046862779,
+                "bipolar_basis": 1.866354749101677,
+                "catalog_point_remainder": 1.204161888351827,
+                "catalog_extended": 0.8972656232974658,
+                "source_00_hard": 2.3465625416796168,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.907453485569067,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 1.0630452341700642,
+                "source_05": 1.34982428013235,
+                "source_06": 4.128062019298632,
+                "source_07": 14.190440012050308,
+                "alternate_ic": 0.0
+              }
+            },
+            "radial": {
+              "deviance_previous": 65332.47702594471,
+              "deviance_refined": 65289.7462753779,
+              "deviance_shift": -42.730750566814095,
+              "deviance_relative_shift": 0.0006544787352455793,
+              "kkt": 5.074792051813331e-08,
+              "direct_kkt": 5.074792062549513e-08,
+              "direct_deviance": 65289.7462753779,
+              "active_parameters": 14,
+              "amplitudes": {
+                "hadronic_hi": 2.3102160358780974,
+                "hadronic_h2": 0.26630472017099677,
+                "constant_co": 0.0,
+                "inverse_compton": 1.078564770456297,
+                "bremsstrahlung": 1.7822038291130622,
+                "isotropic": 1.2953014650192805,
+                "bipolar_basis": 1.9019788575684173,
+                "catalog_point_remainder": 1.2002758476754136,
+                "catalog_extended": 0.8950442358841844,
+                "source_00_hard": 2.423080736450573,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 2.2888061462380107,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 1.15583687305959,
+                "source_05": 2.400842854179879,
+                "source_06": 4.975842422870429,
+                "source_07": 16.514860237265086,
+                "alternate_ic": 0.0
+              }
+            }
+          }
+        },
+        "gas_and_spectral": {
+          "contrast": {
+            "absolute_drift": 16.124554621987045,
+            "relative_drift": 0.0664986695223757,
+            "same_sign": true,
+            "passes": true,
+            "previous": 258.60391154448007,
+            "refined": 242.47935692249303
+          },
+          "closure": -2.8421709430404007e-13,
+          "models": {
+            "conventional": {
+              "deviance_previous": 63913.5022528261,
+              "deviance_refined": 63890.837085620304,
+              "deviance_shift": -22.665167205799662,
+              "deviance_relative_shift": 0.00035474832135046224,
+              "kkt": 1.8139691317937095e-07,
+              "direct_kkt": 1.813969131527453e-07,
+              "direct_deviance": 63890.8370856203,
+              "active_parameters": 24,
+              "amplitudes": {
+                "hadronic_hi_band1": 2.363017144014376,
+                "hadronic_hi_band2": 2.732377099436524,
+                "hadronic_hi_band3": 3.641499371325364,
+                "hadronic_hi_band4": 4.207811572772924,
+                "hadronic_h2_band1": 0.2017646164931353,
+                "hadronic_h2_band2": 0.24207502835166475,
+                "hadronic_h2_band3": 0.33894397292001804,
+                "hadronic_h2_band4": 0.5368314429559672,
+                "constant_co_band1": 0.4891841623691511,
+                "constant_co_band2": 0.5837743438231122,
+                "constant_co_band3": 1.1043185938981903,
+                "constant_co_band4": 2.2306681002549427,
+                "inverse_compton": 1.5920184281292742,
+                "bremsstrahlung": 2.2563339785141325,
+                "isotropic": 0.36981114626321754,
+                "bipolar_basis": 1.646975888762712,
+                "catalog_point_remainder": 1.2189343077320192,
+                "catalog_extended": 0.8667137808825436,
+                "source_00_hard": 2.2796512605180177,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 1.9864928557856112,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 1.2821614440480986,
+                "source_05": 3.865895172582859,
+                "source_06": 3.3736514202153804,
+                "source_07": 13.672885055396899,
+                "alternate_ic": 0.0
+              }
+            },
+            "radial": {
+              "deviance_previous": 64172.10616437058,
+              "deviance_refined": 64133.3164425428,
+              "deviance_shift": -38.78972182778671,
+              "deviance_relative_shift": 0.000604829501723001,
+              "kkt": 1.1907619080175692e-07,
+              "direct_kkt": 1.1907619087559956e-07,
+              "direct_deviance": 64133.31644254279,
+              "active_parameters": 21,
+              "amplitudes": {
+                "hadronic_hi_band1": 2.104284288204999,
+                "hadronic_hi_band2": 2.3819543102109058,
+                "hadronic_hi_band3": 3.097245037884689,
+                "hadronic_hi_band4": 3.502515593727506,
+                "hadronic_h2_band1": 0.10059250046448678,
+                "hadronic_h2_band2": 0.2173504873558361,
+                "hadronic_h2_band3": 0.3065696331636553,
+                "hadronic_h2_band4": 0.49446712479115523,
+                "constant_co_band1": 0.24351614571039853,
+                "constant_co_band2": 0.0,
+                "constant_co_band3": 0.0,
+                "constant_co_band4": 0.0,
+                "inverse_compton": 1.3036678725924389,
+                "bremsstrahlung": 3.9045665704414305,
+                "isotropic": 0.9252979494537391,
+                "bipolar_basis": 1.692194498934233,
+                "catalog_point_remainder": 1.2237848786334653,
+                "catalog_extended": 0.8739329785872695,
+                "source_00_hard": 2.3905492395457273,
+                "source_00_soft": 0.0,
+                "source_01_hard": 0.0,
+                "source_01_soft": 0.0,
+                "source_02_hard": 2.2643614222621293,
+                "source_02_soft": 0.0,
+                "source_03_hard": 0.0,
+                "source_03_soft": 0.0,
+                "source_04": 1.426309944045424,
+                "source_05": 4.612078430588421,
+                "source_06": 3.859201754296434,
+                "source_07": 14.775365367970704,
+                "alternate_ic": 0.0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

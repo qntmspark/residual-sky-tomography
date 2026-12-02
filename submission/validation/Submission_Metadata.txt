@@ -1,0 +1,25 @@
+MNRAS Paper
+
+Title
+Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference
+
+Abstract
+We test whether diffuse Galactic gamma rays distinguish conventional and radius-dependent cosmic-ray diffusion when foregrounds are refitted. For 354 978 source-retained Pass 8 Fermi Large Area Telescope photons from 3.16 to 316 GeV in the first 104 observing weeks, the radial-minus-conventional Poisson deviance changes from −178.84 with a tied physical foreground mixture to +185.28 with four independent reconstructed-energy bands. Both endpoints pass frozen angular-refinement criteria. The conventional and radial deviances decrease by 1315.93 and 951.80, respectively. The disjoint late sample repeats the retained sign change, from −184.29 to +258.60. Both source-retained endpoints pass the next central refinement. Order-averaged allocations place the largest differential contribution in the constant-CO freedom in both epochs. Released and independently regenerated particle grids also give opposite transport orderings in a common HERMES radiation and LAT response calculation. Angular coherence exceeds gas-graph coherence in the lowest band. Two physical provenance holdouts give balanced accuracy 0.50. Matched GeV and TeV regions require different hadronic multipliers, and the tested IceCube track shapes give weak conditional separation. These comparisons limit transport inference when diffuse foregrounds and particle grids vary.
+
+Keywords
+cosmic rays, gamma-rays: diffuse background, neutrinos, Galaxy: general, methods: statistical
+
+Author and corresponding author
+Rihaan Shah
+Unaffiliated
+rihaan2901@gmail.com
+ORCID 0009-0001-4672-5483
+
+Funding
+This research received no specific external funding.
+
+Competing interests
+The author declares no competing interests.
+
+Data availability
+The public detector and physical inputs are cited in the paper and provenance manifests. The current repository and prepared derived artifacts are private. The corresponding author can provide the portable reviewer package, code and other derived materials upon request.

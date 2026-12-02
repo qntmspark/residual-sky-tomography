@@ -1,5 +1,12 @@
 # Research history
 
+## 0.3.0 scientific validation
+
+- Adds a central native angular tier with the original late SOURCE counts, nuisance space and frozen convergence rules.
+- Repeats all eight Shapley coalitions in both independent epochs and verifies event identities and cube closure.
+- Rebuilds the response and GeV–TeV comparisons with matched spatial support. Uses whole realizations for the inner WCDA population envelope.
+- Adds clean-extraction validation, an independently rebuilt MNRAS-format author-review draft, and a curated private release.
+
 ## 0.2.0 publication review
 
 - Leads with the two-level early retained likelihood reversal and archives the disjoint late-only CO and IC detector folds and refits.

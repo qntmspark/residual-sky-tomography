@@ -23,6 +23,11 @@ def load_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def source_counts_path(root):
+    full = root/"results/final/profiles/SOURCE/response_bank.npz"
+    return full if full.is_file() else root/"results/validation/source_counts.npz"
+
+
 def verify(root, refit=False):
     config = load_json(root / "configs/cycle4/production.json")
     original = load_json(root / "results/cycle4/production/production_likelihood.json")["results"]
@@ -37,6 +42,9 @@ def verify(root, refit=False):
         result = load_json(profile_file)["results"]["calibrated"]
         proof = {"values": {}, "maximum_closure": 0., "maximum_projected_gradient": 0.,
                  "maximum_nominal_difference_from_cycle4": 0.}
+        if refit:
+            proof["maximum_independent_global_drift"] = 0.
+            proof["maximum_recorded_coefficients_cell_drift"] = 0.
         with np.load(bank_file) as archive, np.load(fields_file) as fields:
             bank = dict(archive)
             counts[sample] = bank["counts"]
@@ -97,7 +105,10 @@ def verify(root, refit=False):
                             np.testing.assert_allclose(
                                 [f.deviance for f in fits], [m["deviance"] for m in model_rows],
                                 atol=1e-5, rtol=0)
-                            np.testing.assert_allclose(local.sum(), gate[f"nside{level}"], atol=1e-6, rtol=0)
+                            global_drift = float(abs(local.sum() - gate[f"nside{level}"]))
+                            assert global_drift <= 1e-6
+                            proof["maximum_independent_global_drift"] = max(
+                                proof["maximum_independent_global_drift"], global_drift)
                             if level == 1024:
                                 archived = fields[f"calibrated_{domain}_{name}"].ravel()[keep]
                                 archived_means = [
@@ -105,7 +116,10 @@ def verify(root, refit=False):
                                     for x, m, (_, names) in zip(matrices, model_rows, specifications)
                                 ]
                                 archived_recalculated, _ = local_contrast(data, *archived_means)
-                                np.testing.assert_allclose(archived_recalculated, archived, atol=1e-9, rtol=0)
+                                recorded_drift = float(np.max(np.abs(archived_recalculated - archived)))
+                                assert recorded_drift <= 1e-9
+                                proof["maximum_recorded_coefficients_cell_drift"] = max(
+                                    proof["maximum_recorded_coefficients_cell_drift"], recorded_drift)
                                 drift = float(np.max(np.abs(local-archived)))
                                 assert drift <= REFIT_CELL_TOLERANCE, (sample, domain, name, drift)
                                 linked["profiles"][name] = {
@@ -113,7 +127,7 @@ def verify(root, refit=False):
                                 }
         proof["SHA256"] = {p.name: digest(p) for p in (bank_file, fields_file, profile_file)}
         dest[sample] = proof
-    with np.load(root / "results/final/profiles/SOURCE/response_bank.npz") as source:
+    with np.load(source_counts_path(root)) as source:
         np.testing.assert_array_equal(counts["early"] + counts["late"], source["counts"])
     dest["early_plus_late_counts_equal_five_year_SOURCE_in_each_bin"] = True
     dest["all_tied_and_four_band_profiles_independently_refitted"] = refit

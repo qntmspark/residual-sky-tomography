@@ -4,7 +4,7 @@ import argparse
 import itertools
 import json
 from concurrent.futures import ThreadPoolExecutor
-from math import factorial
+from math import factorial, fsum
 from pathlib import Path
 
 import numpy as np
@@ -14,6 +14,52 @@ from lat_final_profile import design
 from residual_sky.identifiability import nuisance_basis, perpendicular
 
 GASES = ("hadronic_hi", "hadronic_h2", "constant_co")
+
+
+ENDPOINT_TOLERANCE = 2e-5
+EFFICIENCY_TOLERANCE = 1e-8
+
+
+def shapley(coalitions, players=GASES):
+    """Allocate decreases in deviance over the complete Boolean lattice."""
+    players = tuple(players)
+    if len(set(players)) != len(players) or not players:
+        raise ValueError("Distinct players are required")
+    keys = {frozenset(k) for n in range(len(players)+1)
+            for k in itertools.combinations(players, n)}
+    values = {}
+    for labels, value in coalitions:
+        key = frozenset(labels)
+        if len(key) != len(labels) or key not in keys:
+            raise ValueError("Invalid coalition membership")
+        if key in values:
+            raise ValueError("Duplicate coalition")
+        values[key] = value
+    if values.keys() != keys:
+        raise ValueError("Incomplete coalition lattice")
+
+    size = len(players)
+    reduction = fsum if np.ndim(next(iter(values.values()))) == 0 else sum
+    return {
+        player: reduction(factorial(len(key))*factorial(size-len(key)-1)/factorial(size)
+                          * (values[key] - values[key | {player}])
+                          for key in sorted(keys, key=lambda v: tuple(sorted(v))) if player not in key)
+        for player in players
+    }
+
+
+def validate_domain(bank, domain, expected_count=None, expected_bins=None):
+    counts = bank["counts"]
+    mask = np.broadcast_to(bank[f"region_{domain}"], counts.shape)
+    if mask.dtype != np.bool_:
+        raise ValueError("The likelihood mask must be Boolean")
+    if domain == "retained" and not np.array_equal(mask, np.broadcast_to(bank["retained"], counts.shape)):
+        raise ValueError("Observation and likelihood masks differ")
+    if expected_count is not None and counts[mask].sum() != expected_count:
+        raise ValueError("The mask selects a different number of photons")
+    if expected_bins is not None and mask.sum() != expected_bins:
+        raise ValueError("The mask selects a different number of bins")
+    return mask.ravel()
 
 
 def coalition_design(matrix, names, free):
@@ -72,10 +118,9 @@ def molecular_diagnostics(matrix, labels, fit, mean):
     }
 
 
-def analyze(bank, member, domain, recorded, workers):
-    matrix, labels = design(bank, f"calibrated_{member}_1024", "gas_and_spectral")
+def analyze(bank, member, keep, recorded, workers, level):
+    matrix, labels = design(bank, f"calibrated_{member}_{level}", "gas_and_spectral")
     shape = bank["counts"].shape
-    keep = np.broadcast_to(bank[f"region_{domain}"], shape).ravel()
     counts, matrix = bank["counts"].ravel()[keep], matrix[keep]
     combinations = [key for n in range(4) for key in itertools.combinations(GASES, n)]
 
@@ -90,21 +135,15 @@ def analyze(bank, member, domain, recorded, workers):
     np.testing.assert_allclose(
         [deviance[()], deviance[GASES]],
         [recorded[k]["deviance"] for k in ("physical_mixture", "gas_and_spectral")],
-        atol=2e-5, rtol=0,
+        atol=ENDPOINT_TOLERANCE, rtol=0,
     )
-    increments = {}
-    for gas in GASES:
-        terms = []
-        for subset, base in deviance.items():
-            if gas in subset:
-                continue
-            child = tuple(g for g in GASES if g in (*subset, gas))
-            weight = factorial(len(subset)) * factorial(2-len(subset)) / factorial(3)
-            terms.append(weight * (base - deviance[child]))
-        increments[gas] = float(sum(terms))
-    np.testing.assert_allclose(sum(increments.values()), deviance[()] - deviance[GASES], atol=1e-8, rtol=0)
+    increments = shapley(deviance.items())
+    np.testing.assert_allclose(fsum(increments.values()), deviance[()] - deviance[GASES],
+                               atol=EFFICIENCY_TOLERANCE, rtol=0)
+    predictions = {k: fit_matrix @ fit.scale for k, (fit_matrix, _, fit) in models.items()}
+    gradients = shapley((k, -2 * np.log(mean)) for k, mean in predictions.items())
     x, order, outcome = models[GASES]
-    means = x @ outcome.scale
+    means = predictions[GASES]
     diagnostics = molecular_diagnostics(x, order, outcome, means)
     by_band = np.broadcast_to(np.arange(16)[:, None, None] // 4, shape).ravel()[keep]
     others = {}
@@ -120,36 +159,81 @@ def analyze(bank, member, domain, recorded, workers):
         "improvement": deviance[()] - deviance[GASES],
         "shapley_improvement": increments,
         "fitted_components": others,
+        "coalition_optimizer": {
+            "+".join(key) if key else "tied": {
+                "kkt": fit.kkt_error,
+                "active": [name for name, active in zip(names, fit.active) if active],
+                "inactive": [name for name, active in zip(names, fit.active) if not active],
+            } for key, (_, names, fit) in models.items()
+        },
         "molecular_geometry": diagnostics,
+    }, gradients, (predictions[()], predictions[GASES])
+
+
+def analyze_epoch(folder, epoch, workers=4, level=1024):
+    with np.load(folder/"response_bank.npz") as src:
+        bank = dict(src)
+    profile = json.loads((folder/"profile.json").read_text(encoding="utf-8"))
+    domain = profile["results"]["calibrated"]["retained"]
+    keep = validate_domain(bank, "retained", domain["counts"], domain["bins"])
+    profiles = domain["levels"][str(level)]["profiles"]
+    output = {
+        "epoch": epoch, "domain": "source-retained", "photons": domain["counts"],
+        "bins": domain["bins"], "level": level,
+        "scope": "Conditional allocation of the fitted objective across reconstructed-energy gas freedoms.",
+        "tolerances": {"endpoint_deviance_absolute": ENDPOINT_TOLERANCE,
+                       "shapley_efficiency_absolute": EFFICIENCY_TOLERANCE,
+                       "scaled_projected_gradient": 2e-6},
     }
+    models, gradients, predictions = {}, {}, {}
+    for member, report in (("base", "conventional"), ("radial", "radial")):
+        rows = {key: value["models"][report] for key, value in profiles.items()}
+        models[report], gradients[report], predictions[report] = analyze(
+            bank, member, keep, rows, workers, level)
+        print(epoch, report, models[report]["improvement"], models[report]["shapley_improvement"], flush=True)
+    output["models"] = models
+    differential = {g: models["conventional"]["shapley_improvement"][g] -
+                    models["radial"]["shapley_improvement"][g] for g in GASES}
+    old = profiles["physical_mixture"]["delta_deviance"]
+    new = profiles["gas_and_spectral"]["delta_deviance"]
+    difference = models["conventional"]["improvement"] - models["radial"]["improvement"]
+    np.testing.assert_allclose(fsum(differential.values()), difference, atol=EFFICIENCY_TOLERANCE, rtol=0)
+    np.testing.assert_allclose(difference, new - old, atol=4*ENDPOINT_TOLERANCE, rtol=0)
+    output["differential_shapley_improvement"] = differential
+    output["paired_closure"] = {"archived_tied": old, "archived_four_band": new,
+                                 "archived_change": new-old, "refitted_change": difference,
+                                 "shapley_sum": fsum(differential.values())}
+    # The envelope derivative of a minimized Poisson deviance difference
+    # has no derivative of the fitted amplitudes. Joint cell derivatives
+    # preserve the correlation from using the same counts in every coalition.
+    derivative = np.array([gradients["conventional"][g]-gradients["radial"][g] for g in GASES])
+    reference = np.mean([*predictions["conventional"], *predictions["radial"]], axis=0)
+    covariance = (derivative * reference) @ derivative.T
+    sigma = np.sqrt(np.maximum(np.diag(covariance), 0))
+    total_sigma = float(np.sqrt(max(covariance.sum(), 0)))
+    output["conditional_poisson"] = {
+        "method": "First-order envelope gradient with independent Poisson cells and a fixed midpoint mean. "
+                  "Conditional on the response/template family and local optimum. Omits foreground systematics "
+                  "and changes of the active boundary under finite resampling.",
+        "order": list(GASES), "covariance": covariance.tolist(), "marginal_sigma": sigma.tolist(),
+        "total_sigma": total_sigma,
+    }
+    return output
 
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--early", type=Path, required=True)
-    p.add_argument("--out", type=Path, required=True)
-    p.add_argument("--workers", type=int, default=4)
-    a = p.parse_args()
-    with np.load(a.early/"response_bank.npz") as src:
-        bank = dict(src)
-    profiles = json.loads((a.early/"profile.json").read_text())["results"]["calibrated"]
-    output = {"scope": "Finest calibrated early source-retained sample. Each coalition "
-              "refits the same counts with alternate IC and both molecular modes present. "
-              "Shapley values average conditional improvement over all orders of introducing "
-              "gas-band freedom. They are attribution within this design, not causal gas measurements. "
-              "Covariance conditions on the fitted active face and omits foreground systematics."}
-    models = {}
-    for member, report in (("base","conventional"),("radial","radial")):
-        rows = {key: value["models"][report] for key, value in profiles["retained"]["levels"]["1024"]["profiles"].items()}
-        models[report] = analyze(bank, member, "retained", rows, a.workers)
-        print(report, models[report]["improvement"], models[report]["shapley_improvement"], flush=True)
-    output["models"] = models
-    output["differential_shapley_improvement"] = {
-        gas: models["conventional"]["shapley_improvement"][gas] - models["radial"]["shapley_improvement"][gas]
-        for gas in GASES
-    }
-    a.out.parent.mkdir(exist_ok=True, parents=True)
-    a.out.write_text(json.dumps(output,indent=2,allow_nan=False)+"\n",encoding="utf-8")
+    parser = argparse.ArgumentParser(description=__doc__)
+    paths = parser.add_mutually_exclusive_group(required=True)
+    paths.add_argument("--early", type=Path, help="Legacy alias for an early-epoch response bank")
+    paths.add_argument("--sample", type=Path)
+    parser.add_argument("--epoch", choices=("early", "late"), default="early")
+    parser.add_argument("--level", type=int, default=1024)
+    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--workers", type=int, default=4)
+    args = parser.parse_args()
+    output = analyze_epoch(args.early or args.sample, args.epoch, args.workers, args.level)
+    args.out.parent.mkdir(exist_ok=True, parents=True)
+    args.out.write_text(json.dumps(output, indent=2, allow_nan=False)+"\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

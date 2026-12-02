@@ -1,0 +1,38 @@
+{
+  "epochs": {
+    "early": {
+      "weeks": [
+        10,
+        113
+      ],
+      "start": "2008-08-07T03:35:43.9999",
+      "end": "2010-08-05T00:47:36.9999",
+      "input_table_events": 684338,
+      "count_cube_events": 390096,
+      "repeated_event_keys": 0,
+      "combined_fits_sha256": "a4f099fdbcd28695a7504708924582ed73f61df91e41b7e8ca0d4f0eba6a50a3",
+      "counts_fits_sha256": "b028e7c124ab3947bfc10ccbc8797813f112e398a5a33f951a44d17072447cc8"
+    },
+    "late": {
+      "weeks": [
+        114,
+        271
+      ],
+      "start": "2010-08-05T01:14:57.0000",
+      "end": "2013-08-15T00:37:21.0000",
+      "input_table_events": 979292,
+      "count_cube_events": 556607,
+      "repeated_event_keys": 0,
+      "combined_fits_sha256": "065900d35fd96feec07c1b0732a153e53fd6b83e0699af61ed7796ce58deda4c",
+      "counts_fits_sha256": "c6701eb43924ba36762154189bc7e3063f042b94dd91238d912e8d6a43e12607"
+    }
+  },
+  "event_key_columns": [
+    "RUN_ID",
+    "EVENT_ID"
+  ],
+  "duplicate_event_keys_across_epochs": 0,
+  "duplicate_event_keys_in_some_epoch": 0,
+  "exact_SOURCE_count_cube_closure": true,
+  "SOURCE_counts_fits_sha256": "d03cce1977efda4231d37de1475737327f469a551a408329cff86c4313dd27cb"
+}

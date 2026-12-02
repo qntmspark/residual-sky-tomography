@@ -131,7 +131,8 @@ def run(a):
                 possible_signal+=6*np.sum(flux(record,np.array([20.,200.])),axis=0)
         nu.append(possible_signal)
     cases={}
-    total=np.array(list(bands.values())).sum(axis=0)
+    total=np.stack([bands[name] for name in MODELS],axis=1).sum(axis=1)
+    joint_quantiles=np.quantile(total,[.1,.5,.9],axis=0)
     for name,case in predicted.groupby("case",sort=False):
         mu=case.predicted_hadronic_flux.to_numpy()
         np.testing.assert_allclose(case.energy_TeV.to_numpy(),e)
@@ -143,6 +144,9 @@ def run(a):
     intervals={name:np.quantile(values,[.1,.5,.9],axis=0).tolist() for name,values in bands.items()}
     payload={"realizations":a.draws,"seed":305801,"population_priors":MODELS,"wcda_energy_TeV":e.tolist(),
              "wcda_inner_differential_intensity_quantiles":intervals,
+             "wcda_inner_joint_differential_intensity_quantiles":joint_quantiles.tolist(),
+             "wcda_inner_joint_definition":"Sum over all four populations in each realization before taking quantiles. "
+                                           "PWN and TeV halo luminosities share a per-realization normalization.",
              "lat_unresolved_integrated_flux_quantiles":{k:np.quantile(v,[.1,.5,.9],axis=0).tolist()
                                                          for k,v in lat.items()},
              "lat_reference_energy_TeV":lat_reference.tolist(),
@@ -153,6 +157,9 @@ def run(a):
                      "Population distributions are forward scenarios rather than data-inferred parameters. "
                      "The leptonic classes contribute no neutrinos."}
     a.out.mkdir(parents=True,exist_ok=True)
+    np.savez_compressed(a.out/"wcda_inner_joint_realizations.npz", energy_TeV=e,
+                        class_names=np.array(tuple(MODELS)), class_intensity=np.stack(list(bands.values()),axis=1),
+                        joint_intensity=total)
     (a.out/"population_consistency.json").write_text(json.dumps(payload,indent=2)+"\n")
     fig,ax=plt.subplots(figsize=(7.5,4.25),layout="constrained")
     for key,b in intervals.items():

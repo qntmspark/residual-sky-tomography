@@ -8,23 +8,23 @@ Rihaan Shah · Unaffiliated · [ORCID 0009-0001-4672-5483](https://orcid.org/000
 
 This project tests whether Galactic diffuse emission distinguishes cosmic-ray transport models after foregrounds and detector response are accounted for. It uses DRAGON2 and HERMES particle and radiation models, forward-folded Fermi-LAT photons, graph diagnostics over independently observed epochs, and comparisons with LHAASO and public IceCube track products.
 
-[![Tied and four-band Galactic likelihood maps and additive longitude profile](submission/release/figures/fig03_profile.png)](docs/figures.md)
+[![Tied and four-band Galactic likelihood maps and additive longitude profile](submission/validation/figures/fig03_profile.png)](docs/figures.md)
 
 ## Findings
 
 - In 354,978 early source-retained LAT photons, the radial-minus-conventional deviance changes from **−178.84 to +185.28** with four independent energy bands per gas shape. Both refinement gates pass. The conventional fit improves by 1315.93 and the radial fit by 951.80.
-- The disjoint late sample repeats the retained sign reversal, **−184.29 to +258.60** across 505,654 photons. The expanded endpoint passes. The tied endpoint has a 10.76 per cent relative change against a 10 per cent limit.
-- Released and regenerated transported particle grids favor opposite members. The fits compare complete physical models, including their injection and calibration. Positivity limits and correlated molecular columns constrain the interpretation of fitted amplitudes.
+- The disjoint late sample repeats the retained sign reversal, **−184.29 to +258.60** across 505,654 photons. The expanded endpoint passes. The tied endpoint has a 10.76 per cent relative change in the original refinement step. The tied contrast is -200.76 at the additional central tier and passes the adjacent-level gate with 8.21% relative drift.
+- Released and regenerated transported particle grids favor opposite members. The fits compare complete physical models, including their injection and calibration. Positivity limits and correlated molecular columns constrain the interpretation of fitted amplitudes. Order-averaged refits assign the largest differential contribution to constant CO in both epochs.
 - Angular edges give stronger cross-epoch coherence than gas edges in the lowest band. Two physically held-out provenance groups give balanced accuracy 0.50. Matched GeV and TeV regions require different hadronic multipliers in the tested models, and the conditioned public-track response provides weak separation of photon-normalized transport shapes.
 
 ## Manuscript and supporting material
 
 | Artifact | Links |
 |---|---|
-| Paper | [Manuscript](submission/release/MNRAS_Manuscript_RihaanShah.pdf) · [Supplement](submission/release/MNRAS_Supplementary_Material.pdf) · [LaTeX source](submission/release/MNRAS_LaTeX_Source.zip) |
-| Figures | [Gallery](docs/figures.md) · [Review PDF](submission/release/MNRAS_Figure_Review.pdf) · [Figures ZIP](submission/release/MNRAS_Figures.zip) |
-| Reproduce | [Reviewer package](submission/release/MNRAS_Reviewer_Reproducibility.zip) · [Instructions](docs/reproduction.md) · [Numerical validation](results/release/numerical_validation.json) |
-| Review | [Methodology](docs/methodology.md) · [Evidence audit](reports/release-claim-audit.md) · [Scientific limits](docs/limitations.md) · [Release audit](reports/public-release-audit.md) |
+| Paper | [Manuscript](submission/validation/MNRAS_Manuscript_RihaanShah.pdf) · [Supplement](submission/validation/MNRAS_Supplementary_Material.pdf) · [LaTeX source](submission/validation/MNRAS_LaTeX_Source.zip) |
+| Figures | [Gallery](docs/figures.md) · [Review PDF](submission/validation/MNRAS_Figure_Review.pdf) · [Figures ZIP](submission/validation/MNRAS_Figures.zip) |
+| Reproduce | [Reviewer package](submission/validation/MNRAS_Reviewer_Reproducibility.zip) · [Instructions](docs/validation-reproduction.md) · [Numerical validation](submission/validation/Numerical_Validation_Report.md) |
+| Review | [Methodology](docs/methodology.md) · [Evidence audit](submission/validation/Scientific_Claim_Audit.md) · [Scientific limits](docs/limitations.md) · [Release audit](submission/validation/Remaining_Blockers.md) |
 
 ## Quick start
 
@@ -36,7 +36,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/verify_release_profiles.py --refit
 python scripts/plot_release_figures.py --only 3 --out reproduced
 ~~~
 
-The commands independently optimize both early retained endpoints, check the disjoint late observation, and reconstruct Figure 3 from archived detector arrays. The badge covers the lightweight GitHub workflow. [Native regeneration](docs/reproduction.md) lists the separate steps for DRAGON2, HERMES, Fermitools and the other figures.
+The commands independently optimize both epochs in the full and retained domains at both original tiers, and reconstruct Figure 3 from archived detector arrays. The badge covers the lightweight GitHub workflow. [Native regeneration](docs/validation-reproduction.md) lists the separate steps for DRAGON2, HERMES, Fermitools and the other figures.
 
 ## Repository organization
 
@@ -48,6 +48,6 @@ The commands independently optimize both early retained endpoints, check the dis
 
 ## Citation and data
 
-Cite Rihaan Shah, *Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference*, research manuscript and software v0.2.0, and cite the instrument and software sources used by the result. [Citation metadata](CITATION.cff) · [Data availability](DATA_AVAILABILITY.md) · [Third-party terms](THIRD_PARTY_NOTICES.md)
+Cite Rihaan Shah, *Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference*, research manuscript and software v0.3.0, and cite the instrument and software sources used by the result. [Citation metadata](CITATION.cff) · [Data availability](DATA_AVAILABILITY.md) · [Third-party terms](THIRD_PARTY_NOTICES.md)
 
-The [v0.2.0 research package](https://github.com/qntmspark/residual-sky-tomography/releases/tag/v0.2.0) is a private preprint revision. The [public-release audit](reports/public-release-audit.md) records the remaining permission and history requirements.
+The [v0.3.0 research package](https://github.com/qntmspark/residual-sky-tomography/releases/tag/v0.3.0) is a private author-review draft. The [public-release audit](submission/validation/Remaining_Blockers.md) records the remaining permission and history requirements.

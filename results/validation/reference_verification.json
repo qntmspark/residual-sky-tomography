@@ -1,0 +1,1569 @@
+{
+  "checked_on": "2026-12-02",
+  "entries": 71,
+  "records": [
+    {
+      "citekey": "IceCubePlane",
+      "identifier": "https://doi.org/10.1126/science.adc9818",
+      "listed_year": 2023,
+      "source": "Crossref publisher deposit",
+      "title": "Observation of high-energy neutrinos from the Galactic plane",
+      "authors": [
+        "IceCube Collaboration*†",
+        "R. Abbasi",
+        "M. Ackermann",
+        "J. Adams",
+        "J. A. Aguilar",
+        "M. Ahlers",
+        "M. Ahrens",
+        "J. M. Alameddine"
+      ],
+      "author_count": 390,
+      "years": {
+        "published-print": 2023,
+        "issued": 2023,
+        "published": 2023
+      },
+      "journal": "Science",
+      "volume": "380",
+      "page_or_identifier": "1338-1343"
+    },
+    {
+      "citekey": "IceCubePlane2026",
+      "identifier": "https://arxiv.org/abs/2607.25966",
+      "listed_year": 2026,
+      "source": "arXiv citation metadata",
+      "title": "High-energy neutrino emission from the Milky Way",
+      "authors": [
+        "Abbasi, R.",
+        "Ackermann, M.",
+        "Adams, J.",
+        "Aguilar, J. A.",
+        "Ahlers, M.",
+        "Alameddine, J. M.",
+        "Ali, S.",
+        "Amin, N. M."
+      ],
+      "author_count": 423,
+      "years": {
+        "arXiv": 2026
+      },
+      "journal": null
+    },
+    {
+      "citekey": "IceCubeSpectrum2026",
+      "identifier": "https://arxiv.org/abs/2611.12220",
+      "listed_year": 2026,
+      "source": "arXiv citation metadata",
+      "title": "Measurement of the Neutrino Spectrum along the Galactic Plane with IceCube",
+      "authors": [
+        "The IceCube Collaboration",
+        "Abbasi, R.",
+        "Ackermann, M.",
+        "Adams, J.",
+        "Aguilar, J. A.",
+        "Ahlers, M.",
+        "Ali, S.",
+        "Amin, N. M."
+      ],
+      "author_count": 419,
+      "years": {
+        "arXiv": 2026
+      },
+      "journal": null
+    },
+    {
+      "citekey": "AckermannIEM",
+      "identifier": "https://arxiv.org/abs/1602.07246",
+      "listed_year": 2016,
+      "source": "arXiv citation metadata",
+      "title": "Development of the Model of Galactic Interstellar Emission for Standard Point-Source Analysis of Fermi Large Area Telescope Data",
+      "authors": [
+        "Acero, F.",
+        "Ackermann, M.",
+        "Ajello, M.",
+        "Albert, A.",
+        "Baldini, L.",
+        "Ballet, J.",
+        "Barbiellini, G.",
+        "Bastieri, D."
+      ],
+      "author_count": 134,
+      "years": {
+        "arXiv": 2016
+      },
+      "journal": null
+    },
+    {
+      "citekey": "AckermannDiffuse",
+      "identifier": "https://doi.org/10.1088/0004-637X/750/1/3",
+      "listed_year": 2012,
+      "source": "Crossref publisher deposit",
+      "title": "FERMI -LAT OBSERVATIONS OF THE DIFFUSE γ-RAY EMISSION: IMPLICATIONS FOR COSMIC RAYS AND THE INTERSTELLAR MEDIUM",
+      "authors": [
+        "M. Ackermann",
+        "M. Ajello",
+        "W. B. Atwood",
+        "L. Baldini",
+        "J. Ballet",
+        "G. Barbiellini"
+      ],
+      "years": {
+        "published-print": 2012,
+        "published-online": 2012,
+        "issued": 2012,
+        "published": 2012
+      },
+      "volume": "750",
+      "page_or_identifier": "3",
+      "journal": "The Astrophysical Journal"
+    },
+    {
+      "citekey": "CaletP",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.129.101102",
+      "listed_year": 2022,
+      "source": "Crossref publisher deposit",
+      "title": "Observation of Spectral Structures in the Flux of Cosmic-Ray Protons from 50 GeV to 60 TeV with the Calorimetric Electron Telescope on the International Space Station",
+      "authors": [
+        "O. Adriani",
+        "Y. Akaike",
+        "K. Asano",
+        "Y. Asaoka",
+        "E. Berti",
+        "G. Bigongiari",
+        "W. R. Binns",
+        "M. Bongi"
+      ],
+      "author_count": 81,
+      "years": {
+        "published-online": 2022,
+        "issued": 2022,
+        "published": 2022
+      },
+      "journal": "Physical Review Letters",
+      "volume": "129",
+      "page_or_identifier": "101102"
+    },
+    {
+      "citekey": "CaletHe",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.130.171002",
+      "listed_year": 2023,
+      "source": "Crossref publisher deposit",
+      "title": "Direct Measurement of the Cosmic-Ray Helium Spectrum from 40 GeV to 250 TeV with the Calorimetric Electron Telescope on the International Space Station",
+      "authors": [
+        "O. Adriani",
+        "Y. Akaike",
+        "K. Asano",
+        "Y. Asaoka",
+        "E. Berti",
+        "G. Bigongiari",
+        "W. R. Binns",
+        "M. Bongi"
+      ],
+      "author_count": 81,
+      "years": {
+        "published-online": 2023,
+        "issued": 2023,
+        "published": 2023
+      },
+      "journal": "Physical Review Letters",
+      "volume": "130",
+      "page_or_identifier": "171002"
+    },
+    {
+      "citekey": "AMSProton",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.114.171103",
+      "listed_year": 2015,
+      "source": "Crossref publisher deposit",
+      "title": "Precision Measurement of the Proton Flux in Primary Cosmic Rays from Rigidity 1 GV to 1.8 TV with the Alpha Magnetic Spectrometer on the International Space Station",
+      "authors": [
+        "M. Aguilar",
+        "D. Aisa",
+        "B. Alpat",
+        "A. Alvino",
+        "G. Ambrosi",
+        "K. Andeen",
+        "L. Arruda",
+        "N. Attig"
+      ],
+      "author_count": 297,
+      "years": {
+        "published-online": 2015,
+        "issued": 2015,
+        "published": 2015
+      },
+      "journal": "Physical Review Letters",
+      "volume": "114",
+      "page_or_identifier": "171103"
+    },
+    {
+      "citekey": "AMSHelium",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.115.211101",
+      "listed_year": 2015,
+      "source": "Crossref publisher deposit",
+      "title": "Precision Measurement of the Helium Flux in Primary Cosmic Rays of Rigidities 1.9 GV to 3 TV with the Alpha Magnetic Spectrometer on the International Space Station",
+      "authors": [
+        "M. Aguilar",
+        "D. Aisa",
+        "B. Alpat",
+        "A. Alvino",
+        "G. Ambrosi",
+        "K. Andeen",
+        "L. Arruda",
+        "N. Attig"
+      ],
+      "author_count": 301,
+      "years": {
+        "published-online": 2015,
+        "issued": 2015,
+        "published": 2015
+      },
+      "journal": "Physical Review Letters",
+      "volume": "115",
+      "page_or_identifier": "211101"
+    },
+    {
+      "citekey": "AMSBC",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.117.231102",
+      "listed_year": 2016,
+      "source": "Crossref publisher deposit",
+      "title": "Precision Measurement of the Boron to Carbon Flux Ratio in Cosmic Rays from 1.9 GV to 2.6 TV with the Alpha Magnetic Spectrometer on the International Space Station",
+      "authors": [
+        "M. Aguilar",
+        "L. Ali Cavasonza",
+        "G. Ambrosi",
+        "L. Arruda",
+        "N. Attig",
+        "S. Aupetit",
+        "P. Azzarello",
+        "A. Bachlechner"
+      ],
+      "author_count": 267,
+      "years": {
+        "published-online": 2016,
+        "issued": 2016,
+        "published": 2016
+      },
+      "journal": "Physical Review Letters",
+      "volume": "117",
+      "page_or_identifier": "231102"
+    },
+    {
+      "citekey": "AMSPos",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.122.041102",
+      "listed_year": 2019,
+      "source": "Crossref publisher deposit",
+      "title": "Towards Understanding the Origin of Cosmic-Ray Positrons",
+      "authors": [
+        "M. Aguilar",
+        "L. Ali Cavasonza",
+        "G. Ambrosi",
+        "L. Arruda",
+        "N. Attig",
+        "P. Azzarello"
+      ],
+      "years": {
+        "published-online": 2019,
+        "issued": 2019,
+        "published": 2019
+      },
+      "volume": "122",
+      "page_or_identifier": "041102",
+      "journal": "Physical Review Letters"
+    },
+    {
+      "citekey": "DampeHe",
+      "identifier": "https://arxiv.org/abs/2105.09073",
+      "listed_year": 2021,
+      "source": "arXiv citation metadata",
+      "title": "Measurement of the cosmic ray helium energy spectrum from 70 GeV to 80 TeV with the DAMPE space mission",
+      "authors": [
+        "Alemanno, F.",
+        "An, Q.",
+        "Azzarello, P.",
+        "Barbato, F. C. T.",
+        "Bernardini, P.",
+        "Bi, X. J.",
+        "Cai, M. S.",
+        "Catanzani, E."
+      ],
+      "author_count": 145,
+      "years": {
+        "arXiv": 2021
+      },
+      "journal": null
+    },
+    {
+      "citekey": "DampeP",
+      "identifier": "https://arxiv.org/abs/1909.12860",
+      "listed_year": 2019,
+      "source": "arXiv citation metadata",
+      "title": "Measurement of the cosmic-ray proton spectrum from 40 GeV to 100 TeV with the DAMPE satellite",
+      "authors": [
+        "An, Q.",
+        "Asfandiyarov, R.",
+        "Azzarello, P.",
+        "Bernardini, P.",
+        "Bi, X. J.",
+        "Cai, M. S.",
+        "Chang, J.",
+        "Chen, D. Y."
+      ],
+      "author_count": 154,
+      "years": {
+        "arXiv": 2019
+      },
+      "journal": null
+    },
+    {
+      "citekey": "Astropy",
+      "identifier": "https://doi.org/10.3847/1538-4357/ac7c74",
+      "listed_year": 2022,
+      "source": "Crossref publisher deposit",
+      "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*",
+      "authors": [
+        "The Astropy Collaboration",
+        "Adrian M. Price-Whelan",
+        "Pey Lian Lim",
+        "Nicholas Earl",
+        "Nathaniel Starkman",
+        "Larry Bradley"
+      ],
+      "years": {
+        "published-print": 2022,
+        "published-online": 2022,
+        "issued": 2022,
+        "published": 2022
+      },
+      "volume": "935",
+      "page_or_identifier": "167",
+      "journal": "The Astrophysical Journal"
+    },
+    {
+      "citekey": "Atwood",
+      "identifier": "https://doi.org/10.1088/0004-637X/697/2/1071",
+      "listed_year": 2009,
+      "source": "Crossref publisher deposit",
+      "title": "THE LARGE AREA TELESCOPE ON THE FERMI GAMMA-RAY SPACE TELESCOPE MISSION",
+      "authors": [
+        "W. B. Atwood",
+        "A. A. Abdo",
+        "M. Ackermann",
+        "W. Althouse",
+        "B. Anderson",
+        "M. Axelsson"
+      ],
+      "years": {
+        "published-print": 2009,
+        "published-online": 2009,
+        "issued": 2009,
+        "published": 2009
+      },
+      "volume": "697",
+      "page_or_identifier": "1071-1102",
+      "journal": "The Astrophysical Journal"
+    },
+    {
+      "citekey": "PassEight",
+      "identifier": "https://arxiv.org/abs/1303.3514",
+      "listed_year": 2013,
+      "source": "arXiv citation metadata",
+      "title": "Pass 8: Toward the Full Realization of the Fermi-LAT Scientific Potential",
+      "authors": [
+        "Atwood, W.",
+        "Albert, A.",
+        "Baldini, L.",
+        "Tinivella, M.",
+        "Bregeon, J.",
+        "Pesce-Rollins, M.",
+        "Sgrò, C.",
+        "Bruel, P."
+      ],
+      "author_count": 17,
+      "years": {
+        "arXiv": 2013
+      },
+      "journal": null
+    },
+    {
+      "citekey": "FermiCatalog",
+      "identifier": "https://arxiv.org/abs/2307.12546",
+      "listed_year": 2023,
+      "source": "arXiv citation metadata",
+      "title": "Fermi Large Area Telescope Fourth Source Catalog Data Release 4 (4FGL-DR4)",
+      "authors": [
+        "Ballet, J.",
+        "Bruel, P.",
+        "Burnett, T. H.",
+        "Lott, B.",
+        "collaboration, The Fermi-LAT"
+      ],
+      "author_count": 5,
+      "years": {
+        "arXiv": 2023
+      },
+      "journal": null
+    },
+    {
+      "citekey": "Beacom",
+      "identifier": "https://doi.org/10.1103/PhysRevD.68.093005",
+      "listed_year": 2003,
+      "source": "Crossref publisher deposit",
+      "title": "Measuring flavor ratios of high-energy astrophysical neutrinos",
+      "authors": [
+        "John F. Beacom",
+        "Nicole F. Bell",
+        "Dan Hooper",
+        "Sandip Pakvasa",
+        "Thomas J. Weiler"
+      ],
+      "author_count": 5,
+      "years": {
+        "published-online": 2003,
+        "issued": 2003,
+        "published": 2003
+      },
+      "journal": "Physical Review D",
+      "volume": "68",
+      "page_or_identifier": "093005"
+    },
+    {
+      "citekey": "BlumenthalGould",
+      "identifier": "https://doi.org/10.1103/RevModPhys.42.237",
+      "listed_year": 1970,
+      "source": "Crossref publisher deposit",
+      "title": "Bremsstrahlung, Synchrotron Radiation, and Compton Scattering of High-Energy Electrons Traversing Dilute Gases",
+      "authors": [
+        "GEORGE R. BLUMENTHAL",
+        "ROBERT J. GOULD"
+      ],
+      "author_count": 2,
+      "years": {
+        "published-online": 1970,
+        "issued": 1970,
+        "published": 1970
+      },
+      "journal": "Reviews of Modern Physics",
+      "volume": "42",
+      "page_or_identifier": "237-270"
+    },
+    {
+      "citekey": "Bustamante2026",
+      "identifier": "https://arxiv.org/abs/2611.34797",
+      "listed_year": 2026,
+      "source": "arXiv citation metadata",
+      "title": "Measuring the flavor composition of high-energy neutrinos from the Milky Way",
+      "authors": [
+        "Bustamante, Mauricio"
+      ],
+      "author_count": 1,
+      "years": {
+        "arXiv": 2026
+      },
+      "journal": null
+    },
+    {
+      "citekey": "LHAASOKM",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.131.151001",
+      "listed_year": 2023,
+      "source": "Crossref publisher deposit",
+      "title": "Measurement of Ultra-High-Energy Diffuse Gamma-Ray Emission of the Galactic Plane from 10 TeV to 1 PeV with LHAASO-KM2A",
+      "authors": [
+        "Zhen Cao",
+        "F. Aharonian",
+        "Q. An",
+        "Axikegu",
+        "Y. X. Bai",
+        "Y. W. Bao",
+        "D. Bastieri",
+        "X. J. Bi"
+      ],
+      "author_count": 281,
+      "years": {
+        "published-online": 2023,
+        "issued": 2023,
+        "published": 2023
+      },
+      "journal": "Physical Review Letters",
+      "volume": "131",
+      "page_or_identifier": "151001"
+    },
+    {
+      "citekey": "CaoAll2024",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.132.131002",
+      "listed_year": 2024,
+      "source": "Crossref publisher deposit",
+      "title": "Measurements of All-Particle Energy Spectrum and Mean Logarithmic Mass of Cosmic Rays from 0.3 to 30 PeV with LHAASO-KM2A",
+      "authors": [
+        "Zhen Cao",
+        "F. Aharonian",
+        "Axikegu",
+        "Y. X. Bai",
+        "Y. W. Bao",
+        "D. Bastieri",
+        "X. J. Bi",
+        "Y. J. Bi"
+      ],
+      "author_count": 289,
+      "years": {
+        "published-online": 2024,
+        "issued": 2024,
+        "published": 2024
+      },
+      "journal": "Physical Review Letters",
+      "volume": "132",
+      "page_or_identifier": "131002"
+    },
+    {
+      "citekey": "LHAASOWC",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.134.081002",
+      "listed_year": 2025,
+      "source": "Crossref publisher deposit",
+      "title": "Measurement of Very-High-Energy Diffuse Gamma-Ray Emissions from the Galactic Plane with LHAASO-WCDA",
+      "authors": [
+        "Zhen Cao",
+        "F. Aharonian",
+        "Axikegu",
+        "Y. X. Bai",
+        "Y. W. Bao",
+        "D. Bastieri",
+        "X. J. Bi",
+        "Y. J. Bi"
+      ],
+      "author_count": 299,
+      "years": {
+        "published-online": 2025,
+        "issued": 2025,
+        "published": 2025
+      },
+      "journal": "Physical Review Letters",
+      "volume": "134",
+      "page_or_identifier": "081002"
+    },
+    {
+      "citekey": "CaoKnee",
+      "identifier": "https://doi.org/10.1016/j.scib.2025.10.048",
+      "listed_year": 2025,
+      "source": "Crossref publisher deposit",
+      "title": "Precise measurements of the cosmic ray proton energy spectrum in the “knee” region",
+      "authors": [
+        "Zhen Cao",
+        "F. Aharonian",
+        "Y.X. Bai",
+        "Y.W. Bao",
+        "D. Bastieri",
+        "X.J. Bi",
+        "Y.J. Bi",
+        "W. Bian"
+      ],
+      "author_count": 316,
+      "years": {
+        "published-print": 2025,
+        "issued": 2025,
+        "published": 2025
+      },
+      "journal": "Science Bulletin",
+      "volume": "70",
+      "page_or_identifier": "4173-4180"
+    },
+    {
+      "citekey": "Chernoff",
+      "identifier": "https://doi.org/10.1214/aoms/1177728725",
+      "listed_year": 1954,
+      "source": "INSPIRE bibliographic record corroborated by an Institute of Mathematical Statistics citation",
+      "title": "On the Distribution of the Likelihood Ratio",
+      "authors": [
+        "Herman Chernoff"
+      ],
+      "years": {
+        "archived": 1954
+      },
+      "volume": "25",
+      "page_or_identifier": "573–578",
+      "verification_url": "https://inspirehep.net/literature/1707424",
+      "journal": "The Annals of Mathematical Statistics"
+    },
+    {
+      "citekey": "Voyager",
+      "identifier": "https://doi.org/10.3847/0004-637X/831/1/18",
+      "listed_year": 2016,
+      "source": "Crossref publisher deposit",
+      "title": "GALACTIC COSMIC RAYS IN THE LOCAL INTERSTELLAR MEDIUM: VOYAGER 1 OBSERVATIONS AND MODEL RESULTS",
+      "authors": [
+        "A. C. Cummings",
+        "E. C. Stone",
+        "B. C. Heikkila",
+        "N. Lal",
+        "W. R. Webber",
+        "G. Jóhannesson"
+      ],
+      "years": {
+        "published-print": 2016,
+        "published-online": 2016,
+        "issued": 2016,
+        "published": 2016
+      },
+      "volume": "831",
+      "page_or_identifier": "18",
+      "journal": "The Astrophysical Journal"
+    },
+    {
+      "citekey": "Dame",
+      "identifier": "https://arxiv.org/abs/astro-ph/0009217",
+      "listed_year": 2001,
+      "source": "arXiv citation metadata",
+      "title": "The Milky Way in Molecular Clouds: A New Complete CO Survey",
+      "authors": [
+        "Dame, T. M.",
+        "Hartmann, Dap",
+        "Thaddeus, P."
+      ],
+      "author_count": 3,
+      "years": {
+        "arXiv": 2000
+      },
+      "journal": null,
+      "journal_publication": {
+        "year": 2001,
+        "volume": "547",
+        "page": "792",
+        "doi": "10.1086/318388"
+      }
+    },
+    {
+      "citekey": "Das2026",
+      "identifier": "https://doi.org/10.3847/2041-8213/ae800f",
+      "listed_year": 2026,
+      "source": "Crossref publisher deposit",
+      "title": "TeV–PeV Gamma-Ray and Neutrino Emission in the Galactic Plane",
+      "authors": [
+        "Saikat Das",
+        "Nayantara Gupta",
+        "Siyao Xu"
+      ],
+      "author_count": 3,
+      "years": {
+        "published-print": 2026,
+        "published-online": 2026,
+        "issued": 2026,
+        "published": 2026
+      },
+      "journal": "The Astrophysical Journal Letters",
+      "volume": "1005",
+      "page_or_identifier": "L46"
+    },
+    {
+      "citekey": "PeVFrontier",
+      "identifier": "https://doi.org/10.1051/0004-6361/202243714",
+      "listed_year": 2023,
+      "source": "Crossref publisher deposit",
+      "title": "Galactic diffuse gamma rays meet the PeV frontier",
+      "authors": [
+        "P. De La Torre Luque",
+        "D. Gaggero",
+        "D. Grasso",
+        "O. Fornieri",
+        "K. Egberts",
+        "C. Steppa"
+      ],
+      "years": {
+        "published-print": 2023,
+        "published-online": 2023,
+        "issued": 2023,
+        "published": 2023
+      },
+      "volume": "672",
+      "page_or_identifier": "A58",
+      "journal": "Astronomy &amp; Astrophysics"
+    },
+    {
+      "citekey": "CRSea",
+      "identifier": "https://arxiv.org/abs/2502.18268",
+      "listed_year": 2025,
+      "source": "arXiv citation metadata",
+      "title": "The cosmic-ray sea explains the diffuse Galactic gamma-ray and neutrino emission from GeV to PeV",
+      "authors": [
+        "Luque, Pedro De La Torre",
+        "Gaggero, Daniele",
+        "Grasso, Dario",
+        "Marinelli, Antonio",
+        "Rocamora, Manuel"
+      ],
+      "author_count": 5,
+      "years": {
+        "arXiv": 2025
+      },
+      "journal": null
+    },
+    {
+      "citekey": "Hermes",
+      "identifier": "https://doi.org/10.1051/0004-6361/202140801",
+      "listed_year": 2021,
+      "source": "Crossref publisher deposit",
+      "title": "Simulating the Galactic multi-messenger emissions with HERMES",
+      "authors": [
+        "A. Dundovic",
+        "C. Evoli",
+        "D. Gaggero",
+        "D. Grasso"
+      ],
+      "author_count": 4,
+      "years": {
+        "published-print": 2021,
+        "published-online": 2021,
+        "issued": 2021,
+        "published": 2021
+      },
+      "journal": "Astronomy &amp; Astrophysics",
+      "volume": "653",
+      "page_or_identifier": "A18"
+    },
+    {
+      "citekey": "NuFit",
+      "identifier": "https://arxiv.org/abs/2410.05380",
+      "listed_year": 2024,
+      "source": "arXiv citation metadata",
+      "title": "NuFit-6.0: Updated global analysis of three-flavor neutrino oscillations",
+      "authors": [
+        "Esteban, Ivan",
+        "Gonzalez-Garcia, M. C.",
+        "Maltoni, Michele",
+        "Martinez-Soler, Ivan",
+        "Pinheiro, João Paulo",
+        "Schwetz, Thomas"
+      ],
+      "author_count": 6,
+      "years": {
+        "arXiv": 2024
+      },
+      "journal": null
+    },
+    {
+      "citekey": "Evoli",
+      "identifier": "https://arxiv.org/abs/1607.07886",
+      "listed_year": 2017,
+      "source": "arXiv citation metadata",
+      "title": "Cosmic-ray propagation with DRAGON2: I. numerical solver and astrophysical ingredients",
+      "authors": [
+        "Evoli, Carmelo",
+        "Gaggero, Daniele",
+        "Vittino, Andrea",
+        "Di Bernardo, Giuseppe",
+        "Di Mauro, Mattia",
+        "Ligorini, Arianna",
+        "Ullio, Piero",
+        "Grasso, Dario"
+      ],
+      "author_count": 8,
+      "years": {
+        "arXiv": 2016
+      },
+      "journal": null,
+      "journal_publication": {
+        "year": 2017,
+        "volume": "02",
+        "page": "015",
+        "doi": "10.1088/1475-7516/2017/02/015"
+      }
+    },
+    {
+      "citekey": "DragonNuclear",
+      "identifier": "https://doi.org/10.1088/1475-7516/2018/07/006",
+      "listed_year": 2018,
+      "source": "Crossref publisher deposit",
+      "title": "Cosmic-ray propagation with DRAGON2: II. Nuclear interactions with the interstellar gas",
+      "authors": [
+        "Carmelo Evoli",
+        "Daniele Gaggero",
+        "Andrea Vittino",
+        "Mattia Di Mauro",
+        "Dario Grasso",
+        "Mario Nicola Mazziotta"
+      ],
+      "author_count": 6,
+      "years": {
+        "published-online": 2018,
+        "issued": 2018,
+        "published": 2018
+      },
+      "journal": "Journal of Cosmology and Astroparticle Physics",
+      "volume": "2018",
+      "page_or_identifier": "006-006"
+    },
+    {
+      "citekey": "FangDesert",
+      "identifier": "https://doi.org/10.1038/s41550-023-02128-0",
+      "listed_year": 2024,
+      "source": "Nature Astronomy publisher",
+      "title": "The Milky Way revealed to be a neutrino desert by the IceCube Galactic plane observation",
+      "authors": [
+        "Ke Fang",
+        "John S. Gallagher",
+        "Francis Halzen"
+      ],
+      "years": {
+        "issue": 2024
+      },
+      "journal": "Nature Astronomy",
+      "volume": "8",
+      "page_or_identifier": "241–246"
+    },
+    {
+      "citekey": "Ferriere",
+      "identifier": "https://doi.org/10.1103/RevModPhys.73.1031",
+      "listed_year": 2001,
+      "source": "Crossref publisher deposit",
+      "title": "The interstellar environment of our galaxy",
+      "authors": [
+        "Katia M. Ferrière"
+      ],
+      "years": {
+        "published-online": 2001,
+        "issued": 2001,
+        "published": 2001
+      },
+      "journal": "Reviews of Modern Physics",
+      "volume": "73",
+      "page_or_identifier": "1031-1066"
+    },
+    {
+      "citekey": "Fermitools",
+      "identifier": "https://fermi.gsfc.nasa.gov/ssc/data/analysis/software/",
+      "listed_year": 2026,
+      "source": "instrument archive link",
+      "title": "Fermi Science Support Center and Fermi-LAT Collaboration, 2026a, Fermitools v2.5.1."
+    },
+    {
+      "citekey": "FermiArchive",
+      "identifier": "https://fermi.gsfc.nasa.gov/ssc/data/access/lat/",
+      "listed_year": 2026,
+      "source": "instrument archive link",
+      "title": "Fermi Science Support Center, 2026b, Fermi LAT Data Server, weekly photon and spacecraft files for 2008--2013."
+    },
+    {
+      "citekey": "Gaggero",
+      "identifier": "https://doi.org/10.1103/PhysRevD.91.083012",
+      "listed_year": 2015,
+      "source": "Crossref publisher deposit",
+      "title": "Gamma-ray sky points to radial gradients in cosmic-ray transport",
+      "authors": [
+        "Daniele Gaggero",
+        "Alfredo Urbano",
+        "Mauro Valli",
+        "Piero Ullio"
+      ],
+      "author_count": 4,
+      "years": {
+        "published-online": 2015,
+        "issued": 2015,
+        "published": 2015
+      },
+      "journal": "Physical Review D",
+      "volume": "91",
+      "page_or_identifier": "083012"
+    },
+    {
+      "citekey": "Healpix",
+      "identifier": "https://doi.org/10.1086/427976",
+      "listed_year": 2005,
+      "source": "Crossref publisher deposit",
+      "title": "HEALPix: A Framework for High‐Resolution Discretization and Fast Analysis of Data Distributed on the Sphere",
+      "authors": [
+        "K. M. Gorski",
+        "E. Hivon",
+        "A. J. Banday",
+        "B. D. Wandelt",
+        "F. K. Hansen",
+        "M. Reinecke"
+      ],
+      "years": {
+        "published-print": 2005,
+        "issued": 2005,
+        "published": 2005
+      },
+      "journal": "The Astrophysical Journal",
+      "volume": "622",
+      "page_or_identifier": "759-771"
+    },
+    {
+      "citekey": "GrenierDarkGas",
+      "identifier": "https://doi.org/10.1126/science.1106924",
+      "listed_year": 2005,
+      "source": "National Library of Medicine citation record",
+      "title": "Unveiling extensive clouds of dark gas in the solar neighborhood",
+      "authors": [
+        "Isabelle A. Grenier",
+        "Jean-Marc Casandjian",
+        "Régis Terrier"
+      ],
+      "years": {
+        "print": 2005
+      },
+      "journal": "Science",
+      "volume": "307",
+      "page_or_identifier": "1292–1295"
+    },
+    {
+      "citekey": "Hammond",
+      "identifier": "https://doi.org/10.1016/j.acha.2010.04.005",
+      "listed_year": 2011,
+      "source": "Crossref publisher deposit",
+      "title": "Wavelets on graphs via spectral graph theory",
+      "authors": [
+        "David K. Hammond",
+        "Pierre Vandergheynst",
+        "Rémi Gribonval"
+      ],
+      "author_count": 3,
+      "years": {
+        "published-print": 2011,
+        "issued": 2011,
+        "published": 2011
+      },
+      "journal": "Applied and Computational Harmonic Analysis",
+      "volume": "30",
+      "page_or_identifier": "129-150"
+    },
+    {
+      "citekey": "Harris",
+      "identifier": "https://doi.org/10.1038/s41586-020-2649-2",
+      "listed_year": 2020,
+      "source": "Crossref publisher deposit",
+      "title": "Array programming with NumPy",
+      "authors": [
+        "Charles R. Harris",
+        "K. Jarrod Millman",
+        "Stéfan J. van der Walt",
+        "Ralf Gommers",
+        "Pauli Virtanen",
+        "David Cournapeau"
+      ],
+      "years": {
+        "published-print": 2020,
+        "published-online": 2020,
+        "issued": 2020,
+        "published": 2020
+      },
+      "volume": "585",
+      "page_or_identifier": "357-362",
+      "journal": "Nature"
+    },
+    {
+      "citekey": "HAWCIce2026",
+      "identifier": "https://arxiv.org/abs/2609.22577v3",
+      "listed_year": 2026,
+      "source": "arXiv citation metadata",
+      "title": "Resolving the Galactic Center Region's Gamma-Ray Emission and Searching for its Neutrino Counterpart with HAWC and IceCube",
+      "authors": [
+        "Alfaro, R.",
+        "Araya, M.",
+        "Arteaga-Velázquez, J.",
+        "Babu, R.",
+        "Bangale, P.",
+        "Bernal, A.",
+        "Caballero-Mora, K.",
+        "Capistrán, T."
+      ],
+      "author_count": 504,
+      "years": {
+        "arXiv": 2026
+      },
+      "journal": null
+    },
+    {
+      "citekey": "HGPS",
+      "identifier": "https://doi.org/10.1051/0004-6361/201732098",
+      "listed_year": 2018,
+      "source": "Crossref publisher deposit",
+      "title": "The H.E.S.S. Galactic plane survey",
+      "authors": [
+        "H.E.S.S. Collaboration",
+        "H. Abdalla",
+        "A. Abramowski",
+        "F. Aharonian",
+        "F. Ait Benkhali",
+        "E. O. Angüner",
+        "M. Arakawa",
+        "M. Arrieta"
+      ],
+      "author_count": 260,
+      "years": {
+        "published-print": 2018,
+        "published-online": 2018,
+        "issued": 2018,
+        "published": 2018
+      },
+      "journal": "Astronomy &amp; Astrophysics",
+      "volume": "612",
+      "page_or_identifier": "A1"
+    },
+    {
+      "citekey": "HI4PI",
+      "identifier": "https://doi.org/10.1051/0004-6361/201629178",
+      "listed_year": 2016,
+      "source": "Crossref publisher deposit",
+      "title": "HI4PI: a full-sky H i survey based on EBHIS and GASS",
+      "authors": [
+        "HI4PI Collaboration:",
+        "N. Ben Bekhti",
+        "L. Flöer",
+        "R. Keller",
+        "J. Kerp",
+        "D. Lenz",
+        "B. Winkel",
+        "J. Bailin"
+      ],
+      "author_count": 21,
+      "years": {
+        "published-print": 2016,
+        "published-online": 2016,
+        "issued": 2016,
+        "published": 2016
+      },
+      "journal": "Astronomy &amp; Astrophysics",
+      "volume": "594",
+      "page_or_identifier": "A116"
+    },
+    {
+      "citekey": "Hunter",
+      "identifier": "https://doi.org/10.1109/MCSE.2007.55",
+      "listed_year": 2007,
+      "source": "Crossref publisher deposit",
+      "title": "Matplotlib: A 2D Graphics Environment",
+      "authors": [
+        "John D. Hunter"
+      ],
+      "author_count": 1,
+      "years": {
+        "published-print": 2007,
+        "issued": 2007,
+        "published": 2007
+      },
+      "journal": "Computing in Science &amp; Engineering",
+      "volume": "9",
+      "page_or_identifier": "90-95"
+    },
+    {
+      "citekey": "IceCubeTracks",
+      "identifier": "https://doi.org/10.3847/1538-4365/aeb3e9",
+      "listed_year": 2026,
+      "source": "Crossref publisher deposit",
+      "title": "IceCube Second Track Data Release IceTracks-DR2: Data from 2008 to 2022 for Neutrino Source Searches",
+      "authors": [
+        "R. Abbasi",
+        "M. Ackermann",
+        "J. Adams",
+        "J. A. Aguilar",
+        "M. Ahlers",
+        "J. M. Alameddine",
+        "S. Ali",
+        "N. M. Amin"
+      ],
+      "author_count": 416,
+      "years": {
+        "published-print": 2026,
+        "published-online": 2026,
+        "issued": 2026,
+        "published": 2026
+      },
+      "journal": "The Astrophysical Journal Supplement Series",
+      "volume": "287",
+      "page_or_identifier": "55"
+    },
+    {
+      "citekey": "IceTracksData",
+      "identifier": "https://doi.org/10.7910/DVN/MMIIZA",
+      "listed_year": 2026,
+      "source": "DataCite publisher deposit",
+      "title": "IceCube Second Track Data Release IceTracks-DR2: Data from 2008-2022 for Neutrino Source Searches",
+      "authors": [
+        "IceCube Collaboration"
+      ],
+      "years": {
+        "publicationYear": 2026
+      },
+      "volume": null,
+      "page_or_identifier": null
+    },
+    {
+      "citekey": "AAfrag",
+      "identifier": "https://arxiv.org/abs/2110.00496",
+      "listed_year": 2021,
+      "source": "arXiv citation metadata",
+      "title": "Energy spectra of secondaries in proton-proton interactions",
+      "authors": [
+        "Koldobskiy, S.",
+        "Kachelrieß, M.",
+        "Lskavyan, A.",
+        "Neronov, A.",
+        "Ostapchenko, S.",
+        "Semikoz, D. V."
+      ],
+      "author_count": 6,
+      "years": {
+        "arXiv": 2021
+      },
+      "journal": null
+    },
+    {
+      "citekey": "CaoHe",
+      "identifier": "https://doi.org/10.1103/d838-49gt",
+      "listed_year": 2026,
+      "source": "Crossref publisher deposit",
+      "title": "Precise Measurement of the Cosmic Ray Helium Spectrum above 0.1 PeV",
+      "authors": [
+        "Zhen Cao",
+        "F. Aharonian",
+        "Y. X. Bai",
+        "Y. W. Bao",
+        "D. Bastieri",
+        "X. J. Bi"
+      ],
+      "years": {
+        "published-online": 2026,
+        "issued": 2026,
+        "published": 2026
+      },
+      "volume": "136",
+      "page_or_identifier": "121001",
+      "journal": "Physical Review Letters"
+    },
+    {
+      "citekey": "LorimerPulsars",
+      "identifier": "https://doi.org/10.1111/j.1365-2966.2006.10887.x",
+      "listed_year": 2006,
+      "source": "Crossref publisher deposit",
+      "title": "The Parkes Multibeam Pulsar Survey – VI. Discovery and timing of 142 pulsars and a Galactic population analysis",
+      "authors": [
+        "D. R. Lorimer",
+        "A. J. Faulkner",
+        "A. G. Lyne",
+        "R. N. Manchester",
+        "M. Kramer",
+        "M. A. McLaughlin",
+        "G. Hobbs",
+        "A. Possenti"
+      ],
+      "author_count": 14,
+      "years": {
+        "published-print": 2006,
+        "published-online": 2006,
+        "issued": 2006,
+        "published": 2006
+      },
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "volume": "372",
+      "page_or_identifier": "777-800"
+    },
+    {
+      "citekey": "MarinosNeutrinos",
+      "identifier": "https://doi.org/10.3847/1538-4357/ae6a8e",
+      "listed_year": 2026,
+      "source": "Author institution publication record with publisher DOI",
+      "title": "Simulating the Diffuse Neutrino Emission from the Milky Way with GALPROP",
+      "authors": [
+        "P. D. Marinos",
+        "T. A. Porter",
+        "G. P. Rowell",
+        "I. V. Moskalenko",
+        "G. Jóhannesson"
+      ],
+      "years": {
+        "issue": 2026
+      },
+      "journal": "The Astrophysical Journal",
+      "volume": "1004",
+      "page_or_identifier": "30"
+    },
+    {
+      "citekey": "Ouyang2026",
+      "identifier": "https://arxiv.org/abs/2602.21542",
+      "listed_year": 2026,
+      "source": "arXiv citation metadata",
+      "title": "Constraints on neutrino emission and hadronic flux from 1LHAASO catalog $\\gamma$-ray sources",
+      "authors": [
+        "Ouyang, Xue-Rui",
+        "Liang, Yun-Feng",
+        "Chen, Shi-Long",
+        "Li, Rong-Lan",
+        "Lu, Ming-Xuan"
+      ],
+      "author_count": 5,
+      "years": {
+        "arXiv": 2026
+      },
+      "journal": null
+    },
+    {
+      "citekey": "PlanckMaps",
+      "identifier": "https://doi.org/10.1051/0004-6361/201525967",
+      "listed_year": 2016,
+      "source": "Crossref publisher deposit",
+      "title": "Planck2015 results",
+      "authors": [
+        "Planck Collaboration",
+        "R. Adam",
+        "P. A. R. Ade",
+        "N. Aghanim",
+        "M. I. R. Alves",
+        "M. Arnaud"
+      ],
+      "years": {
+        "published-print": 2016,
+        "published-online": 2016,
+        "issued": 2016,
+        "published": 2016
+      },
+      "volume": "594",
+      "page_or_identifier": "A10",
+      "journal": "Astronomy &amp; Astrophysics"
+    },
+    {
+      "citekey": "PorterISRF",
+      "identifier": "https://doi.org/10.3847/1538-4357/aa844d",
+      "listed_year": 2017,
+      "source": "Crossref publisher deposit",
+      "title": "High-energy Gamma Rays from the Milky Way: Three-dimensional Spatial Models for the Cosmic-Ray and Radiation Field Densities in the Interstellar Medium",
+      "authors": [
+        "T. A. Porter",
+        "G. Jóhannesson",
+        "I. V. Moskalenko"
+      ],
+      "years": {
+        "published-print": 2017,
+        "published-online": 2017,
+        "issued": 2017,
+        "published": 2017
+      },
+      "journal": "The Astrophysical Journal",
+      "volume": "846",
+      "page_or_identifier": "67"
+    },
+    {
+      "citekey": "PorterAbsorption",
+      "identifier": "https://doi.org/10.1103/PhysRevD.98.041302",
+      "listed_year": 2018,
+      "source": "Crossref publisher deposit",
+      "title": "Galactic PeVatrons and helping to find them: Effects of galactic absorption on the observed spectra of very high energy γ -ray sources",
+      "authors": [
+        "T. A. Porter",
+        "G. P. Rowell",
+        "G. Jóhannesson",
+        "I. V. Moskalenko"
+      ],
+      "years": {
+        "published-online": 2018,
+        "issued": 2018,
+        "published": 2018
+      },
+      "journal": "Physical Review D",
+      "volume": "98",
+      "page_or_identifier": "041302"
+    },
+    {
+      "citekey": "Roberts2026",
+      "identifier": "https://arxiv.org/abs/2606.14848",
+      "listed_year": 2026,
+      "source": "arXiv citation metadata",
+      "title": "A Multimessenger Analysis of the High-Energy Milky Way: Source Populations Contribute Significantly to IceCube's Galactic Neutrino Flux",
+      "authors": [
+        "Roberts, Alisha",
+        "Cholis, Ilias",
+        "Hooper, Dan",
+        "Jain, Samyak"
+      ],
+      "author_count": 4,
+      "years": {
+        "arXiv": 2026
+      },
+      "journal": null
+    },
+    {
+      "citekey": "CRINGE",
+      "identifier": "https://doi.org/10.3847/1538-4357/acc1e2",
+      "listed_year": 2023,
+      "source": "Crossref publisher deposit",
+      "title": "Diffuse Emission of Galactic High-energy Neutrinos from a Global Fit of Cosmic Rays",
+      "authors": [
+        "Georg Schwefer",
+        "Philipp Mertsch",
+        "Christopher Wiebusch"
+      ],
+      "author_count": 3,
+      "years": {
+        "published-print": 2023,
+        "published-online": 2023,
+        "issued": 2023,
+        "published": 2023
+      },
+      "journal": "The Astrophysical Journal",
+      "volume": "949",
+      "page_or_identifier": "16"
+    },
+    {
+      "citekey": "SeenFang2026",
+      "identifier": "https://arxiv.org/abs/2608.09849v2",
+      "listed_year": 2026,
+      "source": "arXiv citation metadata",
+      "title": "The Galactic Neutrino Sky: Predictions from Gamma-ray Source Populations",
+      "authors": [
+        "Seen, Leo",
+        "Fang, Ke"
+      ],
+      "author_count": 2,
+      "years": {
+        "arXiv": 2026
+      },
+      "journal": null
+    },
+    {
+      "citekey": "SelfLiang",
+      "identifier": "https://doi.org/10.1080/01621459.1987.10478472",
+      "listed_year": 1987,
+      "source": "Crossref publisher deposit",
+      "title": "Asymptotic Properties of Maximum Likelihood Estimators and Likelihood Ratio Tests under Nonstandard Conditions",
+      "authors": [
+        "Steven G. Self",
+        "Kung-Yee Liang"
+      ],
+      "author_count": 2,
+      "years": {
+        "published-print": 1987,
+        "issued": 1987,
+        "published": 1987
+      },
+      "journal": "Journal of the American Statistical Association",
+      "volume": "82",
+      "page_or_identifier": "605-610"
+    },
+    {
+      "citekey": "Shuman",
+      "identifier": "https://arxiv.org/abs/1211.0053",
+      "listed_year": 2013,
+      "source": "arXiv citation metadata",
+      "title": "The Emerging Field of Signal Processing on Graphs: Extending High-Dimensional Data Analysis to Networks and Other Irregular Domains",
+      "authors": [
+        "Shuman, David I",
+        "Narang, Sunil K.",
+        "Frossard, Pascal",
+        "Ortega, Antonio",
+        "Vandergheynst, Pierre"
+      ],
+      "author_count": 5,
+      "years": {
+        "arXiv": 2012
+      },
+      "journal": null,
+      "journal_publication": {
+        "year": 2013,
+        "volume": "30",
+        "page": "83",
+        "doi": "10.1109/MSP.2012.2235192"
+      }
+    },
+    {
+      "citekey": "SongGCE",
+      "identifier": "https://doi.org/10.1093/mnras/stae923",
+      "listed_year": 2024,
+      "source": "Crossref publisher deposit",
+      "title": "Robust inference of the Galactic Centre gamma-ray excess spatial properties",
+      "authors": [
+        "Deheng Song",
+        "Christopher Eckner",
+        "Chris Gordon",
+        "Francesca Calore",
+        "Oscar Macias",
+        "Kevork N Abazajian",
+        "Shunsaku Horiuchi",
+        "Manoj Kaplinghat"
+      ],
+      "author_count": 9,
+      "years": {
+        "published-print": 2024,
+        "published-online": 2024,
+        "issued": 2024,
+        "published": 2024
+      },
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "volume": "530",
+      "page_or_identifier": "4395-4411"
+    },
+    {
+      "citekey": "SkyFACT",
+      "identifier": "https://doi.org/10.1088/1475-7516/2017/08/022",
+      "listed_year": 2017,
+      "source": "Crossref publisher deposit",
+      "title": "SkyFACT: high-dimensional modeling of gamma-ray emission with adaptive templates and penalized likelihoods",
+      "authors": [
+        "Emma Storm",
+        "Christoph Weniger",
+        "Francesca Calore"
+      ],
+      "author_count": 3,
+      "years": {
+        "published-online": 2017,
+        "issued": 2017,
+        "published": 2017
+      },
+      "journal": "Journal of Cosmology and Astroparticle Physics",
+      "volume": "2017",
+      "page_or_identifier": "022-022"
+    },
+    {
+      "citekey": "StrongNucleons",
+      "identifier": "https://doi.org/10.1086/306470",
+      "listed_year": 1998,
+      "source": "Crossref publisher deposit",
+      "title": "Propagation of Cosmic‐Ray Nucleons in the Galaxy",
+      "authors": [
+        "Andrew W. Strong",
+        "Igor V. Moskalenko"
+      ],
+      "years": {
+        "published-print": 1998,
+        "issued": 1998,
+        "published": 1998
+      },
+      "journal": "The Astrophysical Journal",
+      "volume": "509",
+      "page_or_identifier": "212-228"
+    },
+    {
+      "citekey": "Tibet",
+      "identifier": "https://doi.org/10.1103/PhysRevLett.126.141101",
+      "listed_year": 2021,
+      "source": "Crossref publisher deposit",
+      "title": "First Detection of sub-PeV Diffuse Gamma Rays from the Galactic Disk: Evidence for Ubiquitous Galactic Cosmic Rays beyond PeV Energies",
+      "authors": [
+        "M. Amenomori",
+        "Y. W. Bao",
+        "X. J. Bi",
+        "D. Chen",
+        "T. L. Chen",
+        "W. Y. Chen",
+        "Xu Chen",
+        "Y. Chen"
+      ],
+      "author_count": 96,
+      "years": {
+        "published-online": 2021,
+        "issued": 2021,
+        "published": 2021
+      },
+      "journal": "Physical Review Letters",
+      "volume": "126",
+      "page_or_identifier": "141101"
+    },
+    {
+      "citekey": "Tsai",
+      "identifier": "https://doi.org/10.1103/RevModPhys.46.815",
+      "listed_year": 1974,
+      "source": "Crossref publisher deposit",
+      "title": "Pair production and bremsstrahlung of charged leptons",
+      "authors": [
+        "Yung-Su Tsai"
+      ],
+      "author_count": 1,
+      "years": {
+        "published-online": 1974,
+        "issued": 1974,
+        "published": 1974
+      },
+      "journal": "Reviews of Modern Physics",
+      "volume": "46",
+      "page_or_identifier": "815-851"
+    },
+    {
+      "citekey": "Valenciano2026",
+      "identifier": "https://arxiv.org/abs/2608.28757",
+      "listed_year": 2026,
+      "source": "arXiv citation metadata",
+      "title": "Decisive evidence for a global cosmic-ray feature in gamma-ray data",
+      "authors": [
+        "Valenciano, Fernando",
+        "Luque, Pedro De la Torre",
+        "Gaggero, Daniele",
+        "Camalich, Jorge Martin"
+      ],
+      "author_count": 4,
+      "years": {
+        "arXiv": 2026
+      },
+      "journal": null
+    },
+    {
+      "citekey": "Vecchiotti2025",
+      "identifier": "https://doi.org/10.1088/1475-7516/2025/09/041",
+      "listed_year": 2025,
+      "source": "Author institution publication record with publisher DOI",
+      "title": "Interpreting the LHAASO Galactic diffuse emission data",
+      "authors": [
+        "V. Vecchiotti",
+        "G. Peron",
+        "E. Amato",
+        "S. Menchiari",
+        "G. Morlino",
+        "G. Pagliaroli",
+        "F. L. Villante"
+      ],
+      "years": {
+        "archived": 2025
+      },
+      "volume": "2025",
+      "page_or_identifier": "041",
+      "verification_url": "https://ricerca.univaq.it/handle/11697/282219",
+      "journal": "Journal of Cosmology and Astroparticle Physics"
+    },
+    {
+      "citekey": "Virtanen",
+      "identifier": "https://doi.org/10.1038/s41592-019-0686-2",
+      "listed_year": 2020,
+      "source": "Crossref publisher deposit",
+      "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+      "authors": [
+        "Pauli Virtanen",
+        "Ralf Gommers",
+        "Travis E. Oliphant",
+        "Matt Haberland",
+        "Tyler Reddy",
+        "David Cournapeau",
+        "Evgeni Burovski",
+        "Pearu Peterson"
+      ],
+      "author_count": 112,
+      "years": {
+        "published-print": 2020,
+        "published-online": 2020,
+        "issued": 2020,
+        "published": 2020
+      },
+      "journal": "Nature Methods",
+      "volume": "17",
+      "page_or_identifier": "261-272"
+    },
+    {
+      "citekey": "Cream",
+      "identifier": "https://doi.org/10.3847/1538-4357/aa68e4",
+      "listed_year": 2017,
+      "source": "Crossref publisher deposit",
+      "title": "Proton and Helium Spectra from the CREAM-III Flight",
+      "authors": [
+        "Y. S. Yoon",
+        "T. Anderson",
+        "A. Barrau",
+        "N. B. Conklin",
+        "S. Coutu",
+        "L. Derome"
+      ],
+      "years": {
+        "published-print": 2017,
+        "published-online": 2017,
+        "issued": 2017,
+        "published": 2017
+      },
+      "volume": "839",
+      "page_or_identifier": "5",
+      "journal": "The Astrophysical Journal"
+    }
+  ]
+}

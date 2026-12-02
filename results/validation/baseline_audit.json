@@ -1,0 +1,79 @@
+{
+  "commit": "11f0e3d4a648d3016f367673fa2aebaaf47e3b52",
+  "release": "v0.2.0",
+  "independently_rendered_baseline": true,
+  "article": {
+    "pages": 17,
+    "embedded_font_resources": 60,
+    "bytes": 1017012,
+    "tables": 9,
+    "figures": 8,
+    "figure_alt_text_blocks": 8,
+    "abstract_words": 187
+  },
+  "references": 68,
+  "figures_reviewed": [
+    "fig01_atlas.pdf",
+    "fig02_transport.pdf",
+    "fig03_profile.pdf",
+    "fig04_response.pdf",
+    "fig05_graphs.pdf",
+    "fig06_photons.pdf",
+    "fig07_tracks.pdf",
+    "fig08_worlds.pdf",
+    "fig10_nuclei.pdf",
+    "fig11_refinement.pdf",
+    "s01_holdout.pdf",
+    "s02_lat_atlas.pdf"
+  ],
+  "early_retained": {
+    "photons": 354978,
+    "profiles": {
+      "physical_mixture": {
+        "nside512": -167.4804381884751,
+        "nside1024": -178.8441483836359,
+        "absolute_drift": 11.36371019516082,
+        "relative_drift": 0.06353973723973734,
+        "same_sign": true,
+        "passes": true
+      },
+      "gas_and_spectral": {
+        "nside512": 198.90210486008436,
+        "nside1024": 185.28085413625377,
+        "absolute_drift": 13.621250723830599,
+        "relative_drift": 0.07351677423622875,
+        "same_sign": true,
+        "passes": true
+      }
+    }
+  },
+  "late_retained": {
+    "photons": 505654,
+    "profiles": {
+      "physical_mixture": {
+        "nside512": -164.4618626499214,
+        "nside1024": -184.28623738894385,
+        "absolute_drift": 19.82437473902246,
+        "relative_drift": 0.10757382113772437,
+        "same_sign": true,
+        "passes": false
+      },
+      "gas_and_spectral": {
+        "nside512": 276.02605317203415,
+        "nside1024": 258.60391154448007,
+        "absolute_drift": 17.422141627554083,
+        "relative_drift": 0.06736998494532617,
+        "same_sign": true,
+        "passes": true
+      }
+    }
+  },
+  "limitations_identified": [
+    "Late tied contrast fails the relative gate at the original top tier.",
+    "Only the early campaign repeated all gas coalitions.",
+    "The Figure 6 source curve added separate marginal medians.",
+    "Superposed survey circles obscure Figure 6 map coverage.",
+    "The true and count maps in Figure 4 use different spatial representation.",
+    "The Figure 8 observed annotation crosses the top border at printed dimensions."
+  ]
+}

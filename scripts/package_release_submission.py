@@ -59,10 +59,10 @@ def paths(root, names):
     return [(p.relative_to(root).as_posix(), p) for p in files([root / v for v in names])]
 
 
-def verify():
+def verify(destination=DEST, sources=SOURCES):
     summary = {}
     for key, name in PDFS.items():
-        target = DEST / name
+        target = destination / name
         info, content = document(target)
         info["bytes"] = target.stat().st_size
         assert "??" not in content
@@ -72,28 +72,28 @@ def verify():
                         figure_alt_text_blocks=content.count("Alt text:"),
                         abstract_words=len(content.split("ABSTRACT",1)[1].split("Key words:",1)[0].split()))
             assert info["tables"] == len(re.findall(r"\\label\{tab:", "\n".join(
-                f.read_text(encoding="utf-8") for f in SOURCES.glob("*.tex"))))
+                f.read_text(encoding="utf-8") for f in sources.glob("*.tex") if f.stem != "supplement")))
             assert info["figures"] == info["figure_alt_text_blocks"] == 8
             assert info["abstract_words"] <= 250 and info["bytes"] < 10_000_000
             assert "178.84" in content and "258.60" in content
             assert "[!tp]" not in content
         summary[name] = info
     loaded = {}
-    for path in sorted((DEST / "figures").glob("*.pdf")):
+    for path in sorted((destination / "figures").glob("*.pdf")):
         with pymupdf.open(path) as doc:
             assert len(doc) == 1 and not doc.is_repaired
             size = doc[0].rect
             assert size.width >= 450 and size.height >= 150 and doc[0].get_fonts()
             loaded[path.name] = [round(size.width, 2), round(size.height, 2)]
     assert len(loaded) == 12
-    all_files = [p for p in sorted(DEST.rglob("*")) if p.is_file() and p.name != "SHA256SUMS.txt"]
+    all_files = [p for p in sorted(destination.rglob("*")) if p.is_file() and p.name != "SHA256SUMS.txt"]
     size = sum(p.stat().st_size for p in all_files)
     assert size < 350_000_000 and max(p.stat().st_size for p in all_files) < 100_000_000
-    (DEST / "SHA256SUMS.txt").write_text(
-        "".join(f"{sha256(p.read_bytes()).hexdigest()}  {p.relative_to(DEST).as_posix()}\n" for p in all_files),
+    (destination / "SHA256SUMS.txt").write_text(
+        "".join(f"{sha256(p.read_bytes()).hexdigest()}  {p.relative_to(destination).as_posix()}\n" for p in all_files),
         encoding="utf-8", newline="\n")
-    return {"pdfs": summary, "references": bibliography(SOURCES),
-            "figure_dimensions_points": loaded, "archives": zip_inventory(DEST),
+    return {"pdfs": summary, "references": bibliography(sources),
+            "figure_dimensions_points": loaded, "archives": zip_inventory(destination),
             "submission_directory_bytes": size}
 
 

@@ -1,0 +1,98 @@
+{
+  "fig01_atlas": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle4/results/production/calibrated_base_full.fits; cycle4/bank/calibrated_base_1024",
+    "sha256": {
+      "pdf": "2d7b0f780baac3ce0fc787ace46c52a42846e728bd0557bde92135039906fa69",
+      "png": "46812dc8d218cd01877cecf7a1a9394bd525d66af86383b5553d7a16a34286aa"
+    }
+  },
+  "fig02_transport": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle3/propagation_refined/{conventional,radial}/output/model.fits.gz",
+    "sha256": {
+      "pdf": "46a5463c9563343374b83f0fad505c58dc9517e7f33da4bc3bc2790e2afd8f34",
+      "png": "32f0e3508f20d9ed65c4bb84eeb34d141fbf50459be79ac32d0e26c7da02de84"
+    }
+  },
+  "fig03_profile": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "results/final/profiles/early/{profile.json,local_deviance.npz}",
+    "sha256": {
+      "pdf": "d6d8abefc7a98f58a2def931a520314a660a86be6eb820257afee7ba2483e61d",
+      "png": "e0bb94016c76e8101c20a9d5230cd613c9cc6d9200ebcafe963e3dc0f86646ac"
+    }
+  },
+  "fig04_response": {
+    "generator": "scripts/plot_validation_figures.py",
+    "inputs": "Cycle 4 calibrated 1024 HERMES hadronic cubes and separate PSF0/PSF3 response folds. The true intensity is integrated in energy and solid-angle rebinned to one-degree CAR.",
+    "sha256": {
+      "pdf": "fdd30e84404bd40005b03cbc4c4908bc90dc96e140ea37b6c4e8554fe27d4c0d",
+      "png": "840f33dc5bde160b716312bb28fd225005d4965ee4bf65f511963e9af4428ba8"
+    }
+  },
+  "fig05_graphs": {
+    "generator": "scripts/plot_release_diagnostics.py",
+    "inputs": "results/cycle2/graphs; independently refitted Cycle 4 early and late count cubes",
+    "sha256": {
+      "pdf": "a2acc5cf7f42928d4a11c0dce229064dee215062a013ca00907d1db0a87ce3db",
+      "png": "acf20456f789f71a43664fdf50c059bb104bfc0a18940e37769e3ab66190581c"
+    }
+  },
+  "fig06_photons": {
+    "generator": "scripts/plot_validation_figures.py",
+    "inputs": "Separate published survey masks, matched 0.8 LAT geometries and conditional amplitude profiles, published TeV flux and errors, and the 180 joint WCDA population intensity draws.",
+    "sha256": {
+      "pdf": "d65d112481636e2e5043345dc2b161dd859c6a24cbd503e029fc6c0c40d90a86",
+      "png": "cb6dd2a07a3d4b4b8441065c81878852eb481516f00b4bf4d593dd7dd7621adb"
+    }
+  },
+  "fig07_tracks": {
+    "generator": "scripts/plot_release_diagnostics.py",
+    "inputs": "cycle4/emission_muon_radial; results/cycle4/tracks/response_82034; IceTracks IC86 effective-area table",
+    "sha256": {
+      "pdf": "b17dc1a6f4e5b073d420ebb782b5eb6e4354ba3e79e41196b9bb249ad726b9e1",
+      "png": "86e5b483ef78b5cd3b6f4fce3fd82a735c457551372d303d157abc18d7e12301"
+    }
+  },
+  "fig08_worlds": {
+    "generator": "scripts/plot_validation_figures.py",
+    "inputs": "Cycle 4 foreground-world NPZ and numerical reference. The observed label and the generator identities are shown in a shared legend.",
+    "sha256": {
+      "pdf": "55909a156af75cd5d44605f0bf4442d67a5504c200e4d5179338e2bde8285a75",
+      "png": "80cd63d83be94d2575ebf27c450149dd0f6f8b93ff934672b2f69ae16d0fc655"
+    }
+  },
+  "s01_holdout": {
+    "generator": "scripts/plot_final_diagnostics.py",
+    "inputs": "results/cycle4/graph_holdout/holdout_geometry.json",
+    "sha256": {
+      "pdf": "08ae7019afd33af2dbf2e66155d448663009f23898bb8a579ac1af714b97bc22",
+      "png": "4e9533455daa2d513859f463eacfe49dd688a82a79f522679519d0c9e286ace6"
+    }
+  },
+  "s02_lat_atlas": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle4/results/production/calibrated_base_full.fits",
+    "sha256": {
+      "pdf": "f5c496641f47b327bc54db7671b2ce25a134e93b3f6f56739fdee234201124c6",
+      "png": "b7e749bcd4a1ad178f277e54d45f09161b92d138207d8b08df3dde85700c61c2"
+    }
+  },
+  "fig10_nuclei": {
+    "generator": "scripts/plot_final_supplement.py",
+    "inputs": "results/cycle4/nuclei and native local-spectrum archives",
+    "sha256": {
+      "pdf": "972b90c3bdd3abb0f4c47da2733c06375484476ba4bc8b7b55f0aa506ce9715a",
+      "png": "c690afa842ff00dd4baef623b4c840a09c5ba3e9cb4534b460ef2117a072af06"
+    }
+  },
+  "fig11_refinement": {
+    "generator": "scripts/plot_final_supplement.py",
+    "inputs": "results/final/profiles and Cycle 4 hadronic response banks",
+    "sha256": {
+      "pdf": "a411249cdd457e5dec400f3058d976af89d6880b6acc6ddb1ca538c4a78d459c",
+      "png": "2f87efb1b03350fafe0c9d4972b97b446d4b30a6126090df260de7d186c263c1"
+    }
+  }
+}

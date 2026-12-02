@@ -1,0 +1,99 @@
+{
+  "pdfs": {
+    "MNRAS_Manuscript_RihaanShah.pdf": {
+      "pages": 17,
+      "embedded_font_resources": 60,
+      "bytes": 872255,
+      "tables": 7,
+      "figures": 8,
+      "figure_alt_text_blocks": 8,
+      "abstract_words": 179
+    },
+    "MNRAS_Supplementary_Material.pdf": {
+      "pages": 12,
+      "embedded_font_resources": 27,
+      "bytes": 340242
+    },
+    "MNRAS_Figure_Review.pdf": {
+      "pages": 12,
+      "embedded_font_resources": 46,
+      "bytes": 951325
+    },
+    "Cover_Letter.pdf": {
+      "pages": 1,
+      "embedded_font_resources": 3,
+      "bytes": 13936
+    }
+  },
+  "references": 71,
+  "figure_dimensions_points": {
+    "fig01_atlas.pdf": [
+      507.6,
+      313.2
+    ],
+    "fig02_transport.pdf": [
+      507.6,
+      291.6
+    ],
+    "fig03_profile.pdf": [
+      507.6,
+      363.6
+    ],
+    "fig04_response.pdf": [
+      507.6,
+      338.4
+    ],
+    "fig05_graphs.pdf": [
+      507.6,
+      327.6
+    ],
+    "fig06_photons.pdf": [
+      507.6,
+      338.4
+    ],
+    "fig07_tracks.pdf": [
+      507.6,
+      324.0
+    ],
+    "fig08_worlds.pdf": [
+      522.0,
+      399.6
+    ],
+    "fig10_nuclei.pdf": [
+      522.0,
+      514.8
+    ],
+    "fig11_refinement.pdf": [
+      522.0,
+      396.0
+    ],
+    "s01_holdout.pdf": [
+      522.0,
+      399.6
+    ],
+    "s02_lat_atlas.pdf": [
+      507.6,
+      385.2
+    ]
+  },
+  "archives": {
+    "MNRAS_Figures.zip": {
+      "members": 28,
+      "size_bytes": 7290451
+    },
+    "MNRAS_LaTeX_Source.zip": {
+      "members": 30,
+      "size_bytes": 924527
+    },
+    "MNRAS_Reviewer_Reproducibility.zip": {
+      "members": 202,
+      "size_bytes": 41317328
+    }
+  },
+  "submission_directory_bytes": 61924644,
+  "packages_sha256": {
+    "MNRAS_Figures.zip": "954a38b47e975cfb12903b3ef39323e307b6ca46703692c57d9c00e813702ba0",
+    "MNRAS_LaTeX_Source.zip": "812cb4ebc2db1063576f8772a31a9835129e5ed1b154849e11d26bacf5bb2564",
+    "MNRAS_Reviewer_Reproducibility.zip": "c5db03793494ce2946903bb3c41ed13b380dcd80b0ffacccb07d5aebc22516f7"
+  }
+}

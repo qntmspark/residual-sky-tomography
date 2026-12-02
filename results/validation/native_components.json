@@ -1,0 +1,390 @@
+{
+  "sample": "disjoint late SOURCE",
+  "selection": "SOURCE",
+  "folds": {
+    "hi_calibrated_base_2048": {
+      "forward_response": {
+        "xml_sha256": "b4b1f60f51eefa2b80591116d56b00742ac489e9fce8b08294d3921047c0c16f",
+        "irf": "P8R3_SOURCE_V3",
+        "event_type": 3,
+        "edisp_bins": 2
+      },
+      "prediction_sha256": "5f55de9ed71228b44b3b41b422204b0954fd84fa9a4119ad6103919d5b1b5f72",
+      "radiation": {
+        "case": "calibrated_base",
+        "component": "hi",
+        "native_nside": 512,
+        "central_car_latitude_limit_deg": 2.0,
+        "hermes_mask_margin_deg": 0.5,
+        "car_subpixels_per_axis": 8,
+        "fallback": "unchanged Level 1024 CAR bins outside the refined strip",
+        "co_mode": "published_2023",
+        "car_integrated_differential_flux": [
+          1.2960531279604458e-08,
+          4.2436070016152954e-09,
+          1.0896722038368366e-09,
+          2.6111752667039076e-10,
+          5.684558504035399e-11,
+          1.1821741925596291e-11,
+          2.4359541078196217e-12,
+          5.114686353878287e-13,
+          1.1078273121218925e-13,
+          2.451018602350492e-14,
+          5.4745641710577335e-15,
+          1.2191627524338968e-15,
+          2.692159933977276e-16
+        ],
+        "sha256": {
+          "density": "112d907225bf3469ca9df43bf061ac60a6f387cce1be381bebff0ec8188525aa",
+          "previous_car": "337751cd182c245dc1446b437f48b93f9b262f7622da403ea7a7a9351eacf2ee",
+          "car": "ce545c0afeabf96f33a7bf2c4a3d70d69ec2ec79f6b8f02ae815546991dfee7f",
+          "native": {
+            "1.0": "bf4edcc4d2370af76a746529289436683f98fa9787c35d582ac7af5cb9335990",
+            "1.77827941": "aa4410ecea65f858e290f81c2282623612de8e19a7f8907e1c63342d1a02cff2",
+            "3.1622776602": "c7731c563afa826813d076f953317a9b54b18039f60ae52988af90a227c70943",
+            "5.6234132519": "4d82e3315f69cce2100bba80b0297bb1887de7d92c1263f7467ab6b80129b3d1",
+            "10.0": "7ac27ede8c7a32263d9fb3ea28973487ee36ab27d0e9cc8e5f32959c7bd67340",
+            "17.7827941004": "b8ac9aa5381ff850890f9d588b177b15c85882b5fdcbc5d54dcd1d5e80627b3d",
+            "31.6227766017": "5c63ce4ef339af9a8110b6cfb62185bf005c19332145a3a6b560bd869c0412df",
+            "56.234132519": "75cf9dc2d166ebcfe4c7389944328b1d6ec667e99df9a7ea338cefdfc232cf26",
+            "100.0": "7ff75e3b4051ce7d758492a425afaba3b882e805f8ae0e9badf983fc3f448ecf",
+            "177.827941004": "cf852f46faf5b239800e438c539270231316c430edc160003fce411dcb6001ee",
+            "316.227766017": "6f6eadcd0c6f34da0b9427a7b6bd8ae6a21e9b4c097de9e5c6f0f232f55238ae",
+            "562.34132519": "09230b388d47094058653aadd01858d896ecc59d42544b167a2b18dfc57994f0",
+            "1000.0": "145d3803a402a5234cf6bf68ec7d10279297924e92eba98e8438ca5d90642ae2"
+          }
+        }
+      }
+    },
+    "h2_calibrated_base_2048": {
+      "forward_response": {
+        "xml_sha256": "8c9aa29ec0d8226df7b429366aff25853fd58ceff6c182b20782d3a25fdbac55",
+        "irf": "P8R3_SOURCE_V3",
+        "event_type": 3,
+        "edisp_bins": 2
+      },
+      "prediction_sha256": "c198746eba86e327de38d0dd545f3fa5cef0d65b2dd6c6611fff4b309ec1f86e",
+      "radiation": {
+        "case": "calibrated_base",
+        "component": "h2",
+        "native_nside": 2048,
+        "central_car_latitude_limit_deg": 2.0,
+        "hermes_mask_margin_deg": 0.5,
+        "car_subpixels_per_axis": 8,
+        "fallback": "unchanged Level 1024 CAR bins outside the refined strip",
+        "co_mode": "published_2023",
+        "valid_zero_intensity_pixels": {
+          "1.0": 1455,
+          "1.77827941": 1455,
+          "3.1622776602": 1455,
+          "5.6234132519": 1455,
+          "10.0": 1455,
+          "17.7827941004": 1455,
+          "31.6227766017": 1455,
+          "56.234132519": 1455,
+          "100.0": 1455,
+          "177.827941004": 1455,
+          "316.227766017": 1455,
+          "562.34132519": 1455,
+          "1000.0": 1455
+        },
+        "car_integrated_differential_flux": [
+          1.6442001789598713e-08,
+          5.384251659310031e-09,
+          1.3828129832548583e-09,
+          3.314005153755541e-10,
+          7.215050090830698e-11,
+          1.5004836411625306e-11,
+          3.0918125947521693e-12,
+          6.491581448076045e-13,
+          1.4060146585271e-13,
+          3.1106613277442927e-14,
+          6.94779588200532e-15,
+          1.5472186337693137e-15,
+          3.4165143276045237e-16
+        ],
+        "sha256": {
+          "density": "112d907225bf3469ca9df43bf061ac60a6f387cce1be381bebff0ec8188525aa",
+          "previous_car": "c52f55843fa30720df605b5effe80c309b4647a04e4f5e804c9f9f2827a964ad",
+          "car": "7191d8470a8fad4fb2a2e80364f602474d73f446e01ea42bb0fc8047f975b35d",
+          "native": {
+            "1.0": "3b48f5ef758d0b210419b17e252541ab4ed13c98d0e09b4d0beb54e24e705676",
+            "1.77827941": "af29f14fc1b13a59b2fce6b0ad1e8572f09a31774bb5c7ebb34932fbfec2cb23",
+            "3.1622776602": "485242e3e188fde810484eed1681f04cf27a940963f54206a375c8b105acf263",
+            "5.6234132519": "97a47e4644fac6d14c3870efc73bd86b5d3d0e5d7a8f5f8429b450589ed49ec8",
+            "10.0": "78610bb75ca036add7fa9893574ec860f5186be7988814a8d0029e84e192316d",
+            "17.7827941004": "791636696546717aecb60d25a9f86d365c7df694ec07ddb1203e002d5b4dbd52",
+            "31.6227766017": "75dafd39568ba0cafe738658bc855303c1232d619acd87f11979c2e8f503d23c",
+            "56.234132519": "756af60c54b2e348423fea3c579d2bd131d42ecbbbb77f5b523a33b1bd8475b1",
+            "100.0": "b4e4997861ffeef3a07c549f00f1513592a73976b5fc821e38346486c8906e8c",
+            "177.827941004": "7645941c39b9788b064bd3e341e21229987b04d66e5c33806df0ccbda8348609",
+            "316.227766017": "2473d3848f58bd4501079de18b651cb5b708692948111311a632015065c5e481",
+            "562.34132519": "93cf0c5d7c562e29bf61db77702f072a3ea8e35732415bde2f7deef087960e76",
+            "1000.0": "b4d49e19b12a3e6f96fd8b7b823f3e4f142df361c5b8706ee205c3d6523aaca5"
+          }
+        }
+      }
+    },
+    "constant_co_calibrated_base_2048": {
+      "forward_response": {
+        "xml_sha256": "59fb2676fb1d619e260b3a1596f7ba063a325e2ee9dd4c4f306ffd0755405a55",
+        "irf": "P8R3_SOURCE_V3",
+        "event_type": 3,
+        "edisp_bins": 2
+      },
+      "prediction_sha256": "ff621b3f0e32d3c17578a6ea1af491d0eb8884be546842a9f37c77b452e1c429",
+      "radiation": {
+        "case": "calibrated_base",
+        "component": "constant_co",
+        "native_nside": 2048,
+        "central_car_latitude_limit_deg": 2.0,
+        "hermes_mask_margin_deg": 0.5,
+        "car_subpixels_per_axis": 8,
+        "fallback": "unchanged Level 1024 CAR bins outside the refined strip",
+        "co_mode": "runtime_default",
+        "valid_zero_intensity_pixels": {
+          "1.0": 1455,
+          "1.77827941": 1455,
+          "3.1622776602": 1455,
+          "5.6234132519": 1455,
+          "10.0": 1455,
+          "17.7827941004": 1455,
+          "31.6227766017": 1455,
+          "56.234132519": 1455,
+          "100.0": 1455,
+          "177.827941004": 1455,
+          "316.227766017": 1455,
+          "562.34132519": 1455,
+          "1000.0": 1455
+        },
+        "car_integrated_differential_flux": [
+          3.2484031784146333e-09,
+          1.063802462254871e-09,
+          2.7321797419840955e-10,
+          6.547352794789034e-11,
+          1.4252158818324682e-11,
+          2.9634449906553788e-12,
+          6.105312534428044e-13,
+          1.2816935815237153e-13,
+          2.775703582656966e-14,
+          6.140363641235319e-15,
+          1.3713667505339204e-15,
+          3.0537087302813825e-16,
+          6.742660229383149e-17
+        ],
+        "sha256": {
+          "density": "112d907225bf3469ca9df43bf061ac60a6f387cce1be381bebff0ec8188525aa",
+          "previous_car": "2513d9f48be8f1aaab1f9026da3970a30e80cd199ffc119b7efe852ac90d2b2f",
+          "car": "c6c58f28f6c3d0b86d3ba17a1b53778a6b2bb7789a7d1d6d7022b92a76c5fa34",
+          "native": {
+            "1.0": "83b7d2ca78a355263c5e0141e074b5c374ec0910dffc77e4992e4fe81fa4384f",
+            "1.77827941": "c8433070e793f76fb923ecaf0960fb1e888c0c11bee7aabc83b38887f2f235c8",
+            "3.1622776602": "c0fec9df0fbd50183076e26f49b815fe1e610af46b7160be7e3c801f0ab4e8af",
+            "5.6234132519": "1de72b9a1b5cd0a5beed85452127af9c3517861e7b49744949d426cab3702be3",
+            "10.0": "105b7c924c8857420e5841dad512eb618291e533c034f6bf2e4c3ed6729cfc54",
+            "17.7827941004": "6ae343a6ecc968e9a5e1f7827805f24f901c57d787a4deab4cc43b77292c8a06",
+            "31.6227766017": "ab4c4fa776b69ce3728e042b0823ebf4f8e4b710ec2df75f742cb31918afabff",
+            "56.234132519": "3d2241f78eb85cbc6d9de97ff48d62a4dda28c10d2e170b0a5d25fc8e182301d",
+            "100.0": "287dda5c89012786dfa3a58d315068f4d49d991eedd7826cc5db5999bdd26b50",
+            "177.827941004": "60944c2c8b3c2e0b774409877229260b59c8af8b712bdceaa02f2edbcb69d4f3",
+            "316.227766017": "4c3f9957cc66bc7aa7d04b73f097e70014460cad187f81a295333c58af9b2265",
+            "562.34132519": "a13bdb60136e02e416e0344a567539a6471a6cf0125eef192929597295f14aa4",
+            "1000.0": "38700dde63449bf9e27548dc2cfe2b7be350100ec1b1fd9aa5b7dfd9e78c689d"
+          }
+        }
+      }
+    },
+    "hi_calibrated_radial_2048": {
+      "forward_response": {
+        "xml_sha256": "43380acbd4401e07fc5904260cd0a618eeeaa94f9a0cb57af0e7e76bea1cfc0e",
+        "irf": "P8R3_SOURCE_V3",
+        "event_type": 3,
+        "edisp_bins": 2
+      },
+      "prediction_sha256": "6a6ae2f86d840865e992613e077d34206327189714f6aaba2a22d67c5b0149f2",
+      "radiation": {
+        "case": "calibrated_radial",
+        "component": "hi",
+        "native_nside": 512,
+        "central_car_latitude_limit_deg": 2.0,
+        "hermes_mask_margin_deg": 0.5,
+        "car_subpixels_per_axis": 8,
+        "fallback": "unchanged Level 1024 CAR bins outside the refined strip",
+        "co_mode": "published_2023",
+        "car_integrated_differential_flux": [
+          1.3282101859399792e-08,
+          4.349422090575192e-09,
+          1.1212135566649854e-09,
+          2.711682304611323e-10,
+          5.977651041995383e-11,
+          1.260370467350681e-11,
+          2.6343179155526503e-12,
+          5.609587651686478e-13,
+          1.231639271568046e-13,
+          2.7612053905443735e-14,
+          6.248291926678566e-15,
+          1.4099024092801343e-15,
+          3.1551841829145373e-16
+        ],
+        "sha256": {
+          "density": "116755e388af439d7868e6c6a17eba4ffc1a42b4d816bf704a72e0e138a558f4",
+          "previous_car": "999b75189b3541a102eec1d663eb977c781c6e602969b942ea32038a13bdc8ac",
+          "car": "161ee69d22e89525ce453a60bcd0856c32af31c972b291e6210dec23163b0b74",
+          "native": {
+            "1.0": "64f437e031edfa99361117fab257b23038128a37818d47526791c5c221a168e6",
+            "1.77827941": "9866be4a3f4a1252b223dac5d56c5ce30425228e1a9e3ed84596c134cf5993c5",
+            "3.1622776602": "b17f5e06474eed672dcb76bd1d0b18808882d7c1d0ec6d1c1c481fcbb6f05154",
+            "5.6234132519": "fbd75be70a924018e75bdae0109873d0f3e0cef44a0d313cd9b5ddc3b2ba4119",
+            "10.0": "3cca73072e3a47f608c813aa819cc7da5456109702e7d4697ef19669ea21192b",
+            "17.7827941004": "74cf8127e1d121aa4739f4783913318d43201f5bb2baa2f24739d008f195f2ba",
+            "31.6227766017": "0481af87f8ea8d4c6415d2223163f73ff430e06082ccddba12ddb34a46a30aba",
+            "56.234132519": "f0572fc47b390e2af98fb48dc2c19b5b78506cda351bc01e3408758b45eb6ccb",
+            "100.0": "e5eb5ae43b767feaef24dbfd0220f24b834f07a0fe6c466b749c880301f33a80",
+            "177.827941004": "65e2f17f7628303d00865829e28ae51609e279f5cf52d92667a7475002be5054",
+            "316.227766017": "d72868c914698b99984132f387efe6667907528244787a229c84a0352a7f0ec4",
+            "562.34132519": "4f3a433954e62e9b7e4881a1ec2eee4975258b02a461e180a5c00f857cdc0fb1",
+            "1000.0": "5b16c92f9c48840fcf2187b97ec6a89846ec6348a8d960f9db941fa24a924d27"
+          }
+        }
+      }
+    },
+    "h2_calibrated_radial_2048": {
+      "forward_response": {
+        "xml_sha256": "43b91630eed848e68475c02e9d6f5a192b6ba8d6900791827918dd71c17d1457",
+        "irf": "P8R3_SOURCE_V3",
+        "event_type": 3,
+        "edisp_bins": 2
+      },
+      "prediction_sha256": "35f94596bd897fa52e99d7df67de383e47be75770a3195a84c38ed099b347e70",
+      "radiation": {
+        "case": "calibrated_radial",
+        "component": "h2",
+        "native_nside": 2048,
+        "central_car_latitude_limit_deg": 2.0,
+        "hermes_mask_margin_deg": 0.5,
+        "car_subpixels_per_axis": 8,
+        "fallback": "unchanged Level 1024 CAR bins outside the refined strip",
+        "co_mode": "published_2023",
+        "valid_zero_intensity_pixels": {
+          "1.0": 1455,
+          "1.77827941": 1455,
+          "3.1622776602": 1455,
+          "5.6234132519": 1455,
+          "10.0": 1455,
+          "17.7827941004": 1455,
+          "31.6227766017": 1455,
+          "56.234132519": 1455,
+          "100.0": 1455,
+          "177.827941004": 1455,
+          "316.227766017": 1455,
+          "562.34132519": 1455,
+          "1000.0": 1455
+        },
+        "car_integrated_differential_flux": [
+          1.7483476194550112e-08,
+          5.7712020870774395e-09,
+          1.5070864066810436e-09,
+          3.6950752774353567e-10,
+          8.283869390894885e-11,
+          1.7809402882513242e-11,
+          3.803617847326522e-12,
+          8.287494952147484e-13,
+          1.8627366009476912e-13,
+          4.275872563414204e-14,
+          9.908186878420587e-15,
+          2.290323069408109e-15,
+          5.251774487339495e-16
+        ],
+        "sha256": {
+          "density": "116755e388af439d7868e6c6a17eba4ffc1a42b4d816bf704a72e0e138a558f4",
+          "previous_car": "6dba64f2e68b4d60f25d866da9c65422a4b39ff042e92c1098f6619937f5c926",
+          "car": "d8e8c7b2c9c77b08fca95a9cbd1e6dfe24a4f647edaf0defc1544ddb50b7c86c",
+          "native": {
+            "1.0": "9abcf30e1c09443c5886e5020865ac03924efcacc0a03e45c99abd67efc6a1d9",
+            "1.77827941": "7360dddf24ee634f666c3c89bc9a6d0bea4ca590f599a7d1068e8acc3ea71ce0",
+            "3.1622776602": "59b9c4023b957db3f189ef060caaaea17f76b2d7448890180deb1db01bf544a2",
+            "5.6234132519": "62fecf8dfd387b6772b782442e243164416029b3d37c199e2e17aedf167eb7c5",
+            "10.0": "4e0f8cf462a0c281c64ff263a211d8ccccc941a6eb8148a213503febcae14e1a",
+            "17.7827941004": "961914a74c63c969ef452e0fc3e882f1fc2cbf05d4335a0eed9eadf5de364c62",
+            "31.6227766017": "85b7a4a94ca6b16a77a67771d898bbadfcfe978e9b3397891c06fda72be3f08d",
+            "56.234132519": "45c5447226c1558c0c9e876a379e10f69078fd1249e15de7788e73477de60035",
+            "100.0": "67c823d280cca7c14e2c780cf101956b37883ef00fa7e0662c517916d27ea016",
+            "177.827941004": "6bf4773b458ab33872a0481d71da96ac3aa346797d5486c1eeec341766f07a64",
+            "316.227766017": "ebe831ae1814eef63bd51b4a72ccad4ed2b7ec941246a58f1452b742e2677c0b",
+            "562.34132519": "7f670531f143170db2b626e627a505703e615f98c2e2203864f529007d34aa95",
+            "1000.0": "0404d3e4c9d38cbbcd36ddd7561664bfdcb123f85620758d6b99472043eeea27"
+          }
+        }
+      }
+    },
+    "constant_co_calibrated_radial_2048": {
+      "forward_response": {
+        "xml_sha256": "df150c63efbdc5cf0932239ae0cc2f223ebfe11d316fcf63b088c8baee1bedc7",
+        "irf": "P8R3_SOURCE_V3",
+        "event_type": 3,
+        "edisp_bins": 2
+      },
+      "prediction_sha256": "edb05f05a5027de6410c5bd9a8edabf6f783f100d399f15d47a01b013e1280e1",
+      "radiation": {
+        "case": "calibrated_radial",
+        "component": "constant_co",
+        "native_nside": 2048,
+        "central_car_latitude_limit_deg": 2.0,
+        "hermes_mask_margin_deg": 0.5,
+        "car_subpixels_per_axis": 8,
+        "fallback": "unchanged Level 1024 CAR bins outside the refined strip",
+        "co_mode": "runtime_default",
+        "valid_zero_intensity_pixels": {
+          "1.0": 1455,
+          "1.77827941": 1455,
+          "3.1622776602": 1455,
+          "5.6234132519": 1455,
+          "10.0": 1455,
+          "17.7827941004": 1455,
+          "31.6227766017": 1455,
+          "56.234132519": 1455,
+          "100.0": 1455,
+          "177.827941004": 1455,
+          "316.227766017": 1455,
+          "562.34132519": 1455,
+          "1000.0": 1455
+        },
+        "car_integrated_differential_flux": [
+          3.5740686792516648e-09,
+          1.1880397241861973e-09,
+          3.137351714772701e-10,
+          7.783615951288868e-11,
+          1.7705006284050425e-11,
+          3.870472782068972e-12,
+          8.419783230595773e-13,
+          1.8703501269850687e-13,
+          4.286550485400481e-14,
+          1.0031808519456319e-14,
+          2.3694941319276438e-15,
+          5.582872388273099e-16,
+          1.3046664078518022e-16
+        ],
+        "sha256": {
+          "density": "116755e388af439d7868e6c6a17eba4ffc1a42b4d816bf704a72e0e138a558f4",
+          "previous_car": "b8b23e4bd5f5b9be8473c22260711768648a46ccebdd5507a1439a9a26c235f1",
+          "car": "513216397e980b2ae1467b2c1ca752ae833523af470e1f5063aba4731a375dea",
+          "native": {
+            "1.0": "055c7722f0b43bdff11d3f99b63d0a2375461509fd5a8983b1c9380fcea64cdc",
+            "1.77827941": "10de709d1a33f8cf47f0fc555565a74c00ae847b884988c22e00e796fb97caa9",
+            "3.1622776602": "bbdcf6e0fb61f71e634e54d6b1d00fa6a81d513159de1f8a76da5835cde4b0b3",
+            "5.6234132519": "6e3c078b0274b03040843922f9aa8d61724dff8e143e47a03595d1d0dadb6f10",
+            "10.0": "c319d521bb907dc44fa614f8809d03bb0b1928d27fbd8eb34759fdfbae75e428",
+            "17.7827941004": "952645f696ec2210d0f7b0a1a47103d74a6f128585fa5303fcbcc8e066fb72a9",
+            "31.6227766017": "b9d4af0d362157b1f228915dfaa10e300bd41e84f8ff29f8ecd9e1693b810248",
+            "56.234132519": "7986ad29d833440654dba2599a0c67273c83b69308012258aabc8ae003102de7",
+            "100.0": "33239d75ecfc2dac986e137257c890cf1e0f215aa1bd94b3c27287997adf946d",
+            "177.827941004": "142160f2868fbcb88b4113e202ac9af35627682210e09e0f866bf46a3b868d39",
+            "316.227766017": "d8a09f03cf7aea25957eabae8ba86c961dba33fc7c7be0295b026998466e716e",
+            "562.34132519": "71223d07935c51cce274e31ec98a00a78d69a99c52f66b370aed948ccfa78552",
+            "1000.0": "efb8b1183d8d3e8ac6bb6fcb46391d06c4e6ab49003be5b75c788034080fa8e5"
+          }
+        }
+      }
+    }
+  }
+}
