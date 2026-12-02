@@ -99,6 +99,8 @@ def run(a, out):
                 "los_steps":360, "cache":[48,48,24], "cross_section":"AAfrag",
                 "observer_kpc":8.3, "co_ring_profile":PUBLISHED_XCO,
                 "hermes_base_commit":PATCHED_SOURCE, "hermes_version":h.__version__}
+    if a.co_profile == "runtime_default":
+        metadata["co_ring_profile"] = [1.] * len(PUBLISHED_XCO)
     if a.nside==1024:
         metadata["molecular_maximum_fine_latitude_deg"]=8.0
         metadata["atomic_maximum_fine_latitude_deg"]=10.0
@@ -114,7 +116,7 @@ def run(a, out):
     if not required:
         return
     for tag, intg in integrators(density, required, False, "aafrag", [48,48,24], 360, 8.3,
-                                 "published_2023", ["proton","helium"]):
+                                 a.co_profile, ["proton","helium"]):
         nside = a.nside//4 if tag=="hadronic_hi" else a.nside
         limit=a.latitude-1
         finest=limit if a.nside==512 else 10. if tag=="hadronic_hi" else 8.
@@ -163,6 +165,8 @@ if __name__ == "__main__":
     parser.add_argument("--latitude",type=float,default=26.)
     parser.add_argument("--quadrature",type=int,default=8)
     parser.add_argument("--channels",choices=CHANNELS,nargs="+",default=CHANNELS)
+    parser.add_argument("--co-profile", choices=("published_2023", "runtime_default"),
+                        default="published_2023")
     args=parser.parse_args()
     out=args.out/f"{args.case}_{args.nside}"
     out.mkdir(parents=True,exist_ok=True)

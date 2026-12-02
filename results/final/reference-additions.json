@@ -1,0 +1,78 @@
+{
+  "BlumenthalGould": {
+    "citation": "Blumenthal G. R., Gould R. J., 1970, Rev. Mod. Phys., 42, 237",
+    "published_doi": "10.1103/RevModPhys.42.237",
+    "checked_source": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.42.237",
+    "title": "Bremsstrahlung, Synchrotron Radiation, and Compton Scattering of High-Energy Electrons Traversing Dilute Gases"
+  },
+  "DragonNuclear": {
+    "citation": "Evoli C., Gaggero D., Vittino A., Di Mauro M., Grasso D., Mazziotta M. N., 2018, JCAP, 07, 006",
+    "published_doi": "10.1088/1475-7516/2018/07/006",
+    "checked_source": "https://arxiv.org/abs/1711.09616",
+    "title": "Cosmic-ray propagation with DRAGON2 II. Nuclear interactions with the interstellar gas"
+  },
+  "Ferriere": {
+    "citation": "Ferri{\\`e}re K. M., 2001, Rev. Mod. Phys., 73, 1031",
+    "published_doi": "10.1103/RevModPhys.73.1031",
+    "checked_source": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.73.1031",
+    "title": "The Interstellar Environment of Our Galaxy"
+  },
+  "Healpix": {
+    "citation": "G{\\'o}rski K. M. et al., 2005, ApJ, 622, 759",
+    "published_doi": "10.1086/427976",
+    "checked_source": "https://arxiv.org/abs/astro-ph/0409513",
+    "title": "HEALPix: A Framework for High-Resolution Discretization and Fast Analysis of Data Distributed on the Sphere"
+  },
+  "LorimerPulsars": {
+    "citation": "Lorimer D. R. et al., 2006, MNRAS, 372, 777",
+    "published_doi": "10.1111/j.1365-2966.2006.10887.x",
+    "checked_source": "https://arxiv.org/abs/astro-ph/0607640",
+    "title": "The Parkes multibeam pulsar survey VI. Discovery and timing of 142 pulsars and a Galactic population analysis"
+  },
+  "PorterISRF": {
+    "citation": "Porter T. A., J{\\'o}hannesson G., Moskalenko I. V., 2017, ApJ, 846, 67",
+    "published_doi": "10.3847/1538-4357/aa844d",
+    "checked_source": "https://arxiv.org/abs/1708.00816",
+    "title": "High-energy Gamma Rays from the Milky Way: Three-dimensional Spatial Models for the Cosmic-Ray and Radiation Field Densities in the Interstellar Medium"
+  },
+  "PorterAbsorption": {
+    "citation": "Porter T. A., J{\\'o}hannesson G., Moskalenko I. V., 2018, Phys. Rev. D, 98, 041302",
+    "published_doi": "10.1103/PhysRevD.98.041302",
+    "checked_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8477219/",
+    "title": "Galactic PeVatrons and helping to find them: Effects of Galactic absorption on the observed spectra of very high energy gamma-ray sources"
+  },
+  "SongGCE": {
+    "citation": "Song D. et al., 2024, MNRAS, 530, 4395",
+    "published_doi": "10.1093/mnras/stae923",
+    "checked_source": "https://academic.oup.com/mnras/article/530/4/4395/7638836",
+    "title": "Robust inference of the Galactic centre gamma-ray excess spatial properties"
+  },
+  "SkyFACT": {
+    "citation": "Storm E., Weniger C., Calore F., 2017, JCAP, 08, 022",
+    "published_doi": "10.1088/1475-7516/2017/08/022",
+    "checked_source": "https://arxiv.org/abs/1705.04065",
+    "title": "SkyFACT: High-dimensional modeling of gamma-ray emission with adaptive templates and penalized likelihoods"
+  },
+  "StrongNucleons": {
+    "citation": "Strong A. W., Moskalenko I. V., 1998, ApJ, 509, 212",
+    "published_doi": "10.1086/306470",
+    "checked_source": "https://arxiv.org/abs/astro-ph/9807150",
+    "title": "Propagation of cosmic-ray nucleons in the Galaxy"
+  },
+  "Tsai": {
+    "citation": "Tsai Y.-S., 1974, Rev. Mod. Phys., 46, 815",
+    "published_doi": "10.1103/RevModPhys.46.815",
+    "checked_source": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.46.815",
+    "title": "Pair production and bremsstrahlung of charged leptons"
+  },
+  "IceCubeSpectrum2026": {
+    "citation": "Abbasi R. et al. (IceCube Collaboration), 2026, arXiv:2611.12220",
+    "checked_source": "https://arxiv.org/abs/2611.12220",
+    "title": "Measurement of the Neutrino Spectrum along the Galactic Plane with IceCube"
+  },
+  "SeenFang2026": {
+    "citation": "Seen L., Fang K., 2026, arXiv:2608.09849v2",
+    "checked_source": "https://arxiv.org/abs/2608.09849v2",
+    "title": "The Galactic Neutrino Sky: Predictions from Gamma-ray Source Populations"
+  }
+}

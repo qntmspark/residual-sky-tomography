@@ -1,0 +1,28 @@
+{
+  "baseline_commit": "e13e006596cd9968f4dbfcfa8a21379d899a0c54",
+  "research_runtime": {
+    "platform": "Ubuntu on WSL, native Linux cache",
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.17.1",
+    "astropy": "8.0.3",
+    "astropy-healpix": "2.0.1",
+    "matplotlib": "3.11.2",
+    "pillow": "13.0.0",
+    "fermitools": "2.5.1",
+    "openblas_threads": 1,
+    "hermes_threads_per_radiation_process": 2,
+    "hermes_source_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+    "hermes_corrections": "As documented in reports/hermes-reproduction-cycle4.md and reports/cycle3-reproduction.md."
+  },
+  "compilation": {
+    "platform": "Windows",
+    "engine": "Tectonic through native Codex LaTeX compiler wrapper",
+    "class": "MNRAS v3.2"
+  },
+  "portable_archive": {
+    "numeric_precision": "Detector template storage float32, analysis arithmetic float64",
+    "region_and_photon_selection": "Fixed before comparing the hypotheses",
+    "data_versioning": "See native_receipts.json and baseline manifests."
+  }
+}

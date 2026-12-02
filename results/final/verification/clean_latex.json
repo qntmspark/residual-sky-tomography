@@ -1,0 +1,18 @@
+{
+  "MNRAS_Manuscript_RihaanShah.pdf": {
+    "matching_pages": 19,
+    "page_text_dimensions_and_pixels_match": true
+  },
+  "MNRAS_Supplementary_Material.pdf": {
+    "matching_pages": 6,
+    "page_text_dimensions_and_pixels_match": true
+  },
+  "MNRAS_Figure_Review.pdf": {
+    "matching_pages": 9,
+    "page_text_dimensions_and_pixels_match": true
+  },
+  "Cover_Letter.pdf": {
+    "matching_pages": 1,
+    "page_text_dimensions_and_pixels_match": true
+  }
+}

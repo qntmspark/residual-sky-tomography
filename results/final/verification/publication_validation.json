@@ -1,0 +1,40 @@
+{
+  "pdfs": {
+    "MNRAS_Manuscript_RihaanShah.pdf": {
+      "pages": 19,
+      "embedded_font_resources": 62,
+      "tables": 7,
+      "main_figures": 9,
+      "figure_alt_text_blocks": 9,
+      "abstract_words": 198
+    },
+    "MNRAS_Supplementary_Material.pdf": {
+      "pages": 6,
+      "embedded_font_resources": 20
+    },
+    "MNRAS_Figure_Review.pdf": {
+      "pages": 9,
+      "embedded_font_resources": 37
+    },
+    "Cover_Letter.pdf": {
+      "pages": 1,
+      "embedded_font_resources": 2
+    }
+  },
+  "reference_count": 65,
+  "archives": {
+    "MNRAS_Figures.zip": {
+      "members": 26,
+      "size_bytes": 7769292
+    },
+    "MNRAS_LaTeX_Source.zip": {
+      "members": 25,
+      "size_bytes": 911203
+    },
+    "MNRAS_Reviewer_Reproducibility.zip": {
+      "members": 236,
+      "size_bytes": 88212557
+    }
+  },
+  "largest_release_file_bytes": 88212557
+}

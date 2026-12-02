@@ -1,0 +1,154 @@
+{
+  "SOURCE": {
+    "finest_local_fields_checked": 30,
+    "maximum_nominal_difference_from_cycle4": 1.126472488977015e-05,
+    "maximum_local_global_difference": 3.5925040720030665e-11,
+    "maximum_projected_gradient": 1.8840211600027861e-07,
+    "constant_co_count_shape_controls": {
+      "released_base": {
+        "relative_l1": 0.013061953322010817,
+        "relative_band_total_drift": [
+          0.00026888920522882484,
+          0.00026781389244511867,
+          0.00026692433811728496,
+          0.00026681160359546966
+        ],
+        "passes_2_percent": true
+      },
+      "released_radial": {
+        "relative_l1": 0.01350618022802407,
+        "relative_band_total_drift": [
+          0.00031788347651420486,
+          0.0003518039405326896,
+          0.00039906472601353735,
+          0.00045233350546914594
+        ],
+        "passes_2_percent": true
+      },
+      "original_base": {
+        "relative_l1": 0.012362915209256052,
+        "relative_band_total_drift": [
+          0.00013016694587625975,
+          0.0001298699084081525,
+          0.0001285579998305392,
+          0.00012853897879688882
+        ],
+        "passes_2_percent": true
+      },
+      "original_radial": {
+        "relative_l1": 0.012888765898466954,
+        "relative_band_total_drift": [
+          0.00020226247795400684,
+          0.00023950905067252526,
+          0.00029032407735433334,
+          0.0003481047112492907
+        ],
+        "passes_2_percent": true
+      },
+      "calibrated_base": {
+        "relative_l1": 0.01235470744072792,
+        "relative_band_total_drift": [
+          0.00013053287647765422,
+          0.00013018475479775526,
+          0.00012883289184429641,
+          0.0001287885891776183
+        ],
+        "passes_2_percent": true
+      },
+      "calibrated_radial": {
+        "relative_l1": 0.012996450779083223,
+        "relative_band_total_drift": [
+          0.0002082371528045475,
+          0.0002463678943076692,
+          0.00029820547513090457,
+          0.00035635447723677047
+        ],
+        "passes_2_percent": true
+      }
+    },
+    "SHA256": {
+      "response_bank.npz": "d66dfb662972e15c816eec90602a67ebd80fbadae5e63c5c13c66d2db57018b2",
+      "local_deviance.npz": "c75aa1666a4fcad8d2744b4eba0d22b8a41c76416f53b392afd20bb9e221c226",
+      "profile.json": "d976269aae727d458228fa9847b1bd2a263443f528620f4727475510103035de"
+    }
+  },
+  "early": {
+    "finest_local_fields_checked": 30,
+    "maximum_nominal_difference_from_cycle4": 1.6826597857289016e-06,
+    "maximum_local_global_difference": 2.1827872842550278e-11,
+    "maximum_projected_gradient": 1.9905533528442168e-07,
+    "constant_co_count_shape_controls": {
+      "released_base": {
+        "relative_l1": 0.013086643813769937,
+        "relative_band_total_drift": [
+          0.0002649062444115711,
+          0.0002636054579762898,
+          0.00026234262204279004,
+          0.00026213821089964646
+        ],
+        "passes_2_percent": true
+      },
+      "released_radial": {
+        "relative_l1": 0.013533992980572547,
+        "relative_band_total_drift": [
+          0.0003159400855969198,
+          0.0003510124594324029,
+          0.00039918792321558234,
+          0.000453995021282745
+        ],
+        "passes_2_percent": true
+      },
+      "original_base": {
+        "relative_l1": 0.012381843143233854,
+        "relative_band_total_drift": [
+          0.00012274585109384485,
+          0.00012211367412516398,
+          0.00012071162177654562,
+          0.00012065878424788275
+        ],
+        "passes_2_percent": true
+      },
+      "original_radial": {
+        "relative_l1": 0.012914701927545047,
+        "relative_band_total_drift": [
+          0.00019783450244403522,
+          0.0002363777488724725,
+          0.00028859257146899507,
+          0.0003482333431931223
+        ],
+        "passes_2_percent": true
+      },
+      "calibrated_base": {
+        "relative_l1": 0.012373727760795988,
+        "relative_band_total_drift": [
+          0.00012313106351991994,
+          0.00012244048554224026,
+          0.00012100530598629726,
+          0.00012092514012721429
+        ],
+        "passes_2_percent": true
+      },
+      "calibrated_radial": {
+        "relative_l1": 0.013022775106634204,
+        "relative_band_total_drift": [
+          0.0002040482904127874,
+          0.00024353804559271318,
+          0.00029675361133364915,
+          0.0003567746657187835
+        ],
+        "passes_2_percent": true
+      }
+    },
+    "SHA256": {
+      "response_bank.npz": "2f19aceae6f43926421d794627311036a92974518115473c40f4e6b48169f330",
+      "local_deviance.npz": "ccbe9d0a167330efdd2142bcc598a3f8932516fed7dfc145160e6d15b5fc161e",
+      "profile.json": "ab84fba4e5c341d466bc21e6e696a997adb3f9a3e4fb84c9fbe2656057f998ae"
+    }
+  },
+  "independent_early_full_calibrated_refit": {
+    "nominal": -18.123679472642834,
+    "ic_and_bands": 341.22606628155336,
+    "physical_mixture": -13.672207101684762,
+    "gas_and_spectral": 387.88183362051495
+  }
+}

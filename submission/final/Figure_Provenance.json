@@ -1,0 +1,321 @@
+[
+  {
+    "figure": 1,
+    "id": "atlas",
+    "objective": "Observed, fitted and signed residual LAT maps",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_figures.py",
+    "native_cache_inputs": {
+      "cycle4/results/production/calibrated_base_full.fits": "88f88bde7ebe28862009a6be2805669e9e79b0858abb13a735e6922ccc90ad5e"
+    },
+    "repository_inputs": {},
+    "workflow_and_assumptions": "Aggregate four observed and fitted bins before forming signed deviance. Same per-row count normalization and common signed range.",
+    "units": "Counts per reconstructed cell and signed deviance square roots",
+    "uncertainty": "Measured photon variation. Map colors do not represent an interval.",
+    "related_claim": "Common detector-space likelihood and fixed source mask",
+    "outputs": {
+      "fig01_atlas.pdf": "19663938a729de4aeed0754082a3ebc04ed00b2297ed1af20ef09a8dfc88eb08",
+      "fig01_atlas.png": "ae63b2c8f7c8f5e7a2498cda0218f7d127c10142a6416bfa83c2634b56442a5c"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 2,
+    "id": "transport",
+    "objective": "Propagated proton sections, diffusion law and true emitted intensity",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_figures.py",
+    "native_cache_inputs": {
+      "cycle3/propagation_refined/conventional/output/model.fits.gz": "112d907225bf3469ca9df43bf061ac60a6f387cce1be381bebff0ec8188525aa",
+      "cycle3/propagation_refined/radial/output/model.fits.gz": "116755e388af439d7868e6c6a17eba4ffc1a42b4d816bf704a72e0e138a558f4",
+      "cycle4/bank/calibrated_base_1024/hi_calibrated_base_1024.fits": "337751cd182c245dc1446b437f48b93f9b262f7622da403ea7a7a9351eacf2ee",
+      "cycle4/bank/calibrated_base_1024/h2_calibrated_base_1024.fits": "c52f55843fa30720df605b5effe80c309b4647a04e4f5e804c9f9f2827a964ad",
+      "cycle4/bank/calibrated_radial_1024/hi_calibrated_radial_1024.fits": "999b75189b3541a102eec1d663eb977c781c6e602969b942ea32038a13bdc8ac",
+      "cycle4/bank/calibrated_radial_1024/h2_calibrated_radial_1024.fits": "6dba64f2e68b4d60f25d866da9c65422a4b39ff042e92c1098f6619937f5c926"
+    },
+    "repository_inputs": {},
+    "workflow_and_assumptions": "Actual cylindrical density-grid proton member at the closest 100 GeV node with a fixed solar normalization. Same 10 GeV stellar-frame gas intensity energy for both.",
+    "units": "kpc, proton-density ratios, spectral index, log intensity ratio",
+    "uncertainty": "Predictions conditioned on implemented source and propagation setups.",
+    "related_claim": "Origin, boundary and implemented diffusion law",
+    "outputs": {
+      "fig02_transport.pdf": "93ffb3c7cf09ced2ae8a24b1a00e4bd74e2e46fee9af2c12e0e1d84d1ab782ef",
+      "fig02_transport.png": "8cc63d22669427314f3b09cdb83d8dd7e7f6756d5e77770df690b00928c2065e"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 3,
+    "id": "profile",
+    "objective": "Paired local deviance and spatial/energy decomposition on the same LAT photons",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_figures.py",
+    "native_cache_inputs": {
+      "cycle4/results/production/calibrated_base_full.fits": "88f88bde7ebe28862009a6be2805669e9e79b0858abb13a735e6922ccc90ad5e"
+    },
+    "repository_inputs": {
+      "results/final/profiles/SOURCE/profile.json": "d976269aae727d458228fa9847b1bd2a263443f528620f4727475510103035de",
+      "results/final/profiles/early/profile.json": "ab84fba4e5c341d466bc21e6e696a997adb3f9a3e4fb84c9fbe2656057f998ae",
+      "results/final/profiles/SOURCE/local_deviance.npz": "c75aa1666a4fcad8d2744b4eba0d22b8a41c76416f53b392afd20bb9e221c226",
+      "results/final/profiles/early/local_deviance.npz": "ccbe9d0a167330efdd2142bcc598a3f8932516fed7dfc145160e6d15b5fc161e"
+    },
+    "workflow_and_assumptions": "Same-scale signed maps. Independently optimized retained and full domains. Sum local fields over fitted bins.",
+    "units": "Poisson deviance and degrees",
+    "uncertainty": "Paired fixed-prediction uncertainty is reported in the numeric archive, not encoded as map clipping.",
+    "related_claim": "Order reversal, local cancellation and reconstruction band dependence",
+    "outputs": {
+      "fig03_profile.pdf": "b3a93d7663ad44ffd9fd9b273d788ccbcd5a4f81060718e34812dbf3d8f51fa6",
+      "fig03_profile.png": "d26a76dcb21b58e36ad3346e9611b2f8894c9fc9502401b488dc3203b2b80dc8"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 4,
+    "id": "response",
+    "objective": "Observer geometry, rays and true-versus-reconstructed shape contrast",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_figures.py",
+    "native_cache_inputs": {
+      "cycle3/propagation_refined/radial/output/model.fits.gz": "116755e388af439d7868e6c6a17eba4ffc1a42b4d816bf704a72e0e138a558f4",
+      "cycle4/bank/calibrated_base_1024/hi_calibrated_base_1024.fits": "337751cd182c245dc1446b437f48b93f9b262f7622da403ea7a7a9351eacf2ee",
+      "cycle4/bank/calibrated_base_1024/h2_calibrated_base_1024.fits": "c52f55843fa30720df605b5effe80c309b4647a04e4f5e804c9f9f2827a964ad",
+      "cycle4/bank/calibrated_radial_1024/hi_calibrated_radial_1024.fits": "999b75189b3541a102eec1d663eb977c781c6e602969b942ea32038a13bdc8ac",
+      "cycle4/bank/calibrated_radial_1024/h2_calibrated_radial_1024.fits": "6dba64f2e68b4d60f25d866da9c65422a4b39ff042e92c1098f6619937f5c926",
+      "cycle4/fold_PSF0/h2_calibrated_base_1024/prediction.fits": "5a9ea2714db63d609c09747b7ac6a5b0b47ecb08d291290a599cca7493e57937",
+      "cycle4/fold_PSF0/h2_calibrated_radial_1024/prediction.fits": "49445f2f8548d3efb873f243f216b21789aa5bc808909b8367747d4d62c9e852",
+      "cycle4/fold_PSF0/hi_calibrated_base_1024/prediction.fits": "c8f074eca12dd0304c17cb62c868cefc800e311400298b3acceab2ae58bc9026",
+      "cycle4/fold_PSF0/hi_calibrated_radial_1024/prediction.fits": "7e4c8ff8b5f26fb50aa813955263dac1b1ffde15c2857c1ef5ba54cae0258d66",
+      "cycle4/fold_PSF3/h2_calibrated_base_1024/prediction.fits": "4d8ab0b4be7f99813d28cc85ce692c46c7767e75ecc6a1dd21bda2b3b724f742",
+      "cycle4/fold_PSF3/h2_calibrated_radial_1024/prediction.fits": "6f1f928b3dd86cf5e36cde2dbb080bc47829ed84e3995bbedd0220da417ce32c",
+      "cycle4/fold_PSF3/hi_calibrated_base_1024/prediction.fits": "4bf4404a7fb054595e488fcaa954ee42b4738a82e4e3f2c46ce68fcd622652c5",
+      "cycle4/fold_PSF3/hi_calibrated_radial_1024/prediction.fits": "052bfb46c221ff4d064b4a7db00526a844384a112043533d2e367706a925872e",
+      "cycle4/selections/PSF0/counts.fits": "a0364175ac7bbb85471fe4cfaabf29888975a5c5d960c5b4b74f22893396ac47",
+      "cycle4/selections/PSF3/counts.fits": "0952bc180bdbcc7866f6107b43fd02069f3614d83e81fe791871a34743cb1a4f"
+    },
+    "repository_inputs": {},
+    "workflow_and_assumptions": "Axisymmetric cylindrical interpolator, Solar radius 8.3 kpc. Unit hadronic templates. No line-of-sight density path substitutes for the computed radiative ray.",
+    "units": "kpc and dimensionless normalized density or model difference",
+    "uncertainty": "Deterministic true and folded model predictions.",
+    "related_claim": "Instrument-dependent survival of physical morphology",
+    "outputs": {
+      "fig04_response.pdf": "5e1923574773cb302102e111ebf573d153ec673260efa2c4618126e7e6ddebf1",
+      "fig04_response.png": "eb48b2d64e5449e61f60a5656d4a554d22853a2b0dd232415d154243a1d8871b"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 5,
+    "id": "graphs",
+    "objective": "Graph topology, early/late residual and additive cross-power",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_diagnostics.py",
+    "native_cache_inputs": {
+      "cycle4/results/production/early/calibrated_base_full.fits": "3f0d09b2b5ba0556dff17f564ee14685c38e26ffd596ccec183a963e8f1bf859",
+      "cycle4/results/production/late/calibrated_base_full.fits": "040d95a97621ba30852937ad7e865a9054d68c843636286dae902875de90fd40"
+    },
+    "repository_inputs": {
+      "results/cycle2/graphs/graph_covariates.npz": "280f6aeea14cde38a54d9b4f26371504cd99efc289a7d08a0467a2382cde6009",
+      "results/cycle2/graphs/graph_angular.npz": "6b6af8e223f5c0ed40bd570a198490b2f819c1509093f3cd036bd271ba565fda",
+      "results/cycle2/graphs/graph_joint_gas.npz": "bce0d35566c036177abb968531d8ba7d721bfffdabc463f2995678882350a71b",
+      "results/cycle4/fine_cross_epoch/cross_epoch_graphs.json": "d987a81d550d497e1f6e1fbb98e1b6408408beab39af647e749979998db4e292"
+    },
+    "workflow_and_assumptions": "Weighted angular and joint-gas edges over the actual sky. Independent retained-epoch refits and sparse filtering of band 1.",
+    "units": "Galactic degrees, normalized HI and CO tracer fields, standardized residuals and cross-power",
+    "uncertainty": "Conditional central simulated intervals supplied by the independent epoch product.",
+    "related_claim": "Residual coherence and angular specificity control",
+    "outputs": {
+      "fig05_graphs.pdf": "2c5405f561419096654634a4048912482153c9c5dad0c0a87cb18a89e94ca43b",
+      "fig05_graphs.png": "0446d3dd8c63b50f5fe80d7034558186c76f986077ac05ab673a7b288189caba"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 6,
+    "id": "holdout",
+    "objective": "Physical holdout feature geometry, balanced accuracy and abstention",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_diagnostics.py",
+    "native_cache_inputs": {
+      "cycle3/results/lat104/base_min_full.fits": "2173d683a4487758ea610351650ed3bdf7a84492c29d3b7d0bc1eddfe507f80c",
+      "cycle3/results/lat104_xco/trial_radial_xco_full.fits": "b0197baffbd31e4d09002c3e9d26821780c1973fe967bcd93273a75b4aeb0dc6",
+      "cycle3/foreground_fold104/calibrated_base_h2/prediction.fits": "7280e69f9a6301e6725b0d927dcc9365a9c13e3955eed24767e5721856f5f95c",
+      "cycle3/foreground_fold104/calibrated_base_hi/prediction.fits": "45928584377e815b1068db583b82fecad8e98c7a33e9816c156b23a32985bfac",
+      "cycle3/foreground_fold104/calibrated_radial_h2/prediction.fits": "24efdd44d88f7202ed68b6692cefe08c751d03c058d42705148f7ab482af0d0f",
+      "cycle3/foreground_fold104/calibrated_radial_hi/prediction.fits": "fb4809e7e9b654953b383a1c854a3a9ceb2616d1368cb4b4f18d259a45b0dc3c",
+      "cycle3/foreground_fold104/original_base_h2_const/prediction.fits": "6811794540ecdc3973bf062da6e43f79c9e6a48cf156f7d63659c51b1d8b346a",
+      "cycle3/foreground_fold104/original_base_h2_radco/prediction.fits": "0b3448624e57971f6c4c7b2b7d9c47dec455e838cdef8007d73aeaa9e56c5b62",
+      "cycle3/foreground_fold104/original_base_hi/prediction.fits": "7d422a91199fabac97269369913319364d955f92b320dd0d694cdb751f9b80b8",
+      "cycle3/foreground_fold104/original_radial_h2_const/prediction.fits": "5a259084162c4f4a8247e9d0be4df6cee311d0c885f8638da8c650365f7263a1",
+      "cycle3/foreground_fold104/original_radial_h2_radco/prediction.fits": "8e5416a39d7956790f5b461fbf3bf9c29d61eed88779c91274168886e8a50530",
+      "cycle3/foreground_fold104/original_radial_hi/prediction.fits": "c892c017d44a7b87bd0fbbfdcdf8c12a450241f2727d9de1c96a6c874bae6e8d",
+      "cycle3/foreground_fold104/released_base_h2_const/prediction.fits": "f42e6dc7f2a366e48554e077b9529cd363f98515d25144ec39c676a1dde338d4",
+      "cycle3/foreground_fold104/released_base_h2_radco/prediction.fits": "953a9180784ffa93c525e6cea3c5619dc7d1ef1457047d1ef1fab19b6ffda487",
+      "cycle3/foreground_fold104/released_base_hi/prediction.fits": "d56e786264d8beac25d6cf5d01d4535b7ba5529610e7bdcfe16096b89612b040",
+      "cycle3/foreground_fold104/released_radial_h2_const/prediction.fits": "4617c363f78695a51f627591c666916c97e06dd0e45ae50af5dff00f9f0a87bc",
+      "cycle3/foreground_fold104/released_radial_h2_radco/prediction.fits": "bf8bf1331aa392a9fd94d5d4069d2e5674bd5b15fa85c42da52b2fd49ca94421",
+      "cycle3/foreground_fold104/released_radial_hi/prediction.fits": "282ebebfe362a42bb59afd8870616a452a9ef166a1067d25da961d7493ccaed1",
+      "cycle3/foreground_fold104/resolution_1024/prediction.fits": "257361752b2c9981658f77286894a94eb6d1ad422bd1388c4648e59b51e771d5",
+      "cycle3/foreground_fold104/resolution_1024_area4/prediction.fits": "0562b5aa7945c7bbf4ec31e99baf5ce22b5ba6e7e5209e9788a899a2e66f851d",
+      "cycle3/foreground_fold104/resolution_1024_area8/prediction.fits": "c559aaf7243039c9051fb10680bdcd1c85d4761c6bba50876d283a6970441652",
+      "cycle3/foreground_fold104/resolution_128/prediction.fits": "aad0cbd00ce58ca679fc0c210eafb591cba1e4542896d2d33858e63b16a9e670",
+      "cycle3/foreground_fold104/resolution_256/prediction.fits": "9ddf5cde95ee754877c11c682dccd1e67ec5f853defb68c766eae3234e32a615",
+      "cycle3/foreground_fold104/resolution_512/prediction.fits": "394b850b1a7ca784e7f121ac975a23be0a39fddea92c708e49e4229ae2c3c6f9",
+      "cycle3/foreground_fold104/resolution_512_area8/prediction.fits": "efa2d40d28b54751a1d821972f2753fedf23e4e47686181a12d739ddead824d5",
+      "cycle3/foreground_fold104/resolution_64/prediction.fits": "4d73f0148b5aaab5bac3ffe3eecd77dc8d826e511beddc3312dc26c24108d7ce",
+      "cycle3/foreground_fold104/resolution_radial128/prediction.fits": "64db760576d5b43eaaceab5b85df8add38cc1805f9f4213e595b8ca05700b5b6",
+      "cycle2/fold104_physics_graph/trial_base_halo_low_hadronic_h2/prediction.fits": "85b579eedba88ed44c401b6f37e9f17ef48a0dee163d1b565a3223e3c1baf039",
+      "cycle2/fold104_physics_graph/trial_base_halo_low_hadronic_hi/prediction.fits": "fe833adcda7245715a1b655b276619e5a8478c96d0fc7495cfdc5c6a77eb4d1c",
+      "cycle2/fold104_physics_graph/trial_base_lorimer_hadronic_h2/prediction.fits": "9103462a19f19b341599cec456ecd9c9d51fb7c110eb6a16af44e3fc5f9609d1",
+      "cycle2/fold104_physics_graph/trial_base_lorimer_hadronic_hi/prediction.fits": "32fffe7defa49db721c24be6be19461a6f8cf36ff4cc6f9bcfdd90a12f0e0c30",
+      "cycle2/fold104_physics_graph/trial_radial_diffusion_low_hadronic_h2/prediction.fits": "e24d6736db4e7b22dc3c18727896fb3e6dae6466a0f86b8831850ac252ef0926",
+      "cycle2/fold104_physics_graph/trial_radial_diffusion_low_hadronic_hi/prediction.fits": "9b4756d67206eb42fd38a76d67dc602aa7d118331ddb06a6378858dc984aa026",
+      "cycle2/fold104_physics_graph/trial_radial_slope_high_hadronic_h2/prediction.fits": "4ff0b3677333a325958ee56ca6c0946f595c167f0424e8f5a8aceac322d18f64",
+      "cycle2/fold104_physics_graph/trial_radial_slope_high_hadronic_hi/prediction.fits": "d2ad64ec0f52b8214fb54df13b9d128f1d22ca7ad9bdbd566aa04a5d7a4f03df"
+    },
+    "repository_inputs": {
+      "results/cycle4/graph_holdout/holdout_geometry.json": "e25c093db9e6a3887589526e08b3443ea3307030000be943cd3d7ecdcdf5a9ae",
+      "results/cycle3/classification/classifications.json": "2187409a0a6f10ac4978c2f335406e7e79692afa0b24fa0ed9296712a197c784"
+    },
+    "workflow_and_assumptions": "Whiten and project derivative space, fit PCA to ten actual templates, project alternate separately. Geometry is descriptive.",
+    "units": "Whitened feature coordinates, correlation and proportions",
+    "uncertainty": "Prediction intervals are repeated independent counting experiments on the same physical models.",
+    "related_claim": "Generalization collapse and known coverage trade with alternate rejection",
+    "outputs": {
+      "fig06_holdout.pdf": "08ae7019afd33af2dbf2e66155d448663009f23898bb8a579ac1af714b97bc22",
+      "fig06_holdout.png": "4e9533455daa2d513859f463eacfe49dd688a82a79f522679519d0c9e286ace6"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 7,
+    "id": "photons",
+    "objective": "Matched sky masks and intensity over LAT, WCDA and KM2A",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_diagnostics.py",
+    "native_cache_inputs": {
+      "cycle4/bank/calibrated_radial_1024/hi_calibrated_radial_1024.fits": "999b75189b3541a102eec1d663eb977c781c6e602969b942ea32038a13bdc8ac",
+      "cycle4/bank/calibrated_radial_1024/h2_calibrated_radial_1024.fits": "6dba64f2e68b4d60f25d866da9c65422a4b39ff042e92c1098f6619937f5c926",
+      "cycle3/lhaaso/km2a-source-v2.tar.gz": "9dbb374e16f14a6c925f4402a149cd2d30e3694a7650cad7ad591b3127366ce1"
+    },
+    "repository_inputs": {
+      "results/cycle4/matched/matched_photons.json": "6064593f737a8a980f7ac1e6fcd7ef4bb617c4f694c9d0aa211c0396443e1a9b",
+      "results/cycle4/tev_ensemble/tev_nuclear_scenarios.json": "fd018604b063b9ebe059c00624068729ea2218960a7c52fb9187c4eb7f86127f",
+      "results/cycle3/populations/population_consistency.json": "83bd89b2a11a4b8f1b21c24a33cfec8d64a6fe1d72859460a1ecb2fd62a59d44"
+    },
+    "workflow_and_assumptions": "Spherical published source circles. Matched detector-space LAT amplitudes and measurement-space TeV evaluation. Shading uses six independently propagated cases.",
+    "units": "GeV differential intensity, TeV E-squared intensity, dimensionless hadronic multipliers",
+    "uncertainty": "Statistical and combined measurement errors, conditional fitted scale uncertainties, scenario ranges.",
+    "related_claim": "Geometric matching leaves a hadronic scaling mismatch",
+    "outputs": {
+      "fig07_photons.pdf": "c98650fea250424956c16143728772084c8622c45e90cfc839581f0b77b325df",
+      "fig07_photons.png": "8f329e7669c5f42aeab733203cc133967ab7bf83d153582c7e7afac33da24a06"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi.",
+    "public_archive": {
+      "wcda-source": "04c9548d7486ec7072827ff5a4026f758ed3364a675e87a066223da0f98860a8"
+    }
+  },
+  {
+    "figure": 8,
+    "id": "tracks",
+    "objective": "True Earth flavor, actual track response and conditional directional separation",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_diagnostics.py",
+    "native_cache_inputs": {
+      "cycle4/emission_muon_conventional/neutrino_h2_energy_cube.fits": "b1a3c0a2cbd26926747f8f563be20a9914787473f27eeeaf16895b6587a014ab",
+      "cycle4/emission_muon_conventional/neutrino_hi_energy_cube.fits": "fa7aa489720e59642090c1f4b517270da507852d76ed961186526ec3e7483907",
+      "cycle4/emission_muon_radial/neutrino_h2_energy_cube.fits": "b678a8d3db81cadcdf9edda5e430d0e02d51ddf773ffae863a95158feb4c6f2f",
+      "cycle4/emission_muon_radial/neutrino_hi_energy_cube.fits": "26b601b313cc91bc48c213b0c42379dfb81aae24858557b99b344fe1c4f192da",
+      "cycle3/public_tracks/dr2/irfs/IC86_effectiveArea.csv": "d4eb0489931f0644889a9c16bd6fcd8d7789d778b813940b5972a9c0bdb8fd0a"
+    },
+    "repository_inputs": {
+      "results/cycle4/tracks/response_82034/flavored_response.npz": "2de0d4303456d00ab3c20a7ebcaf69274ebb371d35142e0bd332631ba4638e44",
+      "results/cycle4/tracks/conditional_validation.json": "856032e1cae814ab3fff926cb0d1986256de994c445ac94d1c35055a0e9d33dd"
+    },
+    "workflow_and_assumptions": "HEALPix-to-Galactic viewing grid, released charge-combined effective area and reconstructed events; angular summary projects out each RA mean.",
+    "units": "E-squared intensity, reconstructed events, effective area, conditional KL distance",
+    "uncertainty": "Pooling comparison uses two independent integrations. Forecast shapes and rates are conditional.",
+    "related_claim": "Instrument and RA conditioning weaken morphological transport information",
+    "outputs": {
+      "fig08_tracks.pdf": "caa6eb2933c277fe49c8dc2b9dff22afea6fba6e91195cfbd277c75541597703",
+      "fig08_tracks.png": "3f1217833cfaca768904f5f39463bf13bc27f63f10ee5757e3fa76e17bfa6686"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 9,
+    "id": "worlds",
+    "objective": "Representative foreground perturbations and empirical fitted contrast shifts",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_diagnostics.py",
+    "native_cache_inputs": {
+      "cycle3/foreground_fold104/original_radial_h2_const/prediction.fits": "5a259084162c4f4a8247e9d0be4df6cee311d0c885f8638da8c650365f7263a1",
+      "cycle3/results/lat104/gamma_optimized_min_full.fits": "0f02a4fae9527ceb4cfdd5b8bfb4f465da2fae4af59ec825fd7620a469513cb3",
+      "cycle4/results/production/early/calibrated_radial_full.fits": "9ca28598511758042a1c154d801b9498d4fd7c60b2b228c57c2dc1d996e1c03e",
+      "cycle3/bright_fold104/source_00/prediction.fits": "1455e524ceacc0a79694ab48057a69677702f40f0c1067e77684efb51b56354d",
+      "cycle3/bright_fold104/source_01/prediction.fits": "91ea336b3e76b1e028524a1cdcbc606c70050ae8cb36f26b6a030d1da7fde256",
+      "cycle3/bright_fold104/source_02/prediction.fits": "bd447e63a4250a988061aacb64f4a1ad9c59b5a70019083d06fe6e92807cec8b",
+      "cycle3/bright_fold104/source_03/prediction.fits": "aab43845e940b3d76b99a2be5ca761dbdf786022e368d74f3ba0efbf937131ac",
+      "cycle3/bright_fold104/source_04/prediction.fits": "3266c3eb0b45f557676b174c80c2c9b77bd8afab4f02b1a7c6a8f55c8afc8ca2",
+      "cycle3/bright_fold104/source_05/prediction.fits": "7f68d6b6cb879d055f6c4a62618c191c730ba6b28a6939e3bc84507b4cf9ea64",
+      "cycle3/bright_fold104/source_06/prediction.fits": "b3e42f8e8a47e24129ce205ebef97716f69ac9af8aafae5ced480d74e503ba5a",
+      "cycle3/bright_fold104/source_07/prediction.fits": "07e37c2b6fedf8b67e536d20ed0134b3d894944ebc911c58a0dbe5be2089c808"
+    },
+    "repository_inputs": {
+      "results/cycle4/discrepancy/foreground_worlds.json": "e0e9f103f24586123e6b127b1a21171c6ba897182036870e2a82e2a04c22e9b7",
+      "results/cycle4/discrepancy/foreground_worlds.npz": "681baeb1fb785a6139581e224114b3a44d16ae23bff627f8ea9c954f34086c01",
+      "results/cycle4/discrepancy/foreground_worlds.pdf": "f9c18599f140cd3d852eed13b4607b4a55c49379e3d47a588ec6d6ebb3c713b1"
+    },
+    "workflow_and_assumptions": "Draw perturbations at fixed seeds using the scenario generator. Show the median-spread response draw out of 31, subtracting and printing its sky median.",
+    "units": "Predicted fractional count shifts and signed Poisson deviance difference",
+    "uncertainty": "Show 96 discrete draws per scenario, median and central empirical 95 per cent range.",
+    "related_claim": "Tested scenarios do not centrally cover historical observed shift",
+    "outputs": {
+      "fig09_worlds.pdf": "169c1e28675e18890211afff9508387c304a35fce876e640ddc9b76935f653f8",
+      "fig09_worlds.png": "aa0f7be6ee409b73cb3dd900b203da94c697f72de83b45307b509138778151fd"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 10,
+    "id": "nuclei",
+    "objective": "Independent proton/helium checks and all-particle knee",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_supplement.py",
+    "native_cache_inputs": {},
+    "repository_inputs": {
+      "results/cycle4/nuclei/nuclear_ensemble.json": "7d1c158a3ddc359899f5201c1113ba4fee622b078cdc091d1857cc6f7f3c9336",
+      "results/cycle4/nuclei/nuclear_knee_shape.json": "e1e391d4977f311380d4f3c28fa1c9dcb9350c49e7ef13d0e84539c38569b6e0"
+    },
+    "workflow_and_assumptions": "Kinetic energy per particle, measured characteristic energies; knee comparison has a fixed 1 PeV pivot.",
+    "units": "GeV or PeV; scaled flux; ratio; mean natural log mass",
+    "uncertainty": "Archived per-point uncertainties and scenario envelopes, not a joint covariance.",
+    "related_claim": "Local spectral training does not reproduce the knee and mass evolution",
+    "outputs": {
+      "fig10_nuclei.pdf": "972b90c3bdd3abb0f4c47da2733c06375484476ba4bc8b7b55f0aa506ce9715a",
+      "fig10_nuclei.png": "c690afa842ff00dd4baef623b4c840a09c5ba3e9cb4534b460ef2117a072af06"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  },
+  {
+    "figure": 11,
+    "id": "refinement",
+    "objective": "Finest adaptive refinement across predictions and selection likelihoods",
+    "generating_command": "scripts/plot_final_figures.py",
+    "plot_module": "scripts/plot_final_supplement.py",
+    "native_cache_inputs": {},
+    "repository_inputs": {
+      "results/cycle4/production/source_response_bank.npz": "03d9d2a18dd31354291605e196df5b6d32f34333577976c1e56639bf044cb08d",
+      "results/cycle4/production/production_likelihood.json": "6b007b6d1bd4b4a1231c9c5b7c3d445aca0a93c1c9b756ecdace68ab3da02fb4"
+    },
+    "workflow_and_assumptions": "Compare actual template arrays on the identical detector grid. Aggregate by broad energy for plot and show fitted contrast from each observing selection.",
+    "units": "Percentage relative difference and Poisson deviance",
+    "uncertainty": "Deterministic resolution sensitivity with separate count and likelihood gates.",
+    "related_claim": "Response shapes can pass while fitted model contrast fails",
+    "outputs": {
+      "fig11_refinement.pdf": "a411249cdd457e5dec400f3058d976af89d6880b6acc6ddb1ca538c4a78d459c",
+      "fig11_refinement.png": "2f87efb1b03350fafe0c9d4972b97b446d4b30a6126090df260de7d186c263c1"
+    },
+    "plot_config": "Shared Matplotlib style, actual WCS or HEALPix coordinates, signed zero-centered scales. PDF vectors and native-resolution raster layers, PNG 320 dpi."
+  }
+]

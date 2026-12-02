@@ -1,0 +1,1799 @@
+{
+  "path_root": "RST_RESEARCH_CACHE/final",
+  "SHA256": {
+    "co_bank/calibrated_base_512/hadronic_h2_emission.json": "6e9e1fafe88872f6ff3dd66e13a7bc374ccd68ee913a5bec23fb7d85418f6980",
+    "co_bank/calibrated_radial_512/hadronic_h2_emission.json": "a45fb39f42bf2f9db1b0d6a856454acdbf23d8e86100b85af4cec6fb9b8a3f5d",
+    "co_bank/original_base_512/hadronic_h2_emission.json": "363be643024285fa0cba34853356d03c77efb0891244fa89e0e4385c7247470e",
+    "co_bank/original_radial_512/hadronic_h2_emission.json": "447f8a569681099be8fc9e7e68d4de78ed94bdad65e25caddb8eb3ba6af3b36d",
+    "co_bank/released_base_512/hadronic_h2_emission.json": "c875be539e8692fc2c9ba7913721ea6b5c5dbe396b81564c588f0f8edb99185a",
+    "co_bank/released_radial_512/hadronic_h2_emission.json": "76b626af16bfe47a259def33deb03911e3d891552e78acaa0ad1042a0918433b",
+    "co_bank/calibrated_base_1024/hadronic_h2_emission.json": "9789bffdf3233a626d954f42348dc3c35b39714752f5005061e68071931f3724",
+    "co_bank/calibrated_radial_1024/hadronic_h2_emission.json": "021ad0553e3cdabb2244cfebdce3b89ab02fc8eb2878c1b385f23e1868627a07",
+    "co_bank/original_base_1024/hadronic_h2_emission.json": "2b4cbc0e4ee448281b16d63c06215452bb8fd365293b952d20066d844157fb09",
+    "co_bank/original_radial_1024/hadronic_h2_emission.json": "373423c815f3460b92b2f27e21144526a8c1581cfec4fa7e0b50795a65c845b9",
+    "co_bank/released_base_1024/hadronic_h2_emission.json": "345c8d58849de0e8362e9d097690c05fe45fe2ce56face8e78ca104cc63de8f6",
+    "co_bank/released_radial_1024/hadronic_h2_emission.json": "3a3ecb8cc5b6dabb1d544b52e26121d2323c4eb4487cace4697337e55c4cb68c",
+    "fold_SOURCE/co_calibrated_base_1024/response_inputs.json": "af6ad5fccc62bca81a9861be06a0dc847a21e55113ea705ffe18c3f7513aaad2",
+    "fold_SOURCE/co_calibrated_base_512/response_inputs.json": "2c6dc78ffed00d5827bf7f02ba0ed49c1ed421da9189bab9b6d330339a3c30c9",
+    "fold_SOURCE/co_calibrated_radial_1024/response_inputs.json": "b6cf0159a138def5dcc7d2f11dfd19ac593c79af4ecdbb6bef7ff7f5fbcdaeab",
+    "fold_SOURCE/co_calibrated_radial_512/response_inputs.json": "9f2e16c3b142f595f7d47f2e4e9a4677d454f6ea28fb741ad9cf8e7c57162c5e",
+    "fold_SOURCE/co_original_base_1024/response_inputs.json": "6526e9f402404b555026282fcc4d743f605f9dc29d1b9010a2a94284a9d89775",
+    "fold_SOURCE/co_original_base_512/response_inputs.json": "b6b8597f68ba32b1796846e38011776273150f778ce886dd7de1586d7843b52f",
+    "fold_SOURCE/co_original_radial_1024/response_inputs.json": "f21f18d8d0a13ca6bca5e6833954e2a058d712da16395ccf0f6bf2e9d86146aa",
+    "fold_SOURCE/co_original_radial_512/response_inputs.json": "798542d868517fe2468ecff7e80a691061d2822b7cc20199dbdd08c6ff28c88e",
+    "fold_SOURCE/co_released_base_1024/response_inputs.json": "c8a40ef3df20daab4e90c666f076a1c32c2944ef11af646c0d7c97c86c53d2ac",
+    "fold_SOURCE/co_released_base_512/response_inputs.json": "67441c5e48683403bd1e9d87c06d2c88c605c340ce7173f6a6b84fc02172c60f",
+    "fold_SOURCE/co_released_radial_1024/response_inputs.json": "c6118f5d14403d4dbcfdac37fbdf60307b961b7ea2f798259222a51e6aa3a565",
+    "fold_SOURCE/co_released_radial_512/response_inputs.json": "101b20ce96d8915e4c8797434c4e4acc8a0d26919be2234d76245ff461db751a",
+    "fold_early/co_calibrated_base_1024/response_inputs.json": "b49270dffe7c68e1ca61a3e4081aa7d980d984c3c58b547157af6f51aa3ee28d",
+    "fold_early/co_calibrated_base_512/response_inputs.json": "909b9a161833adb7f024b12db558486bdf6c7645e1b909c25a7257d448f2e43c",
+    "fold_early/co_calibrated_radial_1024/response_inputs.json": "7b65bbaace63c0482fe04f3a1e3632a90c9a2d987a74296f951a5354af818b64",
+    "fold_early/co_calibrated_radial_512/response_inputs.json": "bcf366c320f774cc08690d8451573ee1eff3f27db66d1af8423b051029b86005",
+    "fold_early/co_original_base_1024/response_inputs.json": "6d902e91ce49795bd7ca84b1731c062b5f7a9db6326f1442f6500ba5e5587dbb",
+    "fold_early/co_original_base_512/response_inputs.json": "d909f1545d20a0cfbd5a023a4d06ad4694566625b5689a82210a0a3b33622b0b",
+    "fold_early/co_original_radial_1024/response_inputs.json": "edc3b8a7144fbb738d472ce4ef6f256be66b661f03e14f5239bd141f2eb56e77",
+    "fold_early/co_original_radial_512/response_inputs.json": "e2999d6461452a20e4ca8bfb96d06b1334be3c1c5c97e1955c2c41b0741dfb3e",
+    "fold_early/co_released_base_1024/response_inputs.json": "2fa963fa0c7cc499429c6ad8e2f6afbd21bbcd5f090d4bdc0f7ee343f9c56355",
+    "fold_early/co_released_base_512/response_inputs.json": "ff97db98d9cdee802228ca5919b9f43d79c01c355e54bcfeeeeaab7d64cf05d1",
+    "fold_early/co_released_radial_1024/response_inputs.json": "197296db328e1f52a6175155de9ce85915538939b74213e794939e7e01715bd1",
+    "fold_early/co_released_radial_512/response_inputs.json": "3db024a48e4598fa8197031f272545297147f96bf15c9530a72681823f49bc90",
+    "fold_SOURCE/co_calibrated_base_1024/prediction.fits": "a4ae9c4b1641f4f1af8e109d05788eb5c61498fc0cc4d1bf6fd04170bc4cfead",
+    "fold_SOURCE/co_calibrated_base_512/prediction.fits": "c7b474c5f568a2fd21d8a63d54f96f35c59146ef158d43f7804d266043b40836",
+    "fold_SOURCE/co_calibrated_radial_1024/prediction.fits": "a29f731886ec49b79380257c11257bc893a1604118da40da6a578316f6b871c1",
+    "fold_SOURCE/co_calibrated_radial_512/prediction.fits": "7e71b83d5263f642d702a85d1745d89fab767f773343bf0bc12d75ab37aa30eb",
+    "fold_SOURCE/co_original_base_1024/prediction.fits": "d8f43d603ef5b126c5ff88ade9df1994d938c7f81563c56e24f264d544913d81",
+    "fold_SOURCE/co_original_base_512/prediction.fits": "4dea547e941ca9d479b024b67645f7c40a8515cf6f6f8b3afe0c67e2f88e99e5",
+    "fold_SOURCE/co_original_radial_1024/prediction.fits": "1de10401e4933e49985b36629b1507325e9d6fb79962cc0b7e810bd9766e331f",
+    "fold_SOURCE/co_original_radial_512/prediction.fits": "8bbbddd241bddbdeab48c1267b1213c6ad26f5c327c04fed82fc90d788e22412",
+    "fold_SOURCE/co_released_base_1024/prediction.fits": "bc4ad22654dba51ff1862b7f36013c553de3f2672a09b3fffad176a80dcf36af",
+    "fold_SOURCE/co_released_base_512/prediction.fits": "6f8c21dc87eceadc6b549c900201281c84ed996ff167f8fb92a9ba6e0388447e",
+    "fold_SOURCE/co_released_radial_1024/prediction.fits": "12e68de6f754fd88056c9566c2626d288513070c9d5e7adeb46b885b9d6c6cf0",
+    "fold_SOURCE/co_released_radial_512/prediction.fits": "2eb6348197e19fb109d3e35e1c9bc4181dc8f82a08d1e7e48161222a9f68b66e",
+    "fold_early/co_calibrated_base_1024/prediction.fits": "f3456fe7732a8591c8a239899693441c6773a20c9a60e5e33e951b855fccb1ef",
+    "fold_early/co_calibrated_base_512/prediction.fits": "b6a52926e5a0685699d7d918190b4769f0ca36c24f2295e06c37441752405c04",
+    "fold_early/co_calibrated_radial_1024/prediction.fits": "0aec7e456563ba329d0f8257e241f77314ce714eb5f3fe824128ee79978c5e77",
+    "fold_early/co_calibrated_radial_512/prediction.fits": "da5de5de5060f5545ee653baa75409f91a227cf0d2074b1f993e6864137dd890",
+    "fold_early/co_original_base_1024/prediction.fits": "99f25ef8e774b2789b90322db6d3fd864cc7cd9b2f5ae1f285ce0bfe4f16e091",
+    "fold_early/co_original_base_512/prediction.fits": "1b9a9aaea24b8da379164689e94f86c13ca21a12a5ec14a7932d848a64e8d00c",
+    "fold_early/co_original_radial_1024/prediction.fits": "d2386cbdd08b164874c93ddb13127f49907a987c266179e5d796fc18d7e5f34d",
+    "fold_early/co_original_radial_512/prediction.fits": "d1443e99d0c4126b55dbc3d93f48f5a92c4613d48ce341b27ad60931414a9462",
+    "fold_early/co_released_base_1024/prediction.fits": "91c21c4d28716ff530f2b1f41394b90fad0d43a25561f10c1c78ccbde3fe7e99",
+    "fold_early/co_released_base_512/prediction.fits": "78d24fb40cc8aab2ef0515c4144d9f92942481f6cf2488cd443275a392433d2c",
+    "fold_early/co_released_radial_1024/prediction.fits": "ff108b933847f7eb2e1d5f9374dc6b6264d874ea72d0b4ffb2dcd93009f5c33d",
+    "fold_early/co_released_radial_512/prediction.fits": "64efb3f981d1bf1e6bbfa9782a7425708bc9feff83a922e8666a67cb3682525b",
+    "fold_SOURCE/gamma_optimized_min_inverse_compton/response_inputs.json": "1f09ed3104f46b631288f5f30c8e6cd61cdfc7cad9fc4845bc1f56df777db017",
+    "fold_early/gamma_optimized_min_inverse_compton/response_inputs.json": "f1219c4083b564c6fbe16fb83ac560d5c53601d40ddc51d0124a2f50c12be305",
+    "fold_SOURCE/gamma_optimized_min_inverse_compton/prediction.fits": "b6cc82f9d59baa4243e563bcb505e8e477773d21232db6f5b93bbf5dad08d7fe",
+    "fold_early/gamma_optimized_min_inverse_compton/prediction.fits": "16da68ce4595eeb1c803ae9b43a2ad19ce9fe31f02d1cbc7cb7c8c8e16b0b76b"
+  },
+  "molecular_radiation_recipes": {
+    "co_bank/calibrated_base_1024/hadronic_h2_emission.json": {
+      "case": "calibrated_base",
+      "density_sha256": "112d907225bf3469ca9df43bf061ac60a6f387cce1be381bebff0ec8188525aa",
+      "molecular_nside_in_plane": 1024,
+      "atomic_nside_in_plane": 256,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "molecular_maximum_fine_latitude_deg": 8.0,
+      "atomic_maximum_fine_latitude_deg": 10.0,
+      "intermediate_latitude_boundary_deg": 25.0,
+      "output": {
+        "car_file": "h2_calibrated_base_1024.fits",
+        "car_sha256": "2513d9f48be8f1aaab1f9026da3970a30e80cd199ffc119b7efe852ac90d2b2f",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "da63f51596720a62b36d56522ce8e3dbc2a90b421030c648d2ca90b44af63df4",
+            "outside_sha256": "6e6e4bd8cae031d9f354a39b1cdede7a7b6207f1a2f952550e5a4da754e5ca32",
+            "intermediate_sha256": "0afec5479fdd3bbdce1d12356b60432007e461703e530293a91f0108047dc24b"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "bc8ef298179c9d4b0a025692d32c7e66f915bebebb9cc2c7d4e7e9d2bf51e457",
+            "outside_sha256": "4c379f2037c51ec47d5497d3e5bdb2a0bc5a34e3bac56fe9e45f5c2938b2b371",
+            "intermediate_sha256": "33ef53f27eeadc0535281dea397a40d8913f4484ebe90f866a89fe19e6cd98d8"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "c782e430b3261e988d4501b6d9b64e01ffae079557996b0396089eb1604205e3",
+            "outside_sha256": "80a9924db63e82f3bd6e6e5f05c92d5f47fd27ed9e47fbf399d2644e5cdbc5fa",
+            "intermediate_sha256": "e6f8b04a7ea58b7518078582907d78287707c4e8d3891bfd8e5ee73c66bbb834"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "2683e8377064c4736ea881c52a157eba26754217f34b2f87e9ed18dc8b5f2bb4",
+            "outside_sha256": "bf4d44959527c17569aad5f6b159dd78b022583e8e1c24d2143249a1b95ac390",
+            "intermediate_sha256": "2b8ab78d72f235acefbd56fe716695fb23e4f4a764567986c3a79e43cde0a00d"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "248238e66e91b3a7ec80125f5dadcbda07d90fbf86abe13814ea547460baed54",
+            "outside_sha256": "cfa266c24553f690ab8e1f1f3a2938dcfb6602a330c954f2215c84d9cc3805fd",
+            "intermediate_sha256": "eabcd5275e3e87180d5e1c1c29ad35b1b77fcc98ab0acb6c44cc8062c19a6ba8"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "85a8777064a9cedd6fb366eab93c93094866b212db9b75cb815d41f7a691e59d",
+            "outside_sha256": "9f47b910130b09f0ca2724ec4b549948e58f4f7e5c500907087adebca395af03",
+            "intermediate_sha256": "ebd24a5c2892b367e338f53937c91fc180f549cd817563e6f22f2325374bb990"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "75a19b7703c3c9116b5d6dec157753e6a748a0a263ba67caededbe2d93aa0088",
+            "outside_sha256": "162bc4748f3c3c8898b01d7e8d393d8bf8e4b717c9013416c28f85a699c46e95",
+            "intermediate_sha256": "36929b61d0c60389b35b8de2d10aaf4a83c15c1d69054617c670e71d625ecfd7"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "11a1f649644987b3ad38faa0c8e674177e5b6a2c0e654d7ad01dbde99f821b48",
+            "outside_sha256": "441e45cf027862bc39c2d6c0afd910b031c844f139d5f80fc0d03ebc25b23636",
+            "intermediate_sha256": "4abee87baadb53617878968fbc1d387621fb842947823d1f5b24e4c8617e82b5"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "ad561118d00e18f744bd6863139b1c0131783d440bf0d2ffa8d0193ace7dea92",
+            "outside_sha256": "06020f7fc8bf23bbf15e494f050c3e81af51bfd5790c0f60ef4af3a9cbdfdc6c",
+            "intermediate_sha256": "d2352afdf6027e96044403be02460f80672da658f505a01c004857b2758462ef"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "dc3d8632ee6f7cabfebe87296318b47e5e4c052901775996c43be72b284c6828",
+            "outside_sha256": "c71dc3fe4b559fca9ab62703a6a3ad1aa559954826ef147524f9d72820d72c4f",
+            "intermediate_sha256": "81d21f93bdfba18d51d53674a497ac964340dcdece6edb9a9354802047d4224b"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "613b1e43e2deab78e9293d9bd07e1b311e0471f192ed379fa93f962ead3f9502",
+            "outside_sha256": "9d7da33f9795ce81d7d89bed23942af1410df72da619a8d60e57bf02f7efd51f",
+            "intermediate_sha256": "98de88fd1728642ad0a54e674b10ca5db1e33024da50dced295951715b403d67"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "1f9e0b5b2c025cb3cbc81d6de7226ad829391f0fe53dbb7ab73c5a0d5d8c4f1d",
+            "outside_sha256": "1d0466ae91f2cb868e02fe1fdb2e6c2f8ae005a8f9b775539851d2836451af2e",
+            "intermediate_sha256": "ab44eb6bd2db1fc84ec495b90b64663928298147ab66f085a9cb7e773123832c"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "26dd65f92d52193caa7074c2b585db57c5475be69fed799585f696750b2e4c44",
+            "outside_sha256": "8ad8285bc2d92ab5a3d7c6f99f942e99c02d170566d8a9acbffb943fa4a631fb",
+            "intermediate_sha256": "8150e6dd02ff00fcbfe87cfe6c80922c2004b28996be8a076b7f2d8497bb225d"
+          }
+        ],
+        "actual_high_resolution_nside": 1024,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.2465277262345448e-09,
+          1.0631884083743222e-09,
+          2.730603754828666e-10,
+          6.543581500121966e-11,
+          1.424396650582002e-11,
+          2.961744890977169e-12,
+          6.101815816062538e-13,
+          1.2809604953426644e-13,
+          2.7741176517313828e-14,
+          6.1368583158171995e-15,
+          1.3705844464644708e-15,
+          3.0519677931332804e-16,
+          6.738818210206841e-17
+        ]
+      }
+    },
+    "co_bank/calibrated_base_512/hadronic_h2_emission.json": {
+      "case": "calibrated_base",
+      "density_sha256": "112d907225bf3469ca9df43bf061ac60a6f387cce1be381bebff0ec8188525aa",
+      "molecular_nside_in_plane": 512,
+      "atomic_nside_in_plane": 128,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "output": {
+        "car_file": "h2_calibrated_base_512.fits",
+        "car_sha256": "ddf550964b94efe4f0c2968b131d2d9305256b4ae56b9c7474a7877a3c7716f4",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "0afec5479fdd3bbdce1d12356b60432007e461703e530293a91f0108047dc24b",
+            "outside_sha256": "6e6e4bd8cae031d9f354a39b1cdede7a7b6207f1a2f952550e5a4da754e5ca32"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "33ef53f27eeadc0535281dea397a40d8913f4484ebe90f866a89fe19e6cd98d8",
+            "outside_sha256": "4c379f2037c51ec47d5497d3e5bdb2a0bc5a34e3bac56fe9e45f5c2938b2b371"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "e6f8b04a7ea58b7518078582907d78287707c4e8d3891bfd8e5ee73c66bbb834",
+            "outside_sha256": "80a9924db63e82f3bd6e6e5f05c92d5f47fd27ed9e47fbf399d2644e5cdbc5fa"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "2b8ab78d72f235acefbd56fe716695fb23e4f4a764567986c3a79e43cde0a00d",
+            "outside_sha256": "bf4d44959527c17569aad5f6b159dd78b022583e8e1c24d2143249a1b95ac390"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "eabcd5275e3e87180d5e1c1c29ad35b1b77fcc98ab0acb6c44cc8062c19a6ba8",
+            "outside_sha256": "cfa266c24553f690ab8e1f1f3a2938dcfb6602a330c954f2215c84d9cc3805fd"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "ebd24a5c2892b367e338f53937c91fc180f549cd817563e6f22f2325374bb990",
+            "outside_sha256": "9f47b910130b09f0ca2724ec4b549948e58f4f7e5c500907087adebca395af03"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "36929b61d0c60389b35b8de2d10aaf4a83c15c1d69054617c670e71d625ecfd7",
+            "outside_sha256": "162bc4748f3c3c8898b01d7e8d393d8bf8e4b717c9013416c28f85a699c46e95"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "4abee87baadb53617878968fbc1d387621fb842947823d1f5b24e4c8617e82b5",
+            "outside_sha256": "441e45cf027862bc39c2d6c0afd910b031c844f139d5f80fc0d03ebc25b23636"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "d2352afdf6027e96044403be02460f80672da658f505a01c004857b2758462ef",
+            "outside_sha256": "06020f7fc8bf23bbf15e494f050c3e81af51bfd5790c0f60ef4af3a9cbdfdc6c"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "81d21f93bdfba18d51d53674a497ac964340dcdece6edb9a9354802047d4224b",
+            "outside_sha256": "c71dc3fe4b559fca9ab62703a6a3ad1aa559954826ef147524f9d72820d72c4f"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "98de88fd1728642ad0a54e674b10ca5db1e33024da50dced295951715b403d67",
+            "outside_sha256": "9d7da33f9795ce81d7d89bed23942af1410df72da619a8d60e57bf02f7efd51f"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "ab44eb6bd2db1fc84ec495b90b64663928298147ab66f085a9cb7e773123832c",
+            "outside_sha256": "1d0466ae91f2cb868e02fe1fdb2e6c2f8ae005a8f9b775539851d2836451af2e"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "8150e6dd02ff00fcbfe87cfe6c80922c2004b28996be8a076b7f2d8497bb225d",
+            "outside_sha256": "8ad8285bc2d92ab5a3d7c6f99f942e99c02d170566d8a9acbffb943fa4a631fb"
+          }
+        ],
+        "actual_high_resolution_nside": 512,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.2463596373935684e-09,
+          1.0631334221226474e-09,
+          2.730462965499418e-10,
+          6.543246070639686e-11,
+          1.4243242353570724e-11,
+          2.9615954838425685e-12,
+          6.10151004578507e-13,
+          1.2808966440512546e-13,
+          2.773979953000864e-14,
+          6.136554751702206e-15,
+          1.370516845627699e-15,
+          3.0518176371672815e-16,
+          6.738487377201899e-17
+        ]
+      }
+    },
+    "co_bank/calibrated_radial_1024/hadronic_h2_emission.json": {
+      "case": "calibrated_radial",
+      "density_sha256": "116755e388af439d7868e6c6a17eba4ffc1a42b4d816bf704a72e0e138a558f4",
+      "molecular_nside_in_plane": 1024,
+      "atomic_nside_in_plane": 256,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "molecular_maximum_fine_latitude_deg": 8.0,
+      "atomic_maximum_fine_latitude_deg": 10.0,
+      "intermediate_latitude_boundary_deg": 25.0,
+      "output": {
+        "car_file": "h2_calibrated_radial_1024.fits",
+        "car_sha256": "b8b23e4bd5f5b9be8473c22260711768648a46ccebdd5507a1439a9a26c235f1",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "d448bae1cfec76ce29ccedc5122d248c1f5e098b018ffa86367c12f2fbb4018a",
+            "outside_sha256": "04c76b298a1750f0d02f486c1dace44606b3a4b94d457807ec5465b7a4d306b3",
+            "intermediate_sha256": "d9a8311314ca74133b6f8b673d6fd0183ef1ae1e350fd69a92b91ede4482c231"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "936a48612d57bbceccf2ad3867cfe07eb9fa4a076f47cc8d39ab33f57e285082",
+            "outside_sha256": "9ba632dab41a13ad89a12703633679f659b42a685b0fefd6cf8fd0cf154f7954",
+            "intermediate_sha256": "959f2d61d1ea9ec88be8926ae399b660b0c7e8ac0c85506a89cc7bece382878d"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "5e9d69a2803c98c1ffb9669446f4c8af3d5541b2d8b16ee641e5bc07ea5949b4",
+            "outside_sha256": "612d8b67bd0d9afb486b208a1326281164b2df2b3f768194868bb1d943affca2",
+            "intermediate_sha256": "f143ae35c991bade9e3e0800b909c17812f0f2599ecfbe3f83af699fd58080bb"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "5533624e931a15f5fbcac6d37276bd6049974ce43a9ee785b39793370728a530",
+            "outside_sha256": "883708f649ef85d482758485f3341dfe503c7e7661a5ea3f44ef2ba0ec259bca",
+            "intermediate_sha256": "a1c068c0489671cce0bdf9363fdfd32c5acf80de5a041cf14db1ddb1155fb78f"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "52c96fd406a06e15b7f06628c7724e999a194917090edfbc6dd27ef40ef2d401",
+            "outside_sha256": "1b9fcbdd52ef1e0d6915bc0bf917f1733639f260d22007601504ef9973c82827",
+            "intermediate_sha256": "d254d901fa46e419c85d815f8e3d01927989ad475cd2c0c0d88368f0536608cf"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "1e88b5329b973ce63f6f7620152b61bbc10165059e9b6d1cfbd059f13fd880bd",
+            "outside_sha256": "33aec44ab5e7d8b178b455bf45a011b025805a48e1d8fc18e61cdc09b0c67623",
+            "intermediate_sha256": "51465c0c700dc651265f70d75b58478debda294e2313026d9514c27fb8947044"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "95ee65da2bd5aa1fa2ca1e0dc9bbff5cab18a12cec949e8a00220e0377d67a9f",
+            "outside_sha256": "7c436fa8f0eb18e8a09b3e9611f60fa0a0d89928951fb0b1c201e66e258b088a",
+            "intermediate_sha256": "7c8d2f31b76fe0f600f2b51b7b094078b9fb8b1dda7fba30bfabef27b13ce8ac"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "f960fee02fcebb552369f7dc343d3fba7704da0c51fcf9621fe5aa34f7005c2f",
+            "outside_sha256": "3405a228e2daef872a9521c23b0b4a1bfd85e9802dab1140cf05537dac5c22b1",
+            "intermediate_sha256": "6287377363cc9642685a8d224820940ea1a20f192fe0647dfb751342322e826a"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "1606ad524b0477aa33027702acb91456784c1d618eb7133386ee9ca23c99d543",
+            "outside_sha256": "e71fa257c021fd0ecd70a9944b4ce2979ea29505c4398beb661977529852760f",
+            "intermediate_sha256": "31bb0c563bbf0968f23c1c23d0fff752847900dc5988e7d4d590e1657f565dc4"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "1df7e2bea1834308f90d30602dfaf055ed909de337e754ccf7c5b2d53242c422",
+            "outside_sha256": "4de01848d90e72351398133a32c4666a42c3ade9fee1dc94b181b175002705a3",
+            "intermediate_sha256": "a10f7bb00fc9d828f3d26c389664ee089ee53f76a536551e234aaa2366bcc331"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "45d6598dfbd9adc7f9cf0316b093a712a6a8207fbae489401387cedbed107281",
+            "outside_sha256": "f0ad9e3244ea16d64a16942e1f138254961c1a62fa17f4c1bd0e51b836b36995",
+            "intermediate_sha256": "0913935277489023bccad64d9b67bdb73e971fd193e252e5d36037eeddde5248"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "9be945421eba56108cbe04f95f6148beeb806c4726e209e879bc5ea12e7e19cf",
+            "outside_sha256": "54b4cf4babcbd049b5f5784256b11b8543315029e7a9c5ccda5869279926b2dd",
+            "intermediate_sha256": "78771dc2005d32d5976997ad1dbe63943646b88c6935086d29ec1d68c6d23b16"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "33f06cdb97d9d690e0317451a2eeabc8ba60c6ff00f3d919e83a4fbcf39f6360",
+            "outside_sha256": "9aadba5cf2897f9b44af97cf802e20b6eb74e53254095f87e555833dca601f08",
+            "intermediate_sha256": "661ba6532623e6f5da039c5ab9dc159ba49473234d9e53db4f3225a378281016"
+          }
+        ],
+        "actual_high_resolution_nside": 1024,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.571607574382972e-09,
+          1.1871952890681625e-09,
+          3.135009011618586e-10,
+          7.777500525245932e-11,
+          1.7690226899622538e-11,
+          3.8670166657338666e-12,
+          8.411708749072948e-13,
+          1.8684229505140658e-13,
+          4.281817241718288e-14,
+          1.001997728757393e-14,
+          2.3665191303561397e-15,
+          5.5754283607743e-16,
+          1.302823825329681e-16
+        ]
+      }
+    },
+    "co_bank/calibrated_radial_512/hadronic_h2_emission.json": {
+      "case": "calibrated_radial",
+      "density_sha256": "116755e388af439d7868e6c6a17eba4ffc1a42b4d816bf704a72e0e138a558f4",
+      "molecular_nside_in_plane": 512,
+      "atomic_nside_in_plane": 128,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "output": {
+        "car_file": "h2_calibrated_radial_512.fits",
+        "car_sha256": "f40dac30efab31a4814467faf9917a95cc960b3b2312ccc8eecad258a7450d13",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "d9a8311314ca74133b6f8b673d6fd0183ef1ae1e350fd69a92b91ede4482c231",
+            "outside_sha256": "04c76b298a1750f0d02f486c1dace44606b3a4b94d457807ec5465b7a4d306b3"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "959f2d61d1ea9ec88be8926ae399b660b0c7e8ac0c85506a89cc7bece382878d",
+            "outside_sha256": "9ba632dab41a13ad89a12703633679f659b42a685b0fefd6cf8fd0cf154f7954"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "f143ae35c991bade9e3e0800b909c17812f0f2599ecfbe3f83af699fd58080bb",
+            "outside_sha256": "612d8b67bd0d9afb486b208a1326281164b2df2b3f768194868bb1d943affca2"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "a1c068c0489671cce0bdf9363fdfd32c5acf80de5a041cf14db1ddb1155fb78f",
+            "outside_sha256": "883708f649ef85d482758485f3341dfe503c7e7661a5ea3f44ef2ba0ec259bca"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "d254d901fa46e419c85d815f8e3d01927989ad475cd2c0c0d88368f0536608cf",
+            "outside_sha256": "1b9fcbdd52ef1e0d6915bc0bf917f1733639f260d22007601504ef9973c82827"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "51465c0c700dc651265f70d75b58478debda294e2313026d9514c27fb8947044",
+            "outside_sha256": "33aec44ab5e7d8b178b455bf45a011b025805a48e1d8fc18e61cdc09b0c67623"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "7c8d2f31b76fe0f600f2b51b7b094078b9fb8b1dda7fba30bfabef27b13ce8ac",
+            "outside_sha256": "7c436fa8f0eb18e8a09b3e9611f60fa0a0d89928951fb0b1c201e66e258b088a"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "6287377363cc9642685a8d224820940ea1a20f192fe0647dfb751342322e826a",
+            "outside_sha256": "3405a228e2daef872a9521c23b0b4a1bfd85e9802dab1140cf05537dac5c22b1"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "31bb0c563bbf0968f23c1c23d0fff752847900dc5988e7d4d590e1657f565dc4",
+            "outside_sha256": "e71fa257c021fd0ecd70a9944b4ce2979ea29505c4398beb661977529852760f"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "a10f7bb00fc9d828f3d26c389664ee089ee53f76a536551e234aaa2366bcc331",
+            "outside_sha256": "4de01848d90e72351398133a32c4666a42c3ade9fee1dc94b181b175002705a3"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "0913935277489023bccad64d9b67bdb73e971fd193e252e5d36037eeddde5248",
+            "outside_sha256": "f0ad9e3244ea16d64a16942e1f138254961c1a62fa17f4c1bd0e51b836b36995"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "78771dc2005d32d5976997ad1dbe63943646b88c6935086d29ec1d68c6d23b16",
+            "outside_sha256": "54b4cf4babcbd049b5f5784256b11b8543315029e7a9c5ccda5869279926b2dd"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "661ba6532623e6f5da039c5ab9dc159ba49473234d9e53db4f3225a378281016",
+            "outside_sha256": "9aadba5cf2897f9b44af97cf802e20b6eb74e53254095f87e555833dca601f08"
+          }
+        ],
+        "actual_high_resolution_nside": 512,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.5712644700269543e-09,
+          1.187070824841052e-09,
+          3.134635710372806e-10,
+          7.776454051617462e-11,
+          1.7687501175437807e-11,
+          3.866331151452407e-12,
+          8.409995666993778e-13,
+          1.8679889806072091e-13,
+          4.280695546675676e-14,
+          1.0017047996657667e-14,
+          2.3657540675975915e-15,
+          5.5734486925353e-16,
+          1.3023189856155725e-16
+        ]
+      }
+    },
+    "co_bank/original_base_1024/hadronic_h2_emission.json": {
+      "case": "original_base",
+      "density_sha256": "35decd22dc4fdab8a986e959f321e9c4eafc1cf0dbb5d285f18b0c5287291393",
+      "molecular_nside_in_plane": 1024,
+      "atomic_nside_in_plane": 256,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "molecular_maximum_fine_latitude_deg": 8.0,
+      "atomic_maximum_fine_latitude_deg": 10.0,
+      "intermediate_latitude_boundary_deg": 25.0,
+      "output": {
+        "car_file": "h2_original_base_1024.fits",
+        "car_sha256": "ca15667a7c01184164cb1ffbf2d28bda075b7f396cf97d91ea772bffe52a804b",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "74b3fea632a265d452b1bbafbdae8545c110aa80d51c99d33de0cd9427f37c04",
+            "outside_sha256": "ea9a56235e9fcce9718fe01b1fe5b8b6e5e6451e891131373f12c8fc9b2020a2",
+            "intermediate_sha256": "50411f16807c080dd8f7f7b7a875d63426937eaea03f3a27513deed370ca32ab"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "2a35b2c953aafb587159f4d42e59aa07278eabfc1e665fb90295372243290687",
+            "outside_sha256": "051efe5adf6006e2d5f204bb83d8bbc8ce3785c6dafdf69e9c8bd3949ea8ef75",
+            "intermediate_sha256": "0f410888882ad2cc8d92fadbdebf73b6ebc9f0cede452140544d4fbae2ebdd2e"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "94595ba30be8f6eaa1b110e89b6bb5b1912e64b931249237e57d30d28f69ce55",
+            "outside_sha256": "6460226f52eca4133c89439456475228943db212b956571d73f4768747e63167",
+            "intermediate_sha256": "769eda0f3ac4128d5cd0e329a73c5582a4ce5f8985831d9e879901c68f4bc3ca"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "fc5502b09efcf39c52117bb42094527b96a4d9b9c68424024df79d566c6a86b5",
+            "outside_sha256": "e123c7bf3f556e110b6d60f87091791a90f30b7130433226b26f02bc5e4ccc86",
+            "intermediate_sha256": "e5e30189df9936bb1d18e488d656bdd5b89eefce027d88c8d5464a063bdd12c2"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "6ca68cca03e51dcd9dbf54239c7ff696362551ec4fc73cc7063897ebcff4b22a",
+            "outside_sha256": "16762f54de1394c2fc8cfface1a0e36e3cbe3133d59c4aef32b765a7214b42a9",
+            "intermediate_sha256": "c9636a8ed3d9b8b5abaf145073814eff3e9969591f016731bc527225882877ac"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "1b5a112ee554ec14018e07c14f6933daf86fb3c1eeab7747e96ec2be29a93e5e",
+            "outside_sha256": "bf3d8c9fc2a2b497784d4827f2f6e9983795fe01e00357095fa56f529e0dbf7b",
+            "intermediate_sha256": "89905821907e07183a2097e959d2e2871287bb090be0655c4c70de6fe4d24bf2"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "5f6df94c7ca4d6f0eda39006671436ebcfd2dd8237dc874e1298eea307d3a914",
+            "outside_sha256": "e8220dc4a62e6bf428f98448db19d954d7f33e8889fa7edf6d8de122694b6d3f",
+            "intermediate_sha256": "10da0a59669d961ef6b91978f30374105ccf0e45beb6dc475b455ffe2fc62d8a"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "c07f723678380c505114490ad620e8b9e11cbf21784a227b78aa8b9a84e89f5c",
+            "outside_sha256": "ca6a38a1f97d57c6e46024b68f03d1c1cbab092060db5c0d679ad5bb254c8f5d",
+            "intermediate_sha256": "991f252425df25d6f6c744a593966d87aeada6ce7a4a5b674bc7682d549d76b7"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "5441b052e2acf31fd021aa9990c106af8f6aa0600bd8aacab6e0f292fa132e58",
+            "outside_sha256": "bac30d4317c334640cc7c646a798e3b4e58c758e7ffc5c6c2b31bb1d09ccb71d",
+            "intermediate_sha256": "f8320fd559daa7e213071afa42f93f55d4c914074460005927541c591d52a244"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "14a6cec47ad90c4281032651daddb7d0a5ed48e9b6fbcc8b64f0e82ce423081f",
+            "outside_sha256": "d972e5e3cbc8e7d2e21dd35343a675a23d0c152ea230255b552f741a4f49c02a",
+            "intermediate_sha256": "8aa81eb684c00ed6591fba28b205a17d005bb2e9ed46fc4ef042113a5769ebd2"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "1435c81d3217839beee7fdf4a5e6f519127abc90ab9645008f677a04086f9c54",
+            "outside_sha256": "7e7ec207abbb451272df51d5b878ab7645954055902fb5e9899b0d319517d4b2",
+            "intermediate_sha256": "54eb6b0c701d030c7979cb2a7c7ab45fffe5ef626cf3782ee678afbd6e1fc377"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "4236bb4678bf5f09ba5ad9a84892c49a0719eb1775e08bef8e19bb03c86045d6",
+            "outside_sha256": "6f3cb85851caf78487717ae5d578d0109351e06d5f4ed2af2634658bc9893457",
+            "intermediate_sha256": "1cc56c7b824a5056085cf669b32ac8a6e5fe38c7520cbbe0ada4bae165a12e46"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "b34c22cc8533d2eec59c63565e0cae4ffb7e4f6ac7cf61f795d38f1e4951c2f6",
+            "outside_sha256": "23b44a89aeaa300673619edf721df3c889a8d5898537caefb83b5d185e56d1a9",
+            "intermediate_sha256": "cf05facf08ff38653318ed38f9c10e3a2d2c104a61908da427a94e991162e5b6"
+          }
+        ],
+        "actual_high_resolution_nside": 1024,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.0787347340566877e-09,
+          1.0163254933894136e-09,
+          2.642886550602107e-10,
+          6.408227771039658e-11,
+          1.412935410510815e-11,
+          2.9785033380702156e-12,
+          6.224431793422172e-13,
+          1.3252754613430993e-13,
+          2.908453464126796e-14,
+          6.513265284236438e-15,
+          1.4712364257187447e-15,
+          3.312243092207406e-16,
+          7.393742428409018e-17
+        ]
+      }
+    },
+    "co_bank/original_base_512/hadronic_h2_emission.json": {
+      "case": "original_base",
+      "density_sha256": "35decd22dc4fdab8a986e959f321e9c4eafc1cf0dbb5d285f18b0c5287291393",
+      "molecular_nside_in_plane": 512,
+      "atomic_nside_in_plane": 128,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "output": {
+        "car_file": "h2_original_base_512.fits",
+        "car_sha256": "ae07888f94916f5ad758776f121d55b9756b9c8844aefea989050f60cdb7fde5",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "50411f16807c080dd8f7f7b7a875d63426937eaea03f3a27513deed370ca32ab",
+            "outside_sha256": "ea9a56235e9fcce9718fe01b1fe5b8b6e5e6451e891131373f12c8fc9b2020a2"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "0f410888882ad2cc8d92fadbdebf73b6ebc9f0cede452140544d4fbae2ebdd2e",
+            "outside_sha256": "051efe5adf6006e2d5f204bb83d8bbc8ce3785c6dafdf69e9c8bd3949ea8ef75"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "769eda0f3ac4128d5cd0e329a73c5582a4ce5f8985831d9e879901c68f4bc3ca",
+            "outside_sha256": "6460226f52eca4133c89439456475228943db212b956571d73f4768747e63167"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "e5e30189df9936bb1d18e488d656bdd5b89eefce027d88c8d5464a063bdd12c2",
+            "outside_sha256": "e123c7bf3f556e110b6d60f87091791a90f30b7130433226b26f02bc5e4ccc86"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "c9636a8ed3d9b8b5abaf145073814eff3e9969591f016731bc527225882877ac",
+            "outside_sha256": "16762f54de1394c2fc8cfface1a0e36e3cbe3133d59c4aef32b765a7214b42a9"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "89905821907e07183a2097e959d2e2871287bb090be0655c4c70de6fe4d24bf2",
+            "outside_sha256": "bf3d8c9fc2a2b497784d4827f2f6e9983795fe01e00357095fa56f529e0dbf7b"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "10da0a59669d961ef6b91978f30374105ccf0e45beb6dc475b455ffe2fc62d8a",
+            "outside_sha256": "e8220dc4a62e6bf428f98448db19d954d7f33e8889fa7edf6d8de122694b6d3f"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "991f252425df25d6f6c744a593966d87aeada6ce7a4a5b674bc7682d549d76b7",
+            "outside_sha256": "ca6a38a1f97d57c6e46024b68f03d1c1cbab092060db5c0d679ad5bb254c8f5d"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "f8320fd559daa7e213071afa42f93f55d4c914074460005927541c591d52a244",
+            "outside_sha256": "bac30d4317c334640cc7c646a798e3b4e58c758e7ffc5c6c2b31bb1d09ccb71d"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "8aa81eb684c00ed6591fba28b205a17d005bb2e9ed46fc4ef042113a5769ebd2",
+            "outside_sha256": "d972e5e3cbc8e7d2e21dd35343a675a23d0c152ea230255b552f741a4f49c02a"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "54eb6b0c701d030c7979cb2a7c7ab45fffe5ef626cf3782ee678afbd6e1fc377",
+            "outside_sha256": "7e7ec207abbb451272df51d5b878ab7645954055902fb5e9899b0d319517d4b2"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "1cc56c7b824a5056085cf669b32ac8a6e5fe38c7520cbbe0ada4bae165a12e46",
+            "outside_sha256": "6f3cb85851caf78487717ae5d578d0109351e06d5f4ed2af2634658bc9893457"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "cf05facf08ff38653318ed38f9c10e3a2d2c104a61908da427a94e991162e5b6",
+            "outside_sha256": "23b44a89aeaa300673619edf721df3c889a8d5898537caefb83b5d185e56d1a9"
+          }
+        ],
+        "actual_high_resolution_nside": 512,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.078577009996542e-09,
+          1.0162734779606495e-09,
+          2.6427516774162677e-10,
+          6.407902560951015e-11,
+          1.4128642712931763e-11,
+          2.9783544860904336e-12,
+          6.224122707752488e-13,
+          1.3252099930446222e-13,
+          2.908310372464599e-14,
+          6.512945879050713e-15,
+          1.4711644654227356e-15,
+          3.3120814459627297e-16,
+          7.393382303594045e-17
+        ]
+      }
+    },
+    "co_bank/original_radial_1024/hadronic_h2_emission.json": {
+      "case": "original_radial",
+      "density_sha256": "4ab00fadd5d81b42ce0c3852b8a3ddc83c337ed4dfa7f0e461dabb32f6d8592a",
+      "molecular_nside_in_plane": 1024,
+      "atomic_nside_in_plane": 256,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "molecular_maximum_fine_latitude_deg": 8.0,
+      "atomic_maximum_fine_latitude_deg": 10.0,
+      "intermediate_latitude_boundary_deg": 25.0,
+      "output": {
+        "car_file": "h2_original_radial_1024.fits",
+        "car_sha256": "cefec26a8757eae5b4330d852bbc7537b31e5279a1a85fc2961490da9a46fb90",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "a3303faa47935a3c6ad88e0a288dad81ad013faa82514633c7943def39a6a40f",
+            "outside_sha256": "b563fd174404cb9fc5affcb77508c020ce505fc4933a5e984d2c54e1e5e73a9a",
+            "intermediate_sha256": "c5075657a4d537206626cf0c5321293bb12455c97ccd2c92cfbad68ea00b2f54"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "d9a462bc5316a09b09089a48e6f8d0d9cd7fbd2c7c24d0b4ade1cbc22e4e253a",
+            "outside_sha256": "4c6d300fd53f5e97f03e8617c0b19954e75bd8fe270b6c4477aa8c5d273dd31c",
+            "intermediate_sha256": "ee9300757efe207eb59a431afa5f01323c233a536e03946929b84286ed013319"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "2c69b9d6a480769b2aecb2e91dd767f489aa74b9603faf2185090d898c633087",
+            "outside_sha256": "bcb1e109c9c771b1ab098e618cfc5c664bf4333002461d3b125508a8e0740e06",
+            "intermediate_sha256": "9c83fe9b6592d4371c27670db0989fc0b5f4edc59b2338cdfa0512457cd22c91"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "769015ae420aee767c9a9608c527e6fac908420691ad6e4a75d02f5f62634725",
+            "outside_sha256": "9b8ed14d65a2a64d7ad0aa5e6cbf2c352df27615362c032ba48ce6b6c1d148a5",
+            "intermediate_sha256": "3cac0422e82dad46cdb12ec9372f9471af5a6bfa938fef86173299f2c0de1dc5"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "6fda12c85d088f8fdcf6075cf200500dd4d0d7ddbbba93cb45ea50d4063961b7",
+            "outside_sha256": "e3beacd774543212dd4135b7a89580c3f7ef22cc5a08ff1d796e8bd7b237cc7c",
+            "intermediate_sha256": "dbea00569a7bd7a582939479ee705bb63ce80147a0eb1977b75dfd7694258f6c"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "0d588d78a26d4181afc484e72b00f04e10d7ff363b1ea809681afd4b9899ac1e",
+            "outside_sha256": "d7c09c6f98c95bb7b21cca0ce80524c478cba6b84efb67d7b6941881aca993dc",
+            "intermediate_sha256": "288f8ad09bfdd6c10c934aa43e4b0ce2f0517434d8f00dc6b1abcd7a6343e468"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "5fcd71d5732198a5ec90bd0f996c2f22a86cf5fbc789ac202c500689acdd1112",
+            "outside_sha256": "ca5844141fd892df62f36f897d500737e91056efd4c0ea35b5a47ce075f0da88",
+            "intermediate_sha256": "46c66d0bdbbcde4ae7d8a4a2543a56f853991071975f0348e18269daa20daa5b"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "2b84a70afc4fe659b334daab3f4ed05087140eb9fdd3baa54df41075f984fcd3",
+            "outside_sha256": "9203fd2933b68d2477992e29b8c10516bf3b7b26f5f2f70f5c1ad7682062b440",
+            "intermediate_sha256": "9e69126d625ebe59c017a2a4180ca430836dd8f00b4760c77f007b8f7a2d012a"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "9da5c4fff940e97c980d5f7fab394e46a4a3695e119b21162422432c7c55d51a",
+            "outside_sha256": "6827a1c1acceca42cbd00d6d3e308f91947bc0473844ff21606005dd054790c0",
+            "intermediate_sha256": "3f9eb538988b4933a41f6c2c37d60eea29b847e8e6a995eace2ccc23d698edcf"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "4243bec63dcd823005accb35777705aa1a3f9c8bae43fa4a7f6f264822a62c3d",
+            "outside_sha256": "1f46d74048890069451d6e05bd9caa7dd1af9cd7ef7279fb9acc72170900be2d",
+            "intermediate_sha256": "eb1183855ffb2bc5938693721a25e8184436a2e74eb451ad9f378ff44693c68b"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "52528c234b89ea6615f2c240bbbd3e3f82a8a4b5369df6851a12817b57b78dd9",
+            "outside_sha256": "8f015865fee2d1d1911acf87a83688506ec2a8665bd0529e21ee38b9beb3ba9c",
+            "intermediate_sha256": "7d4bf22bdcd9d4289ccfb61ee97cb92f5d1eda1e7f7efe007e22cb49f699be7e"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "c79871fa8be3e35c142508d27deef56f070825634aa4669823ef7de7aefcaaf6",
+            "outside_sha256": "44fee0c0347556e08ab81edd9bcddc53514c8f81813b1aec54a021b32c4ce387",
+            "intermediate_sha256": "ba4f618957b05ec3e784d981542c9f9a543aa56e8fa8bde87ab17230eeabcc09"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "f4157094f98dfc7fbceab710d79410a373075db2f45f31593d7997138d73a1f4",
+            "outside_sha256": "2a3f44fbfa47174406151ced29bafdeab6049632c2ee48cbda2199e182d40686",
+            "intermediate_sha256": "bd2d45190a4e047bdb787cb2dadbf02c4d3ba1f771676604b9dda78d67540492"
+          }
+        ],
+        "actual_high_resolution_nside": 1024,
+        "integrated_differential_flux_cm2_s_MeV": [
+          4.318133212733905e-09,
+          1.3998416301632057e-09,
+          3.5390515012791353e-10,
+          8.35301874632591e-11,
+          1.786544264982062e-11,
+          3.645080023909539e-12,
+          7.365510137308374e-13,
+          1.5172827471276867e-13,
+          3.228824188834341e-14,
+          7.033867396809372e-15,
+          1.550919597717356e-15,
+          3.4175979445944716e-16,
+          7.486528961817168e-17
+        ]
+      }
+    },
+    "co_bank/original_radial_512/hadronic_h2_emission.json": {
+      "case": "original_radial",
+      "density_sha256": "4ab00fadd5d81b42ce0c3852b8a3ddc83c337ed4dfa7f0e461dabb32f6d8592a",
+      "molecular_nside_in_plane": 512,
+      "atomic_nside_in_plane": 128,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "output": {
+        "car_file": "h2_original_radial_512.fits",
+        "car_sha256": "4e94e3a15cc4f33784c57d3fe3adb9e65b18815b2edf05b7d8e2f33bf412bdab",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "c5075657a4d537206626cf0c5321293bb12455c97ccd2c92cfbad68ea00b2f54",
+            "outside_sha256": "b563fd174404cb9fc5affcb77508c020ce505fc4933a5e984d2c54e1e5e73a9a"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "ee9300757efe207eb59a431afa5f01323c233a536e03946929b84286ed013319",
+            "outside_sha256": "4c6d300fd53f5e97f03e8617c0b19954e75bd8fe270b6c4477aa8c5d273dd31c"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "9c83fe9b6592d4371c27670db0989fc0b5f4edc59b2338cdfa0512457cd22c91",
+            "outside_sha256": "bcb1e109c9c771b1ab098e618cfc5c664bf4333002461d3b125508a8e0740e06"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "3cac0422e82dad46cdb12ec9372f9471af5a6bfa938fef86173299f2c0de1dc5",
+            "outside_sha256": "9b8ed14d65a2a64d7ad0aa5e6cbf2c352df27615362c032ba48ce6b6c1d148a5"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "dbea00569a7bd7a582939479ee705bb63ce80147a0eb1977b75dfd7694258f6c",
+            "outside_sha256": "e3beacd774543212dd4135b7a89580c3f7ef22cc5a08ff1d796e8bd7b237cc7c"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "288f8ad09bfdd6c10c934aa43e4b0ce2f0517434d8f00dc6b1abcd7a6343e468",
+            "outside_sha256": "d7c09c6f98c95bb7b21cca0ce80524c478cba6b84efb67d7b6941881aca993dc"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "46c66d0bdbbcde4ae7d8a4a2543a56f853991071975f0348e18269daa20daa5b",
+            "outside_sha256": "ca5844141fd892df62f36f897d500737e91056efd4c0ea35b5a47ce075f0da88"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "9e69126d625ebe59c017a2a4180ca430836dd8f00b4760c77f007b8f7a2d012a",
+            "outside_sha256": "9203fd2933b68d2477992e29b8c10516bf3b7b26f5f2f70f5c1ad7682062b440"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "3f9eb538988b4933a41f6c2c37d60eea29b847e8e6a995eace2ccc23d698edcf",
+            "outside_sha256": "6827a1c1acceca42cbd00d6d3e308f91947bc0473844ff21606005dd054790c0"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "eb1183855ffb2bc5938693721a25e8184436a2e74eb451ad9f378ff44693c68b",
+            "outside_sha256": "1f46d74048890069451d6e05bd9caa7dd1af9cd7ef7279fb9acc72170900be2d"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "7d4bf22bdcd9d4289ccfb61ee97cb92f5d1eda1e7f7efe007e22cb49f699be7e",
+            "outside_sha256": "8f015865fee2d1d1911acf87a83688506ec2a8665bd0529e21ee38b9beb3ba9c"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "ba4f618957b05ec3e784d981542c9f9a543aa56e8fa8bde87ab17230eeabcc09",
+            "outside_sha256": "44fee0c0347556e08ab81edd9bcddc53514c8f81813b1aec54a021b32c4ce387"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "bd2d45190a4e047bdb787cb2dadbf02c4d3ba1f771676604b9dda78d67540492",
+            "outside_sha256": "2a3f44fbfa47174406151ced29bafdeab6049632c2ee48cbda2199e182d40686"
+          }
+        ],
+        "actual_high_resolution_nside": 512,
+        "integrated_differential_flux_cm2_s_MeV": [
+          4.317739470167211e-09,
+          1.3997021481889248e-09,
+          3.538649250471403e-10,
+          8.351942987767274e-11,
+          1.7862799935639682e-11,
+          3.644458080744821e-12,
+          7.364062791928064e-13,
+          1.5169418118358576e-13,
+          3.2280035155010735e-14,
+          7.0318666688326e-15,
+          1.5504305755443185e-15,
+          3.4164115932286596e-16,
+          7.483687125144827e-17
+        ]
+      }
+    },
+    "co_bank/released_base_1024/hadronic_h2_emission.json": {
+      "case": "released_base",
+      "density_sha256": "9ac874bd5cec60ada911c10620a3328b6aeb856107c787fb5dac0d8a27e28ad7",
+      "molecular_nside_in_plane": 1024,
+      "atomic_nside_in_plane": 256,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "molecular_maximum_fine_latitude_deg": 8.0,
+      "atomic_maximum_fine_latitude_deg": 10.0,
+      "intermediate_latitude_boundary_deg": 25.0,
+      "output": {
+        "car_file": "h2_released_base_1024.fits",
+        "car_sha256": "48c93d396414a90db1caedcc46f2796384aeb3f84d12bd74adbcd911375a613e",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "b40567c2134a8904a5afd59f78b2e0f407ae0d1414c1b749e52b45ec9dcdf8f4",
+            "outside_sha256": "7c37d48b3c2b379012788a68604cfe2bcfaf6d816756a31499cb44482f8b631b",
+            "intermediate_sha256": "6274bdcbe9a2dd8c0b4994ab53e373615cf79ca99d602bdb8662c249ac8e5527"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "1b7adf80c7276b0f5a28ed05b54cfca573b2d24a273437adf49ca987e20b9d9b",
+            "outside_sha256": "ef62886c873fcc9718997d683be8a6c07a80311c2436e2fbb86deaaebd614b68",
+            "intermediate_sha256": "9e22286dae47dac085f4d1139097eea594c788bc4443b25d626b79ccc81a1133"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "8ea008fe1a9a841d215130ae15d7cae881b17df3c0342b42b3e296b8eb2a66aa",
+            "outside_sha256": "5dee452f33544e9c7e5b4b931a1ef4daea494bce4f6ff5395ba3c0daa1a38a69",
+            "intermediate_sha256": "a6457c9be13ebea733ae33010143f9591a0f20bec798233f028a693f1523694b"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "3c8c86206075c238dbb1941c810b8e57ddde3c35f944af626b8c8528afdbe7c4",
+            "outside_sha256": "a873c73f8eec6d03ef871f1bf49ebeb7a8734ae37064531a6db46b1e6c12fb74",
+            "intermediate_sha256": "955f28888c7b353537b30b58d330a93b9a0cb914ab02e9eab1a7651b00024c6a"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "a668e90c36562d54c6fd309e2ed15fd56c2aab87b9f4371a62d3cc1ff8004311",
+            "outside_sha256": "1fd0859955ed2ee4ee5f52c03fabe804811f03361da55b01f3c50e676603a160",
+            "intermediate_sha256": "f2f1ba8e901e9bf970795485abf0e6554a7587cb95d2fafcdc0e699bccc7a218"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "107c7e14a60926b6a503e759f589c8dcbc06c4dd76029b3a49bd7439464b0153",
+            "outside_sha256": "0de68bf7069bed5e40e200dfc2ce05f70c458e1a5c7e2638f6755b0dac85d2b8",
+            "intermediate_sha256": "907708b96c8feb8f85455c46259829a072d632de9899202ff5801ced13071236"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "d1759064161cfdc8ffcf0b1319f9b0c5556a0fbe6cb685ccbe5c1940d07d7b4d",
+            "outside_sha256": "dc2f6ccb0ccd3b116654d2fef341b0486530868ded33542e250cf1e38c535728",
+            "intermediate_sha256": "c0040af0ca0e1549c415c054e4ab19a5536e7c4931a93e150c537161cc4ca316"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "ea809fe3723e531a001c3e3aec45a26deb9ce61ba70458bf2e056b1a5fe7d554",
+            "outside_sha256": "6630df7272715114bfd47fe6496d861e01b925ce1c6d48d0d0b85105de2b077a",
+            "intermediate_sha256": "6dada2d18f7faa249995ca9863d122cc72a2a00a0209e35a8e51c58b92011694"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "1faf90e676eb5cffeffe71122d22a9fc46b2c35eca04d7a0eb473a74b9304f8b",
+            "outside_sha256": "11921b4f1c007fee0d9eb367fc5b02d829e356266f376ba3d990ef7fa1b61ad9",
+            "intermediate_sha256": "e7b539bc5a0528a89d7de1b03e6febe94ee3f22cd60a6ae05358434101fde28f"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "09b7750ca65e0edd43a1acda54f6b59381ac1ab3ad5f37673c115dd487083110",
+            "outside_sha256": "57bb7a9866d99966fa518f1c275e8281090846bb2c2cd9efff8dc5a415ddd000",
+            "intermediate_sha256": "bf328b6f0c5de11f3914c3f847e60cada0fae3b4f1b38cb2730c6e90d023b679"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "d6a90c6f0c0258fc9c28909448edce4ff7173b72e0e56787aaa14874d7a79c5b",
+            "outside_sha256": "9b20e19c8ff9ba137be2c5cd746909fb33058ecf8fbe6b2452a87f0fa4ab2191",
+            "intermediate_sha256": "84511ebc518a4c4897dbd63b2d87f64f64748f71b46f3c0528c37f542b1befa0"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "c36405e88545f22f8417a7c80cbca8b6c5db043c3a24133000cc9b7fe484327b",
+            "outside_sha256": "d6a8f6a03ddcba666fef7ac1f8ca7c9b847c248f8ec65b99d655910e00cdea1f",
+            "intermediate_sha256": "cc833c6578df44214e9386754125686fc7cf0c86ab9a39b0ec4775b360f34782"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "e8008e36d9de7ec78293731b039552eb775cd9259ce9f204e3c516e12d1ae080",
+            "outside_sha256": "8e3a0f454aff54a2e9a9b59553c1bf5675e7bbc1fd0e5eb8c8c6c409bcbbec1e",
+            "intermediate_sha256": "ef037bf958dc332ec88362aadb1243a9610dd09a0536d15ef120839cf98aaf4f"
+          }
+        ],
+        "actual_high_resolution_nside": 1024,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.312053468311039e-09,
+          1.092771640645926e-09,
+          2.839891994084873e-10,
+          6.88414863295514e-11,
+          1.517877699520789e-11,
+          3.199887397889356e-12,
+          6.68618426891707e-13,
+          1.4231065228963245e-13,
+          3.122277233622164e-14,
+          6.992493154015605e-15,
+          1.5800637620708553e-15,
+          3.5585704686700447e-16,
+          7.944672154097344e-17
+        ]
+      }
+    },
+    "co_bank/released_base_512/hadronic_h2_emission.json": {
+      "case": "released_base",
+      "density_sha256": "9ac874bd5cec60ada911c10620a3328b6aeb856107c787fb5dac0d8a27e28ad7",
+      "molecular_nside_in_plane": 512,
+      "atomic_nside_in_plane": 128,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "output": {
+        "car_file": "h2_released_base_512.fits",
+        "car_sha256": "e07c0b1a268729f34e43bc82296b4c6f3522daa9578056302afddb3ee1f88132",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "6274bdcbe9a2dd8c0b4994ab53e373615cf79ca99d602bdb8662c249ac8e5527",
+            "outside_sha256": "7c37d48b3c2b379012788a68604cfe2bcfaf6d816756a31499cb44482f8b631b"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "9e22286dae47dac085f4d1139097eea594c788bc4443b25d626b79ccc81a1133",
+            "outside_sha256": "ef62886c873fcc9718997d683be8a6c07a80311c2436e2fbb86deaaebd614b68"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "a6457c9be13ebea733ae33010143f9591a0f20bec798233f028a693f1523694b",
+            "outside_sha256": "5dee452f33544e9c7e5b4b931a1ef4daea494bce4f6ff5395ba3c0daa1a38a69"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "955f28888c7b353537b30b58d330a93b9a0cb914ab02e9eab1a7651b00024c6a",
+            "outside_sha256": "a873c73f8eec6d03ef871f1bf49ebeb7a8734ae37064531a6db46b1e6c12fb74"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "f2f1ba8e901e9bf970795485abf0e6554a7587cb95d2fafcdc0e699bccc7a218",
+            "outside_sha256": "1fd0859955ed2ee4ee5f52c03fabe804811f03361da55b01f3c50e676603a160"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "907708b96c8feb8f85455c46259829a072d632de9899202ff5801ced13071236",
+            "outside_sha256": "0de68bf7069bed5e40e200dfc2ce05f70c458e1a5c7e2638f6755b0dac85d2b8"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "c0040af0ca0e1549c415c054e4ab19a5536e7c4931a93e150c537161cc4ca316",
+            "outside_sha256": "dc2f6ccb0ccd3b116654d2fef341b0486530868ded33542e250cf1e38c535728"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "6dada2d18f7faa249995ca9863d122cc72a2a00a0209e35a8e51c58b92011694",
+            "outside_sha256": "6630df7272715114bfd47fe6496d861e01b925ce1c6d48d0d0b85105de2b077a"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "e7b539bc5a0528a89d7de1b03e6febe94ee3f22cd60a6ae05358434101fde28f",
+            "outside_sha256": "11921b4f1c007fee0d9eb367fc5b02d829e356266f376ba3d990ef7fa1b61ad9"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "bf328b6f0c5de11f3914c3f847e60cada0fae3b4f1b38cb2730c6e90d023b679",
+            "outside_sha256": "57bb7a9866d99966fa518f1c275e8281090846bb2c2cd9efff8dc5a415ddd000"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "84511ebc518a4c4897dbd63b2d87f64f64748f71b46f3c0528c37f542b1befa0",
+            "outside_sha256": "9b20e19c8ff9ba137be2c5cd746909fb33058ecf8fbe6b2452a87f0fa4ab2191"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "cc833c6578df44214e9386754125686fc7cf0c86ab9a39b0ec4775b360f34782",
+            "outside_sha256": "d6a8f6a03ddcba666fef7ac1f8ca7c9b847c248f8ec65b99d655910e00cdea1f"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "ef037bf958dc332ec88362aadb1243a9610dd09a0536d15ef120839cf98aaf4f",
+            "outside_sha256": "8e3a0f454aff54a2e9a9b59553c1bf5675e7bbc1fd0e5eb8c8c6c409bcbbec1e"
+          }
+        ],
+        "actual_high_resolution_nside": 512,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.311487209346343e-09,
+          1.0925850301471122e-09,
+          2.8394081011606703e-10,
+          6.882979109309544e-11,
+          1.5176207652130235e-11,
+          3.199347471914565e-12,
+          6.685059001538669e-13,
+          1.422867495396203e-13,
+          3.121753611110974e-14,
+          6.99132191208825e-15,
+          1.5797993670309507e-15,
+          3.5579755139212313e-16,
+          7.943344857643269e-17
+        ]
+      }
+    },
+    "co_bank/released_radial_1024/hadronic_h2_emission.json": {
+      "case": "released_radial",
+      "density_sha256": "68c9f00a37a2713945dccda6c8e94851e08900b5ee73907ceced870a77552bb7",
+      "molecular_nside_in_plane": 1024,
+      "atomic_nside_in_plane": 256,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "molecular_maximum_fine_latitude_deg": 8.0,
+      "atomic_maximum_fine_latitude_deg": 10.0,
+      "intermediate_latitude_boundary_deg": 25.0,
+      "output": {
+        "car_file": "h2_released_radial_1024.fits",
+        "car_sha256": "f91db82d1ed321004525ac4f4084b4e01bbc576057f084b0e49bf022179a65f8",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "296e1e2379078cb3cf91e0d1a61895d17c0adf914e911a2d1070380b9d592f75",
+            "outside_sha256": "bbb215821a015cda4864de6d5d54b025debc401e30dee4daa3edd73e8a64d796",
+            "intermediate_sha256": "03b1dc444c0b0a0e9cb45ec3d2f4fe57209cd977365a103ee5d9b6d96e873780"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "7cae6a832fd254bdc6387de689eb42384817a7fe8a441686828845b23d646a92",
+            "outside_sha256": "5e7960fe0e13d1717ab62fb18c4455b894e8a4cfcdc61529cb7345747f7121df",
+            "intermediate_sha256": "9f31b36f1f31701ffc595d7f73cfff3bd207df8d723ccc1513c6709cfe6c2e7f"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "fc33d7b3c40cda5d994c3057a809918c6104369fadd439e36766bd8c91e3a578",
+            "outside_sha256": "baf1fa3ce5686f7527246f85e1c577f22f2c1018c01136f6dd6c15f61e615c91",
+            "intermediate_sha256": "5db6900efd4a57770f7162aebb7d5d838a44cdd28cbac20e3ffacee638fbc99f"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "bd8b13fc2d9329002623d599ddee6c396114e4dd5a600cd2e9e88e9e29df970b",
+            "outside_sha256": "0069b9df407c3bf3bf6c1c92c56703300e720dee9b9769dbd67eefb2bf0138d4",
+            "intermediate_sha256": "78a8ff9b7556b187dbf89ab805d73f3bd6796822f97b9dd02204eb98afb5c5e1"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "9db52b6637c8077ba38a11e1fc4e140ef8f9eaf2c2e27901079df069c3ca3f9f",
+            "outside_sha256": "573a4bac2fad19f82e0ab6be9ed668bf21b2312f5335658eefa3ca0ef50f4514",
+            "intermediate_sha256": "eb517ed9b84af06a190255d687758b0a091e90cb21ab3953845bcd875f9a5375"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "2b3b8f6fc644be1042f077517115f9911702ebf7f068b08a14d0e96e20536956",
+            "outside_sha256": "b9ab3c950a31376fb1c70d98e5ad860f98dd7589b27030dd16cf07e927ffaf92",
+            "intermediate_sha256": "e0de1aafde72211cdfab76a8384b2ac3e0cb735cf5d2f81b06b3be7426f03506"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "74539e1454ae41e9fbd890918e3e0434ca13b455314aa606f2c8154d3bf3384d",
+            "outside_sha256": "04f37569e43297852bd178bf7f34a452986e0cc135f83d40d5c8ca771abcf2fc",
+            "intermediate_sha256": "246117b1a69df09489d90e530af1a121a9fe13478f9fc36e5f47daa26d65a734"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "114385bb83712895e2b3947d54f2408389eb1a2d76b34d32ce15a697dcae06cf",
+            "outside_sha256": "c8e0e00f2edfe0afb3ed6b7c00c4f060416388a7da4755a84f63d9ce6a3099a1",
+            "intermediate_sha256": "744410b929f5b19d956fc4fbee0148204f671cffb770d5c99c26c06d56df0841"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "b5274b03331551dd791a507b12c560cf6d3131b6ca3ed0f7c8846a8bd16e2ba3",
+            "outside_sha256": "4c1078fc99b7cf28a40f7aba00e18b0cbaf0b82b0e136c86bdd389af13f20c02",
+            "intermediate_sha256": "38be75d034500c137ff3cc5dc458ea363bd6a888a9976828e6db2f9999c05c6c"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "88488904220cb285900cb41aafeead849351b36aa2c759042607e0efefbac624",
+            "outside_sha256": "38c376b53c85b84a10aa0fa8676020fbf2b1d649da75d63c6306901ab89a5be7",
+            "intermediate_sha256": "99f14170ad1ac0bc8699fc7510f07530314d190ad19514a6972f5ca6d0d08315"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "78057d6956c15e2e384b2709f27ea4d9fac3136896cbcf5871e3ab315c63a782",
+            "outside_sha256": "1fb0cd2c437a6ad664e0ed4f4ca5b4904bdd5e90f6e325ff451e13284cd888b5",
+            "intermediate_sha256": "90af780709724de1908de791ae6c92b1f7454c953644342909052eb2ca951be8"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "39ecc06b6335bce651047312bdae8eb6c08ab4902276ae1c757492e1a798bbaf",
+            "outside_sha256": "3f4a4cae4775a2456c08459697f4c287d9b945a49d6e975e54d19bac711a796d",
+            "intermediate_sha256": "4445017f6fcc14cdaa9bcaf55350bd813df53029f9459a2ce38d76b7fc340a56"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "0f6c15cadaaee24a0a33c56c7ce18202e142f2b19eb1d184519b66c8e890cdfb",
+            "outside_sha256": "61cb161cbb521d624e3597108b17c2d1ce3a2b1f422092e38932a6f00336103c",
+            "intermediate_sha256": "24e0cec92720515dc168c64952b11ad2bba2f317757fbb90bc18c4b4dc082720"
+          }
+        ],
+        "actual_high_resolution_nside": 1024,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.241549342543805e-09,
+          1.0843489726362648e-09,
+          2.884217955978571e-10,
+          7.18514788185456e-11,
+          1.63955507077606e-11,
+          3.5899654282037336e-12,
+          7.80780596453244e-13,
+          1.730024252054144e-13,
+          3.94763201861594e-14,
+          9.185154396955737e-15,
+          2.1559306047129724e-15,
+          5.045654101024181e-16,
+          1.170983537156155e-16
+        ]
+      }
+    },
+    "co_bank/released_radial_512/hadronic_h2_emission.json": {
+      "case": "released_radial",
+      "density_sha256": "68c9f00a37a2713945dccda6c8e94851e08900b5ee73907ceced870a77552bb7",
+      "molecular_nside_in_plane": 512,
+      "atomic_nside_in_plane": 128,
+      "nside_outside_plane": 64,
+      "native_latitude_limit_deg": 26.0,
+      "energy_GeV": [
+        1.0,
+        1.77827941,
+        3.1622776602,
+        5.6234132519,
+        10.0,
+        17.7827941004,
+        31.6227766017,
+        56.234132519,
+        100.0,
+        177.827941004,
+        316.227766017,
+        562.34132519,
+        1000.0
+      ],
+      "car_deg": 0.25,
+      "car_subpixels_per_axis": 8,
+      "los_steps": 360,
+      "cache": [
+        48,
+        48,
+        24
+      ],
+      "cross_section": "AAfrag",
+      "observer_kpc": 8.3,
+      "co_ring_profile": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+      "hermes_version": "1.1.0-no-git",
+      "output": {
+        "car_file": "h2_released_radial_512.fits",
+        "car_sha256": "5d906d91cda95205eca28461fbe2eb73f1701b15dd7afec0babe7514017bc125",
+        "native": [
+          {
+            "energy_GeV": 1.0,
+            "finest_sha256": "03b1dc444c0b0a0e9cb45ec3d2f4fe57209cd977365a103ee5d9b6d96e873780",
+            "outside_sha256": "bbb215821a015cda4864de6d5d54b025debc401e30dee4daa3edd73e8a64d796"
+          },
+          {
+            "energy_GeV": 1.77827941,
+            "finest_sha256": "9f31b36f1f31701ffc595d7f73cfff3bd207df8d723ccc1513c6709cfe6c2e7f",
+            "outside_sha256": "5e7960fe0e13d1717ab62fb18c4455b894e8a4cfcdc61529cb7345747f7121df"
+          },
+          {
+            "energy_GeV": 3.1622776602,
+            "finest_sha256": "5db6900efd4a57770f7162aebb7d5d838a44cdd28cbac20e3ffacee638fbc99f",
+            "outside_sha256": "baf1fa3ce5686f7527246f85e1c577f22f2c1018c01136f6dd6c15f61e615c91"
+          },
+          {
+            "energy_GeV": 5.6234132519,
+            "finest_sha256": "78a8ff9b7556b187dbf89ab805d73f3bd6796822f97b9dd02204eb98afb5c5e1",
+            "outside_sha256": "0069b9df407c3bf3bf6c1c92c56703300e720dee9b9769dbd67eefb2bf0138d4"
+          },
+          {
+            "energy_GeV": 10.0,
+            "finest_sha256": "eb517ed9b84af06a190255d687758b0a091e90cb21ab3953845bcd875f9a5375",
+            "outside_sha256": "573a4bac2fad19f82e0ab6be9ed668bf21b2312f5335658eefa3ca0ef50f4514"
+          },
+          {
+            "energy_GeV": 17.7827941004,
+            "finest_sha256": "e0de1aafde72211cdfab76a8384b2ac3e0cb735cf5d2f81b06b3be7426f03506",
+            "outside_sha256": "b9ab3c950a31376fb1c70d98e5ad860f98dd7589b27030dd16cf07e927ffaf92"
+          },
+          {
+            "energy_GeV": 31.6227766017,
+            "finest_sha256": "246117b1a69df09489d90e530af1a121a9fe13478f9fc36e5f47daa26d65a734",
+            "outside_sha256": "04f37569e43297852bd178bf7f34a452986e0cc135f83d40d5c8ca771abcf2fc"
+          },
+          {
+            "energy_GeV": 56.234132519,
+            "finest_sha256": "744410b929f5b19d956fc4fbee0148204f671cffb770d5c99c26c06d56df0841",
+            "outside_sha256": "c8e0e00f2edfe0afb3ed6b7c00c4f060416388a7da4755a84f63d9ce6a3099a1"
+          },
+          {
+            "energy_GeV": 100.0,
+            "finest_sha256": "38be75d034500c137ff3cc5dc458ea363bd6a888a9976828e6db2f9999c05c6c",
+            "outside_sha256": "4c1078fc99b7cf28a40f7aba00e18b0cbaf0b82b0e136c86bdd389af13f20c02"
+          },
+          {
+            "energy_GeV": 177.827941004,
+            "finest_sha256": "99f14170ad1ac0bc8699fc7510f07530314d190ad19514a6972f5ca6d0d08315",
+            "outside_sha256": "38c376b53c85b84a10aa0fa8676020fbf2b1d649da75d63c6306901ab89a5be7"
+          },
+          {
+            "energy_GeV": 316.227766017,
+            "finest_sha256": "90af780709724de1908de791ae6c92b1f7454c953644342909052eb2ca951be8",
+            "outside_sha256": "1fb0cd2c437a6ad664e0ed4f4ca5b4904bdd5e90f6e325ff451e13284cd888b5"
+          },
+          {
+            "energy_GeV": 562.34132519,
+            "finest_sha256": "4445017f6fcc14cdaa9bcaf55350bd813df53029f9459a2ce38d76b7fc340a56",
+            "outside_sha256": "3f4a4cae4775a2456c08459697f4c287d9b945a49d6e975e54d19bac711a796d"
+          },
+          {
+            "energy_GeV": 1000.0,
+            "finest_sha256": "24e0cec92720515dc168c64952b11ad2bba2f317757fbb90bc18c4b4dc082720",
+            "outside_sha256": "61cb161cbb521d624e3597108b17c2d1ce3a2b1f422092e38932a6f00336103c"
+          }
+        ],
+        "actual_high_resolution_nside": 512,
+        "integrated_differential_flux_cm2_s_MeV": [
+          3.240980990901333e-09,
+          1.084150007124504e-09,
+          2.8836513214016577e-10,
+          7.183637655705867e-11,
+          1.639182538258978e-11,
+          3.589076898611083e-12,
+          7.805692283358341e-13,
+          1.729512011481315e-13,
+          3.9463583430052743e-14,
+          9.18193962031698e-15,
+          2.1551156184950394e-15,
+          5.04360054499447e-16,
+          1.1704721214304562e-16
+        ]
+      }
+    }
+  }
+}
