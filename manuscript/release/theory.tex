@@ -1,0 +1,112 @@
+\section{Introduction}\label{sec:intro}
+
+The diffuse Galactic gamma-ray sky is a measurement of cosmic-ray densities weighted by the material and radiation they encounter. At GeV energies, interactions of energetic nuclei with interstellar gas produce neutral pions and hence gamma rays. Electrons and positrons contribute inverse-Compton (IC) emission and bremsstrahlung. Unresolved sources add emission with spatial and spectral structure that can resemble an interstellar component \citep{AckermannDiffuse,AckermannIEM,Hermes,Ferriere,PorterISRF,Vecchiotti2025}. Direct cosmic-ray measurements constrain the spectrum near the Sun. Diffuse photons constrain projections through a much larger volume but mix particle populations with uncertain target columns. Neutrinos from charged meson decay offer a second view of hadronic interactions with different backgrounds and angular and energy response \citep{IceCubePlane,IceCubePlane2026}. These observational differences motivate joint physical interpretation and also set its limits.
+
+Conventional propagation models describe the cosmic-ray sea as a steady superposition of particles released by Galactic sources and redistributed by diffusion. The slope of the diffusion coefficient governs the energy dependence of escape. Changing that slope with Galactocentric radius can harden the inner-Galaxy particle spectrum relative to a conventional uniform-slope model \citep{StrongNucleons,Evoli,Gaggero,PeVFrontier}. A change in source distribution, energy spectrum, halo thickness or normalization can alter much of the same intensity field. Molecular column density is inferred from CO with an uncertain conversion factor and a velocity-to-distance assignment to rings. Cold atomic gas, optically thick 21-cm lines and material incompletely traced by either line also affect a gamma-ray foreground \citep{Dame,HI4PI,AckermannDiffuse,AckermannIEM}. Since a sky direction crosses several radii, even a precise spectral contrast on the sky can correspond to distinct changes in cosmic-ray density and target gas.
+
+The Fermi-LAT diffuse studies vary source, gas and halo choices and compare maps and regional profiles \citep{AckermannDiffuse,AckermannIEM}. Adaptive template analyses allow further amplitude and morphology freedom \citep{SkyFACT,SongGCE}. Previous DRAGON2 and GALPROP calculations give explicit propagation prescriptions, while HERMES turns particle distributions into radiation predictions \citep{StrongNucleons,Evoli,DragonNuclear,Hermes}. We use these capabilities to pose a controlled question about identifiability. Which differences in the same count likelihood survive when the provenance of the cosmic-ray grids, physical foreground alternatives, fit domain and detector sampling are varied systematically? Residual-sky tomography here means tracking spatial and spectral structure through that experiment. The sightline and response kernels set the resolution of any physical inference.
+
+LHAASO has measured diffuse Galactic-plane emission from the TeV range towards the PeV scale in instrument-specific source-excluded regions \citep{LHAASOWC,LHAASOKM,Tibet}. Extrapolation of the GeV hadronic foreground depends on the proton and helium spectra and interactions at much higher energies. Published calculations find broad compatibility with a cosmic-ray sea in some domains and significant contributions from unresolved sources or altered radiation fields in others \citep{PeVFrontier,CRSea,Vecchiotti2025,Das2026}. The 2023 IceCube cascade analysis and a subsequent all-flavor analysis measure a Galactic component under their respective template and background likelihoods \citep{IceCubePlane,IceCubePlane2026}. Global cosmic-ray fits produce independent hadronic sky predictions \citep{CRINGE}, and gamma-ray comparisons inferred from the Galactic neutrinos depend on the assumed spectral and spatial model \citep{FangDesert}. GALPROP calculations provide complementary bounding cases with variations in propagation and injection \citep{MarinosNeutrinos}. The later IceCube analysis reports $5.7\sigma$ for its defined Galactic test. Our independent track analysis measures conditional separability of two specified hadronic predictions using public response products.
+
+Recent analyses illustrate how these questions differ. \citet{Roberts2026} compare diffuse emission, unresolved TeV halos and neutrino sources in a model of the measured Galactic signals. \citet{SeenFang2026} use GeV--PeV catalogs to construct a source template and compare its inner-Galaxy concentration with neutrino data. \citet{Ouyang2026} test neutrino emission associated with catalogued WCDA sources by stacking tracks. \citet{HAWCIce2026} derive a Galactic Centre template from HAWC and provide a neutrino upper limit conditional on that model, about twelve times their reference gamma-ray-derived expectation. \citet{Bustamante2026} explore the prospective role of Galactic flavor measurements. Here the primary data comparison stays in reconstructed LAT counts. A likelihood preference, a repeatable residual, recovery of a known injection, and generalization to a withheld physical model are distinct tests.
+
+\section{Particle transport and Galactic emission}\label{sec:physics}
+
+\subsection{Transport equation and implemented grids}
+
+Let $\psi_i(\vect{x},p,t)=\dd n_i/\dd p$ be the differential number density for nuclear or lepton species $i$. In momentum coordinates the transport equation, expressed in a form that includes the standard source and sink terms, is
+\begin{align}
+\frac{\partial\psi_i}{\partial t}={}&q_i+
+ \nabla\cdot(D_{xx,i}\nabla\psi_i-\vect v\psi_i)\nonumber\\
+ &+\frac{\partial}{\partial p}\left[
+ p^2 D_{pp,i}\frac{\partial}{\partial p}\frac{\psi_i}{p^2}\right]
+ -\frac{\partial}{\partial p}
+ \left[\left(\dot p_i-\frac{p}{3}\nabla\cdot\vect v\right)\psi_i\right]\nonumber\\
+ &-\left(\Gamma_i^{\rm frag}+\Gamma_i^{\rm dec}\right)\psi_i
+ +\sum_{j>i} Q_{j\rightarrow i}.
+\label{eq:transport}
+\end{align}
+The spatial term mixes sources and causes escape through the cylindrical boundary. Momentum diffusion describes reacceleration and $\dot p_i$ includes continuous losses. Fragmentation on gas and decay destroy parent particles and produce offspring through $Q_{j\rightarrow i}$. For an unstable nucleus the decay rate includes time dilation. The regenerated and calibrated configurations set the wind coefficients to zero, removing advection and its adiabatic term. DRAGON2 evolves the model to its numerical steady solution using operator splitting, with the \texttt{Ptuskin94} reacceleration option, DRAGON2 nuclear cross-sections, the \texttt{Galprop} gas option and a Pshirkov magnetic field. The chain reaches oxygen and includes propagated leptons and an extra lepton source component. The calculations impose cylindrical escape at the outer radial and vertical boundaries. The $R=0$ axis is a symmetry boundary. The radiation reader uses the actual extent and origin from the FITS file. These axisymmetric calculations leave spiral-arm propagation for a separate study \citep{Evoli,DragonNuclear,PorterISRF}.
+
+For mass number $A_i$ and absolute charge $|Z_i|e$, kinetic energy per nucleon $T_n$ gives total kinetic energy $T=A_iT_n$ and rigidity $\R=p c/(|Z_i|e)$, with $pc=\sqrt{T(T+2m_ic^2)}$. The distinction matters for helium and for fitting observed spectra in rigidity. At fixed species the Jacobian $\dd\R/\dd T_n$ converts a differential flux per rigidity to one per kinetic energy per nucleon. For an isotropic distribution $n_i(T)=4\pi J_i(T)/v_i(T)$, where $J_i$ is per kinetic energy per particle and per solid angle. If a tabulation uses $T_n$, $\dd n_i/\dd T=(\dd n_i/\dd T_n)/A_i$. The pinned HERMES reader converts the DRAGON2 stored differential flux, including its velocity factor, to its density and uses the associated energy grid. CR density is measured per volume and per energy. It enters an emissivity integral with dimension $\mathrm{energy}^{-1}\,\mathrm{volume}^{-1}\,\mathrm{time}^{-1}$.
+
+The regenerated conventional prescription has energy index $\delta=0.37$. The radial version replaces it with
+\begin{equation}
+  \delta(R)=0.17+0.04\min(R/\mathrm{kpc},11).
+\label{eq:delta}
+\end{equation}
+At $R_\odot=8.3$\,kpc the radial index is $0.502$. The local radial and conventional indices therefore differ as well as their inner-Galaxy slopes. For these two-dimensional isotropic runs the coefficient is $D_0\beta(\R/4\,\mathrm{GV})^{\delta(R)}$. The XML specifies the \texttt{Constant} spatial multiplier, so the stored $z_t=4$\,kpc does not activate an exponential height dependence. The radial-index option applies the same local slope on both sides of the code's nominal rigidity break. The conventional configuration also retains the same slope across that break. The local recalibration changes the diffusion normalization and injection parameters with a nuclear objective. The released grids keep their own calibration history. Their radial index was chosen with diffuse gamma-ray input, so their preference carries that tuning information \citep{PeVFrontier}.
+
+The central propagation parameters are summarized in Table~\ref{tab:prop}.
+
+\begin{table*}
+\centering
+\caption{Particle grids entering the common radiation and LAT forward model. $D_0$ is in $10^{28}\,\mathrm{cm^2\,s^{-1}}$, $L$ is the escape half-height and $v_A$ is in $\mathrm{km\,s^{-1}}$. New-grid entries come from the executed configurations and FITS headers.}
+\label{tab:prop}
+\small\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{llllllp{0.19\textwidth}}
+\toprule
+Provenance & Transport & $D_0$ & $R_{\max}$, $L$ [kpc] & $v_A$ & Source profile & Role \\
+\midrule
+Released MIN & Conventional & 6.150 & 12, 6.73 & 13 & Ferri{\`e}re & Published grid \\
+Released MIN & $\gamma$-optimized & 6.150 & 30, 6.73 & 13 & Ferri{\`e}re & Published grid \\
+Regenerated & Conventional & 6.150 & 12, 6.73 & 13 & Ferri{\`e}re & Common independent build \\
+Regenerated & Radial & 6.150 & 12, 6.73 & 13 & Ferri{\`e}re & Eq.~\ref{eq:delta} \\
+Locally recalibrated & Conventional & 5.742 & 12, 6.73 & 13 & Ferri{\`e}re & AMS nuclear training \\
+Locally recalibrated & Radial & 4.196 & 12, 6.73 & 13 & Ferri{\`e}re & AMS nuclear training and Eq.~\ref{eq:delta} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The Ferri{\`e}re source option concentrates injection in the disc \citep{Ferriere}. Both regenerated members use the same nuclear injection file. The proton breaks are at 8, 335, 25\,000 and $4\times10^6$\,GV with successive indices 1.93, 2.44, 2.26, 2.57 and 3.49. The helium breaks are at 8, 200, 10\,000 and $2\times10^6$\,GV with indices 2.21, 2.42, 2.18, 2.45 and 3.11. The calibrated proton indices above the first break increase by 0.0303 in the conventional model and decrease by 0.1087 in the radial model. The corresponding helium changes are $+0.0012$ and $-0.1332$, along with new relative helium normalizations. Source-distribution variants, including the Lorimer option motivated by pulsar data \citep{LorimerPulsars}, test whether a fit recognizes a transport class when the source model changes.
+
+The local recalibration uses AMS-02 nuclear spectra and B/C at the same location, with profiles in rigidity and a bounded grammage adjustment \citep{AMSProton,AMSHelium,AMSBC}. Every third ordered primary bin is withheld, and Voyager supplies a separate check of the low-energy continuation \citep{Voyager}. At fixed energy, normalized differential densities and normalized tabulated fluxes have identical profiles. Vertical changes affect sightlines through the disc and halo. Gas weighting and the photon production kernel are separate operations.
+
+\newcommand{\PlaceTransportFigure}{\researchfig{fig02_transport.pdf}{transport}{Propagated DRAGON2 proton densities in the calibrated cylindrical grids. The top row uses one common normalization at the conventional solar midplane density. The lower row gives $\log_{10}(n_{p,r}/n_{p,c})$ at three native kinetic-energy nodes. Crosses mark the solar position. The masked grid boundary has vanishing densities. The ratios include the combined response of diffusion and the calibrated injection models.}}
+
+\subsection{Hadronic radiation and gas}
+
+For emitted particle $k$, proton and helium projectiles $i$, and gas targets $t$, the inclusive production emissivity is
+\begin{equation}
+ q_k(E,\vect x)=
+ \sum_{i,t} n_t(\vect x)
+ \int\dd T_i\, v_i(T_i)\,n_i(T_i,\vect x)
+ \frac{\dd\sigma_{it\rightarrow k}}{\dd E}(T_i,E).
+\label{eq:emiss}
+\end{equation}
+The cross-section is differential in the daughter's energy and contains the meson production and decay yields. The same photon energy therefore receives a broad distribution of parent energies. The HERMES calculation uses its AAfrag table implementation and separately supplies the $p$ and helium projectile grids \citep{AAfrag,Hermes}. Heavier propagated nuclei enter the local validation and separate knee check. The nominal radiation bank does not explicitly carry their individual projectiles. The interaction alternatives in the TeV study are a bounded emissivity sensitivity, without a posterior over production cross-sections.
+
+Writing an isotropic local emissivity as $q/(4\pi)$, a ray with Galactic direction $\hat n$ gives
+\begin{equation}
+ I_k(E,\hat n)=\frac{1}{4\pi}\int_0^{s_{\max}}\dd s\,
+ q_k(E,\vect{x}_\odot+s\hat n)\,\mathcal T_k(E,s,\hat n).
+\label{eq:los}
+\end{equation}
+The Sun is placed at $(R_\odot,z_\odot)=(8.3,0)$\,kpc. HERMES integrates weighted emissivity within kinematic gas rings and normalizes the resulting field to the observed ring columns. For molecular gas the target hydrogen nuclei count is $2X_{\rm CO}W_{\rm CO}$. $W_{\rm CO}$ is the line integral in $\mathrm{K\,km\,s^{-1}}$, and the HERMES runtime normalization for $X_{\rm CO}$ is $10^{20}\,\mathrm{cm^{-2}(K\,km\,s^{-1})^{-1}}$. The published radial profile has twelve entries in that unit, $(1.8,1.8,1.8,3.5,3.5,4.0,4.5,7.5,7.5,7.5,8.0,8.0)$. The physical profile experiment adds a molecular radiation alternative with $X_{\rm CO}$ constant at its runtime value. A free amplitude absorbs a global scale, leaving the redistribution across rings as the contrast of interest. The atomic gas is unchanged by that perturbation. Dust is a tracer in graph comparisons. The nominal fine likelihood has no independently fitted dark neutral gas template.
+
+For GeV photons and neutrinos $\mathcal T_k=1$ in the adopted radiative calculations. Photon attenuation matters towards the PeV regime. The high-energy HERMES branch uses the photon absorption operator with
+\[
+ \mathcal T_\gamma=e^{-\tau_{\gamma\gamma}},\qquad
+ \tau_{\gamma\gamma}(E,s)=\int_0^s \alpha_{\gamma\gamma}(E,s')\,\dd s',
+\]
+for pair production, with the CMB target convention of the implementation \citep{Hermes,PeVFrontier}. Additional radiation fields can affect attenuation of TeV sources \citep{PorterAbsorption}. This operator removes photons and neglects cascade redistribution. Neutrino propagation conserves the all-flavor total in the vacuum-averaged treatment. We combine source flavor spectra via
+\[
+ I^{\oplus}_{\nu_\beta}(E,\hat n)=
+ \sum_\alpha I^0_{\nu_\alpha}(E,\hat n)
+ \sum_m |U_{\alpha m}|^2|U_{\beta m}|^2 .
+\]
+We carry electron and muon source yields and the two charge channels until the Earth muon-flavor intensity is combined for the charge-summed public effective area. That distinction is needed to interpret an all-flavor emissivity table as a track prediction \citep{AAfrag,NuFit,Beacom}. A comparison with the legacy HERMES summed yield and the scope of that inference are in the supplement.
+
+\subsection{Leptonic and unresolved emission}
+
+For IC emission, an isotropic target-field representation gives
+\[
+\begin{split}
+ q_{\rm IC}(E,\vect x)={}&c\int\dd E_e\,n_{e^\pm}(E_e,\vect x)\\
+  &\times \int\dd\epsilon\, n_{\rm ph}(\epsilon,\vect x)
+    \frac{\dd\sigma_{\rm KN}}{\dd E}(E_e,\epsilon,E).
+\end{split}
+\]
+The HERMES lepton checks include distinct CMB and interstellar radiation field terms with a Klein--Nishina kernel. The bremsstrahlung calculation integrates electron and positron densities against gas targets with the HERMES Tsai kernel, a lepton analogue of equation~(\ref{eq:emiss}) \citep{BlumenthalGould,Tsai,Hermes}. The LAT production fits use the archived conventional IC and bremsstrahlung shapes as shared foregrounds. The sensitivity analysis adds an independently folded IC shape from the released radial prescription. This choice holds the nominal lepton foreground fixed when comparing nuclear transport grids. The approximately 83 per cent local positron discrepancy outside the nuclear calibration objective limits interpretation of fitted IC and bremsstrahlung amplitudes \citep{AMSPos}. An anisotropic radiation-field recalibration and a common source-population likelihood were outside this comparison.
+
+The LAT catalog describes resolved point and extended sources \citep{FermiCatalog}. Subthreshold populations can change the mean intensity and introduce localized structure. Our TeV checks use positive population scenarios with a finite high-luminosity tail, motivated by differences in resolved-source flux thresholds. Population scatter and source overlap limit interpretation of the absolute GeV--TeV normalization. In the GeV foreground-discrepancy tests a finite draw of unresolved objects is one specified alternative generating mean. Its parameters are sensitivity inputs and have no inferred Galactic occurrence probabilities.

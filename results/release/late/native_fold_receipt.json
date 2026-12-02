@@ -1,0 +1,45 @@
+{
+  "observation": "cycle3/lat158_late",
+  "observation_sha256": {
+    "counts.fits": "c6701eb43924ba36762154189bc7e3063f042b94dd91238d912e8d6a43e12607",
+    "exposure.fits": "96d2654b502d62141ae0fbb675f260019e54e8eb786a7411fb9256b95d8b6155",
+    "livetime.fits": "69dbf15d78d4fbc29c58e2520f1d099a57a4e5115832ebc1b5e574203fdbed3f"
+  },
+  "folds": {
+    "co_calibrated_base_1024": {
+      "xml_sha256": "c16712a757c7ae47100197a24a2b1cd2e13753e5c59b8df0076d6259cca267c9",
+      "irf": "P8R3_SOURCE_V3",
+      "event_type": 3,
+      "edisp_bins": 2,
+      "prediction_sha256": "44823e28e02c9b2f627f3d03ef9dfcee69a87254e59459ae88ad8971adc051e4"
+    },
+    "co_calibrated_base_512": {
+      "xml_sha256": "5b9765c02c04e275ca857cf0f301049c976447f0fae75d6f962c9c4b24b0d004",
+      "irf": "P8R3_SOURCE_V3",
+      "event_type": 3,
+      "edisp_bins": 2,
+      "prediction_sha256": "92396e64dd4c7e16dd43c451c2ff69411581837994dc2da5bc9145b48bdae2b9"
+    },
+    "co_calibrated_radial_1024": {
+      "xml_sha256": "30e1753c5ee84041f6c4a5aae2e902d7a305cb2c07fcae9efe8aef042768db10",
+      "irf": "P8R3_SOURCE_V3",
+      "event_type": 3,
+      "edisp_bins": 2,
+      "prediction_sha256": "38bf5503e133864c84b23444b967f4b153f2ae1ff3a1317c8db22d8a457312a6"
+    },
+    "co_calibrated_radial_512": {
+      "xml_sha256": "9ace433e0d466c76d9c3c455ec5725e08cf21bcbf5fff90fe491235cc5137734",
+      "irf": "P8R3_SOURCE_V3",
+      "event_type": 3,
+      "edisp_bins": 2,
+      "prediction_sha256": "eacc60c5a9ca2a848f802fd5534b6f56b6b6cef9c8685eaec0cc7dc3d558ac11"
+    },
+    "gamma_optimized_min_inverse_compton": {
+      "xml_sha256": "8ef058cd855823447beb6acca82b327ff5d7e428e5a429cc1612c255df3a4926",
+      "irf": "P8R3_SOURCE_V3",
+      "event_type": 3,
+      "edisp_bins": 2,
+      "prediction_sha256": "0df105360b3277e9d9d40a5766caedb8061c76c37eb405e8c6b6359b06e44750"
+    }
+  }
+}

@@ -30,7 +30,7 @@ PROFILE_NAMES = (
 ENERGIES = (3.1622776602, 10.0, 31.622776602, 100.0, 316.22776602)
 
 
-def capture(cache, sample, out, with_co):
+def capture(cache, sample, out, with_co, kinds=KINDS):
     """Export the needed public-input detector arrays with portable precision."""
     obs, _, bracketed = selection_data(cache, sample)
     shape = obs.counts.shape
@@ -45,7 +45,7 @@ def capture(cache, sample, out, with_co):
         "alternate_ic": counts_template(alternates, IC, shape).astype("f4"),
         **{f"region_{name}": mask for name, mask in obs.regions.items()},
     }
-    for case in CASES:
+    for case in (c for c in CASES if c.rsplit('_', 1)[0] in kinds):
         for level in LEVELS:
             tag = f"{case}_{level}"
             arrays[tag] = np.stack(
@@ -90,7 +90,10 @@ def local_contrast(counts, base, radial):
     if np.any(base <= 0) or np.any(radial <= 0):
         raise ValueError("The sky models must supply strictly positive means")
     change = radial - base
-    log_ratio = np.log1p(change / base)
+    near = np.abs(change) <= 0.5 * base
+    log_ratio = np.log(radial) - np.log(base)
+    relative = np.divide(change, base, out=np.zeros_like(log_ratio), where=near)
+    log_ratio = np.where(near, np.log1p(relative), log_ratio)
     return 2 * (change - counts * log_ratio), -2 * log_ratio
 
 
@@ -204,19 +207,21 @@ def fit_pair(counts, designs, names, nominal_gas, groups):
     return record, local, sensitivity, np.mean(means, axis=0)
 
 
-def run(bank, out, config):
+def run(bank, out, config, kinds=KINDS, profile_names=PROFILE_NAMES):
     counts = bank["counts"].ravel()
     shape = bank["counts"].shape
     groups = masks(bank)
     profiles = [
         name
-        for name in PROFILE_NAMES
+        for name in profile_names
         if name not in ("physical_mixture", "gas_and_spectral")
         or all(
-            f"{case}_{level}_constant_co" in bank for case in CASES for level in LEVELS
+            f"{case}_{level}_constant_co" in bank
+            for case in CASES if case.rsplit('_', 1)[0] in kinds
+            for level in LEVELS
         )
     ]
-    if len(profiles) == len(PROFILE_NAMES):
+    if tuple(profiles) == PROFILE_NAMES:
         pairs = [(profiles[0], name) for name in profiles[1:]]
         pairs += [
             ("ic_only", "physical_mixture"),
@@ -227,7 +232,7 @@ def run(bank, out, config):
         pairs = list(combinations(profiles, 2))
     results = {}
     maps = {}
-    for source in KINDS:
+    for source in kinds:
         results[source] = {}
         for domain in ("full", "retained"):
             keep = np.broadcast_to(bank[f"region_{domain}"], shape).ravel()
@@ -252,6 +257,8 @@ def run(bank, out, config):
                 evaluations = {}
                 for profile in profiles:
                     models = [design(bank, tag, profile) for tag in tags]
+                    if models[0][1] != models[1][1]:
+                        raise ValueError("Transport members have different nuisance ordering")
                     matrices = [matrix[keep] for matrix, _ in models]
                     # Each model gets the same column count and name ordering.
                     result, local, sensitivity, mean = fit_pair(
@@ -321,7 +328,9 @@ def main():
     parser.add_argument("--out", type=Path)
     parser.add_argument("--cache", type=Path)
     parser.add_argument("--with-co", action="store_true")
-    parser.add_argument("--sample", choices=("SOURCE", "early"))
+    parser.add_argument("--sample", choices=("SOURCE", "early", "late"))
+    parser.add_argument("--kinds", nargs="+", choices=KINDS, default=KINDS)
+    parser.add_argument("--profiles", nargs="+", choices=PROFILE_NAMES, default=PROFILE_NAMES)
     parser.add_argument(
         "--config", type=Path, default=Path("configs/cycle4/production.json")
     )
@@ -329,10 +338,10 @@ def main():
     if args.cache:
         if not args.sample:
             parser.error("--sample is required with --cache")
-        capture(args.cache, args.sample, args.archive, args.with_co)
+        capture(args.cache, args.sample, args.archive, args.with_co, args.kinds)
     if args.out:
         with np.load(args.archive) as data:
-            run(dict(data), args.out, json.loads(args.config.read_text()))
+            run(dict(data), args.out, json.loads(args.config.read_text()), args.kinds, args.profiles)
     elif not args.cache:
         parser.error("Specify --out to fit or --cache to export detector templates")
 

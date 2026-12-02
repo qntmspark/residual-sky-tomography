@@ -1,0 +1,24 @@
+{
+  "MNRAS_Manuscript_RihaanShah.pdf": {
+    "pages": 17,
+    "equal_extracted_text": true,
+    "equal_page_rasters": true
+  },
+  "MNRAS_Supplementary_Material.pdf": {
+    "pages": 9,
+    "equal_extracted_text": true,
+    "equal_page_rasters": true
+  },
+  "MNRAS_Figure_Review.pdf": {
+    "pages": 12,
+    "equal_extracted_text": true,
+    "equal_page_rasters": true
+  },
+  "Cover_Letter.pdf": {
+    "pages": 1,
+    "equal_extracted_text": true,
+    "equal_page_rasters": true
+  },
+  "tex_member_checksums": true,
+  "reviewer_member_checksums": true
+}

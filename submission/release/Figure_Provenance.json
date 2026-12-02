@@ -1,0 +1,98 @@
+{
+  "fig01_atlas": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle4/results/production/calibrated_base_full.fits; cycle4/bank/calibrated_base_1024",
+    "sha256": {
+      "png": "46812dc8d218cd01877cecf7a1a9394bd525d66af86383b5553d7a16a34286aa",
+      "pdf": "2d7b0f780baac3ce0fc787ace46c52a42846e728bd0557bde92135039906fa69"
+    }
+  },
+  "fig02_transport": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle3/propagation_refined/{conventional,radial}/output/model.fits.gz",
+    "sha256": {
+      "png": "32f0e3508f20d9ed65c4bb84eeb34d141fbf50459be79ac32d0e26c7da02de84",
+      "pdf": "46a5463c9563343374b83f0fad505c58dc9517e7f33da4bc3bc2790e2afd8f34"
+    }
+  },
+  "fig03_profile": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "results/final/profiles/early/{profile.json,local_deviance.npz}",
+    "sha256": {
+      "png": "e0bb94016c76e8101c20a9d5230cd613c9cc6d9200ebcafe963e3dc0f86646ac",
+      "pdf": "d6d8abefc7a98f58a2def931a520314a660a86be6eb820257afee7ba2483e61d"
+    }
+  },
+  "fig04_response": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle3 radial proton FITS; cycle4/bank calibrated adaptive true skies; cycle4/fold_PSF0 and cycle4/fold_PSF3",
+    "sha256": {
+      "png": "4261b00acb1f3ce42174a4717bce35634e0ae501aca59ae503cc498f806dbe4b",
+      "pdf": "7d02e85d2d77abff97d430d1e7b7ce64675237aba93c664e42fc1d510a2b8a42"
+    }
+  },
+  "fig05_graphs": {
+    "generator": "scripts/plot_release_diagnostics.py",
+    "inputs": "results/cycle2/graphs; independently refitted Cycle 4 early and late count cubes",
+    "sha256": {
+      "png": "acf20456f789f71a43664fdf50c059bb104bfc0a18940e37769e3ab66190581c",
+      "pdf": "a2acc5cf7f42928d4a11c0dce229064dee215062a013ca00907d1db0a87ce3db"
+    }
+  },
+  "fig06_photons": {
+    "generator": "scripts/plot_release_diagnostics.py",
+    "inputs": "Cycle 4 matched and nuclear ensemble JSON; LHAASO ancillary sky masks and public fluxes; Cycle 3 populations",
+    "sha256": {
+      "png": "fe23c5c4ba52d35dede4823ccecfa763feb244cb503bbcd03954727ca73fcfba",
+      "pdf": "fd6bdd050f490902c285b287c543a2c2570222d7e6d45269a8d4ac389b62e3e0"
+    }
+  },
+  "fig07_tracks": {
+    "generator": "scripts/plot_release_diagnostics.py",
+    "inputs": "cycle4/emission_muon_radial; results/cycle4/tracks/response_82034; IceTracks IC86 effective-area table",
+    "sha256": {
+      "png": "86e5b483ef78b5cd3b6f4fce3fd82a735c457551372d303d157abc18d7e12301",
+      "pdf": "b17dc1a6f4e5b073d420ebb782b5eb6e4354ba3e79e41196b9bb249ad726b9e1"
+    }
+  },
+  "fig08_worlds": {
+    "generator": "scripts/plot_release_diagnostics.py",
+    "inputs": "Cycle 4 archived empirical foreground worlds and Cycle 4 production count banks",
+    "sha256": {
+      "png": "8dadd157fee6bfad711a3bfe7ffab0262ed84ba56e6060ab96bcb8029f06d874",
+      "pdf": "cbaf85ce282566e284b7a89fbdc88fd500feee6cc4a88905ea8e1b7d42294751"
+    }
+  },
+  "s01_holdout": {
+    "generator": "scripts/plot_final_diagnostics.py",
+    "inputs": "results/cycle4/graph_holdout/holdout_geometry.json",
+    "sha256": {
+      "png": "4e9533455daa2d513859f463eacfe49dd688a82a79f522679519d0c9e286ace6",
+      "pdf": "08ae7019afd33af2dbf2e66155d448663009f23898bb8a579ac1af714b97bc22"
+    }
+  },
+  "s02_lat_atlas": {
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle4/results/production/calibrated_base_full.fits",
+    "sha256": {
+      "png": "b7e749bcd4a1ad178f277e54d45f09161b92d138207d8b08df3dde85700c61c2",
+      "pdf": "f5c496641f47b327bc54db7671b2ce25a134e93b3f6f56739fdee234201124c6"
+    }
+  },
+  "fig10_nuclei": {
+    "generator": "scripts/plot_final_supplement.py",
+    "inputs": "results/cycle4/nuclei and native local-spectrum archives",
+    "sha256": {
+      "png": "c690afa842ff00dd4baef623b4c840a09c5ba3e9cb4534b460ef2117a072af06",
+      "pdf": "972b90c3bdd3abb0f4c47da2733c06375484476ba4bc8b7b55f0aa506ce9715a"
+    }
+  },
+  "fig11_refinement": {
+    "generator": "scripts/plot_final_supplement.py",
+    "inputs": "results/final/profiles and Cycle 4 hadronic response banks",
+    "sha256": {
+      "png": "2f87efb1b03350fafe0c9d4972b97b446d4b30a6126090df260de7d186c263c1",
+      "pdf": "a411249cdd457e5dec400f3058d976af89d6880b6acc6ddb1ca538c4a78d459c"
+    }
+  }
+}

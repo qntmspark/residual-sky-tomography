@@ -1,0 +1,12 @@
+# Publication figure review
+
+The release review reread the relevant rendered original papers. The supplied brief identified three references by description, and its attachment did not contain standalone example images. The identifications below are based on the described visualization techniques.
+
+| Reference viewed | Publication revision |
+|---|---|
+| Ackermann et al. 2012, [Fig. 5](https://arxiv.org/pdf/1202.4039#page=55), [Fig. 6](https://arxiv.org/pdf/1202.4039#page=56) and [Fig. 10](https://arxiv.org/pdf/1202.4039#page=60) | The paired count and residual views use common spatial support and scales. The release atlas distinguishes valid zero-count cells from unavailable pixels. The difference panels use additive likelihood terms directly on the native CAR cells. |
+| Song et al. 2024, [Fig. 1](https://arxiv.org/pdf/2402.05449#page=4), [Fig. 2](https://arxiv.org/pdf/2402.05449#page=7), and [Fig. 5](https://arxiv.org/pdf/2402.05449#page=10) | Holding the spatial footprint fixed emphasizes morphological differences after the PSF. An exclusion outline preserves fit-domain context. Figure 4 compares matching nominal energy intervals with independent PSF folds. |
+| Storm et al. 2017 [Fig. 13](https://arxiv.org/pdf/1705.04065#page=25) and Gaggero et al. 2015 [Fig. 8](https://arxiv.org/pdf/1411.7623#page=5) | A compact lower residual or difference strip keeps location and units clear. Figures 3 and 6 use reconstructed likelihood sums and survey-specific fractional intensity residuals, respectively. |
+| LHAASO KM2A [Fig. 1–3](https://arxiv.org/pdf/2305.05372#page=4) and De la Torre Luque et al. 2023 [Fig. 3–4](https://arxiv.org/pdf/2203.15759#page=5) | Figure 6 displays the actual source holes and keeps the independently supported energy ranges visible. WCDA and KM2A retain individual marker and footprint styles. |
+
+The full gallery contains the eight main figures, the all-band detector atlas, provenance holdouts, nuclear checks and angular-refinement controls. The review checked rendered pages and independent figure exports for readable labels, scales, mask contrast, overlay alignment and legend placement. The previous full atlas used a logarithmic scale that hid valid zero counts. The supplied all-band supplement now uses the same change of scale as the new article figure. The manuscript and dedicated figure-review PDF use independent native LaTeX compilations. [Figure gallery](../docs/figures.md)

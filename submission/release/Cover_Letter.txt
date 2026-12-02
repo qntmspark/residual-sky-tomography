@@ -1,0 +1,13 @@
+Dear Editors,
+
+I am submitting for consideration as an MNRAS Paper the manuscript “Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference.”
+
+The article tests whether a common LAT detector likelihood can distinguish conventional from radius-dependent diffusion when physically motivated foregrounds are refitted. In 354,978 early source-retained photons, allowing four reconstructed-energy bands per gas component changes the radial-minus-conventional deviance from −178.84 to +185.28. Both endpoints pass the frozen angular-refinement criterion. Independently acquired late photons repeat the sign reversal. Their tied endpoint marginally misses the relative tolerance. The analysis identifies which foreground freedoms account for the likelihood shift, and uses independent epochs and physically grouped simulations to delimit what residual structure can establish. Comparisons with TeV photons and public neutrino-track data show where additional observations constrain the problem.
+
+The supplement and archived response arrays support an independent refit of the main result. I am the sole author, received no specific external funding for this research, and declare no competing interests. The manuscript identifies the public observations, software, data availability and use of OpenAI Codex.
+
+Sincerely,
+Rihaan Shah
+Unaffiliated
+rihaan2901@gmail.com
+ORCID 0009-0001-4672-5483

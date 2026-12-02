@@ -1,0 +1,3868 @@
+{
+  "energy_bands_GeV": [
+    3.1622776602,
+    10.0,
+    31.622776602,
+    100.0,
+    316.22776602
+  ],
+  "profiles": [
+    "nominal",
+    "physical_mixture",
+    "gas_and_spectral"
+  ],
+  "results": {
+    "calibrated": {
+      "full": {
+        "counts": 556607,
+        "bins": 69120,
+        "levels": {
+          "512": {
+            "profiles": {
+              "nominal": {
+                "delta_deviance": 30.72532450906874,
+                "closure": -1.5347723092418164e-11,
+                "twice_plugin_kl": [
+                  878.7492151450579,
+                  879.4332934277961
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 72469.22761628576,
+                    "kkt": 1.1877907780355596e-12,
+                    "amplitudes": {
+                      "hadronic_hi": 2.6065420123065683,
+                      "hadronic_h2": 0.503402654974227,
+                      "inverse_compton": 1.2018773222652335,
+                      "bremsstrahlung": 0.0,
+                      "isotropic": 0.8739003951733447,
+                      "bipolar_basis": 2.011501885276403,
+                      "catalog_point_remainder": 1.1376065596965952,
+                      "catalog_extended": 0.37754110145488207,
+                      "source_00_hard": 0.3588621206510635,
+                      "source_00_soft": 0.6255629500847861,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 1.1051355029378067,
+                      "source_02_hard": 0.5108610364505463,
+                      "source_02_soft": 0.5437570175208074,
+                      "source_03_hard": 0.14676137349460172,
+                      "source_03_soft": 0.8893554259510588,
+                      "source_04": 1.0498232811339583,
+                      "source_05": 0.19752255891716922,
+                      "source_06": 1.1305423598583975,
+                      "source_07": 1.2754583691836099
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.014961000330415456,
+                      "hadronic_h2": 0.004024871518443795,
+                      "inverse_compton": 0.03269141986001848,
+                      "bremsstrahlung": null,
+                      "isotropic": 0.04677897726963774,
+                      "bipolar_basis": 0.0646301954630514,
+                      "catalog_point_remainder": 0.010402249347844322,
+                      "catalog_extended": 0.006738936623549995,
+                      "source_00_hard": 0.11845413869864375,
+                      "source_00_soft": 0.15770801269028584,
+                      "source_01_hard": null,
+                      "source_01_soft": 0.05575223800593401,
+                      "source_02_hard": 0.3049109102018935,
+                      "source_02_soft": 0.4054584442959527,
+                      "source_03_hard": 0.3032677974919584,
+                      "source_03_soft": 0.5531713829404364,
+                      "source_04": 0.03853231090170156,
+                      "source_05": 0.03788112770247884,
+                      "source_06": 0.05984385617286779,
+                      "source_07": 0.035248569498421124
+                    },
+                    "rank_all": 20,
+                    "rank_active": 18,
+                    "transport_information_raw": 9126.09074122315,
+                    "transport_information_fraction_all": 0.15635644444546135,
+                    "transport_information_fraction_active": 0.28929237678279174
+                  },
+                  "radial": {
+                    "deviance": 72499.95294079483,
+                    "kkt": 1.5152612793171397e-07,
+                    "amplitudes": {
+                      "hadronic_hi": 2.380561936099393,
+                      "hadronic_h2": 0.2936403376375855,
+                      "inverse_compton": 0.8798016861345599,
+                      "bremsstrahlung": 1.7937536150002331,
+                      "isotropic": 1.3279867569135853,
+                      "bipolar_basis": 2.057486323471476,
+                      "catalog_point_remainder": 1.1348642118365126,
+                      "catalog_extended": 0.38667272104205247,
+                      "source_00_hard": 0.3525118143547831,
+                      "source_00_soft": 0.6340036938131652,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 1.1065298574973919,
+                      "source_02_hard": 0.6785779697272131,
+                      "source_02_soft": 0.36017631970307157,
+                      "source_03_hard": 0.11259650054058648,
+                      "source_03_soft": 0.9580426425451743,
+                      "source_04": 1.053835662488694,
+                      "source_05": 0.2000244541492783,
+                      "source_06": 1.163147466422051,
+                      "source_07": 1.2997321211450708
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.016104599313130973,
+                      "hadronic_h2": 0.004211147496627264,
+                      "inverse_compton": 0.033345050110328796,
+                      "bremsstrahlung": 0.07880779794952349,
+                      "isotropic": 0.04672744807154473,
+                      "bipolar_basis": 0.06511880905863272,
+                      "catalog_point_remainder": 0.01039984806180817,
+                      "catalog_extended": 0.006780069392160266,
+                      "source_00_hard": 0.11844558267551057,
+                      "source_00_soft": 0.15770870557619868,
+                      "source_01_hard": null,
+                      "source_01_soft": 0.05575684771796258,
+                      "source_02_hard": 0.3065242484066632,
+                      "source_02_soft": 0.4074528239137404,
+                      "source_03_hard": 0.3036343416908514,
+                      "source_03_soft": 0.5539459671445472,
+                      "source_04": 0.038531624028839334,
+                      "source_05": 0.03788811674789595,
+                      "source_06": 0.06012081499212772,
+                      "source_07": 0.035359252801006366
+                    },
+                    "rank_all": 20,
+                    "rank_active": 19,
+                    "transport_information_raw": 5062.376402597447,
+                    "transport_information_fraction_all": 0.09673420800375049,
+                    "transport_information_fraction_active": 0.09673447895203242
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": 30.725324509053394,
+                    "fixed_prediction_sigma": 59.33150255619167
+                  },
+                  "band1": {
+                    "value": 532.7770088779974,
+                    "fixed_prediction_sigma": 43.51337506014078
+                  },
+                  "band2": {
+                    "value": 13.00673045208896,
+                    "fixed_prediction_sigma": 31.660436932954195
+                  },
+                  "band3": {
+                    "value": -322.5740844004528,
+                    "fixed_prediction_sigma": 21.247870927594864
+                  },
+                  "band4": {
+                    "value": -192.4843304205802,
+                    "fixed_prediction_sigma": 13.15135356948454
+                  },
+                  "west": {
+                    "value": 290.0183061992441,
+                    "fixed_prediction_sigma": 27.255197837979097
+                  },
+                  "inner": {
+                    "value": -1008.7547342367717,
+                    "fixed_prediction_sigma": 41.87842729823573
+                  },
+                  "east": {
+                    "value": 749.4617525465809,
+                    "fixed_prediction_sigma": 31.9934167199188
+                  },
+                  "off_plane": {
+                    "value": -100.1087017779585,
+                    "fixed_prediction_sigma": 17.87336423440786
+                  },
+                  "no_center": {
+                    "value": 268.49021868893664,
+                    "fixed_prediction_sigma": 56.022457026709205
+                  },
+                  "west_band1": {
+                    "value": 198.41561619584746,
+                    "fixed_prediction_sigma": 20.913538344132665
+                  },
+                  "west_band2": {
+                    "value": 78.89670306654872,
+                    "fixed_prediction_sigma": 14.733685326751695
+                  },
+                  "west_band3": {
+                    "value": 16.429192610486382,
+                    "fixed_prediction_sigma": 8.191901374594172
+                  },
+                  "west_band4": {
+                    "value": -3.7232056736384767,
+                    "fixed_prediction_sigma": 4.613132523248942
+                  },
+                  "inner_band1": {
+                    "value": -162.9155529394052,
+                    "fixed_prediction_sigma": 28.9454846406208
+                  },
+                  "inner_band2": {
+                    "value": -273.7826332001266,
+                    "fixed_prediction_sigma": 21.97234933685474
+                  },
+                  "inner_band3": {
+                    "value": -383.9950127400018,
+                    "fixed_prediction_sigma": 17.43242409007318
+                  },
+                  "inner_band4": {
+                    "value": -188.06153535723809,
+                    "fixed_prediction_sigma": 11.370490176604385
+                  },
+                  "east_band1": {
+                    "value": 497.27694562155517,
+                    "fixed_prediction_sigma": 24.863560524843585
+                  },
+                  "east_band2": {
+                    "value": 207.89266058566682,
+                    "fixed_prediction_sigma": 17.393034470645162
+                  },
+                  "east_band3": {
+                    "value": 44.99173572906258,
+                    "fixed_prediction_sigma": 8.970806048984079
+                  },
+                  "east_band4": {
+                    "value": -0.6995893897036711,
+                    "fixed_prediction_sigma": 4.731708166854735
+                  }
+                }
+              },
+              "physical_mixture": {
+                "delta_deviance": 56.040654331751284,
+                "closure": 8.981260180007666e-12,
+                "twice_plugin_kl": [
+                  739.65150893123,
+                  741.8792640681879
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 72443.91228642581,
+                    "kkt": 5.7820132038363743e-08,
+                    "amplitudes": {
+                      "hadronic_hi": 2.623372950357851,
+                      "hadronic_h2": 0.4618229094774774,
+                      "constant_co": 0.1608884485338968,
+                      "inverse_compton": 1.1957122503646558,
+                      "bremsstrahlung": 0.0,
+                      "isotropic": 0.8621576686189897,
+                      "bipolar_basis": 2.0148794492809197,
+                      "catalog_point_remainder": 1.1300854844874608,
+                      "catalog_extended": 0.3792224652545224,
+                      "source_00_hard": 0.35905683790727266,
+                      "source_00_soft": 0.625317132872699,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 1.1040744420537671,
+                      "source_02_hard": 0.5168293938171742,
+                      "source_02_soft": 0.5415490396184514,
+                      "source_03_hard": 0.14706332310309306,
+                      "source_03_soft": 0.8876944233766492,
+                      "source_04": 1.0470760720989383,
+                      "source_05": 0.19652324079699696,
+                      "source_06": 1.137606194485525,
+                      "source_07": 1.2786363674332069,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.015259125672037204,
+                      "hadronic_h2": 0.00898238833749802,
+                      "constant_co": 0.03132988800887105,
+                      "inverse_compton": 0.03268020322421107,
+                      "bremsstrahlung": null,
+                      "isotropic": 0.0468335171170311,
+                      "bipolar_basis": 0.06462756682547226,
+                      "catalog_point_remainder": 0.01048022063668278,
+                      "catalog_extended": 0.006749535744741188,
+                      "source_00_hard": 0.11845224049746221,
+                      "source_00_soft": 0.1577054680887967,
+                      "source_01_hard": null,
+                      "source_01_soft": 0.05574580728374197,
+                      "source_02_hard": 0.3050460149401449,
+                      "source_02_soft": 0.4056334415766854,
+                      "source_03_hard": 0.3032624987548448,
+                      "source_03_soft": 0.5531549645917299,
+                      "source_04": 0.038527680430997906,
+                      "source_05": 0.037876654181285,
+                      "source_06": 0.05989805651358869,
+                      "source_07": 0.03526833092036527,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 22,
+                    "rank_active": 19,
+                    "transport_information_raw": 9062.092862479465,
+                    "transport_information_fraction_all": 0.10039786016194789,
+                    "transport_information_fraction_active": 0.15283311509267433
+                  },
+                  "radial": {
+                    "deviance": 72499.95294075756,
+                    "kkt": 1.7892915093563682e-07,
+                    "amplitudes": {
+                      "hadronic_hi": 2.3805603069256316,
+                      "hadronic_h2": 0.2936397357977872,
+                      "constant_co": 0.0,
+                      "inverse_compton": 0.8797994830462499,
+                      "bremsstrahlung": 1.7937693938976538,
+                      "isotropic": 1.3279930411228251,
+                      "bipolar_basis": 2.0574872545068947,
+                      "catalog_point_remainder": 1.134864658318807,
+                      "catalog_extended": 0.3866727788205206,
+                      "source_00_hard": 0.35250923102227,
+                      "source_00_soft": 0.6340070336973344,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 1.106529761111578,
+                      "source_02_hard": 0.6785910410392099,
+                      "source_02_soft": 0.36015876047230905,
+                      "source_03_hard": 0.11260117945458353,
+                      "source_03_soft": 0.9580343355270788,
+                      "source_04": 1.0538355288770316,
+                      "source_05": 0.2000244597368279,
+                      "source_06": 1.1631468221155492,
+                      "source_07": 1.299731818884191,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.016104600022313294,
+                      "hadronic_h2": 0.0042111469151640485,
+                      "constant_co": null,
+                      "inverse_compton": 0.03334505118343309,
+                      "bremsstrahlung": 0.07880780066823506,
+                      "isotropic": 0.04672745947185215,
+                      "bipolar_basis": 0.06511881628128487,
+                      "catalog_point_remainder": 0.01039984910030899,
+                      "catalog_extended": 0.00678006962520432,
+                      "source_00_hard": 0.11844554825399897,
+                      "source_00_soft": 0.1577086661690189,
+                      "source_01_hard": null,
+                      "source_01_soft": 0.05575684675977877,
+                      "source_02_hard": 0.3065244408592347,
+                      "source_02_soft": 0.4074530413438923,
+                      "source_03_hard": 0.3036345474323539,
+                      "source_03_soft": 0.5539462853472084,
+                      "source_04": 0.038531620804636776,
+                      "source_05": 0.03788812167540044,
+                      "source_06": 0.06012081073683471,
+                      "source_07": 0.03535925110642239,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 22,
+                    "rank_active": 19,
+                    "transport_information_raw": 5062.378004112271,
+                    "transport_information_fraction_all": 0.08834362663386466,
+                    "transport_information_fraction_active": 0.09673445049252531
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": 56.040654331760265,
+                    "fixed_prediction_sigma": 54.46062271466454
+                  },
+                  "band1": {
+                    "value": 536.0613559901855,
+                    "fixed_prediction_sigma": 39.217704880115036
+                  },
+                  "band2": {
+                    "value": 26.405640243067012,
+                    "fixed_prediction_sigma": 29.134238706267265
+                  },
+                  "band3": {
+                    "value": -316.4944133543188,
+                    "fixed_prediction_sigma": 20.34948444026189
+                  },
+                  "band4": {
+                    "value": -189.93192854717347,
+                    "fixed_prediction_sigma": 12.846231681976402
+                  },
+                  "west": {
+                    "value": 278.63447230947935,
+                    "fixed_prediction_sigma": 25.197120598012635
+                  },
+                  "inner": {
+                    "value": -922.4919891644431,
+                    "fixed_prediction_sigma": 38.47031338084181
+                  },
+                  "east": {
+                    "value": 699.8981711867241,
+                    "fixed_prediction_sigma": 29.17361013686968
+                  },
+                  "off_plane": {
+                    "value": -68.89836957947986,
+                    "fixed_prediction_sigma": 15.972909295924529
+                  },
+                  "no_center": {
+                    "value": 294.43497972817477,
+                    "fixed_prediction_sigma": 51.51386293236676
+                  },
+                  "west_band1": {
+                    "value": 188.63793869866106,
+                    "fixed_prediction_sigma": 18.9672705378764
+                  },
+                  "west_band2": {
+                    "value": 79.19743083151602,
+                    "fixed_prediction_sigma": 13.84599234811146
+                  },
+                  "west_band3": {
+                    "value": 15.064926059562843,
+                    "fixed_prediction_sigma": 7.92309930320589
+                  },
+                  "west_band4": {
+                    "value": -4.26582328026058,
+                    "fixed_prediction_sigma": 4.544285213471535
+                  },
+                  "inner_band1": {
+                    "value": -108.95025164268375,
+                    "fixed_prediction_sigma": 26.18442663120232
+                  },
+                  "inner_band2": {
+                    "value": -255.61143873467674,
+                    "fixed_prediction_sigma": 19.873646906958566
+                  },
+                  "inner_band3": {
+                    "value": -373.66412521521147,
+                    "fixed_prediction_sigma": 16.635681181606163
+                  },
+                  "inner_band4": {
+                    "value": -184.2661735718712,
+                    "fixed_prediction_sigma": 11.073982294407482
+                  },
+                  "east_band1": {
+                    "value": 456.3736689342081,
+                    "fixed_prediction_sigma": 22.1956488168737
+                  },
+                  "east_band2": {
+                    "value": 202.81964814622773,
+                    "fixed_prediction_sigma": 16.19044531528818
+                  },
+                  "east_band3": {
+                    "value": 42.104785801329825,
+                    "fixed_prediction_sigma": 8.635978580332033
+                  },
+                  "east_band4": {
+                    "value": -1.3999316950417047,
+                    "fixed_prediction_sigma": 4.662837812833279
+                  }
+                }
+              },
+              "gas_and_spectral": {
+                "delta_deviance": 535.716372199895,
+                "closure": 8.640199666842818e-12,
+                "twice_plugin_kl": [
+                  511.6959217485663,
+                  507.72430886959506
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 70485.0504879985,
+                    "kkt": 2.309365015727525e-12,
+                    "amplitudes": {
+                      "hadronic_hi_band1": 2.4342523289907527,
+                      "hadronic_hi_band2": 2.7975082593155407,
+                      "hadronic_hi_band3": 3.7236120492244775,
+                      "hadronic_hi_band4": 4.253688723933675,
+                      "hadronic_h2_band1": 0.24540299225521395,
+                      "hadronic_h2_band2": 0.3122534310577983,
+                      "hadronic_h2_band3": 0.46981518680019646,
+                      "hadronic_h2_band4": 0.8758361033894354,
+                      "constant_co_band1": 0.45857757205917066,
+                      "constant_co_band2": 0.5145202001117212,
+                      "constant_co_band3": 0.9769539494159232,
+                      "constant_co_band4": 1.7184280135225958,
+                      "inverse_compton": 1.4286513800677352,
+                      "bremsstrahlung": 2.1914493869575384,
+                      "isotropic": 0.36664679345353524,
+                      "bipolar_basis": 1.7849046901130892,
+                      "catalog_point_remainder": 1.1448557432644513,
+                      "catalog_extended": 0.3532043104535215,
+                      "source_00_hard": 0.34543032989599665,
+                      "source_00_soft": 0.6419019475217624,
+                      "source_01_hard": 0.003419672983362671,
+                      "source_01_soft": 1.1082259074972953,
+                      "source_02_hard": 0.554939929317842,
+                      "source_02_soft": 0.4939304059052773,
+                      "source_03_hard": 0.13556963360953433,
+                      "source_03_soft": 0.9059842652687371,
+                      "source_04": 1.0568534260188707,
+                      "source_05": 0.2047359055338775,
+                      "source_06": 1.11901739073068,
+                      "source_07": 1.2910184452038937,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi_band1": 0.01957732711737286,
+                      "hadronic_hi_band2": 0.02968970022381177,
+                      "hadronic_hi_band3": 0.07512254380078426,
+                      "hadronic_hi_band4": 0.20275826120728613,
+                      "hadronic_h2_band1": 0.015998532180342133,
+                      "hadronic_h2_band2": 0.024741739334635908,
+                      "hadronic_h2_band3": 0.0731163979066918,
+                      "hadronic_h2_band4": 0.22411877056178228,
+                      "constant_co_band1": 0.040283897603512094,
+                      "constant_co_band2": 0.08622160499223701,
+                      "constant_co_band3": 0.26488389968238363,
+                      "constant_co_band4": 0.833128847815356,
+                      "inverse_compton": 0.03349837156080211,
+                      "bremsstrahlung": 0.1395846611212149,
+                      "isotropic": 0.05083664343846825,
+                      "bipolar_basis": 0.06481998240737427,
+                      "catalog_point_remainder": 0.010540238704370524,
+                      "catalog_extended": 0.0066660832776868,
+                      "source_00_hard": 0.1186592980884773,
+                      "source_00_soft": 0.1579958754367385,
+                      "source_01_hard": 0.6600423509886304,
+                      "source_01_soft": 0.9179322191250041,
+                      "source_02_hard": 0.3064157442476908,
+                      "source_02_soft": 0.4074497050517826,
+                      "source_03_hard": 0.3046074408855047,
+                      "source_03_soft": 0.5555567526777418,
+                      "source_04": 0.03854415894937125,
+                      "source_05": 0.03792971212122384,
+                      "source_06": 0.059889311271536357,
+                      "source_07": 0.035275207384291234,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 31,
+                    "rank_active": 30,
+                    "transport_information_raw": 8801.506248697384,
+                    "transport_information_fraction_all": 0.07180728355269674,
+                    "transport_information_fraction_active": 0.07329335522657367
+                  },
+                  "radial": {
+                    "deviance": 71020.76686019839,
+                    "kkt": 8.790014415405341e-08,
+                    "amplitudes": {
+                      "hadronic_hi_band1": 2.1548283727899844,
+                      "hadronic_hi_band2": 2.442747491397685,
+                      "hadronic_hi_band3": 3.185803905772661,
+                      "hadronic_hi_band4": 3.5884051418814265,
+                      "hadronic_h2_band1": 0.12848697306922485,
+                      "hadronic_h2_band2": 0.2514256752099013,
+                      "hadronic_h2_band3": 0.3695117387742981,
+                      "hadronic_h2_band4": 0.6200337535247658,
+                      "constant_co_band1": 0.21449911124623436,
+                      "constant_co_band2": 0.0,
+                      "constant_co_band3": 0.0,
+                      "constant_co_band4": 0.0,
+                      "inverse_compton": 1.1320549771619184,
+                      "bremsstrahlung": 4.0482264079917,
+                      "isotropic": 0.9422182546189085,
+                      "bipolar_basis": 1.8300303971507055,
+                      "catalog_point_remainder": 1.1537344931790239,
+                      "catalog_extended": 0.36423102109583866,
+                      "source_00_hard": 0.3436301706129197,
+                      "source_00_soft": 0.6446623486869544,
+                      "source_01_hard": 0.0280079658797634,
+                      "source_01_soft": 1.0766136554930867,
+                      "source_02_hard": 0.7096735587415788,
+                      "source_02_soft": 0.3082867583950641,
+                      "source_03_hard": 0.10521381916731619,
+                      "source_03_soft": 0.9705365073989172,
+                      "source_04": 1.06661340105394,
+                      "source_05": 0.20878018267116663,
+                      "source_06": 1.1275658903339474,
+                      "source_07": 1.299302947975388,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi_band1": 0.017633122614270653,
+                      "hadronic_hi_band2": 0.025547439321302372,
+                      "hadronic_hi_band3": 0.06158408190099452,
+                      "hadronic_hi_band4": 0.16171538590170784,
+                      "hadronic_h2_band1": 0.013380296486285716,
+                      "hadronic_h2_band2": 0.007973824240551208,
+                      "hadronic_h2_band3": 0.020736084311270074,
+                      "hadronic_h2_band4": 0.0566631654817956,
+                      "constant_co_band1": 0.0321883293348807,
+                      "constant_co_band2": null,
+                      "constant_co_band3": null,
+                      "constant_co_band4": null,
+                      "inverse_compton": 0.034362776267660294,
+                      "bremsstrahlung": 0.12392073662904057,
+                      "isotropic": 0.04915273341996218,
+                      "bipolar_basis": 0.06540719754696542,
+                      "catalog_point_remainder": 0.010519704753356207,
+                      "catalog_extended": 0.006713181606901518,
+                      "source_00_hard": 0.11866124998076184,
+                      "source_00_soft": 0.15800568385031039,
+                      "source_01_hard": 0.6601211963595845,
+                      "source_01_soft": 0.9180212325331129,
+                      "source_02_hard": 0.3074938829278132,
+                      "source_02_soft": 0.4087224225857796,
+                      "source_03_hard": 0.3049831785066743,
+                      "source_03_soft": 0.5563503768058066,
+                      "source_04": 0.03856055563855548,
+                      "source_05": 0.037943173922943385,
+                      "source_06": 0.06002329830950949,
+                      "source_07": 0.035306124642110276,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 31,
+                    "rank_active": 27,
+                    "transport_information_raw": 5019.873743973115,
+                    "transport_information_fraction_all": 0.07721833852369404,
+                    "transport_information_fraction_active": 0.08841955647028649
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": 535.7163721999036,
+                    "fixed_prediction_sigma": 45.16887598167358
+                  },
+                  "band1": {
+                    "value": 546.795091729404,
+                    "fixed_prediction_sigma": 32.1630395150044
+                  },
+                  "band2": {
+                    "value": 14.513827141177973,
+                    "fixed_prediction_sigma": 23.75849917939696
+                  },
+                  "band3": {
+                    "value": -31.27919437387798,
+                    "fixed_prediction_sigma": 17.762694989415234
+                  },
+                  "band4": {
+                    "value": 5.686647703199516,
+                    "fixed_prediction_sigma": 11.215463880717174
+                  },
+                  "west": {
+                    "value": 249.5259093201067,
+                    "fixed_prediction_sigma": 22.790759157118895
+                  },
+                  "inner": {
+                    "value": -292.1509269003855,
+                    "fixed_prediction_sigma": 29.403412906761428
+                  },
+                  "east": {
+                    "value": 578.3413897801822,
+                    "fixed_prediction_sigma": 25.617337174743714
+                  },
+                  "off_plane": {
+                    "value": -21.875386668219704,
+                    "fixed_prediction_sigma": 13.643243970758483
+                  },
+                  "no_center": {
+                    "value": 652.757098090603,
+                    "fixed_prediction_sigma": 42.91844892279692
+                  },
+                  "west_band1": {
+                    "value": 175.44043226429142,
+                    "fixed_prediction_sigma": 15.643569411027743
+                  },
+                  "west_band2": {
+                    "value": 36.883599051915965,
+                    "fixed_prediction_sigma": 12.380693674002886
+                  },
+                  "west_band3": {
+                    "value": 21.743245416118413,
+                    "fixed_prediction_sigma": 9.329246795926757
+                  },
+                  "west_band4": {
+                    "value": 15.458632587780919,
+                    "fixed_prediction_sigma": 5.863532843887813
+                  },
+                  "inner_band1": {
+                    "value": -28.15205615203044,
+                    "fixed_prediction_sigma": 22.074512781561438
+                  },
+                  "inner_band2": {
+                    "value": -161.5543540998394,
+                    "fixed_prediction_sigma": 14.801956551925947
+                  },
+                  "inner_band3": {
+                    "value": -84.98657227989321,
+                    "fixed_prediction_sigma": 10.621871030215463
+                  },
+                  "inner_band4": {
+                    "value": -17.457944368622478,
+                    "fixed_prediction_sigma": 6.734576012975968
+                  },
+                  "east_band1": {
+                    "value": 399.50671561714296,
+                    "fixed_prediction_sigma": 17.391254479846246
+                  },
+                  "east_band2": {
+                    "value": 139.18458218910143,
+                    "fixed_prediction_sigma": 13.859537858197426
+                  },
+                  "east_band3": {
+                    "value": 31.96413248989681,
+                    "fixed_prediction_sigma": 10.754270934152492
+                  },
+                  "east_band4": {
+                    "value": 7.685959484041071,
+                    "fixed_prediction_sigma": 6.7860959744000935
+                  }
+                }
+              }
+            },
+            "paired_changes": {
+              "physical_mixture_minus_nominal": {
+                "total": {
+                  "value": 25.315329822706744,
+                  "fixed_prediction_sigma": 10.266174927649953
+                },
+                "band1": {
+                  "value": 3.2843471121879393,
+                  "fixed_prediction_sigma": 9.387116587422167
+                },
+                "band2": {
+                  "value": 13.398909790978047,
+                  "fixed_prediction_sigma": 3.8311430820708106
+                },
+                "band3": {
+                  "value": 6.079671046134065,
+                  "fixed_prediction_sigma": 1.4957552887025058
+                },
+                "band4": {
+                  "value": 2.5524018734066933,
+                  "fixed_prediction_sigma": 0.6012059715866932
+                },
+                "west": {
+                  "value": -11.383833889764764,
+                  "fixed_prediction_sigma": 3.1655988340869685
+                },
+                "inner": {
+                  "value": 86.26274507232844,
+                  "fixed_prediction_sigma": 8.836831246833867
+                },
+                "east": {
+                  "value": -49.56358135985695,
+                  "fixed_prediction_sigma": 4.157372389107837
+                },
+                "off_plane": {
+                  "value": 31.21033219847865,
+                  "fixed_prediction_sigma": 2.960321286326631
+                },
+                "no_center": {
+                  "value": 25.944761039238116,
+                  "fixed_prediction_sigma": 7.008749811192321
+                },
+                "west_band1": {
+                  "value": -9.777677497186415,
+                  "fixed_prediction_sigma": 2.932224118295688
+                },
+                "west_band2": {
+                  "value": 0.3007277649672896,
+                  "fixed_prediction_sigma": 1.1106376668830846
+                },
+                "west_band3": {
+                  "value": -1.364266550923536,
+                  "fixed_prediction_sigma": 0.4046393916516544
+                },
+                "west_band4": {
+                  "value": -0.5426176066221029,
+                  "fixed_prediction_sigma": 0.16071289332882005
+                },
+                "inner_band1": {
+                  "value": 53.965301296721435,
+                  "fixed_prediction_sigma": 8.048310146948888
+                },
+                "inner_band2": {
+                  "value": 18.171194465449823,
+                  "fixed_prediction_sigma": 3.354505060043806
+                },
+                "inner_band3": {
+                  "value": 10.330887524790365,
+                  "fixed_prediction_sigma": 1.3311678423593074
+                },
+                "inner_band4": {
+                  "value": 3.795361785366829,
+                  "fixed_prediction_sigma": 0.5381247449690016
+                },
+                "east_band1": {
+                  "value": -40.90327668734709,
+                  "fixed_prediction_sigma": 3.839885847842484
+                },
+                "east_band2": {
+                  "value": -5.073012439439063,
+                  "fixed_prediction_sigma": 1.480350326895643
+                },
+                "east_band3": {
+                  "value": -2.886949927732763,
+                  "fixed_prediction_sigma": 0.5491293307352665
+                },
+                "east_band4": {
+                  "value": -0.7003423053380333,
+                  "fixed_prediction_sigma": 0.21457340245572348
+                }
+              },
+              "gas_and_spectral_minus_nominal": {
+                "total": {
+                  "value": 504.99104769085005,
+                  "fixed_prediction_sigma": 32.63134013646007
+                },
+                "band1": {
+                  "value": 14.018082851406483,
+                  "fixed_prediction_sigma": 22.928773532604023
+                },
+                "band2": {
+                  "value": 1.5070966890889963,
+                  "fixed_prediction_sigma": 15.128259595189668
+                },
+                "band3": {
+                  "value": 291.2948900265749,
+                  "fixed_prediction_sigma": 13.650762074576528
+                },
+                "band4": {
+                  "value": 198.1709781237797,
+                  "fixed_prediction_sigma": 11.12960735137419
+                },
+                "west": {
+                  "value": -40.49239687913739,
+                  "fixed_prediction_sigma": 12.705029002214166
+                },
+                "inner": {
+                  "value": 716.603807336386,
+                  "fixed_prediction_sigma": 25.815006295974882
+                },
+                "east": {
+                  "value": -171.12036276639867,
+                  "fixed_prediction_sigma": 15.393896423356386
+                },
+                "off_plane": {
+                  "value": 78.23331510973881,
+                  "fixed_prediction_sigma": 9.87802885112142
+                },
+                "no_center": {
+                  "value": 384.2668794016663,
+                  "fixed_prediction_sigma": 26.911505007419038
+                },
+                "west_band1": {
+                  "value": -22.97518393155606,
+                  "fixed_prediction_sigma": 9.408490578063276
+                },
+                "west_band2": {
+                  "value": -42.013104014632745,
+                  "fixed_prediction_sigma": 5.0266613117008685
+                },
+                "west_band3": {
+                  "value": 5.314052805632027,
+                  "fixed_prediction_sigma": 5.243599375132529
+                },
+                "west_band4": {
+                  "value": 19.181838261419394,
+                  "fixed_prediction_sigma": 4.487249562945776
+                },
+                "inner_band1": {
+                  "value": 134.76349678737478,
+                  "fixed_prediction_sigma": 16.7849780298669
+                },
+                "inner_band2": {
+                  "value": 112.22827910028714,
+                  "fixed_prediction_sigma": 12.991893637301255
+                },
+                "inner_band3": {
+                  "value": 299.00844046010855,
+                  "fixed_prediction_sigma": 11.58495498720114
+                },
+                "inner_band4": {
+                  "value": 170.60359098861557,
+                  "fixed_prediction_sigma": 9.03762027636052
+                },
+                "east_band1": {
+                  "value": -97.77023000441221,
+                  "fixed_prediction_sigma": 12.468900243759382
+                },
+                "east_band2": {
+                  "value": -68.70807839656541,
+                  "fixed_prediction_sigma": 5.899797806192094
+                },
+                "east_band3": {
+                  "value": -13.027603239165778,
+                  "fixed_prediction_sigma": 4.963545985918739
+                },
+                "east_band4": {
+                  "value": 8.385548873744739,
+                  "fixed_prediction_sigma": 4.696186846359774
+                }
+              },
+              "gas_and_spectral_minus_physical_mixture": {
+                "total": {
+                  "value": 479.6757178681433,
+                  "fixed_prediction_sigma": 25.307077188571295
+                },
+                "band1": {
+                  "value": 10.733735739218552,
+                  "fixed_prediction_sigma": 14.947478485048544
+                },
+                "band2": {
+                  "value": -11.891813101889042,
+                  "fixed_prediction_sigma": 11.494173904899489
+                },
+                "band3": {
+                  "value": 285.2152189804408,
+                  "fixed_prediction_sigma": 12.865197299281078
+                },
+                "band4": {
+                  "value": 195.618576250373,
+                  "fixed_prediction_sigma": 10.926651246462232
+                },
+                "west": {
+                  "value": -29.1085629893726,
+                  "fixed_prediction_sigma": 10.556009480912591
+                },
+                "inner": {
+                  "value": 630.3410622640577,
+                  "fixed_prediction_sigma": 19.436777963035198
+                },
+                "east": {
+                  "value": -121.5567814065417,
+                  "fixed_prediction_sigma": 12.297580334474663
+                },
+                "off_plane": {
+                  "value": 47.02298291126016,
+                  "fixed_prediction_sigma": 7.583285662429818
+                },
+                "no_center": {
+                  "value": 358.3221183624281,
+                  "fixed_prediction_sigma": 21.771716657872467
+                },
+                "west_band1": {
+                  "value": -13.197506434369625,
+                  "fixed_prediction_sigma": 6.819846672584888
+                },
+                "west_band2": {
+                  "value": -42.31383177960004,
+                  "fixed_prediction_sigma": 4.071597651324897
+                },
+                "west_band3": {
+                  "value": 6.678319356555567,
+                  "fixed_prediction_sigma": 5.266286391077358
+                },
+                "west_band4": {
+                  "value": 19.7244558680415,
+                  "fixed_prediction_sigma": 4.539531664877819
+                },
+                "inner_band1": {
+                  "value": 80.79819549065333,
+                  "fixed_prediction_sigma": 9.823504282542984
+                },
+                "inner_band2": {
+                  "value": 94.05708463483734,
+                  "fixed_prediction_sigma": 9.724455166538265
+                },
+                "inner_band3": {
+                  "value": 288.6775529353182,
+                  "fixed_prediction_sigma": 10.549936897286646
+                },
+                "inner_band4": {
+                  "value": 166.80822920324874,
+                  "fixed_prediction_sigma": 8.68452096390166
+                },
+                "east_band1": {
+                  "value": -56.86695331706513,
+                  "fixed_prediction_sigma": 8.967472778563733
+                },
+                "east_band2": {
+                  "value": -63.635065957126336,
+                  "fixed_prediction_sigma": 4.579639509370272
+                },
+                "east_band3": {
+                  "value": -10.140653311433011,
+                  "fixed_prediction_sigma": 5.145712842731548
+                },
+                "east_band4": {
+                  "value": 9.085891179082772,
+                  "fixed_prediction_sigma": 4.833575835025132
+                }
+              }
+            }
+          },
+          "1024": {
+            "profiles": {
+              "nominal": {
+                "delta_deviance": 18.584743965722737,
+                "closure": -1.3699263945454732e-11,
+                "twice_plugin_kl": [
+                  876.8874600383265,
+                  877.3393932570345
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 72584.85327162236,
+                    "kkt": 4.231155931332039e-13,
+                    "amplitudes": {
+                      "hadronic_hi": 2.6121174402978315,
+                      "hadronic_h2": 0.4995953575514427,
+                      "inverse_compton": 1.207868809965545,
+                      "bremsstrahlung": 0.0,
+                      "isotropic": 0.8595523968085564,
+                      "bipolar_basis": 2.0060507706649817,
+                      "catalog_point_remainder": 1.1417711506827095,
+                      "catalog_extended": 0.3776723876313367,
+                      "source_00_hard": 0.3563141597055318,
+                      "source_00_soft": 0.6272707900231468,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 1.1058999348685579,
+                      "source_02_hard": 0.5168847465393519,
+                      "source_02_soft": 0.5366715259021875,
+                      "source_03_hard": 0.15060332045264468,
+                      "source_03_soft": 0.8829496117013285,
+                      "source_04": 1.0518820802986777,
+                      "source_05": 0.19922103598324847,
+                      "source_06": 1.1361151081303262,
+                      "source_07": 1.2708464979641583
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.014969173122156048,
+                      "hadronic_h2": 0.0040279861360368,
+                      "inverse_compton": 0.03267591092350624,
+                      "bremsstrahlung": null,
+                      "isotropic": 0.04677362489777888,
+                      "bipolar_basis": 0.06460436708276872,
+                      "catalog_point_remainder": 0.010398742334164823,
+                      "catalog_extended": 0.006738615859518359,
+                      "source_00_hard": 0.1184354141799446,
+                      "source_00_soft": 0.15768617897592527,
+                      "source_01_hard": null,
+                      "source_01_soft": 0.055753726367022347,
+                      "source_02_hard": 0.30483607981195526,
+                      "source_02_soft": 0.40535739483387895,
+                      "source_03_hard": 0.30322549342792593,
+                      "source_03_soft": 0.5530796415807772,
+                      "source_04": 0.03853268673699895,
+                      "source_05": 0.03789582783109774,
+                      "source_06": 0.05986604662889943,
+                      "source_07": 0.03523849191731235
+                    },
+                    "rank_all": 20,
+                    "rank_active": 18,
+                    "transport_information_raw": 9124.889664055383,
+                    "transport_information_fraction_all": 0.15743631826389032,
+                    "transport_information_fraction_active": 0.2899145709086478
+                  },
+                  "radial": {
+                    "deviance": 72603.43801558808,
+                    "kkt": 8.628814216508153e-08,
+                    "amplitudes": {
+                      "hadronic_hi": 2.383518854778612,
+                      "hadronic_h2": 0.28937243134345825,
+                      "inverse_compton": 0.8860515803838918,
+                      "bremsstrahlung": 1.8179773294322914,
+                      "isotropic": 1.3157152423460263,
+                      "bipolar_basis": 2.051354256965994,
+                      "catalog_point_remainder": 1.1379115617451347,
+                      "catalog_extended": 0.3869592856874467,
+                      "source_00_hard": 0.34965182514117615,
+                      "source_00_soft": 0.6359500070005958,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 1.1072130100124886,
+                      "source_02_hard": 0.6838662313760633,
+                      "source_02_soft": 0.3532881202108039,
+                      "source_03_hard": 0.1171554146338354,
+                      "source_03_soft": 0.9500752929276286,
+                      "source_04": 1.0550392909854405,
+                      "source_05": 0.20162783554619956,
+                      "source_06": 1.1662197994784107,
+                      "source_07": 1.2954219067530661
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.01611598867207692,
+                      "hadronic_h2": 0.0042027457440625285,
+                      "inverse_compton": 0.03332515393221853,
+                      "bremsstrahlung": 0.07875746516746236,
+                      "isotropic": 0.04672898936453362,
+                      "bipolar_basis": 0.06509006564014368,
+                      "catalog_point_remainder": 0.01039626846308178,
+                      "catalog_extended": 0.006780489765680884,
+                      "source_00_hard": 0.11842923415975216,
+                      "source_00_soft": 0.15768975956264356,
+                      "source_01_hard": null,
+                      "source_01_soft": 0.055758172083963047,
+                      "source_02_hard": 0.3064749471897529,
+                      "source_02_soft": 0.40738392116404765,
+                      "source_03_hard": 0.3035737504690917,
+                      "source_03_soft": 0.5538186764059032,
+                      "source_04": 0.03852690326792594,
+                      "source_05": 0.03790118347762147,
+                      "source_06": 0.06014129413218711,
+                      "source_07": 0.03534890225002678
+                    },
+                    "rank_all": 20,
+                    "rank_active": 19,
+                    "transport_information_raw": 5044.684651351623,
+                    "transport_information_fraction_all": 0.09747130587078473,
+                    "transport_information_fraction_active": 0.09747155902694023
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": 18.584743965709038,
+                    "fixed_prediction_sigma": 59.264480865489475
+                  },
+                  "band1": {
+                    "value": 516.2517520259086,
+                    "fixed_prediction_sigma": 43.531287711556914
+                  },
+                  "band2": {
+                    "value": 13.689876493447784,
+                    "fixed_prediction_sigma": 31.5906944170793
+                  },
+                  "band3": {
+                    "value": -319.1407900036065,
+                    "fixed_prediction_sigma": 21.15861672656321
+                  },
+                  "band4": {
+                    "value": -192.21609455004074,
+                    "fixed_prediction_sigma": 13.101398661774132
+                  },
+                  "west": {
+                    "value": 290.6701362346549,
+                    "fixed_prediction_sigma": 27.287328082433817
+                  },
+                  "inner": {
+                    "value": -1027.0521388964178,
+                    "fixed_prediction_sigma": 41.75953469211416
+                  },
+                  "east": {
+                    "value": 754.9667466274719,
+                    "fixed_prediction_sigma": 31.997213639248354
+                  },
+                  "off_plane": {
+                    "value": -99.98697373584794,
+                    "fixed_prediction_sigma": 17.880522083909874
+                  },
+                  "no_center": {
+                    "value": 273.7897815044683,
+                    "fixed_prediction_sigma": 56.00258182147422
+                  },
+                  "west_band1": {
+                    "value": 197.96672251529378,
+                    "fixed_prediction_sigma": 20.923139456388927
+                  },
+                  "west_band2": {
+                    "value": 79.19811343112336,
+                    "fixed_prediction_sigma": 14.775436875814066
+                  },
+                  "west_band3": {
+                    "value": 17.06538337220246,
+                    "fixed_prediction_sigma": 8.199418349839446
+                  },
+                  "west_band4": {
+                    "value": -3.5600830839647544,
+                    "fixed_prediction_sigma": 4.612647072997519
+                  },
+                  "inner_band1": {
+                    "value": -182.08926087720675,
+                    "fixed_prediction_sigma": 29.0040077167842
+                  },
+                  "inner_band2": {
+                    "value": -275.3329851656306,
+                    "fixed_prediction_sigma": 21.798845057134002
+                  },
+                  "inner_band3": {
+                    "value": -381.7239084049901,
+                    "fixed_prediction_sigma": 17.306670182896372
+                  },
+                  "inner_band4": {
+                    "value": -187.90598444859032,
+                    "fixed_prediction_sigma": 11.309986535010525
+                  },
+                  "east_band1": {
+                    "value": 500.37429038782153,
+                    "fixed_prediction_sigma": 24.818597492194627
+                  },
+                  "east_band2": {
+                    "value": 209.82474822795504,
+                    "fixed_prediction_sigma": 17.449034158290356
+                  },
+                  "east_band3": {
+                    "value": 45.517735029181054,
+                    "fixed_prediction_sigma": 8.9964308304106
+                  },
+                  "east_band4": {
+                    "value": -0.7500270174856645,
+                    "fixed_prediction_sigma": 4.738600896106889
+                  }
+                }
+              },
+              "physical_mixture": {
+                "delta_deviance": 39.252827845470165,
+                "closure": -5.002220859751105e-12,
+                "twice_plugin_kl": [
+                  750.6920428859046,
+                  752.5724571750377
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 72564.18518774727,
+                    "kkt": 6.753948325632399e-14,
+                    "amplitudes": {
+                      "hadronic_hi": 2.6271847261684624,
+                      "hadronic_h2": 0.4622144916430687,
+                      "constant_co": 0.14461909411736767,
+                      "inverse_compton": 1.202430975415784,
+                      "bremsstrahlung": 0.0,
+                      "isotropic": 0.8491454338422961,
+                      "bipolar_basis": 2.0089140674580106,
+                      "catalog_point_remainder": 1.1350085111801291,
+                      "catalog_extended": 0.3792149476570743,
+                      "source_00_hard": 0.3564867067562119,
+                      "source_00_soft": 0.627050746871488,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 1.104951519255381,
+                      "source_02_hard": 0.5220650346100593,
+                      "source_02_soft": 0.5348761801227105,
+                      "source_03_hard": 0.15088649800694395,
+                      "source_03_soft": 0.8814390701096577,
+                      "source_04": 1.0494212070822406,
+                      "source_05": 0.1983278709854656,
+                      "source_06": 1.1423817255322621,
+                      "source_07": 1.2737044061096034,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.015265138770069122,
+                      "hadronic_h2": 0.008944705390061664,
+                      "constant_co": 0.031115418606367195,
+                      "inverse_compton": 0.03266619888434354,
+                      "bremsstrahlung": null,
+                      "isotropic": 0.04682766439170203,
+                      "bipolar_basis": 0.06460161977143998,
+                      "catalog_point_remainder": 0.01047569758099773,
+                      "catalog_extended": 0.006748888909121798,
+                      "source_00_hard": 0.11843360899264001,
+                      "source_00_soft": 0.15768377276211004,
+                      "source_01_hard": null,
+                      "source_01_soft": 0.05574797974652042,
+                      "source_02_hard": 0.30495907551445306,
+                      "source_02_soft": 0.4055167156076698,
+                      "source_03_hard": 0.3032203706344276,
+                      "source_03_soft": 0.5530642459612574,
+                      "source_04": 0.03852882960645264,
+                      "source_05": 0.03789186960640472,
+                      "source_06": 0.05991598594846171,
+                      "source_07": 0.03525682922976532,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 22,
+                    "rank_active": 19,
+                    "transport_information_raw": 9066.385324433348,
+                    "transport_information_fraction_all": 0.10124494887349621,
+                    "transport_information_fraction_active": 0.1534213352603038
+                  },
+                  "radial": {
+                    "deviance": 72603.43801559274,
+                    "kkt": 9.855006433255147e-08,
+                    "amplitudes": {
+                      "hadronic_hi": 2.383518550557325,
+                      "hadronic_h2": 0.28937241033550376,
+                      "constant_co": 0.0,
+                      "inverse_compton": 0.8860532392147799,
+                      "bremsstrahlung": 1.8179775837348395,
+                      "isotropic": 1.3157139367902428,
+                      "bipolar_basis": 2.0513540139424262,
+                      "catalog_point_remainder": 1.13791128773685,
+                      "catalog_extended": 0.3869595153181783,
+                      "source_00_hard": 0.34965092242607737,
+                      "source_00_soft": 0.6359511402258322,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 1.107213006819835,
+                      "source_02_hard": 0.6838745437385283,
+                      "source_02_soft": 0.3532771704123402,
+                      "source_03_hard": 0.11715526201714299,
+                      "source_03_soft": 0.9500753524240761,
+                      "source_04": 1.055039206713277,
+                      "source_05": 0.2016278631980632,
+                      "source_06": 1.1662197595366715,
+                      "source_07": 1.2954218887933708,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.01611598838892314,
+                      "hadronic_h2": 0.004202745628679883,
+                      "constant_co": null,
+                      "inverse_compton": 0.03332515441495576,
+                      "bremsstrahlung": 0.07875746383122345,
+                      "isotropic": 0.046728986521593165,
+                      "bipolar_basis": 0.06509006565163859,
+                      "catalog_point_remainder": 0.01039626786192559,
+                      "catalog_extended": 0.006780490802789194,
+                      "source_00_hard": 0.11842922175927688,
+                      "source_00_soft": 0.15768974519601356,
+                      "source_01_hard": null,
+                      "source_01_soft": 0.05575817157989119,
+                      "source_02_hard": 0.30647507788244593,
+                      "source_02_soft": 0.4073840698505082,
+                      "source_03_hard": 0.3035737298083256,
+                      "source_03_soft": 0.5538186405759015,
+                      "source_04": 0.03852690236428347,
+                      "source_05": 0.0379011830149806,
+                      "source_06": 0.060141293076850844,
+                      "source_07": 0.03534890279270082,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 22,
+                    "rank_active": 19,
+                    "transport_information_raw": 5044.684828323434,
+                    "transport_information_fraction_all": 0.08918225435471883,
+                    "transport_information_fraction_active": 0.09747156117550072
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": 39.25282784546516,
+                    "fixed_prediction_sigma": 54.858660507192084
+                  },
+                  "band1": {
+                    "value": 517.3757395905341,
+                    "fixed_prediction_sigma": 39.65586727057662
+                  },
+                  "band2": {
+                    "value": 25.433353446938114,
+                    "fixed_prediction_sigma": 29.302863601613915
+                  },
+                  "band3": {
+                    "value": -313.6750317791282,
+                    "fixed_prediction_sigma": 20.341601536748378
+                  },
+                  "band4": {
+                    "value": -189.88123341287883,
+                    "fixed_prediction_sigma": 12.823659981734348
+                  },
+                  "west": {
+                    "value": 280.663109578306,
+                    "fixed_prediction_sigma": 25.42710972916962
+                  },
+                  "inner": {
+                    "value": -950.8707094811691,
+                    "fixed_prediction_sigma": 38.67020690563187
+                  },
+                  "east": {
+                    "value": 709.4604277483284,
+                    "fixed_prediction_sigma": 29.45419870476445
+                  },
+                  "off_plane": {
+                    "value": -72.0688180435887,
+                    "fixed_prediction_sigma": 16.154989755459837
+                  },
+                  "no_center": {
+                    "value": 295.76275142061195,
+                    "fixed_prediction_sigma": 51.93081160273348
+                  },
+                  "west_band1": {
+                    "value": 189.35603230545922,
+                    "fixed_prediction_sigma": 19.16539055618822
+                  },
+                  "west_band2": {
+                    "value": 79.5020348797162,
+                    "fixed_prediction_sigma": 13.97297783398359
+                  },
+                  "west_band3": {
+                    "value": 15.846846387527453,
+                    "fixed_prediction_sigma": 7.955049764244411
+                  },
+                  "west_band4": {
+                    "value": -4.041803994396902,
+                    "fixed_prediction_sigma": 4.549592037469036
+                  },
+                  "inner_band1": {
+                    "value": -134.76752558779498,
+                    "fixed_prediction_sigma": 26.509874972044184
+                  },
+                  "inner_band2": {
+                    "value": -259.2035231952536,
+                    "fixed_prediction_sigma": 19.89359725908288
+                  },
+                  "inner_band3": {
+                    "value": -372.43835466259577,
+                    "fixed_prediction_sigma": 16.58202399886573
+                  },
+                  "inner_band4": {
+                    "value": -184.4613060355248,
+                    "fixed_prediction_sigma": 11.040502673583989
+                  },
+                  "east_band1": {
+                    "value": 462.7872328728699,
+                    "fixed_prediction_sigma": 22.416559566020542
+                  },
+                  "east_band2": {
+                    "value": 205.1348417624755,
+                    "fixed_prediction_sigma": 16.360271813121038
+                  },
+                  "east_band3": {
+                    "value": 42.91647649594011,
+                    "fixed_prediction_sigma": 8.69105381580852
+                  },
+                  "east_band4": {
+                    "value": -1.3781233829571011,
+                    "fixed_prediction_sigma": 4.674908377104097
+                  }
+                }
+              },
+              "gas_and_spectral": {
+                "delta_deviance": 517.5842232534633,
+                "closure": 1.2960299500264227e-11,
+                "twice_plugin_kl": [
+                  517.1468662022652,
+                  513.0690397112683
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 70585.0802921331,
+                    "kkt": 8.738235909612002e-12,
+                    "amplitudes": {
+                      "hadronic_hi_band1": 2.43391502148941,
+                      "hadronic_hi_band2": 2.8027404626061054,
+                      "hadronic_hi_band3": 3.734820207142807,
+                      "hadronic_hi_band4": 4.282884935016062,
+                      "hadronic_h2_band1": 0.24293275814618412,
+                      "hadronic_h2_band2": 0.31145384406274196,
+                      "hadronic_h2_band3": 0.47089522325676136,
+                      "hadronic_h2_band4": 0.864393362760999,
+                      "constant_co_band1": 0.446591080034009,
+                      "constant_co_band2": 0.49595776920883855,
+                      "constant_co_band3": 0.9460306823640395,
+                      "constant_co_band4": 1.712153135075544,
+                      "inverse_compton": 1.4374726907640814,
+                      "bremsstrahlung": 2.230718414120835,
+                      "isotropic": 0.35125191096606034,
+                      "bipolar_basis": 1.7770203244413636,
+                      "catalog_point_remainder": 1.1491941471052711,
+                      "catalog_extended": 0.3532480845619314,
+                      "source_00_hard": 0.3428068405844621,
+                      "source_00_soft": 0.6438392441271326,
+                      "source_01_hard": 0.013013170254207135,
+                      "source_01_soft": 1.0958402633981728,
+                      "source_02_hard": 0.559713721206464,
+                      "source_02_soft": 0.4873100923579796,
+                      "source_03_hard": 0.13939144697750994,
+                      "source_03_soft": 0.8996724503505099,
+                      "source_04": 1.058943658048725,
+                      "source_05": 0.20658167626518614,
+                      "source_06": 1.1221427172117036,
+                      "source_07": 1.2864184704119288,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi_band1": 0.019592390287981622,
+                      "hadronic_hi_band2": 0.029722107363746596,
+                      "hadronic_hi_band3": 0.0751997461414703,
+                      "hadronic_hi_band4": 0.20309619647539912,
+                      "hadronic_h2_band1": 0.015911515888696163,
+                      "hadronic_h2_band2": 0.02462511554541897,
+                      "hadronic_h2_band3": 0.07279116886071708,
+                      "hadronic_h2_band4": 0.2231401360277855,
+                      "constant_co_band1": 0.039991608745670315,
+                      "constant_co_band2": 0.08562371700879341,
+                      "constant_co_band3": 0.26317391309826627,
+                      "constant_co_band4": 0.8284829993729116,
+                      "inverse_compton": 0.03348435971010643,
+                      "bremsstrahlung": 0.1393298030676002,
+                      "isotropic": 0.05084487488827326,
+                      "bipolar_basis": 0.06479514912875223,
+                      "catalog_point_remainder": 0.010536047264852104,
+                      "catalog_extended": 0.006665938576878288,
+                      "source_00_hard": 0.1186452649906967,
+                      "source_00_soft": 0.15798022374562354,
+                      "source_01_hard": 0.6600145512626427,
+                      "source_01_soft": 0.9178866851563396,
+                      "source_02_hard": 0.3063531427561906,
+                      "source_02_soft": 0.4073647734137532,
+                      "source_03_hard": 0.30455751450649154,
+                      "source_03_soft": 0.5554539034340951,
+                      "source_04": 0.03854416492590455,
+                      "source_05": 0.03794532429665376,
+                      "source_06": 0.059909904007114476,
+                      "source_07": 0.03526361783882903,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 31,
+                    "rank_active": 30,
+                    "transport_information_raw": 8806.195443856719,
+                    "transport_information_fraction_all": 0.07248243383058664,
+                    "transport_information_fraction_active": 0.07400504955110064
+                  },
+                  "radial": {
+                    "deviance": 71102.66451538657,
+                    "kkt": 8.209143658861291e-13,
+                    "amplitudes": {
+                      "hadronic_hi_band1": 2.155843270075478,
+                      "hadronic_hi_band2": 2.449701821977858,
+                      "hadronic_hi_band3": 3.198744679606097,
+                      "hadronic_hi_band4": 3.618068711042383,
+                      "hadronic_h2_band1": 0.1267170891117974,
+                      "hadronic_h2_band2": 0.2468717422895619,
+                      "hadronic_h2_band3": 0.36352462740026087,
+                      "hadronic_h2_band4": 0.6081935229936087,
+                      "constant_co_band1": 0.20655523235805162,
+                      "constant_co_band2": 0.0,
+                      "constant_co_band3": 0.0,
+                      "constant_co_band4": 0.0,
+                      "inverse_compton": 1.1409519455292472,
+                      "bremsstrahlung": 4.0721284908675335,
+                      "isotropic": 0.9260767526086503,
+                      "bipolar_basis": 1.8212314570823875,
+                      "catalog_point_remainder": 1.1568213455190424,
+                      "catalog_extended": 0.36426597499003094,
+                      "source_00_hard": 0.34031413729197996,
+                      "source_00_soft": 0.6473700991756385,
+                      "source_01_hard": 0.036269920122345194,
+                      "source_01_soft": 1.0659693619698858,
+                      "source_02_hard": 0.7137444185096593,
+                      "source_02_soft": 0.3025141458756847,
+                      "source_03_hard": 0.10920926904285576,
+                      "source_03_soft": 0.9635660906614932,
+                      "source_04": 1.0675856246695212,
+                      "source_05": 0.2104556997035628,
+                      "source_06": 1.1295618956055704,
+                      "source_07": 1.2955346355753814,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi_band1": 0.01764603310351685,
+                      "hadronic_hi_band2": 0.025574240930101102,
+                      "hadronic_hi_band3": 0.061656585911919665,
+                      "hadronic_hi_band4": 0.16204372442436962,
+                      "hadronic_h2_band1": 0.013304557760220895,
+                      "hadronic_h2_band2": 0.007974200192605769,
+                      "hadronic_h2_band3": 0.02074764217562594,
+                      "hadronic_h2_band4": 0.05667393338409309,
+                      "constant_co_band1": 0.03192561632200302,
+                      "constant_co_band2": null,
+                      "constant_co_band3": null,
+                      "constant_co_band4": null,
+                      "inverse_compton": 0.034342143404952834,
+                      "bremsstrahlung": 0.12370505404151312,
+                      "isotropic": 0.04915222838024042,
+                      "bipolar_basis": 0.06537946196706,
+                      "catalog_point_remainder": 0.010514564300361077,
+                      "catalog_extended": 0.0067131232444281,
+                      "source_00_hard": 0.11864889770348568,
+                      "source_00_soft": 0.15799228853842331,
+                      "source_01_hard": 0.6600983400884476,
+                      "source_01_soft": 0.9179836589163043,
+                      "source_02_hard": 0.30744455430595685,
+                      "source_02_soft": 0.40865414086326446,
+                      "source_03_hard": 0.30491575779869723,
+                      "source_03_soft": 0.5562148349760968,
+                      "source_04": 0.03855526040817422,
+                      "source_05": 0.03795661266792427,
+                      "source_06": 0.060043957841659744,
+                      "source_07": 0.03529708962756354,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 31,
+                    "rank_active": 27,
+                    "transport_information_raw": 5002.5349002333305,
+                    "transport_information_fraction_all": 0.07799573031141423,
+                    "transport_information_fraction_active": 0.08912489750438797
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": 517.5842232534762,
+                    "fixed_prediction_sigma": 45.40764101374374
+                  },
+                  "band1": {
+                    "value": 533.6295910227798,
+                    "fixed_prediction_sigma": 32.28858596811731
+                  },
+                  "band2": {
+                    "value": 10.772991665271363,
+                    "fixed_prediction_sigma": 23.942624237459995
+                  },
+                  "band3": {
+                    "value": -31.592645003672313,
+                    "fixed_prediction_sigma": 17.889635144839602
+                  },
+                  "band4": {
+                    "value": 4.774285569097508,
+                    "fixed_prediction_sigma": 11.2255413063617
+                  },
+                  "west": {
+                    "value": 250.90289543964425,
+                    "fixed_prediction_sigma": 22.880684802199458
+                  },
+                  "inner": {
+                    "value": -317.933073870009,
+                    "fixed_prediction_sigma": 29.60691955301942
+                  },
+                  "east": {
+                    "value": 584.614401683841,
+                    "fixed_prediction_sigma": 25.724665984157262
+                  },
+                  "off_plane": {
+                    "value": -24.51332848683248,
+                    "fixed_prediction_sigma": 13.691105337985851
+                  },
+                  "no_center": {
+                    "value": 650.3591737147301,
+                    "fixed_prediction_sigma": 43.140383100313706
+                  },
+                  "west_band1": {
+                    "value": 176.76115243836907,
+                    "fixed_prediction_sigma": 15.651497326402296
+                  },
+                  "west_band2": {
+                    "value": 36.917509260059376,
+                    "fixed_prediction_sigma": 12.482806330930966
+                  },
+                  "west_band3": {
+                    "value": 21.785497904586016,
+                    "fixed_prediction_sigma": 9.392932035488972
+                  },
+                  "west_band4": {
+                    "value": 15.438735836629798,
+                    "fixed_prediction_sigma": 5.874414212530276
+                  },
+                  "inner_band1": {
+                    "value": -47.85449443473523,
+                    "fixed_prediction_sigma": 22.26320601045361
+                  },
+                  "inner_band2": {
+                    "value": -166.40917557958272,
+                    "fixed_prediction_sigma": 14.881052282663967
+                  },
+                  "inner_band3": {
+                    "value": -85.38363126438566,
+                    "fixed_prediction_sigma": 10.686732769935352
+                  },
+                  "inner_band4": {
+                    "value": -18.285772591305463,
+                    "fixed_prediction_sigma": 6.728102943599822
+                  },
+                  "east_band1": {
+                    "value": 404.7229330191459,
+                    "fixed_prediction_sigma": 17.376221493703
+                  },
+                  "east_band2": {
+                    "value": 140.2646579847947,
+                    "fixed_prediction_sigma": 13.999395859868311
+                  },
+                  "east_band3": {
+                    "value": 32.005488356127316,
+                    "fixed_prediction_sigma": 10.844612307323628
+                  },
+                  "east_band4": {
+                    "value": 7.62132232377317,
+                    "fixed_prediction_sigma": 6.799754852991278
+                  }
+                }
+              }
+            },
+            "paired_changes": {
+              "physical_mixture_minus_nominal": {
+                "total": {
+                  "value": 20.6680838797561,
+                  "fixed_prediction_sigma": 9.289512319394593
+                },
+                "band1": {
+                  "value": 1.1239875646255095,
+                  "fixed_prediction_sigma": 8.493584646495464
+                },
+                "band2": {
+                  "value": 11.743476953490331,
+                  "fixed_prediction_sigma": 3.467423714385098
+                },
+                "band3": {
+                  "value": 5.465758224478337,
+                  "fixed_prediction_sigma": 1.3544301774787892
+                },
+                "band4": {
+                  "value": 2.33486113716192,
+                  "fixed_prediction_sigma": 0.5445646557159557
+                },
+                "west": {
+                  "value": -10.007026656348888,
+                  "fixed_prediction_sigma": 2.852022393611771
+                },
+                "inner": {
+                  "value": 76.18142941524853,
+                  "fixed_prediction_sigma": 8.00688249749126
+                },
+                "east": {
+                  "value": -45.50631887914355,
+                  "fixed_prediction_sigma": 3.748445020256937
+                },
+                "off_plane": {
+                  "value": 27.918155692259226,
+                  "fixed_prediction_sigma": 2.66895139810972
+                },
+                "no_center": {
+                  "value": 21.972969916143544,
+                  "fixed_prediction_sigma": 6.317013060211397
+                },
+                "west_band1": {
+                  "value": -8.610690209834576,
+                  "fixed_prediction_sigma": 2.6416520099838867
+                },
+                "west_band2": {
+                  "value": 0.30392144859283965,
+                  "fixed_prediction_sigma": 1.000903603212207
+                },
+                "west_band3": {
+                  "value": -1.218536984675003,
+                  "fixed_prediction_sigma": 0.36460790669019294
+                },
+                "west_band4": {
+                  "value": -0.48172091043214854,
+                  "fixed_prediction_sigma": 0.14477376581040502
+                },
+                "inner_band1": {
+                  "value": 47.32173528941175,
+                  "fixed_prediction_sigma": 7.292054698990418
+                },
+                "inner_band2": {
+                  "value": 16.129461970376997,
+                  "fixed_prediction_sigma": 3.039876833142224
+                },
+                "inner_band3": {
+                  "value": 9.285553742394287,
+                  "fixed_prediction_sigma": 1.2070421360121621
+                },
+                "inner_band4": {
+                  "value": 3.4446784130655046,
+                  "fixed_prediction_sigma": 0.488163616813093
+                },
+                "east_band1": {
+                  "value": -37.58705751495166,
+                  "fixed_prediction_sigma": 3.4624547754827586
+                },
+                "east_band2": {
+                  "value": -4.689906465479508,
+                  "fixed_prediction_sigma": 1.3343043249132398
+                },
+                "east_band3": {
+                  "value": -2.601258533240945,
+                  "fixed_prediction_sigma": 0.4945618888828963
+                },
+                "east_band4": {
+                  "value": -0.6280963654714362,
+                  "fixed_prediction_sigma": 0.19309972606938386
+                }
+              },
+              "gas_and_spectral_minus_nominal": {
+                "total": {
+                  "value": 498.99947928776726,
+                  "fixed_prediction_sigma": 32.00410896825661
+                },
+                "band1": {
+                  "value": 17.377838996871155,
+                  "fixed_prediction_sigma": 22.49283397842443
+                },
+                "band2": {
+                  "value": -2.9168848281764035,
+                  "fixed_prediction_sigma": 14.678505338387623
+                },
+                "band3": {
+                  "value": 287.54814499993427,
+                  "fixed_prediction_sigma": 13.42676667633367
+                },
+                "band4": {
+                  "value": 196.99038011913825,
+                  "fixed_prediction_sigma": 11.0724355099183
+                },
+                "west": {
+                  "value": -39.767240795010565,
+                  "fixed_prediction_sigma": 12.466401344732343
+                },
+                "inner": {
+                  "value": 709.1190650264086,
+                  "fixed_prediction_sigma": 25.31600787869007
+                },
+                "east": {
+                  "value": -170.3523449436309,
+                  "fixed_prediction_sigma": 15.098065222080631
+                },
+                "off_plane": {
+                  "value": 75.47364524901546,
+                  "fixed_prediction_sigma": 9.710981202285822
+                },
+                "no_center": {
+                  "value": 376.5693922102617,
+                  "fixed_prediction_sigma": 26.39062001736028
+                },
+                "west_band1": {
+                  "value": -21.205570076924698,
+                  "fixed_prediction_sigma": 9.20936094634605
+                },
+                "west_band2": {
+                  "value": -42.28060417106398,
+                  "fixed_prediction_sigma": 4.89034571107674
+                },
+                "west_band3": {
+                  "value": 4.720114532383555,
+                  "fixed_prediction_sigma": 5.182539818709893
+                },
+                "west_band4": {
+                  "value": 18.99881892059455,
+                  "fixed_prediction_sigma": 4.45248619329698
+                },
+                "inner_band1": {
+                  "value": 134.2347664424715,
+                  "fixed_prediction_sigma": 16.500441169592666
+                },
+                "inner_band2": {
+                  "value": 108.92380958604788,
+                  "fixed_prediction_sigma": 12.583987034026743
+                },
+                "inner_band3": {
+                  "value": 296.34027714060437,
+                  "fixed_prediction_sigma": 11.366624690087027
+                },
+                "inner_band4": {
+                  "value": 169.62021185728486,
+                  "fixed_prediction_sigma": 9.004377246920512
+                },
+                "east_band1": {
+                  "value": -95.65135736867565,
+                  "fixed_prediction_sigma": 12.200438211379623
+                },
+                "east_band2": {
+                  "value": -69.56009024316032,
+                  "fixed_prediction_sigma": 5.7607558638319345
+                },
+                "east_band3": {
+                  "value": -13.512246673053744,
+                  "fixed_prediction_sigma": 4.9212993774911515
+                },
+                "east_band4": {
+                  "value": 8.371349341258835,
+                  "fixed_prediction_sigma": 4.65783052664432
+                }
+              },
+              "gas_and_spectral_minus_physical_mixture": {
+                "total": {
+                  "value": 478.3313954080111,
+                  "fixed_prediction_sigma": 25.31017444045375
+                },
+                "band1": {
+                  "value": 16.253851432245646,
+                  "fixed_prediction_sigma": 15.19708203290027
+                },
+                "band2": {
+                  "value": -14.660361781666744,
+                  "fixed_prediction_sigma": 11.380122952033531
+                },
+                "band3": {
+                  "value": 282.0823867754558,
+                  "fixed_prediction_sigma": 12.71607618673413
+                },
+                "band4": {
+                  "value": 194.65551898197634,
+                  "fixed_prediction_sigma": 10.883374288393775
+                },
+                "west": {
+                  "value": -29.76021413866169,
+                  "fixed_prediction_sigma": 10.513829050929788
+                },
+                "inner": {
+                  "value": 632.93763561116,
+                  "fixed_prediction_sigma": 19.469393540996045
+                },
+                "east": {
+                  "value": -124.84602606448732,
+                  "fixed_prediction_sigma": 12.28849234201838
+                },
+                "off_plane": {
+                  "value": 47.55548955675623,
+                  "fixed_prediction_sigma": 7.628297138709967
+                },
+                "no_center": {
+                  "value": 354.59642229411816,
+                  "fixed_prediction_sigma": 21.7241141833232
+                },
+                "west_band1": {
+                  "value": -12.594879867090125,
+                  "fixed_prediction_sigma": 6.857938871475876
+                },
+                "west_band2": {
+                  "value": -42.584525619656816,
+                  "fixed_prediction_sigma": 4.022971429390733
+                },
+                "west_band3": {
+                  "value": 5.938651517058555,
+                  "fixed_prediction_sigma": 5.204045510266079
+                },
+                "west_band4": {
+                  "value": 19.480539831026697,
+                  "fixed_prediction_sigma": 4.499209591990647
+                },
+                "inner_band1": {
+                  "value": 86.91303115305975,
+                  "fixed_prediction_sigma": 10.123334848727614
+                },
+                "inner_band2": {
+                  "value": 92.79434761567089,
+                  "fixed_prediction_sigma": 9.617715017330793
+                },
+                "inner_band3": {
+                  "value": 287.05472339821006,
+                  "fixed_prediction_sigma": 10.42735335932586
+                },
+                "inner_band4": {
+                  "value": 166.17553344421935,
+                  "fixed_prediction_sigma": 8.680163371727577
+                },
+                "east_band1": {
+                  "value": -58.06429985372398,
+                  "fixed_prediction_sigma": 9.024304310601313
+                },
+                "east_band2": {
+                  "value": -64.87018377768081,
+                  "fixed_prediction_sigma": 4.563163061640024
+                },
+                "east_band3": {
+                  "value": -10.910988139812794,
+                  "fixed_prediction_sigma": 5.08790780514564
+                },
+                "east_band4": {
+                  "value": 8.99944570673027,
+                  "fixed_prediction_sigma": 4.781183199661878
+                }
+              }
+            }
+          }
+        },
+        "refinement": {
+          "nominal": {
+            "nside512": 30.72532450906874,
+            "nside1024": 18.584743965722737,
+            "absolute_drift": 12.140580543346005,
+            "relative_drift": 0.6532551949996085,
+            "same_sign": true,
+            "passes": false
+          },
+          "physical_mixture": {
+            "nside512": 56.040654331751284,
+            "nside1024": 39.252827845470165,
+            "absolute_drift": 16.78782648628112,
+            "relative_drift": 0.42768451109742045,
+            "same_sign": true,
+            "passes": false
+          },
+          "gas_and_spectral": {
+            "nside512": 535.716372199895,
+            "nside1024": 517.5842232534633,
+            "absolute_drift": 18.1321489464317,
+            "relative_drift": 0.03503226746838515,
+            "same_sign": true,
+            "passes": true
+          }
+        }
+      },
+      "retained": {
+        "counts": 505654,
+        "bins": 65312,
+        "levels": {
+          "512": {
+            "profiles": {
+              "nominal": {
+                "delta_deviance": -211.4217101204631,
+                "closure": 1.546140993013978e-11,
+                "twice_plugin_kl": [
+                  748.6115246530849,
+                  749.5801544849087
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 65437.977556079924,
+                    "kkt": 1.5488915989918813e-07,
+                    "amplitudes": {
+                      "hadronic_hi": 2.529063575193801,
+                      "hadronic_h2": 0.4710334537972103,
+                      "inverse_compton": 1.368357414872054,
+                      "bremsstrahlung": 0.0,
+                      "isotropic": 0.881271139074961,
+                      "bipolar_basis": 1.86643642223072,
+                      "catalog_point_remainder": 1.2202690482310456,
+                      "catalog_extended": 0.8953538657974631,
+                      "source_00_hard": 2.341633131358756,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 1.8382788058020343,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.1627887701625548,
+                      "source_05": 1.4755816759316993,
+                      "source_06": 3.9663264065429553,
+                      "source_07": 13.660481300781035
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.015303436356262651,
+                      "hadronic_h2": 0.004180889878463627,
+                      "inverse_compton": 0.03363948503851986,
+                      "bremsstrahlung": null,
+                      "isotropic": 0.048034527920241724,
+                      "bipolar_basis": 0.06536060026726834,
+                      "catalog_point_remainder": 0.013673349353431327,
+                      "catalog_extended": 0.015743836242294744,
+                      "source_00_hard": 0.5187878102147377,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.3187991363728711,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5632302464101561,
+                      "source_05": 4.57350941479126,
+                      "source_06": 1.7488921836323454,
+                      "source_07": 2.1634828507172785
+                    },
+                    "rank_all": 20,
+                    "rank_active": 13,
+                    "transport_information_raw": 8200.138784202445,
+                    "transport_information_fraction_all": 0.14975980664635605,
+                    "transport_information_fraction_active": 0.27817090456050864
+                  },
+                  "radial": {
+                    "deviance": 65226.55584595946,
+                    "kkt": 1.3066976630155065e-07,
+                    "amplitudes": {
+                      "hadronic_hi": 2.3010450865752388,
+                      "hadronic_h2": 0.2713549984614118,
+                      "inverse_compton": 1.075805574867963,
+                      "bremsstrahlung": 1.75954699006307,
+                      "isotropic": 1.319531901071575,
+                      "bipolar_basis": 1.9042590617460384,
+                      "catalog_point_remainder": 1.2002716107649825,
+                      "catalog_extended": 0.8949152116394975,
+                      "source_00_hard": 2.4176361758012663,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 2.2917874286158813,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.1646473060684637,
+                      "source_05": 2.2381004006257004,
+                      "source_06": 5.099089547453957,
+                      "source_07": 16.62939423522505
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.016361968471186632,
+                      "hadronic_h2": 0.004366865791009023,
+                      "inverse_compton": 0.03427041897695406,
+                      "bremsstrahlung": 0.08100304001513353,
+                      "isotropic": 0.04796828713461583,
+                      "bipolar_basis": 0.06584447169919574,
+                      "catalog_point_remainder": 0.013694571393165732,
+                      "catalog_extended": 0.015839824265304944,
+                      "source_00_hard": 0.5168937189018249,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.3251239412603843,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5645795289722921,
+                      "source_05": 4.588280784210973,
+                      "source_06": 1.7759261961957824,
+                      "source_07": 2.1997355077842338
+                    },
+                    "rank_all": 20,
+                    "rank_active": 14,
+                    "transport_information_raw": 4533.699794774668,
+                    "transport_information_fraction_all": 0.0932125656710656,
+                    "transport_information_fraction_active": 0.09335709533070484
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": -211.42171012044764,
+                    "fixed_prediction_sigma": 54.767494643812284
+                  },
+                  "band1": {
+                    "value": 306.6702653212152,
+                    "fixed_prediction_sigma": 40.16145173342073
+                  },
+                  "band2": {
+                    "value": -46.386406982436455,
+                    "fixed_prediction_sigma": 29.170226725421294
+                  },
+                  "band3": {
+                    "value": -299.960146154408,
+                    "fixed_prediction_sigma": 19.652520302011943
+                  },
+                  "band4": {
+                    "value": -171.7454223048184,
+                    "fixed_prediction_sigma": 12.223443982391009
+                  },
+                  "west": {
+                    "value": 234.99860871790466,
+                    "fixed_prediction_sigma": 25.44417590054578
+                  },
+                  "inner": {
+                    "value": -847.1845625378508,
+                    "fixed_prediction_sigma": 38.915150469955044
+                  },
+                  "east": {
+                    "value": 400.76424369949825,
+                    "fixed_prediction_sigma": 28.94276155108306
+                  },
+                  "off_plane": {
+                    "value": -89.16615221855812,
+                    "fixed_prediction_sigma": 16.611858742202788
+                  },
+                  "no_center": {
+                    "value": 31.755478154126592,
+                    "fixed_prediction_sigma": 51.662431256581826
+                  },
+                  "west_band1": {
+                    "value": 177.05650397862618,
+                    "fixed_prediction_sigma": 19.618334894882498
+                  },
+                  "west_band2": {
+                    "value": 64.23797548416445,
+                    "fixed_prediction_sigma": 13.673448923808525
+                  },
+                  "west_band3": {
+                    "value": 0.20221039573475608,
+                    "fixed_prediction_sigma": 7.573473463567397
+                  },
+                  "west_band4": {
+                    "value": -6.498081140620714,
+                    "fixed_prediction_sigma": 4.26688615207742
+                  },
+                  "inner_band1": {
+                    "value": -140.92516203635185,
+                    "fixed_prediction_sigma": 26.93323586847744
+                  },
+                  "inner_band2": {
+                    "value": -225.86858007867846,
+                    "fixed_prediction_sigma": 20.34598229652912
+                  },
+                  "inner_band3": {
+                    "value": -321.80858152299027,
+                    "fixed_prediction_sigma": 16.20333714727731
+                  },
+                  "inner_band4": {
+                    "value": -158.5822388998301,
+                    "fixed_prediction_sigma": 10.605781981220872
+                  },
+                  "east_band1": {
+                    "value": 270.5389233789408,
+                    "fixed_prediction_sigma": 22.42016830759928
+                  },
+                  "east_band2": {
+                    "value": 115.24419761207756,
+                    "fixed_prediction_sigma": 15.81075349658599
+                  },
+                  "east_band3": {
+                    "value": 21.64622497284748,
+                    "fixed_prediction_sigma": 8.143458676096742
+                  },
+                  "east_band4": {
+                    "value": -6.6651022643675795,
+                    "fixed_prediction_sigma": 4.327083766542024
+                  }
+                }
+              },
+              "physical_mixture": {
+                "delta_deviance": -164.4618626499214,
+                "closure": 9.43600753089413e-12,
+                "twice_plugin_kl": [
+                  599.4055259439237,
+                  601.6493842088464
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 65391.01770860985,
+                    "kkt": 4.20165618394948e-13,
+                    "amplitudes": {
+                      "hadronic_hi": 2.5516285839091,
+                      "hadronic_h2": 0.41406130363815635,
+                      "constant_co": 0.2224962955260988,
+                      "inverse_compton": 1.3662619244960008,
+                      "bremsstrahlung": 0.0,
+                      "isotropic": 0.8633677737384626,
+                      "bipolar_basis": 1.869848857599491,
+                      "catalog_point_remainder": 1.2003816988035174,
+                      "catalog_extended": 0.8970613753585247,
+                      "source_00_hard": 2.3348922382385746,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 1.916946852396118,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.0120319055919735,
+                      "source_05": 1.0903015015057373,
+                      "source_06": 4.230824256220576,
+                      "source_07": 14.371069176710087,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.015582549212923076,
+                      "hadronic_h2": 0.009099082871082274,
+                      "constant_co": 0.0318549753050324,
+                      "inverse_compton": 0.03361268498474049,
+                      "bremsstrahlung": null,
+                      "isotropic": 0.048100507353928776,
+                      "bipolar_basis": 0.06535777970823042,
+                      "catalog_point_remainder": 0.013912706364479286,
+                      "catalog_extended": 0.015753341905713945,
+                      "source_00_hard": 0.5184936618724919,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.3200737822921765,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5625528265421351,
+                      "source_05": 4.567068107110839,
+                      "source_06": 1.7503093479610285,
+                      "source_07": 2.170360549254358,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 22,
+                    "rank_active": 14,
+                    "transport_information_raw": 8120.159743250478,
+                    "transport_information_fraction_all": 0.0990700148394779,
+                    "transport_information_fraction_active": 0.15051665574513168
+                  },
+                  "radial": {
+                    "deviance": 65226.55584595993,
+                    "kkt": 1.8000959448228782e-07,
+                    "amplitudes": {
+                      "hadronic_hi": 2.3010448012385787,
+                      "hadronic_h2": 0.2713551306260797,
+                      "constant_co": 0.0,
+                      "inverse_compton": 1.0758054187198958,
+                      "bremsstrahlung": 1.7595464125969205,
+                      "isotropic": 1.3195330297290722,
+                      "bipolar_basis": 1.9042597544064834,
+                      "catalog_point_remainder": 1.2002713545562071,
+                      "catalog_extended": 0.8949152114392693,
+                      "source_00_hard": 2.4176366179280477,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 2.2917880703882596,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.1646483061109183,
+                      "source_05": 2.238074377323051,
+                      "source_06": 5.099088711306713,
+                      "source_07": 16.629393107794886,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.01636196844982946,
+                      "hadronic_h2": 0.004366865915454393,
+                      "constant_co": null,
+                      "inverse_compton": 0.03427041891796043,
+                      "bremsstrahlung": 0.08100304095156337,
+                      "isotropic": 0.04796828878674841,
+                      "bipolar_basis": 0.06584447521785217,
+                      "catalog_point_remainder": 0.01369457098494835,
+                      "catalog_extended": 0.015839824379915504,
+                      "source_00_hard": 0.516893710414812,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.32512395503175456,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5645795611385064,
+                      "source_05": 4.588279557206232,
+                      "source_06": 1.7759261417000196,
+                      "source_07": 2.199735467934482,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 22,
+                    "rank_active": 14,
+                    "transport_information_raw": 4533.699668916261,
+                    "transport_information_fraction_all": 0.08650628338896621,
+                    "transport_information_fraction_active": 0.09335709532026554
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": -164.46186264991195,
+                    "fixed_prediction_sigma": 49.03280645196927
+                  },
+                  "band1": {
+                    "value": 326.6691593985229,
+                    "fixed_prediction_sigma": 35.41233639814483
+                  },
+                  "band2": {
+                    "value": -28.833943508223577,
+                    "fixed_prediction_sigma": 25.88033590237098
+                  },
+                  "band3": {
+                    "value": -293.2473510361248,
+                    "fixed_prediction_sigma": 18.453129193895553
+                  },
+                  "band4": {
+                    "value": -169.04972750408643,
+                    "fixed_prediction_sigma": 11.826782145400044
+                  },
+                  "west": {
+                    "value": 212.94861865273637,
+                    "fixed_prediction_sigma": 22.699082321565477
+                  },
+                  "inner": {
+                    "value": -749.7184221595526,
+                    "fixed_prediction_sigma": 35.21603158541477
+                  },
+                  "east": {
+                    "value": 372.3079408569041,
+                    "fixed_prediction_sigma": 25.471530964787785
+                  },
+                  "off_plane": {
+                    "value": -54.8000242912557,
+                    "fixed_prediction_sigma": 14.219131766426209
+                  },
+                  "no_center": {
+                    "value": 77.4066929333714,
+                    "fixed_prediction_sigma": 45.92993425315364
+                  },
+                  "west_band1": {
+                    "value": 158.72838431593505,
+                    "fixed_prediction_sigma": 17.033701336554568
+                  },
+                  "west_band2": {
+                    "value": 62.944787376895874,
+                    "fixed_prediction_sigma": 12.473698036177947
+                  },
+                  "west_band3": {
+                    "value": -1.4615806176072166,
+                    "fixed_prediction_sigma": 7.212858852928905
+                  },
+                  "west_band4": {
+                    "value": -7.262972422487319,
+                    "fixed_prediction_sigma": 4.181253578562423
+                  },
+                  "inner_band1": {
+                    "value": -78.60305527600147,
+                    "fixed_prediction_sigma": 24.413540171748064
+                  },
+                  "inner_band2": {
+                    "value": -205.84113697165986,
+                    "fixed_prediction_sigma": 17.631868324220658
+                  },
+                  "inner_band3": {
+                    "value": -310.6722201094208,
+                    "fixed_prediction_sigma": 15.130125664173473
+                  },
+                  "inner_band4": {
+                    "value": -154.6020098024704,
+                    "fixed_prediction_sigma": 10.214913298263339
+                  },
+                  "east_band1": {
+                    "value": 246.54383035858928,
+                    "fixed_prediction_sigma": 19.17982388435504
+                  },
+                  "east_band2": {
+                    "value": 114.06240608654039,
+                    "fixed_prediction_sigma": 14.258887162718809
+                  },
+                  "east_band3": {
+                    "value": 18.886449690903174,
+                    "fixed_prediction_sigma": 7.718286182867587
+                  },
+                  "east_band4": {
+                    "value": -7.184745279128695,
+                    "fixed_prediction_sigma": 4.247992553603994
+                  }
+                }
+              },
+              "gas_and_spectral": {
+                "delta_deviance": 276.02605317203415,
+                "closure": 1.1596057447604835e-11,
+                "twice_plugin_kl": [
+                  410.68223318033745,
+                  408.20016328601287
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 63810.10526598794,
+                    "kkt": 1.9988069359377914e-13,
+                    "amplitudes": {
+                      "hadronic_hi_band1": 2.3577630811274597,
+                      "hadronic_hi_band2": 2.7200887651108934,
+                      "hadronic_hi_band3": 3.6209598074182647,
+                      "hadronic_hi_band4": 4.167126230250206,
+                      "hadronic_h2_band1": 0.20085695341032955,
+                      "hadronic_h2_band2": 0.24039455581478172,
+                      "hadronic_h2_band3": 0.33207727380052743,
+                      "hadronic_h2_band4": 0.5398678597911374,
+                      "constant_co_band1": 0.5144651009527007,
+                      "constant_co_band2": 0.6166755496090569,
+                      "constant_co_band3": 1.1681275502160167,
+                      "constant_co_band4": 2.2860482834167684,
+                      "inverse_compton": 1.5848743895821902,
+                      "bremsstrahlung": 2.2339664552899907,
+                      "isotropic": 0.396923251483876,
+                      "bipolar_basis": 1.6531161762352116,
+                      "catalog_point_remainder": 1.215741470435059,
+                      "catalog_extended": 0.8665384138407173,
+                      "source_00_hard": 2.271820858349618,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 1.997970430946266,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.2503975806936112,
+                      "source_05": 3.5894856642099517,
+                      "source_06": 3.5097187161307204,
+                      "source_07": 13.841696100579965,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi_band1": 0.019938499396962808,
+                      "hadronic_hi_band2": 0.03026788549428999,
+                      "hadronic_hi_band3": 0.0764732808808366,
+                      "hadronic_hi_band4": 0.20577593342919565,
+                      "hadronic_h2_band1": 0.016346075785550113,
+                      "hadronic_h2_band2": 0.02501470611041089,
+                      "hadronic_h2_band3": 0.0732020057989058,
+                      "hadronic_h2_band4": 0.2214215270049951,
+                      "constant_co_band1": 0.040967852981995206,
+                      "constant_co_band2": 0.08649210442532171,
+                      "constant_co_band3": 0.2633898640372411,
+                      "constant_co_band4": 0.8209234196671492,
+                      "inverse_compton": 0.03445655167443279,
+                      "bremsstrahlung": 0.1436682400082681,
+                      "isotropic": 0.052257515341631096,
+                      "bipolar_basis": 0.06559368517622136,
+                      "catalog_point_remainder": 0.01399897111421122,
+                      "catalog_extended": 0.015872769124053224,
+                      "source_00_hard": 0.5186289316537404,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.3210565760969604,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.566908145313765,
+                      "source_05": 4.61548753253405,
+                      "source_06": 1.760755154749605,
+                      "source_07": 2.186160188790132,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 31,
+                    "rank_active": 24,
+                    "transport_information_raw": 7910.547814760594,
+                    "transport_information_fraction_all": 0.07086448850997175,
+                    "transport_information_fraction_active": 0.07241220616315616
+                  },
+                  "radial": {
+                    "deviance": 64086.13131915998,
+                    "kkt": 6.370379317211669e-08,
+                    "amplitudes": {
+                      "hadronic_hi_band1": 2.097172171251105,
+                      "hadronic_hi_band2": 2.3671798989582484,
+                      "hadronic_hi_band3": 3.073933707365379,
+                      "hadronic_hi_band4": 3.4596751174532363,
+                      "hadronic_h2_band1": 0.09914167193336086,
+                      "hadronic_h2_band2": 0.22257444194651754,
+                      "hadronic_h2_band3": 0.31423070443446,
+                      "hadronic_h2_band4": 0.5089944490730325,
+                      "constant_co_band1": 0.2611919465726827,
+                      "constant_co_band2": 0.0,
+                      "constant_co_band3": 0.0,
+                      "constant_co_band4": 0.0,
+                      "inverse_compton": 1.2973183178036352,
+                      "bremsstrahlung": 3.905826498707417,
+                      "isotropic": 0.9526903089780602,
+                      "bipolar_basis": 1.6985078447862403,
+                      "catalog_point_remainder": 1.2226854983216922,
+                      "catalog_extended": 0.8746317283524854,
+                      "source_00_hard": 2.389318475464486,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 2.2739391219376706,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.4429018969468999,
+                      "source_05": 4.370824836752946,
+                      "source_06": 3.983057217652145,
+                      "source_07": 14.852711787398954,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi_band1": 0.017907561054425158,
+                      "hadronic_hi_band2": 0.02595028817405009,
+                      "hadronic_hi_band3": 0.062275837617297956,
+                      "hadronic_hi_band4": 0.16245533884956515,
+                      "hadronic_h2_band1": 0.013690623731273064,
+                      "hadronic_h2_band2": 0.008076933749861353,
+                      "hadronic_h2_band3": 0.0207329658398234,
+                      "hadronic_h2_band4": 0.05587522993113221,
+                      "constant_co_band1": 0.032658615406898586,
+                      "constant_co_band2": null,
+                      "constant_co_band3": null,
+                      "constant_co_band4": null,
+                      "inverse_compton": 0.035262262518829905,
+                      "bremsstrahlung": 0.12770529376191916,
+                      "isotropic": 0.050482969218093775,
+                      "bipolar_basis": 0.06616315891323991,
+                      "catalog_point_remainder": 0.013941734874980023,
+                      "catalog_extended": 0.015921866574696443,
+                      "source_00_hard": 0.517498904458821,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.32483026960420847,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5693666380683197,
+                      "source_05": 4.630563029837854,
+                      "source_06": 1.7815175236078324,
+                      "source_07": 2.200396150354617,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 31,
+                    "rank_active": 21,
+                    "transport_information_raw": 4497.64297422559,
+                    "transport_information_fraction_all": 0.0753506698001083,
+                    "transport_information_fraction_active": 0.0855584062620267
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": 276.02605317204575,
+                    "fixed_prediction_sigma": 40.47986847846997
+                  },
+                  "band1": {
+                    "value": 374.8111742124162,
+                    "fixed_prediction_sigma": 29.498182055237834
+                  },
+                  "band2": {
+                    "value": -30.256767561439734,
+                    "fixed_prediction_sigma": 21.278000165526556
+                  },
+                  "band3": {
+                    "value": -58.22906792921145,
+                    "fixed_prediction_sigma": 15.299834825978284
+                  },
+                  "band4": {
+                    "value": -10.299285549719194,
+                    "fixed_prediction_sigma": 9.035417573300371
+                  },
+                  "west": {
+                    "value": 188.88710794068595,
+                    "fixed_prediction_sigma": 20.198054830991545
+                  },
+                  "inner": {
+                    "value": -244.33840988402102,
+                    "fixed_prediction_sigma": 27.303384744703074
+                  },
+                  "east": {
+                    "value": 331.4773551153809,
+                    "fixed_prediction_sigma": 22.026881634975076
+                  },
+                  "off_plane": {
+                    "value": -17.766448836137783,
+                    "fixed_prediction_sigma": 12.172477046358289
+                  },
+                  "no_center": {
+                    "value": 419.22191072231834,
+                    "fixed_prediction_sigma": 38.04247631144473
+                  },
+                  "west_band1": {
+                    "value": 152.38844745007307,
+                    "fixed_prediction_sigma": 14.320677703283863
+                  },
+                  "west_band2": {
+                    "value": 28.370811921933143,
+                    "fixed_prediction_sigma": 10.773759379701811
+                  },
+                  "west_band3": {
+                    "value": 1.5782901084418137,
+                    "fixed_prediction_sigma": 7.988655101883924
+                  },
+                  "west_band4": {
+                    "value": 6.5495584602379235,
+                    "fixed_prediction_sigma": 4.79448720572288
+                  },
+                  "inner_band1": {
+                    "value": -24.157893004925363,
+                    "fixed_prediction_sigma": 20.6517742702903
+                  },
+                  "inner_band2": {
+                    "value": -129.3722164948619,
+                    "fixed_prediction_sigma": 14.075133512314732
+                  },
+                  "inner_band3": {
+                    "value": -73.83828793716026,
+                    "fixed_prediction_sigma": 9.50391968057868
+                  },
+                  "inner_band4": {
+                    "value": -16.970012447073493,
+                    "fixed_prediction_sigma": 5.526768072018547
+                  },
+                  "east_band1": {
+                    "value": 246.58061976726844,
+                    "fixed_prediction_sigma": 15.445554511625648
+                  },
+                  "east_band2": {
+                    "value": 70.74463701148903,
+                    "fixed_prediction_sigma": 11.771576635393851
+                  },
+                  "east_band3": {
+                    "value": 14.030929899506976,
+                    "fixed_prediction_sigma": 8.941020415504667
+                  },
+                  "east_band4": {
+                    "value": 0.12116843711637992,
+                    "fixed_prediction_sigma": 5.301556171180425
+                  }
+                }
+              }
+            },
+            "paired_changes": {
+              "physical_mixture_minus_nominal": {
+                "total": {
+                  "value": 46.959847470535735,
+                  "fixed_prediction_sigma": 13.971543055873704
+                },
+                "band1": {
+                  "value": 19.998894077307714,
+                  "fixed_prediction_sigma": 12.761905474802726
+                },
+                "band2": {
+                  "value": 17.55246347421288,
+                  "fixed_prediction_sigma": 5.2312476618376325
+                },
+                "band3": {
+                  "value": 6.7127951182832035,
+                  "fixed_prediction_sigma": 2.064288214909754
+                },
+                "band4": {
+                  "value": 2.6956948007319377,
+                  "fixed_prediction_sigma": 0.8429389542760906
+                },
+                "west": {
+                  "value": -22.04999006516831,
+                  "fixed_prediction_sigma": 4.324602647540361
+                },
+                "inner": {
+                  "value": 97.46614037829815,
+                  "fixed_prediction_sigma": 12.083881950378908
+                },
+                "east": {
+                  "value": -28.456302842594106,
+                  "fixed_prediction_sigma": 5.52101660134497
+                },
+                "off_plane": {
+                  "value": 34.36612792730243,
+                  "fixed_prediction_sigma": 4.061219681226225
+                },
+                "no_center": {
+                  "value": 45.65121477924473,
+                  "fixed_prediction_sigma": 9.527526794526027
+                },
+                "west_band1": {
+                  "value": -18.328119662691147,
+                  "fixed_prediction_sigma": 4.011620264710435
+                },
+                "west_band2": {
+                  "value": -1.2931881072685787,
+                  "fixed_prediction_sigma": 1.5006693943736547
+                },
+                "west_band3": {
+                  "value": -1.663791013341975,
+                  "fixed_prediction_sigma": 0.5523026447312454
+                },
+                "west_band4": {
+                  "value": -0.7648912818666078,
+                  "fixed_prediction_sigma": 0.22813169067618025
+                },
+                "inner_band1": {
+                  "value": 62.32210676035041,
+                  "fixed_prediction_sigma": 10.990337324250783
+                },
+                "inner_band2": {
+                  "value": 20.027443107018602,
+                  "fixed_prediction_sigma": 4.61139320260623
+                },
+                "inner_band3": {
+                  "value": 11.136361413569485,
+                  "fixed_prediction_sigma": 1.8448162051198482
+                },
+                "inner_band4": {
+                  "value": 3.9802290973596604,
+                  "fixed_prediction_sigma": 0.751261865235737
+                },
+                "east_band1": {
+                  "value": -23.995093020351543,
+                  "fixed_prediction_sigma": 5.097609214008526
+                },
+                "east_band2": {
+                  "value": -1.1817915255371412,
+                  "fixed_prediction_sigma": 1.9618858782378132
+                },
+                "east_band3": {
+                  "value": -2.7597752819443073,
+                  "fixed_prediction_sigma": 0.7435729904759651
+                },
+                "east_band4": {
+                  "value": -0.5196430147611146,
+                  "fixed_prediction_sigma": 0.3067696565630604
+                }
+              },
+              "gas_and_spectral_minus_nominal": {
+                "total": {
+                  "value": 487.44776329249356,
+                  "fixed_prediction_sigma": 31.541511358242563
+                },
+                "band1": {
+                  "value": 68.14090889120104,
+                  "fixed_prediction_sigma": 19.867143344723722
+                },
+                "band2": {
+                  "value": 16.129639420996725,
+                  "fixed_prediction_sigma": 17.084787397818292
+                },
+                "band3": {
+                  "value": 241.7310782251966,
+                  "fixed_prediction_sigma": 13.855197013137982
+                },
+                "band4": {
+                  "value": 161.4461367550992,
+                  "fixed_prediction_sigma": 10.78457738536034
+                },
+                "west": {
+                  "value": -46.11150077721872,
+                  "fixed_prediction_sigma": 11.79995606670346
+                },
+                "inner": {
+                  "value": 602.8461526538297,
+                  "fixed_prediction_sigma": 25.82482149295961
+                },
+                "east": {
+                  "value": -69.2868885841174,
+                  "fixed_prediction_sigma": 13.737051009688484
+                },
+                "off_plane": {
+                  "value": 71.39970338242034,
+                  "fixed_prediction_sigma": 9.438671058954531
+                },
+                "no_center": {
+                  "value": 387.4664325681917,
+                  "fixed_prediction_sigma": 24.870044433029438
+                },
+                "west_band1": {
+                  "value": -24.668056528553105,
+                  "fixed_prediction_sigma": 8.387304368083521
+                },
+                "west_band2": {
+                  "value": -35.86716356223132,
+                  "fixed_prediction_sigma": 5.535911605773101
+                },
+                "west_band3": {
+                  "value": 1.3760797127070568,
+                  "fixed_prediction_sigma": 4.793746905048004
+                },
+                "west_band4": {
+                  "value": 13.047639600858636,
+                  "fixed_prediction_sigma": 3.90714242339184
+                },
+                "inner_band1": {
+                  "value": 116.76726903142651,
+                  "fixed_prediction_sigma": 14.567088196963523
+                },
+                "inner_band2": {
+                  "value": 96.49636358381655,
+                  "fixed_prediction_sigma": 14.774868182876304
+                },
+                "inner_band3": {
+                  "value": 247.97029358583,
+                  "fixed_prediction_sigma": 12.243080344761806
+                },
+                "inner_band4": {
+                  "value": 141.6122264527566,
+                  "fixed_prediction_sigma": 9.302236314749871
+                },
+                "east_band1": {
+                  "value": -23.95830361167237,
+                  "fixed_prediction_sigma": 10.59039430705076
+                },
+                "east_band2": {
+                  "value": -44.4995606005885,
+                  "fixed_prediction_sigma": 6.553389451295152
+                },
+                "east_band3": {
+                  "value": -7.615295073340498,
+                  "fixed_prediction_sigma": 4.369606224240065
+                },
+                "east_band4": {
+                  "value": 6.786270701483961,
+                  "fixed_prediction_sigma": 3.8091661828681316
+                }
+              },
+              "gas_and_spectral_minus_physical_mixture": {
+                "total": {
+                  "value": 440.4879158219578,
+                  "fixed_prediction_sigma": 22.580241744772852
+                },
+                "band1": {
+                  "value": 48.14201481389331,
+                  "fixed_prediction_sigma": 9.965667170927023
+                },
+                "band2": {
+                  "value": -1.42282405321615,
+                  "fixed_prediction_sigma": 12.06035259399205
+                },
+                "band3": {
+                  "value": 235.01828310691337,
+                  "fixed_prediction_sigma": 12.546986721564842
+                },
+                "band4": {
+                  "value": 158.75044195436723,
+                  "fixed_prediction_sigma": 10.376599375910892
+                },
+                "west": {
+                  "value": -24.061510712050403,
+                  "fixed_prediction_sigma": 8.981448956480845
+                },
+                "inner": {
+                  "value": 505.3800122755315,
+                  "fixed_prediction_sigma": 18.275709968575033
+                },
+                "east": {
+                  "value": -40.8305857415233,
+                  "fixed_prediction_sigma": 9.757013735720506
+                },
+                "off_plane": {
+                  "value": 37.033575455117926,
+                  "fixed_prediction_sigma": 6.571398299607005
+                },
+                "no_center": {
+                  "value": 341.81521778894694,
+                  "fixed_prediction_sigma": 18.189905336072137
+                },
+                "west_band1": {
+                  "value": -6.339936865861951,
+                  "fixed_prediction_sigma": 4.97357576526904
+                },
+                "west_band2": {
+                  "value": -34.573975454962735,
+                  "fixed_prediction_sigma": 4.179389070159938
+                },
+                "west_band3": {
+                  "value": 3.039870726049031,
+                  "fixed_prediction_sigma": 4.770045000401625
+                },
+                "west_band4": {
+                  "value": 13.812530882725241,
+                  "fixed_prediction_sigma": 3.9635018808334688
+                },
+                "inner_band1": {
+                  "value": 54.4451622710761,
+                  "fixed_prediction_sigma": 6.158424717096534
+                },
+                "inner_band2": {
+                  "value": 76.46892047679793,
+                  "fixed_prediction_sigma": 10.272260366591107
+                },
+                "inner_band3": {
+                  "value": 236.83393217226052,
+                  "fixed_prediction_sigma": 10.692730664636981
+                },
+                "inner_band4": {
+                  "value": 137.63199735539695,
+                  "fixed_prediction_sigma": 8.730495848107417
+                },
+                "east_band1": {
+                  "value": 0.03678940867917646,
+                  "fixed_prediction_sigma": 6.054078895478288
+                },
+                "east_band2": {
+                  "value": -43.31776907505136,
+                  "fixed_prediction_sigma": 4.73977622389497
+                },
+                "east_band3": {
+                  "value": -4.855519791396192,
+                  "fixed_prediction_sigma": 4.509884413019905
+                },
+                "east_band4": {
+                  "value": 7.305913716245074,
+                  "fixed_prediction_sigma": 3.96773357156993
+                }
+              }
+            }
+          },
+          "1024": {
+            "profiles": {
+              "nominal": {
+                "delta_deviance": -226.03695032260293,
+                "closure": -4.774847184307873e-12,
+                "twice_plugin_kl": [
+                  746.7667615953783,
+                  747.5324748009252
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 65558.51397626747,
+                    "kkt": 5.798653058040155e-08,
+                    "amplitudes": {
+                      "hadronic_hi": 2.534613470851931,
+                      "hadronic_h2": 0.46743382391433697,
+                      "inverse_compton": 1.3753442277433503,
+                      "bremsstrahlung": 0.0,
+                      "isotropic": 0.8667796428111522,
+                      "bipolar_basis": 1.8611727748263607,
+                      "catalog_point_remainder": 1.2222507228389359,
+                      "catalog_extended": 0.8952220284190515,
+                      "source_00_hard": 2.3601469541072833,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 1.824825256506924,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.1462466587978182,
+                      "source_05": 1.7281694420126137,
+                      "source_06": 3.8532552922889893,
+                      "source_07": 13.572427750270815
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.015310428521396727,
+                      "hadronic_h2": 0.004179886550428919,
+                      "inverse_compton": 0.03361793426721529,
+                      "bremsstrahlung": null,
+                      "isotropic": 0.048031527995075936,
+                      "bipolar_basis": 0.0653361639957848,
+                      "catalog_point_remainder": 0.013670822830888489,
+                      "catalog_extended": 0.01574532857020856,
+                      "source_00_hard": 0.519870618963279,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.3192148561103613,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5631216322885475,
+                      "source_05": 4.56879136012927,
+                      "source_06": 1.7517606181789755,
+                      "source_07": 2.1631481544234394
+                    },
+                    "rank_all": 20,
+                    "rank_active": 13,
+                    "transport_information_raw": 8199.819254722388,
+                    "transport_information_fraction_all": 0.1508032772027651,
+                    "transport_information_fraction_active": 0.2786467454787626
+                  },
+                  "radial": {
+                    "deviance": 65332.47702594486,
+                    "kkt": 6.261832876626956e-08,
+                    "amplitudes": {
+                      "hadronic_hi": 2.3037415289274112,
+                      "hadronic_h2": 0.26730780486205696,
+                      "inverse_compton": 1.0832876496322164,
+                      "bremsstrahlung": 1.78568913385031,
+                      "isotropic": 1.3071426647521969,
+                      "bipolar_basis": 1.8984972614613183,
+                      "catalog_point_remainder": 1.200727974789037,
+                      "catalog_extended": 0.8950060898921016,
+                      "source_00_hard": 2.4324436077960865,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 2.2797214047221916,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.0885090608921815,
+                      "source_05": 2.4367501277707677,
+                      "source_06": 4.9538728691960365,
+                      "source_07": 16.50044001513863
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.01637553034985003,
+                      "hadronic_h2": 0.0043533558440567955,
+                      "inverse_compton": 0.034243365577641696,
+                      "bremsstrahlung": 0.08094417081711991,
+                      "isotropic": 0.047973948378709864,
+                      "bipolar_basis": 0.06581794604749061,
+                      "catalog_point_remainder": 0.01369061120707248,
+                      "catalog_extended": 0.01583996878886654,
+                      "source_00_hard": 0.5181406497287707,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.32544778509249117,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5643221373066509,
+                      "source_05": 4.58411931008484,
+                      "source_06": 1.7784919559326053,
+                      "source_07": 2.199237219700274
+                    },
+                    "rank_all": 20,
+                    "rank_active": 14,
+                    "transport_information_raw": 4516.86639539144,
+                    "transport_information_fraction_all": 0.09395968462610266,
+                    "transport_information_fraction_active": 0.09410598257654927
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": -226.0369503226077,
+                    "fixed_prediction_sigma": 54.69605352396236
+                  },
+                  "band1": {
+                    "value": 288.0574162777747,
+                    "fixed_prediction_sigma": 40.18305777957871
+                  },
+                  "band2": {
+                    "value": -46.33427326789127,
+                    "fixed_prediction_sigma": 29.09282668344416
+                  },
+                  "band3": {
+                    "value": -296.3961557863007,
+                    "fixed_prediction_sigma": 19.55726635873486
+                  },
+                  "band4": {
+                    "value": -171.36393754619039,
+                    "fixed_prediction_sigma": 12.169671594573604
+                  },
+                  "west": {
+                    "value": 234.40556489291026,
+                    "fixed_prediction_sigma": 25.485942025457287
+                  },
+                  "inner": {
+                    "value": -862.0950639795569,
+                    "fixed_prediction_sigma": 38.79416648373067
+                  },
+                  "east": {
+                    "value": 401.65254876403895,
+                    "fixed_prediction_sigma": 28.933331591847057
+                  },
+                  "off_plane": {
+                    "value": -88.8787183983082,
+                    "fixed_prediction_sigma": 16.60357759090093
+                  },
+                  "no_center": {
+                    "value": 32.825284586941734,
+                    "fixed_prediction_sigma": 51.63580724701389
+                  },
+                  "west_band1": {
+                    "value": 175.77217111078178,
+                    "fixed_prediction_sigma": 19.636752658968888
+                  },
+                  "west_band2": {
+                    "value": 64.24407785443255,
+                    "fixed_prediction_sigma": 13.718618329641933
+                  },
+                  "west_band3": {
+                    "value": 0.7471336307470189,
+                    "fixed_prediction_sigma": 7.583961931120082
+                  },
+                  "west_band4": {
+                    "value": -6.35781770305107,
+                    "fixed_prediction_sigma": 4.267811908739914
+                  },
+                  "inner_band1": {
+                    "value": -157.965598971598,
+                    "fixed_prediction_sigma": 26.99799652675608
+                  },
+                  "inner_band2": {
+                    "value": -226.7075395965856,
+                    "fixed_prediction_sigma": 20.16613955293755
+                  },
+                  "inner_band3": {
+                    "value": -319.1380250920717,
+                    "fixed_prediction_sigma": 16.07171675666467
+                  },
+                  "inner_band4": {
+                    "value": -158.2839003193016,
+                    "fixed_prediction_sigma": 10.541454962844073
+                  },
+                  "east_band1": {
+                    "value": 270.2508441385909,
+                    "fixed_prediction_sigma": 22.364799598223712
+                  },
+                  "east_band2": {
+                    "value": 116.1291884742618,
+                    "fixed_prediction_sigma": 15.859347120546301
+                  },
+                  "east_band3": {
+                    "value": 21.994735675023946,
+                    "fixed_prediction_sigma": 8.16517662683225
+                  },
+                  "east_band4": {
+                    "value": -6.722219523837685,
+                    "fixed_prediction_sigma": 4.331791257403745
+                  }
+                }
+              },
+              "physical_mixture": {
+                "delta_deviance": -184.28623738894385,
+                "closure": 1.3528733688872308e-11,
+                "twice_plugin_kl": [
+                  606.3241945163434,
+                  608.3218554387362
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 65516.763263333654,
+                    "kkt": 1.2485510561277905e-12,
+                    "amplitudes": {
+                      "hadronic_hi": 2.5557916499427673,
+                      "hadronic_h2": 0.41397015756627664,
+                      "constant_co": 0.20865021284316082,
+                      "inverse_compton": 1.3734826434828609,
+                      "bremsstrahlung": 0.0,
+                      "isotropic": 0.8500047786487912,
+                      "bipolar_basis": 1.8642027014457565,
+                      "catalog_point_remainder": 1.2035386539661022,
+                      "catalog_extended": 0.8969230065935184,
+                      "source_00_hard": 2.3540448893056944,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 1.899031318897243,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.0045489030425152,
+                      "source_05": 1.369938886124676,
+                      "source_06": 4.097692162845051,
+                      "source_07": 14.240670721417816,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.015589880784140614,
+                      "hadronic_h2": 0.009061112700022104,
+                      "constant_co": 0.03162793875446721,
+                      "inverse_compton": 0.03359282615019605,
+                      "bremsstrahlung": null,
+                      "isotropic": 0.04809817239394305,
+                      "bipolar_basis": 0.06533304416563049,
+                      "catalog_point_remainder": 0.013906444541201827,
+                      "catalog_extended": 0.015754752608052855,
+                      "source_00_hard": 0.5196082222710334,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.3204193029665906,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5624961081065134,
+                      "source_05": 4.562740924287932,
+                      "source_06": 1.7531147853041973,
+                      "source_07": 2.1697459539879556,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 22,
+                    "rank_active": 14,
+                    "transport_information_raw": 8123.526186430542,
+                    "transport_information_fraction_all": 0.09994368124315797,
+                    "transport_information_fraction_active": 0.15109729324518453
+                  },
+                  "radial": {
+                    "deviance": 65332.47702594471,
+                    "kkt": 9.979603016619078e-08,
+                    "amplitudes": {
+                      "hadronic_hi": 2.3037416512962685,
+                      "hadronic_h2": 0.2673076686943459,
+                      "constant_co": 0.0,
+                      "inverse_compton": 1.0832870971879274,
+                      "bremsstrahlung": 1.785690380819357,
+                      "isotropic": 1.3071425467351963,
+                      "bipolar_basis": 1.8984984510340102,
+                      "catalog_point_remainder": 1.2007281098272486,
+                      "catalog_extended": 0.8950060847961404,
+                      "source_00_hard": 2.432443709425966,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 2.2797208092219226,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.0885102509362439,
+                      "source_05": 2.4367339996175543,
+                      "source_06": 4.953870346300178,
+                      "source_07": 16.500437026146596,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi": 0.01637553022696014,
+                      "hadronic_h2": 0.004353355665798729,
+                      "constant_co": null,
+                      "inverse_compton": 0.0342433655721442,
+                      "bremsstrahlung": 0.08094416929166255,
+                      "isotropic": 0.0479739479461733,
+                      "bipolar_basis": 0.06581794968098865,
+                      "catalog_point_remainder": 0.013690611307979902,
+                      "catalog_extended": 0.015839968534504655,
+                      "source_00_hard": 0.5181406463499492,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.32544777200408126,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5643221434393872,
+                      "source_05": 4.584118615262022,
+                      "source_06": 1.778491922183459,
+                      "source_07": 2.1992372083720326,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 22,
+                    "rank_active": 14,
+                    "transport_information_raw": 4516.8666808092,
+                    "transport_information_fraction_all": 0.08734741961422224,
+                    "transport_information_fraction_active": 0.09410597978924079
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": -184.28623738893032,
+                    "fixed_prediction_sigma": 49.30938276944499
+                  },
+                  "band1": {
+                    "value": 304.8845096528284,
+                    "fixed_prediction_sigma": 35.74408229586507
+                  },
+                  "band2": {
+                    "value": -30.23055949450199,
+                    "fixed_prediction_sigma": 25.988719012986273
+                  },
+                  "band3": {
+                    "value": -290.14595169814186,
+                    "fixed_prediction_sigma": 18.419769099984034
+                  },
+                  "band4": {
+                    "value": -168.79423584911487,
+                    "fixed_prediction_sigma": 11.792980975876326
+                  },
+                  "west": {
+                    "value": 214.1888384639623,
+                    "fixed_prediction_sigma": 22.901715373529438
+                  },
+                  "inner": {
+                    "value": -772.7959919312393,
+                    "fixed_prediction_sigma": 35.323894599430275
+                  },
+                  "east": {
+                    "value": 374.3209160783468,
+                    "fixed_prediction_sigma": 25.673899828070986
+                  },
+                  "off_plane": {
+                    "value": -56.90065891862616,
+                    "fixed_prediction_sigma": 14.341070550567794
+                  },
+                  "no_center": {
+                    "value": 74.59951356130574,
+                    "fixed_prediction_sigma": 46.245504123089674
+                  },
+                  "west_band1": {
+                    "value": 158.97564078193003,
+                    "fixed_prediction_sigma": 17.20604890818163
+                  },
+                  "west_band2": {
+                    "value": 63.09192722731572,
+                    "fixed_prediction_sigma": 12.588340828233465
+                  },
+                  "west_band3": {
+                    "value": -0.8147965677050806,
+                    "fixed_prediction_sigma": 7.24228486809581
+                  },
+                  "west_band4": {
+                    "value": -7.063932977578372,
+                    "fixed_prediction_sigma": 4.186099986980376
+                  },
+                  "inner_band1": {
+                    "value": -101.27626152286942,
+                    "fixed_prediction_sigma": 24.656667148140627
+                  },
+                  "inner_band2": {
+                    "value": -208.2695358489688,
+                    "fixed_prediction_sigma": 17.600201378832264
+                  },
+                  "inner_band3": {
+                    "value": -308.73189896280525,
+                    "fixed_prediction_sigma": 15.05374601784549
+                  },
+                  "inner_band4": {
+                    "value": -154.51829559659592,
+                    "fixed_prediction_sigma": 10.170739258884478
+                  },
+                  "east_band1": {
+                    "value": 247.18513039376785,
+                    "fixed_prediction_sigma": 19.329771475334105
+                  },
+                  "east_band2": {
+                    "value": 114.94704912715105,
+                    "fixed_prediction_sigma": 14.39375220547914
+                  },
+                  "east_band3": {
+                    "value": 19.40074383236844,
+                    "fixed_prediction_sigma": 7.760279274373965
+                  },
+                  "east_band4": {
+                    "value": -7.2120072749405715,
+                    "fixed_prediction_sigma": 4.255235613238103
+                  }
+                }
+              },
+              "gas_and_spectral": {
+                "delta_deviance": 258.60391154448007,
+                "closure": -4.547473508864641e-12,
+                "twice_plugin_kl": [
+                  413.66727662451285,
+                  411.14941212104486
+                ],
+                "models": {
+                  "conventional": {
+                    "deviance": 63913.5022528261,
+                    "kkt": 5.6939745549187265e-08,
+                    "amplitudes": {
+                      "hadronic_hi_band1": 2.3563868725123873,
+                      "hadronic_hi_band2": 2.724789215595847,
+                      "hadronic_hi_band3": 3.6315524492715796,
+                      "hadronic_hi_band4": 4.198277838174454,
+                      "hadronic_h2_band1": 0.19653952095484253,
+                      "hadronic_h2_band2": 0.23831258037146763,
+                      "hadronic_h2_band3": 0.3322331649798431,
+                      "hadronic_h2_band4": 0.5245664200479279,
+                      "constant_co_band1": 0.5072083008310996,
+                      "constant_co_band2": 0.6022627121200167,
+                      "constant_co_band3": 1.141871752905454,
+                      "constant_co_band4": 2.292233879894702,
+                      "inverse_compton": 1.5943866582279327,
+                      "bremsstrahlung": 2.2890106059004047,
+                      "isotropic": 0.38164283282642797,
+                      "bipolar_basis": 1.6455061223049878,
+                      "catalog_point_remainder": 1.2181561659519213,
+                      "catalog_extended": 0.8665998834705002,
+                      "source_00_hard": 2.2889107296463576,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 1.98088059142702,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.2268805109751044,
+                      "source_05": 3.8559763160088463,
+                      "source_06": 3.3428077901271958,
+                      "source_07": 13.663126371074535,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi_band1": 0.019954104528843324,
+                      "hadronic_hi_band2": 0.030301688225549694,
+                      "hadronic_hi_band3": 0.07655096381902753,
+                      "hadronic_hi_band4": 0.20613525904491736,
+                      "hadronic_h2_band1": 0.0162527740948833,
+                      "hadronic_h2_band2": 0.024895961262633562,
+                      "hadronic_h2_band3": 0.0728751272560694,
+                      "hadronic_h2_band4": 0.22039532451768806,
+                      "constant_co_band1": 0.04065676993407481,
+                      "constant_co_band2": 0.0858822577298323,
+                      "constant_co_band3": 0.2616709439637769,
+                      "constant_co_band4": 0.8162529123939367,
+                      "inverse_compton": 0.03443731928563795,
+                      "bremsstrahlung": 0.14336035506819075,
+                      "isotropic": 0.05227005836974251,
+                      "bipolar_basis": 0.065570236381003,
+                      "catalog_point_remainder": 0.013991176134470448,
+                      "catalog_extended": 0.015874075139563935,
+                      "source_00_hard": 0.519657979031534,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.32130791916437995,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5668383742591747,
+                      "source_05": 4.611667313272502,
+                      "source_06": 1.7634300416919693,
+                      "source_07": 2.185571942984067,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 31,
+                    "rank_active": 24,
+                    "transport_information_raw": 7914.600331537721,
+                    "transport_information_fraction_all": 0.07153793206549204,
+                    "transport_information_fraction_active": 0.07312987531374071
+                  },
+                  "radial": {
+                    "deviance": 64172.10616437058,
+                    "kkt": 9.942912206321811e-08,
+                    "amplitudes": {
+                      "hadronic_hi_band1": 2.097466492620999,
+                      "hadronic_hi_band2": 2.3733658595847866,
+                      "hadronic_hi_band3": 3.085887710408762,
+                      "hadronic_hi_band4": 3.489489485802061,
+                      "hadronic_h2_band1": 0.09620665520011662,
+                      "hadronic_h2_band2": 0.21813114590316346,
+                      "hadronic_h2_band3": 0.3087770101058629,
+                      "hadronic_h2_band4": 0.49740061456400686,
+                      "constant_co_band1": 0.25681812388879033,
+                      "constant_co_band2": 0.0,
+                      "constant_co_band3": 0.0,
+                      "constant_co_band4": 0.0,
+                      "inverse_compton": 1.3075117516640746,
+                      "bremsstrahlung": 3.940454262433328,
+                      "isotropic": 0.936314852392884,
+                      "bipolar_basis": 1.689918146445602,
+                      "catalog_point_remainder": 1.2233664177572543,
+                      "catalog_extended": 0.8743415098275173,
+                      "source_00_hard": 2.4020875108839093,
+                      "source_00_soft": 0.0,
+                      "source_01_hard": 0.0,
+                      "source_01_soft": 0.0,
+                      "source_02_hard": 2.260229656926504,
+                      "source_02_soft": 0.0,
+                      "source_03_hard": 0.0,
+                      "source_03_soft": 0.0,
+                      "source_04": 1.3607728151142542,
+                      "source_05": 4.597565513907896,
+                      "source_06": 3.8355408324767803,
+                      "source_07": 14.724303006900868,
+                      "alternate_ic": 0.0
+                    },
+                    "active_face_conditional_amplitude_sigma": {
+                      "hadronic_hi_band1": 0.017922743392106973,
+                      "hadronic_hi_band2": 0.025976032024624264,
+                      "hadronic_hi_band3": 0.06233853257782265,
+                      "hadronic_hi_band4": 0.1627578957095878,
+                      "hadronic_h2_band1": 0.013610321978306592,
+                      "hadronic_h2_band2": 0.008072524319217893,
+                      "hadronic_h2_band3": 0.020734157318040534,
+                      "hadronic_h2_band4": 0.05584517227498758,
+                      "constant_co_band1": 0.032386097875882765,
+                      "constant_co_band2": null,
+                      "constant_co_band3": null,
+                      "constant_co_band4": null,
+                      "inverse_compton": 0.03523479402806587,
+                      "bremsstrahlung": 0.12745455230350877,
+                      "isotropic": 0.05048548721790095,
+                      "bipolar_basis": 0.06613692594156434,
+                      "catalog_point_remainder": 0.013932692339869017,
+                      "catalog_extended": 0.01592254757699503,
+                      "source_00_hard": 0.5186523649132745,
+                      "source_00_soft": null,
+                      "source_01_hard": null,
+                      "source_01_soft": null,
+                      "source_02_hard": 0.32503068907546706,
+                      "source_02_soft": null,
+                      "source_03_hard": null,
+                      "source_03_soft": null,
+                      "source_04": 0.5690864184322214,
+                      "source_05": 4.6276157671084786,
+                      "source_06": 1.7839633364212242,
+                      "source_07": 2.2000234033780575,
+                      "alternate_ic": null
+                    },
+                    "rank_all": 31,
+                    "rank_active": 21,
+                    "transport_information_raw": 4480.920139290727,
+                    "transport_information_fraction_all": 0.07611933423373335,
+                    "transport_information_fraction_active": 0.08626102473909338
+                  }
+                },
+                "decomposition": {
+                  "total": {
+                    "value": 258.6039115444755,
+                    "fixed_prediction_sigma": 40.626401224181585
+                  },
+                  "band1": {
+                    "value": 362.5665852246375,
+                    "fixed_prediction_sigma": 29.572354447697112
+                  },
+                  "band2": {
+                    "value": -34.49736657737887,
+                    "fixed_prediction_sigma": 21.390040376539844
+                  },
+                  "band3": {
+                    "value": -58.37796504055636,
+                    "fixed_prediction_sigma": 15.38755815928914
+                  },
+                  "band4": {
+                    "value": -11.087342062226734,
+                    "fixed_prediction_sigma": 9.037120970333488
+                  },
+                  "west": {
+                    "value": 190.2505513488775,
+                    "fixed_prediction_sigma": 20.26352422172548
+                  },
+                  "inner": {
+                    "value": -265.5097157722876,
+                    "fixed_prediction_sigma": 27.43063632887348
+                  },
+                  "east": {
+                    "value": 333.8630759678857,
+                    "fixed_prediction_sigma": 22.07836617906347
+                  },
+                  "off_plane": {
+                    "value": -19.492661020005094,
+                    "fixed_prediction_sigma": 12.176704987542394
+                  },
+                  "no_center": {
+                    "value": 416.14412340336816,
+                    "fixed_prediction_sigma": 38.18222681037561
+                  },
+                  "west_band1": {
+                    "value": 153.91495578746162,
+                    "fixed_prediction_sigma": 14.327259997230216
+                  },
+                  "west_band2": {
+                    "value": 28.28572510932421,
+                    "fixed_prediction_sigma": 10.847737299854444
+                  },
+                  "west_band3": {
+                    "value": 1.523759202234106,
+                    "fixed_prediction_sigma": 8.041982077057291
+                  },
+                  "west_band4": {
+                    "value": 6.52611124985755,
+                    "fixed_prediction_sigma": 4.795117788110941
+                  },
+                  "inner_band1": {
+                    "value": -40.78439978738577,
+                    "fixed_prediction_sigma": 20.781131056633185
+                  },
+                  "inner_band2": {
+                    "value": -133.37271490035792,
+                    "fixed_prediction_sigma": 14.109181466526577
+                  },
+                  "inner_band3": {
+                    "value": -73.72208262642621,
+                    "fixed_prediction_sigma": 9.536014435001558
+                  },
+                  "inner_band4": {
+                    "value": -17.630518458117717,
+                    "fixed_prediction_sigma": 5.529903114342463
+                  },
+                  "east_band1": {
+                    "value": 249.43602922456165,
+                    "fixed_prediction_sigma": 15.407737035627047
+                  },
+                  "east_band2": {
+                    "value": 70.58962321365485,
+                    "fixed_prediction_sigma": 11.865556081700277
+                  },
+                  "east_band3": {
+                    "value": 13.820358383635742,
+                    "fixed_prediction_sigma": 9.009322897600963
+                  },
+                  "east_band4": {
+                    "value": 0.017065146033436118,
+                    "fixed_prediction_sigma": 5.300619999261296
+                  }
+                }
+              }
+            },
+            "paired_changes": {
+              "physical_mixture_minus_nominal": {
+                "total": {
+                  "value": 41.750712933677384,
+                  "fixed_prediction_sigma": 13.19380758303838
+                },
+                "band1": {
+                  "value": 16.82709337505376,
+                  "fixed_prediction_sigma": 12.050837444051572
+                },
+                "band2": {
+                  "value": 16.10371377338928,
+                  "fixed_prediction_sigma": 4.940934532780174
+                },
+                "band3": {
+                  "value": 6.250204088158829,
+                  "fixed_prediction_sigma": 1.9508885826349573
+                },
+                "band4": {
+                  "value": 2.5697016970755175,
+                  "fixed_prediction_sigma": 0.7969160032339165
+                },
+                "west": {
+                  "value": -20.21672642894799,
+                  "fixed_prediction_sigma": 4.065390681270697
+                },
+                "inner": {
+                  "value": 89.29907204831756,
+                  "fixed_prediction_sigma": 11.426203200907763
+                },
+                "east": {
+                  "value": -27.331632685692163,
+                  "fixed_prediction_sigma": 5.195289939786179
+                },
+                "off_plane": {
+                  "value": 31.978059479682013,
+                  "fixed_prediction_sigma": 3.824265383698577
+                },
+                "no_center": {
+                  "value": 41.77422897436408,
+                  "fixed_prediction_sigma": 8.963629912727102
+                },
+                "west_band1": {
+                  "value": -16.796530328851773,
+                  "fixed_prediction_sigma": 3.7711462806148246
+                },
+                "west_band2": {
+                  "value": -1.1521506271168176,
+                  "fixed_prediction_sigma": 1.410729417809769
+                },
+                "west_band3": {
+                  "value": -1.5619301984520961,
+                  "fixed_prediction_sigma": 0.5192896106366972
+                },
+                "west_band4": {
+                  "value": -0.7061152745273036,
+                  "fixed_prediction_sigma": 0.21456451612155694
+                },
+                "inner_band1": {
+                  "value": 56.68933744872858,
+                  "fixed_prediction_sigma": 10.391705286536924
+                },
+                "inner_band2": {
+                  "value": 18.438003747616833,
+                  "fixed_prediction_sigma": 4.360871854537605
+                },
+                "inner_band3": {
+                  "value": 10.406126129266433,
+                  "fixed_prediction_sigma": 1.7457112024259653
+                },
+                "inner_band4": {
+                  "value": 3.7656047227057083,
+                  "fixed_prediction_sigma": 0.7112453108608202
+                },
+                "east_band1": {
+                  "value": -23.06571374482304,
+                  "fixed_prediction_sigma": 4.797249219179771
+                },
+                "east_band2": {
+                  "value": -1.1821393471107324,
+                  "fixed_prediction_sigma": 1.845392433941222
+                },
+                "east_band3": {
+                  "value": -2.593991842655506,
+                  "fixed_prediction_sigma": 0.6991401575254493
+                },
+                "east_band4": {
+                  "value": -0.4897877511028876,
+                  "fixed_prediction_sigma": 0.2883873998813695
+                }
+              },
+              "gas_and_spectral_minus_nominal": {
+                "total": {
+                  "value": 484.64086186708334,
+                  "fixed_prediction_sigma": 31.006496009307295
+                },
+                "band1": {
+                  "value": 74.50916894686286,
+                  "fixed_prediction_sigma": 19.467169898927903
+                },
+                "band2": {
+                  "value": 11.836906690512402,
+                  "fixed_prediction_sigma": 16.758635807619118
+                },
+                "band3": {
+                  "value": 238.01819074574436,
+                  "fixed_prediction_sigma": 13.640746772540307
+                },
+                "band4": {
+                  "value": 160.27659548396366,
+                  "fixed_prediction_sigma": 10.747569225479863
+                },
+                "west": {
+                  "value": -44.15501354403279,
+                  "fixed_prediction_sigma": 11.590800795278936
+                },
+                "inner": {
+                  "value": 596.5853482072692,
+                  "fixed_prediction_sigma": 25.399425156490143
+                },
+                "east": {
+                  "value": -67.78947279615325,
+                  "fixed_prediction_sigma": 13.4879699517461
+                },
+                "off_plane": {
+                  "value": 69.3860573783031,
+                  "fixed_prediction_sigma": 9.293913506350744
+                },
+                "no_center": {
+                  "value": 383.31883881642636,
+                  "fixed_prediction_sigma": 24.41841904638689
+                },
+                "west_band1": {
+                  "value": -21.857215323320162,
+                  "fixed_prediction_sigma": 8.214500909945501
+                },
+                "west_band2": {
+                  "value": -35.958352745108336,
+                  "fixed_prediction_sigma": 5.435299738591774
+                },
+                "west_band3": {
+                  "value": 0.776625571487088,
+                  "fixed_prediction_sigma": 4.727577173514898
+                },
+                "west_band4": {
+                  "value": 12.883928952908619,
+                  "fixed_prediction_sigma": 3.869905515186178
+                },
+                "inner_band1": {
+                  "value": 117.18119918421223,
+                  "fixed_prediction_sigma": 14.288750412000987
+                },
+                "inner_band2": {
+                  "value": 93.33482469622767,
+                  "fixed_prediction_sigma": 14.473953833229048
+                },
+                "inner_band3": {
+                  "value": 245.41594246564546,
+                  "fixed_prediction_sigma": 12.04564819385138
+                },
+                "inner_band4": {
+                  "value": 140.6533818611839,
+                  "fixed_prediction_sigma": 9.293515479473056
+                },
+                "east_band1": {
+                  "value": -20.814814914029228,
+                  "fixed_prediction_sigma": 10.359743739001013
+                },
+                "east_band2": {
+                  "value": -45.539565260606935,
+                  "fixed_prediction_sigma": 6.466378531885706
+                },
+                "east_band3": {
+                  "value": -8.174377291388199,
+                  "fixed_prediction_sigma": 4.31536165008156
+                },
+                "east_band4": {
+                  "value": 6.739284669871118,
+                  "fixed_prediction_sigma": 3.763594770004879
+                }
+              },
+              "gas_and_spectral_minus_physical_mixture": {
+                "total": {
+                  "value": 442.89014893340584,
+                  "fixed_prediction_sigma": 22.488082568501465
+                },
+                "band1": {
+                  "value": 57.68207557180908,
+                  "fixed_prediction_sigma": 10.036936495761774
+                },
+                "band2": {
+                  "value": -4.266807082876873,
+                  "fixed_prediction_sigma": 12.002686922951018
+                },
+                "band3": {
+                  "value": 231.7679866575855,
+                  "fixed_prediction_sigma": 12.399556976839424
+                },
+                "band4": {
+                  "value": 157.70689378688812,
+                  "fixed_prediction_sigma": 10.351823839088377
+                },
+                "west": {
+                  "value": -23.938287115084805,
+                  "fixed_prediction_sigma": 8.92493531099842
+                },
+                "inner": {
+                  "value": 507.2862761589517,
+                  "fixed_prediction_sigma": 18.204456687108234
+                },
+                "east": {
+                  "value": -40.45784011046107,
+                  "fixed_prediction_sigma": 9.729190306979985
+                },
+                "off_plane": {
+                  "value": 37.40799789862106,
+                  "fixed_prediction_sigma": 6.5809858509127555
+                },
+                "no_center": {
+                  "value": 341.5446098420623,
+                  "fixed_prediction_sigma": 18.09998530743686
+                },
+                "west_band1": {
+                  "value": -5.060684994468385,
+                  "fixed_prediction_sigma": 4.989741848828607
+                },
+                "west_band2": {
+                  "value": -34.80620211799152,
+                  "fixed_prediction_sigma": 4.150941744700794
+                },
+                "west_band3": {
+                  "value": 2.338555769939182,
+                  "fixed_prediction_sigma": 4.705851736256825
+                },
+                "west_band4": {
+                  "value": 13.590044227435921,
+                  "fixed_prediction_sigma": 3.9219368500810767
+                },
+                "inner_band1": {
+                  "value": 60.491861735483646,
+                  "fixed_prediction_sigma": 6.231545053413433
+                },
+                "inner_band2": {
+                  "value": 74.89682094861084,
+                  "fixed_prediction_sigma": 10.211369153026775
+                },
+                "inner_band3": {
+                  "value": 235.009816336379,
+                  "fixed_prediction_sigma": 10.574322506767173
+                },
+                "inner_band4": {
+                  "value": 136.88777713847819,
+                  "fixed_prediction_sigma": 8.745383528672077
+                },
+                "east_band1": {
+                  "value": 2.2508988307938154,
+                  "fixed_prediction_sigma": 6.083618721557235
+                },
+                "east_band2": {
+                  "value": -44.3574259134962,
+                  "fixed_prediction_sigma": 4.749959581206242
+                },
+                "east_band3": {
+                  "value": -5.580385448732695,
+                  "fixed_prediction_sigma": 4.448334090548173
+                },
+                "east_band4": {
+                  "value": 7.229072420974007,
+                  "fixed_prediction_sigma": 3.9111296419226105
+                }
+              }
+            }
+          }
+        },
+        "refinement": {
+          "nominal": {
+            "nside512": -211.4217101204631,
+            "nside1024": -226.03695032260293,
+            "absolute_drift": 14.61524020213983,
+            "relative_drift": 0.06465863294156449,
+            "same_sign": true,
+            "passes": true
+          },
+          "physical_mixture": {
+            "nside512": -164.4618626499214,
+            "nside1024": -184.28623738894385,
+            "absolute_drift": 19.82437473902246,
+            "relative_drift": 0.10757382113772437,
+            "same_sign": true,
+            "passes": false
+          },
+          "gas_and_spectral": {
+            "nside512": 276.02605317203415,
+            "nside1024": 258.60391154448007,
+            "absolute_drift": 17.422141627554083,
+            "relative_drift": 0.06736998494532617,
+            "same_sign": true,
+            "passes": true
+          }
+        }
+      }
+    }
+  },
+  "uncertainty": "Conditional fixed-prediction Poisson plug-in sigma with midpoint mean. Paired changes use the difference of count derivatives on identical pixels. These summaries omit refitting, foreground model discrepancy and calibration.",
+  "information": "The direction holds each pair's nominal fitted gas amplitudes fixed while substituting the corresponding gas templates. Whitened projection uses all nuisance columns or the fitted active face. This is local curvature."
+}

@@ -1,0 +1,105 @@
+\section{Observations and detector likelihoods}\label{sec:detector}
+
+\subsection{From intensity to expected counts}
+
+Each detector data selection $a$ has its own forward operator. If $i$ denotes a reconstructed energy cell and sky pixel together, a schematic response integral is
+\begin{multline}
+ \mu^{(a)}_i = b^{(a)}_i+
+ \sum_j a_j\int\dd t\,\dd E\,\dd\Omega\, I_j(E,\hat n)
+ A^{(a)}(E,\hat n,t)\\
+ {}\times \int_{i}\dd E'\,\dd\Omega'\,
+ K^{(a)}(E',\hat n'\mid E,\hat n,t).
+\label{eq:response}
+\end{multline}
+$K$ depicts joint migration to measured coordinates. The analysis uses the instrument-specific response implementation, including exposure, the point spread function (PSF) and energy dispersion. Individual sky components are units of differential intensity or point-source flux with their corresponding spatial measures. The product of exposure, solid angle and energy interval converts an intensity to an expected number of photons. A reconstructed source exclusion applies to the final integral over $i$. It never truncates the underlying true-sky model, which continues to contribute via PSF migration. Dividing a residual by exposure alone does not undo angular or energy mixing.
+
+For the LAT, exposure is accumulated from good time intervals and pointing history. The true hadronic HEALPix maps use a hybrid angular grid. The finest molecular and atomic plane sampling is $N_{\rm side}=1024$ and 256 in the $|b|\leq8^\circ$ and $|b|\leq10^\circ$ layers respectively. The next level supplies the adjacent layers and the exterior uses $N_{\rm side}=64$ \citep{Healpix}. The adaptive geometry retains the high-resolution band where CO structure has the greatest leverage. The 0.25-degree cylindrical grid uses an $8\times8$ equal-solid-angle subpixel quadrature, with integration uniform in $\sin b$ within the pixel. The radiation calculation uses 360 integration steps along each nominal sightline and a $48\times48\times24$ emissivity cache. We fit in reconstructed one-degree cells with 16 logarithmic energy bins. The fine angular scale and the reconstructed bin size describe different operations. Table~\ref{tab:data} lists the observing and analysis domains.
+
+\begin{table*}
+\centering
+\caption{Observing and analysis domains. Angular cuts refer to reconstructed LAT or published TeV comparison windows. IceTracks true-energy strata define signal integrations, with different reconstructed coordinates used in the likelihood.}
+\label{tab:data}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{0.19\textwidth}p{0.24\textwidth}p{0.21\textwidth}p{0.29\textwidth}}
+\toprule
+Data or control & Period or sample & Energy & Use \\
+\midrule
+Fermi-LAT P8R3 SOURCE & Weeks 010--271, 946\,703 photons & 3.16--316\,GeV reconstructed & Main counts, $|l|<90^\circ, |b|<12^\circ$ \\
+SOURCE early and late & Weeks 010--113 and 114--271 & Same bins and footprint & Disjoint interpolation and repeatability checks \\
+SOURCE PSF0--3 & Four disjoint event types & Same bins and footprint & Separate responses and a joint fit \\
+Fermi-LAT P8R3 CLEAN & Same weeks, 923\,768 photons & Same bins and footprint & Overlapping selection sensitivity \\
+LHAASO-WCDA & Published spatial and spectral products & Approximately 1--30\,TeV & Published circles and regional fluxes \\
+LHAASO-KM2A & Published spatial and spectral products & 10\,TeV--1\,PeV release & Independent mask and flux weighting \\
+IceCube cascade release & IceCube 2023 map products & Collaboration analysis selections & Public contribution-map reproduction \\
+IceTracks & Public season/event/response tables & 1--1000\,TeV true forecast strata & Pooled conditional shape calculation \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The main LAT archive runs from 7 August 2008 through 15 August 2013. Fermitools 2.5.1 performs the count-space convolution with the P8R3 response and the assumed class-specific isotropic spectra \citep{Atwood,PassEight,Fermitools,FermiArchive}. The extended templates match 4FGL-DR4 \citep{FermiCatalog}. Eight bright catalog entries are folded independently and have independent nonnegative coefficients. Where two spectral shapes are supported they bracket the catalog slope with a positive mixture. The remaining point sources and extended sources are two additional groups. A smooth bipolar spatial basis accompanies the interstellar and isotropic shapes. SOURCE PSF0--3 are disjoint and sum to the combined counts. The joint PSF fit shares foreground and source coefficients while each quartile has an independent isotropic amplitude. The separately folded quartile predictions may differ slightly from the FRONT+BACK discretization. CLEAN overlaps SOURCE and probes selection sensitivity on mostly common photons.
+
+\subsection{Fit domains, nonnegative profiling and local contrasts}
+
+We collect the response-folded components in $X=(x_{ij})$. For the raw binned photons, $\mu_i=\sum_j x_{ij}a_j$ with $a_j\ge0$. Each Poisson deviance is measured relative to the saturated count fit,
+\begin{equation}
+ D(\vect a) = 2\sum_i\left[\mu_i-n_i+n_i\log(n_i/\mu_i)\right].
+ \label{eq:deviance}
+\end{equation}
+The $n_i\log n_i$ term is zero for empty bins. Minimization scales template columns by their total predicted counts and uses a positive-bound quasi-Newton solver with polishing on the active face when needed. For half the deviance the gradient in the original coefficient coordinates is $g=X^{\mathsf T}(1-n/\mu)$. A fitted column has $g_j=0$ in the interior and $g_j\ge0$ at its zero boundary. Complementarity $a_jg_j=0$ and the maximum scaled projected gradient are checked. The objective is convex in these fixed template amplitudes. Linear dependence can make the amplitudes non-unique even when the predicted mean is well determined.
+
+The common source mask is set from a reference model before comparing the pairs. Full and retained fits both re-estimate the coefficients using only the observations in their declared domains. A full fit evaluated in the retained domain measures out-of-domain fitted performance. A retained fit extrapolated to excluded cells exposes its extrapolation error. A fourth operation transfers physical amplitudes between disjoint epochs after folding into the target exposure and re-estimating the target named-source and isotropic coefficients. Differences between these operations help identify a foreground whose apparent improvement depends on its fitting domain.
+
+For field comparisons the residual of a given model is either $n-\mu$, the signed square root of the deviance contribution, or $(n-\mu)/\sqrt\mu$ when required by a graph statistic. One must combine observations and model means \emph{before} constructing the displayed broad-band signed residual. Figure~\ref{fig:atlas} uses those broad-band sums. The paired radial-minus-conventional comparison cancels the common saturated term, giving the exact voxel contribution
+\begin{equation}
+ \Delta D_i=2\left[\hat\mu_{i,r}-\hat\mu_{i,c}
+ -n_i\log(\hat\mu_{i,r}/\hat\mu_{i,c})\right].
+ \label{eq:local}
+\end{equation}
+The sum of this field over the fitted domain gives its preferred-order contrast. Negative values favor the radial member. Summing disjoint longitude sectors and/or energy bands gives an auditable decomposition of the same fit, with exact cancellation across cells of opposite sign. The paired shift between two nuisance fits uses the difference of their equation~(\ref{eq:local}) values at the same voxels. No independent-error assumption between fits is required. For fixed predictions the conditional counting variance of a sum over cells is $4\sum_i\bar\mu_i[\log(\hat\mu_{i,r}/\hat\mu_{i,c})]^2$, evaluated with midpoint plugin mean $\bar\mu_i$. For a paired shift, the derivative uses the difference of the two log ratios and the reference is the average of the two midpoints. These summaries omit refitting and physical model uncertainty. The nonnested contrasts have no default chi-square calibration \citep{Chernoff,SelfLiang}.
+
+\researchfig{fig01_atlas.pdf}{atlas}{True-energy emission and the reconstructed LAT sky. The all-sky Mollweide panel shows the calibrated conventional hadronic intensity at 10\,GeV. The two Galactic strips show the five-year full-region conventional fit at 3.16--10 and 31.6--100\,GeV. Observed and fitted counts share a scale within each band. Signed deviance residuals use a zero-centred scale. Turquoise or dark outlines indicate the fixed source-retained boundary. Valid zero-count pixels remain on the count scale. The full fitted domain includes the outlined source cells. Supplementary Fig.~S2 gives every band.}
+
+\PlaceTransportFigure{}
+
+Figure~\ref{fig:transport} shows the propagated sections at approximately 100\,GeV per proton and the corresponding contrast at a true photon energy of 10\,GeV after integrating over parents and gas.
+
+\newcommand{\PlaceResponseFigure}{\researchfig{fig04_response.pdf}{response}{From propagated nuclei to a detector-space contrast. The upper panels show the calibrated radial proton density in the disc and in the meridional plane toward the centre. The star marks the observer. Rays mark selected sightlines from that point. The lower panels compare $(r-c)/(r+c)$ for the true hadronic intensity integrated over 10--31.6\,GeV and for counts in the corresponding reconstructed-energy band after the independent PSF0 and PSF3 folds. Each hadronic pair uses the same adaptive level. The count panels include exposure, angular response, and energy migration.}}
+
+The profile sequence starts with one coefficient for each gas phase, adds an independent released-radial IC map and a constant-CO molecular map where folded, and finally frees \HI{} and \Htwo{} amplitudes in four reconstructed energy bands. Each allowed molecular basis has a coefficient per band in the final model. We also fit IC alone and IC with four gas bands as controls so the effect of molecular morphology can be isolated with common photons and resolution. A band coefficient acts on a count-space slice, so it is a diagnostic of detector prediction flexibility. It is not a sharp physical spectral break at a true energy. We repeat the comparison on the exact early photons and the five-year archive at both response-bank refinement levels.
+
+\section{Residual structure and physical identifiability}\label{sec:statistics}
+
+\subsection{Profile geometry and observationally equivalent means}
+
+At a specified mean $\mu$, the linear nuisance design for standardized count fluctuations is $G_{ij}=X_{ij}/\sqrt{\mu_i}$. The factor $a_j$ cancels when differentiating with respect to the original amplitude. $P_G$ denotes the orthogonal projector onto its supported column space. The Fisher matrix for a transport perturbation $d$ and the nuisance amplitudes gives the profiled local information
+\begin{equation}
+ \mathcal I_{\rm prof}
+ =\left\|(I-P_G)\,\operatorname{diag}(\mu)^{-1/2}d\right\|^2.
+ \label{eq:profileinformation}
+\end{equation}
+The direction developed here substitutes the pair's two gas templates while holding the corresponding nominal fitted gas coefficients fixed. The reference weighting is recalculated at each profile mean. Column-normalized singular-value decomposition computes the projection. We report the fraction of raw squared norm that survives, with both the full supported space and the fitted active face. The latter gives a conditional local covariance from the pseudo-inverse of the active Fisher matrix. An inactive positivity bound permits a one-sided increase, so neither linear projection describes the entire boundary geometry. Exact constrained fits and tangent-cone comparisons address the cases in which that distinction is material.
+
+For two fixed product-Poisson distributions the KL divergence is
+\begin{equation}
+ {\cal K}(\mu\|\nu)=\sum_i\{\mu_i\log(\mu_i/\nu_i)+\nu_i-\mu_i\}.
+ \label{eq:kl}
+\end{equation}
+It is zero when the predicted counts match almost everywhere. For nearby means $\nu=\mu+d$, its leading term is $\tfrac12\sum_i d_i^2/\mu_i$. Nuisance minimization removes the component of this quadratic form parallel to the nuisance directions at interior solutions. Instabilities arise if variations in gas columns, IC or the source population span a change induced by transport. Different true skies can then have the same or nearly the same observable prediction.
+
+The controlled foreground-twin experiment changes the generating label while reproducing the same detector probabilities. At 3.5 per cent injection the maximum probability difference in the pilot is numerically zero. A matched score rejects the baseline in 2294 of 3000 draws from this gas perturbation, demonstrating its sensitivity to a count difference which the pilot also labels as transport. When the input count distributions agree, every statistic computed from those counts has the same sampling distribution. The graph and matched score therefore have the same information limit, though they differ in power against the baseline. Small KL likewise limits testing power. For independent channels, fixed-mean divergences add. Shared nuisance fitting can reduce that gain. In the neutrino test the RA conditioning removes further information before the transport comparison. The physical holdouts and response-folded alternatives test cases where equality is approximate rather than imposed exactly.
+
+\subsection{Astronomical graphs and calibrated residual tests}
+
+Each vertex is a reconstructed sky pixel. Two vertices can be neighbors if their angular separation is at most $2.14^\circ$. The angular edge weight is $w^{\rm ang}_{ij}=\exp[-\theta_{ij}^2/2(1.15^\circ)^2]$. Its joint gas analogue multiplies by an atomic and a molecular affinity. Each affinity is $0.015+0.985\exp[-(t_i-t_j)^2/(2s^2)]$, using $t=\ln[N_{\rm HI}/(10^{20}\,\mathrm{cm}^{-2})]$ with $s=0.35$ and $t=\operatorname{asinh}[W_{\rm CO}/(2\,\mathrm{K\,km\,s^{-1}})]$ with $s=0.7$. We also test independent gas, dust, source-density and descriptive halo graphs. Longitude-shifted gas controls keep the sky coordinates and angular support fixed. Their edges are iteratively reweighted against the unshifted target's degree and distance-bin totals. The purely angular control keeps the angular relation alone. Those controls test different aspects of specificity and are compared with their own calibrated distributions. The standard Laplacian $L=\mathrm{diag}(W\mathbf1)-W$ is globally trace-normalized by the implementation. When cutting to the retained sky we drop removed vertices and their incident edges and reconstruct the diagonal without renormalizing the remaining graph.
+
+For an approximately Gaussian residual $r$ of mean $m$ and covariance $C$, $Q=r^{\mathsf T}Lr$ has moments
+\begin{align}
+ \operatorname E Q &= \operatorname{tr}(LC)+m^{\mathsf T}Lm,\\
+ \operatorname {Var} Q &=2\operatorname{tr}(LCLC)+4m^{\mathsf T}LC Lm.
+ \label{eq:moments}
+\end{align}
+These follow by writing $r=m+\epsilon$, using the Gaussian fourth-moment pairing and vanishing third moments. At an interior linearized fit with independent whitened fluctuations, the residual is approximately $(I-P_G)\epsilon$ and $C\simeq I-P_G$. Positivity boundaries and an exact Poisson refit motivate the empirical nulls. The coherent mean induces a term quadratic in its amplitude. A direction-specific linear statistic $h^{\mathsf T}r$ changes at first order with that amplitude. An efficient local score uses the nuisance-orthogonal component of a whitened predicted difference, followed by variance normalization. This gain disappears as the projected direction approaches zero. Spectral graph filters use powers of $I-L/(2\max_iL_{ii})$. The difference of the third and twelfth powers exposes an intermediate-scale residual without a dense eigensolve. A separate ridge filter scales the Laplacian by its mean degree \citep{Shuman,Hammond}.
+
+Independent-epoch graph cross-power $r_{\rm early}^{\mathsf T}Lr_{\rm late}$ has expectation $m_{\rm early}^{\mathsf T}Lm_{\rm late}$ when the residual noise is independent across epochs. In contrast the single-epoch quadratic contains the additional noise trace. The photon sets are disjoint, and each epoch is modeled on its own response with independently fitted nuisance coefficients and four independent gas-band amplitudes per phase. Standardization uses its observed fitted mean, or the fixed generating-mean reference under a simulated null. A symmetric local map, $[r_i(Lr')_i+r'_i(Lr)_i]/2$, sums exactly to the reported bilinear statistic. The gas and angular graphs both use the same retained region. The scan includes energy and operator choices, with separately drawn calibration and evaluation sets. Each Poisson world is refitted against the actual nuisance design. An empirical one-sided rank is $(1+\#\{T_{\rm sim}\ge T_{\rm obs}\})/(1+N)$, conditional on its generating sky and predeclared statistic.
+
+Classification uses the physical model as the independent unit of generalization. In known-model simulations, repeated photons test noise sensitivity for present templates. In separate grouped holdouts, all regenerated and recalibrated relatives are withheld together whenever that provenance group is tested. Centroids and acceptance radii are formed from training groups, and inner training-group holdouts calibrate an acceptance threshold. The projected feature matrices include component normalizations and energy tilts as nuisances. We report recovery of withheld classes alongside the acceptance of an independently folded alternate foreground, with intervals over Poisson replicates of the same physical cases. These intervals cannot describe variation over a universe of new physical model groups.
