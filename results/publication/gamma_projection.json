@@ -1,0 +1,36 @@
+{
+  "native_energy_TeV": 0.9999999082498168,
+  "nside": 128,
+  "absolute_log_limits": {
+    "pion": [
+      1e-13,
+      1e-07
+    ],
+    "ic": [
+      1e-14,
+      1e-11
+    ]
+  },
+  "shared_log_scale": false,
+  "clipped_positive_cells": 0,
+  "raster_width": 7680,
+  "raster_height": 3840,
+  "projection_tolerance_fraction": 0.001,
+  "projection": "Inverse equal-area Mollweide midpoint quadrature. Native bitmaps are constant per HEALPix cell.",
+  "component_maps": {
+    "pion": {
+      "native_solid_angle_integral": 6.095379654278273e-10,
+      "projected_solid_angle_integral": 6.09831630406536e-10,
+      "fractional_projection_error": 0.0004817829165120191,
+      "sky_intensity_maximum": 1.539943543209903e-08,
+      "fraction_in_latitude_band_5_deg_native_centre_selection": 0.6280611162571599
+    },
+    "ic": {
+      "native_solid_angle_integral": 4.511089652304128e-12,
+      "projected_solid_angle_integral": 4.5111111628990884e-12,
+      "fractional_projection_error": 4.768381171249558e-06,
+      "sky_intensity_maximum": 6.766173401543086e-12,
+      "fraction_in_latitude_band_5_deg_native_centre_selection": 0.38663094572730344
+    }
+  }
+}

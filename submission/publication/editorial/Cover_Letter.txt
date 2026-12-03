@@ -1,0 +1,11 @@
+Dear Editors,
+
+Please consider “Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference” as an MNRAS Paper.
+
+The online supplement documents the observational selections, detector response, foreground refits, and numerical convergence. A separate reviewer package supplies the archived detector-space templates and reproducible refits. The underlying instrument releases and software are cited in the manuscript. I am the sole author and declare no competing interests. This research received no specific external funding.
+
+Sincerely,
+Rihaan Shah
+Unaffiliated
+rihaan2901@gmail.com
+ORCID 0009-0001-4672-5483

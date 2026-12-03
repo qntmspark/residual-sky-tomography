@@ -1,0 +1,161 @@
+{
+  "fig01_atlas": {
+    "baseline_asset": "fig01_atlas",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle4/results/production/calibrated_base_full.fits; cycle4/bank/calibrated_base_1024",
+    "sha256": {
+      "pdf": "da8951f9acb32afdc6892fa97b1ae49669dcee25207224ae141bfdda523351d2",
+      "png": "db79e27caefd6ad8899967ff2df34bdb0b19fe749a42690afd61297d59e454c7"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "fig02_transport": {
+    "baseline_asset": "fig02_transport",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle3/propagation_refined/{conventional,radial}/output/model.fits.gz",
+    "sha256": {
+      "pdf": "9442d654ee844afe7fed91cb471eb73afc7e9c2bb586ae6480f3f649e02836ae",
+      "png": "c9c3e7b1c6277935a07ac4448ccdc140bb21aedb9b9141666476a0576148c57a"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "fig03_regions": {
+    "entry_point": "scripts/plot_publication_figures.py",
+    "generator": "scripts/plot_regional_lat.py",
+    "inputs": [
+      "results/final/profiles/early/response_bank.npz",
+      "results/final/profiles/early/profile.json",
+      "results/final/profiles/early/local_deviance.npz",
+      "results/release/late/response_bank.npz",
+      "results/release/late/profile.json",
+      "results/release/late/local_deviance.npz",
+      "results/cycle2/graphs/graph_covariates.npz",
+      "results/publication/regional_lat.json"
+    ],
+    "sha256": {
+      "pdf": "0e7407b015409591c2f7c25586788d990798c8792424c9a8133c17a76a0babca",
+      "png": "f7dc437171b1a685339df2303ea27b8cb441e54fd9e66f0d22acbe91e5ce30ff"
+    }
+  },
+  "fig04_response": {
+    "entry_point": "scripts/plot_publication_figures.py",
+    "generator": "scripts/plot_publication_figures.py",
+    "inputs": [
+      "results/revision/fig04_components.npz",
+      "results/revision/fig04_apertures.json"
+    ],
+    "sha256": {
+      "pdf": "150c8f7671fbf8d1172a3361804be42f9b8e2faac442e4a587a3d41124ba0c56",
+      "png": "2ce679bd1febc5308f9d55061b7e8a72cc928b7d15991574f6ed382582864687"
+    }
+  },
+  "fig05_graphs": {
+    "baseline_asset": "fig05_graphs",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_release_diagnostics.py",
+    "inputs": "results/cycle2/graphs; independently refitted Cycle 4 early and late count cubes",
+    "sha256": {
+      "pdf": "465da19ac432598c8b12589a99da2601dfcbc35a2cffbb0d379f739b7e38aeca",
+      "png": "ba02acd90817b32a78f902d2325e8811b2703efe7a3061c67fffd89f110625ac"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "fig06_emission": {
+    "entry_point": "scripts/plot_publication_figures.py",
+    "generator": "scripts/plot_galactic_gamma.py",
+    "inputs": [
+      "results/publication/gamma_native.json",
+      "results/publication/gamma_components.npz",
+      "results/publication/gamma_projection.json",
+      "results/cycle4/emission/calibrated_base_1024/hadronic_h2_emission.json"
+    ],
+    "sha256": {
+      "pdf": "f76aeb29bd0b05d96d071c982ed7ef5e562b2efe1883761c2012cf67ff290895",
+      "png": "97cbd1a9fd72164086cd1f22ea5b98195915669d7f1e4e41f0752978d7265459"
+    }
+  },
+  "fig07_tracks": {
+    "baseline_asset": "fig07_tracks",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_mnras_tracks.py",
+    "inputs": [
+      "results/revision/fig07_earth.npz",
+      "results/revision/IC86_effectiveArea.csv",
+      "results/cycle4/tracks/response_82034/flavored_response.npz",
+      "results/revision/fig07_verification.json"
+    ],
+    "sha256": {
+      "pdf": "a7a737603beeef2549fa4d2762b9239aaa21bf2faf4d07892b9e950fefdc7c11",
+      "png": "5755dabb2be053e7207ec2632c94ac59cbb7c9adea04723861614dc56b01fe80"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "fig08_worlds": {
+    "baseline_asset": "fig08_worlds",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_validation_figures.py",
+    "inputs": "Cycle 4 foreground-world NPZ and numerical reference. The observed label and the generator identities are shown in a shared legend.",
+    "sha256": {
+      "pdf": "2b65d5926d95db01f741f08b4d3055dc5606cfb195e1ff380626ea52e2e1b576",
+      "png": "cc461ffc55b250fcdcb316251a0c2d0eb45073681e571686c76c39dff815a876"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "fig10_nuclei": {
+    "baseline_asset": "fig10_nuclei",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_final_supplement.py",
+    "inputs": "results/cycle4/nuclei and native local-spectrum archives",
+    "sha256": {
+      "pdf": "3d800ae0a2fc1cb12ad4559205bc960841744e19c4b302682c32fad8868c3e07",
+      "png": "776c52053b414c47acdf537988dc1b2f6631cf970f0ed4602b9bb73be0c3ba6f"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "fig11_refinement": {
+    "baseline_asset": "fig11_refinement",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_final_supplement.py",
+    "inputs": "results/final/profiles and Cycle 4 hadronic response banks",
+    "sha256": {
+      "pdf": "7f8b2364bb9038b5ebb9554fbd66b1f7de9a2fc5c83654ba0593a2a9abe931df",
+      "png": "a3c425adca031b273b09649eef35980a827ea79dd7e60e493320603b97f6d93c"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "s01_holdout": {
+    "baseline_asset": "s01_holdout",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_final_diagnostics.py",
+    "inputs": "results/cycle4/graph_holdout/holdout_geometry.json",
+    "sha256": {
+      "pdf": "26408b38c2668758bf1e34e9c1d0195dcf29723c424e418185e7622662c3bc65",
+      "png": "151d6554e7d4a921efbe20e8d6d804178e50ecd9c05cc06813d9b7f4e29afac4"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "s02_lat_atlas": {
+    "baseline_asset": "s02_lat_atlas",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_release_figures.py",
+    "inputs": "cycle4/results/production/calibrated_base_full.fits",
+    "sha256": {
+      "pdf": "1293a2b3999364a61a7761005f53138ad1028e4243715d5097e6e668f056cf7b",
+      "png": "6b2624e1f0da2bea7c0fe50783567df7c0ab43feeda1725b225ae5302db60f34"
+    },
+    "unchanged_from": "v0.4.0"
+  },
+  "s03_spectra": {
+    "baseline_asset": "fig06_photons",
+    "entry_point": "scripts/plot_mnras_figures.py",
+    "generator": "scripts/plot_validation_figures.py",
+    "inputs": "Separate published survey masks, matched 0.8 LAT geometries and conditional amplitude profiles, published TeV flux and errors, and the 180 joint WCDA population intensity draws.",
+    "sha256": {
+      "pdf": "ff08c0ebbb336c5cb032c57aa69c8e0cc944eeb75576e2a99e03ba84427c839c",
+      "png": "94398c3cc9394d5599fd45f14d982ef6526d06c301945909b8ef7648d8b8b02d"
+    },
+    "unchanged_from": "v0.4.0"
+  }
+}

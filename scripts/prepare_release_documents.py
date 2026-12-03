@@ -40,6 +40,8 @@ def prepare(stage, destination):
         ("fig10_nuclei.pdf", "Nuclear checks", "Local nuclear validation and the high-energy extrapolation boundary."),
         ("fig11_refinement.pdf", "Angular refinement", "Numerical behavior under changes of the adaptive angular level."),
     )
+    if (stage / "figures/s03_spectra.pdf").is_file():
+        extra += (("s03_spectra.pdf", "S3", "Survey-specific GeV and TeV apertures and validated spectral comparisons."),)
     doc = [
         r"\documentclass[11pt]{article}", r"\usepackage[margin=17mm]{geometry}",
         r"\usepackage{graphicx,amsmath,hyperref}", r"\graphicspath{{figures/}}",
@@ -48,6 +50,11 @@ def prepare(stage, destination):
     ]
     rows = [(name, str(i), caption, purpose) for i, ((name, caption), purpose)
             in enumerate(zip(sorted(captions.items()), PURPOSE), 1)]
+    purposes = {
+        "fig03_regions.pdf": "Localizes the foreground-dependent likelihood reversal in three Galactic fields.",
+        "fig06_emission.pdf": "Compares two intrinsic emission mechanisms at the same native energy.",
+    }
+    rows = [(name, label, caption, purposes.get(name, purpose)) for name, label, caption, purpose in rows]
     rows += [(name, label, purpose, "") for name, label, purpose in extra]
     for name, label, caption, purpose in rows:
         doc.extend((rf"\section*{{Figure {label}}}",

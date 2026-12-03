@@ -1,0 +1,109 @@
+\section{Results}\label{sec:results}
+
+\subsection{Reconstructed sky and physical calibration}
+
+The conventional calibrated atlas shows that residual structure extends over multiple longitudes (Fig.~\ref{fig:atlas}). Independently fitting the source-retained region improves its likelihood, while using its coefficients in the excluded cells worsens their prediction. At the earlier coarse resolution, replacing grouped bright sources with individual spectral brackets changes the five-year calibrated full contrast by less than one deviance unit. The transported grids change it by thousands.
+
+The local nuclear checks constrain a different part of the problem than the gamma-ray fit. AMS-02 constrains primary normalizations and spectral slopes locally, while B/C constrains the grammage. Neither fixes the energy-dependent occupation of every gas ring. In the follow-up test, six fresh DRAGON2 propagations vary the high-energy proton and helium injection and train on selected DAMPE data \citep{DampeP,DampeHe}. CALET, CREAM and the LHAASO proton and helium points provide external checks \citep{CaletP,CaletHe,Cream,CaoKnee,CaoHe}. The high-energy models remain discrepant at the proton knee, with median absolute fractional errors of 72.7--75.1 per cent. The all-nuclei forecast fails to reproduce the released knee shape and the change in average logarithmic mass over its examined range \citep{CaoAll2024}. The local lepton discrepancy and the high-energy nuclear differences arise in different parts of the pipeline. Both affect an interpretation of absolute multimessenger normalization.
+
+\subsection{Foreground attribution on identical photons}\label{sec:profiles}
+
+
+The cleanest test of foreground sensitivity uses the 354\,978 source-retained photons in the first 104 weeks. Both hypotheses are refitted independently on the same mask. Moving from the tied physical mixture to four independent reconstructed-energy amplitudes for each gas shape changes $\Delta D=D_r-D_c$ from $-178.84$ to $+185.28$ (Table~\ref{tab:primary}). Both endpoints pass the frozen angular criterion. Their absolute drifts are 11.36 and 13.62 deviance units. The conventional deviance decreases by 1315.93 and the radial deviance by 951.80. Their difference accounts for the full $+364.13$ shift. The early full-domain counterpart changes from $-13.67$ to $+387.88$, with improvements of 1583.06 and 1181.51. Its tied endpoint misses the relative criterion and its expanded endpoint passes.
+
+\begin{table}
+\centering
+\caption{Source-retained calibrated LAT comparisons at the common 1024 tier. Positive radial-minus-conventional deviance favors the conventional fit. The final columns give the original 512--1024 gate.}
+\label{tab:primary}
+\begin{tabular}{lrrcc}
+\toprule
+Epoch & Tied & Four bands & Tied & Four bands \\
+\midrule
+Early & $-178.84$ & $+185.28$ & Pass & Pass \\
+Late & $-184.29$ & $+258.60$ & Fail & Pass \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The nominal five-year comparison gives opposite transport orders for the released and independently regenerated particle grids. The released full-region contrast is $-3054.61$ and the regenerated contrast is $+4972.99$. Their retained signs agree with their respective full-region signs. These pairs used the same LAT response, lepton foregrounds and source treatment. They differ in particle grids, so the ordering is conditional on their physical build and calibration. The recalibrated pair is close to equal in the five-year nominal full-region likelihood at $+8.95$, while the independently refitted retained comparison is $-410.79$. Holding the photon data and named nuisance classes fixed therefore permits opposite transport orders across these foreground builds.
+
+
+A separate early sequence without the constant-CO component changes the nominal contrast from $-192.38$ to $+125.92$ on retained cells when gas bands and alternate IC are enabled. Adding independent IC alone leaves the nominal optimum unchanged at the quoted precision. The five-year sample includes the early data. In that larger sample the expanded physical fits have positive signs in both domains, while their absolute drifts exceed 25. The previous coarse two-year reversal used the early photons and supplies a historical check on sampling.
+
+The disjoint late sample contains 505\,654 source-retained photons. Its independent tied and four-band fits give $-184.29$ and $+258.60$ at the common 1024 tier. The tied endpoint misses the original 10 per cent relative threshold at 10.76 per cent and preserves its sign. The alternative IC and the two gas models were folded separately on the same late SOURCE detector response. At that tier, both full-region fits give positive contrasts. \ValidationLateResults{}
+
+
+
+We refitted all eight coalitions of gas spectral freedoms in each epoch. For a gas component, the Shapley contribution is its incremental decrease in deviance averaged over all six orders of introducing the three freedoms. The differential contributions (conventional minus radial) are $(104.54,86.70,172.88)$ early and $(152.69,93.60,196.60)$ late, in the order \HI, original molecular gas and constant CO. They sum to the paired shifts $+364.13$ and $+442.89$. \RevisionAttribution{}
+
+At the common 1024 tier, the early conventional fit uses constant CO in all four bands. Its fourth-band column supplies about 294 predicted counts, alongside 69 from the original molecular column. The early radial fit places constant CO on the zero boundary in the upper three bands and places about 252 counts in its fourth-band original molecular column. In the early conventional fit the active molecular amplitude correlations run from $-0.88$ to $-0.91$. The early radial correlation where both are active is $-0.92$. These trade-offs, and corresponding late-epoch checks in the supplement, limit an interpretation of the fitted amplitudes as separate physical spectra.
+
+\researchfig{fig03_regions.pdf}{profiles}{Regional LAT residual atlas for the first 104 weeks, using the source-retained fits in 3.16--316\,GeV. The columns cover the same $22^\circ$ longitude by $16^\circ$ latitude span around $l=+30^\circ$, $0^\circ$, and $-30^\circ$. The top and middle rows show signed Poisson-deviance residuals of the conventional model with tied and four-band foregrounds, respectively. The bottom row shows the four-band minus tied change in the local radial-minus-conventional deviance contribution, summed over reconstructed energy. Gray marks excluded cells. The thin contour in the last row marks $W_{\rm CO}=20$ K\,km\,s$^{-1}$. Native CAR cells are drawn in Galactic tangent projections, with longitude increasing leftward.}
+
+\PlaceResponseFigure{}
+
+Figure~\ref{fig:profiles} localizes the shift inside the fitted domain. The three fields are fixed geometrically at the Galactic centre and the two sightlines tangent to a circle of radius $R_\odot\sin 30^\circ$. Within each field we sum the recorded photon counts and the fitted mean over reconstructed energy, then form the conventional signed residual $\operatorname{sgn}(n-\mu)\sqrt{2[\mu-n+n\ln(n/\mu)]}$, with the logarithmic term zero at $n=0$. The paired preference map instead sums the changes in the fine-channel deviance differences of the two independently fitted models. The largest changes cluster near the plane, including adjacent contributions of opposite sign in the central field. The three regional sums account for \RegionalShiftShare{} per cent of the early net reversal, with the remaining contribution from the rest of the retained sky. Supplementary Table~S6 gives the complete energy partition. All $10^\circ$ longitude sums for both epochs are archived.
+
+\begin{table}
+\centering
+\caption{Local profile information retained for the calibrated pair. Percentages refer to the squared whitened template-substitution direction in the full nuisance space, before and after four-band gas freedom. Counting standard deviations use identical photons at fixed fitted means.}
+\label{tab:information}
+\begin{tabular}{llrrr}
+\toprule
+Sample & Domain & Nom. [\%] & Flex. [\%] & $\sigma_{\rm shift}$ \\
+\midrule
+\FinalInformationRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+The geometry in Table~\ref{tab:information} measures a local statement about nuisance information. The mean and Fisher weights differ across fitted profiles. A diminished projected template norm does not require a diminished observed deviance contrast. The variance at fixed fitted means asks how strongly the same contrast responds to counting fluctuations. Changes in active gas and IC mixtures and the resulting projection of the observed residual allow a contrast to grow even as the identifiable tangent shrinks. The active-face diagnostics and conditional amplitude errors are in the numerical archive. These summaries condition on the templates and do not sample new physical foregrounds.
+
+\subsection{Angular refinement and observing selections}\label{sec:robustness}
+
+We evaluated two frozen convergence rules. The prediction rule limits relative $L^1$ voxel changes and reconstructed energy-band totals to 2 per cent. The transport rule requires unchanged sign and absolute and relative drift no greater than 25 deviance units and 10 per cent of the final absolute value. All 96 component comparisons pass the former, with a maximum relative $L^1$ change of 1.326 per cent. For the contrast, 43 of 54 full- and retained-domain comparisons and 85 of 99 after adding regional controls pass. All three principal retained SOURCE comparisons pass. The regenerated full SOURCE case exceeds the absolute cutoff. The calibrated full SOURCE case moves from $+27.30$ to $+8.95$, exceeding the relative cutoff despite an absolute change of $18.35$. Its smaller absolute likelihood difference is especially sensitive to the difference between angular samplings. In the historical coarse bank the same full comparison had the opposite sign.
+
+The twelve additional constant-CO count-shape comparisons also meet the component criteria. Their largest relative $L^1$ change is 1.354 per cent and the largest reconstructed-band total change is 0.0454 per cent. At five years the most flexible calibrated mixture retains positive signs in both domains but misses the absolute contrast criterion. The drifts are 31.19 and 31.08 deviance units for full and retained regions. The supplementary table also gives the separate criterion for the tied mixture. These results support the qualitative reversal in the early experiment while requiring numerical caution for the exact five-year profiled contrasts.
+
+\begin{table}
+\centering
+\caption{Calibrated nominal comparison across LAT selections at the finest Cycle 4 bank, in deviance units. CLEAN overlaps SOURCE. The PSF joint likelihood shares physical and source coefficients.}
+\label{tab:detectors}
+\begin{tabular}{lrr}
+\toprule
+Selection & Full & Retained \\
+\midrule
+\FinalDetectorRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+The PSF event tests compare separately reconstructed responses. In the central $|l|<30^\circ$ latitude profile the maximum absolute departure from the matched true result is 0.0073 in PSF0 and 0.0013 in PSF3. PSF0 and PSF3 change which structures are smoothed before photons are binned (Fig.~\ref{fig:response}). The sum of the independently folded quartile templates approximates the combined response, with residual differences of 0.060 per cent for IC, 1.202 per cent for bremsstrahlung, and 2.120 per cent for the catalog extended group in relative $L^1$. The joint fit is more restrictive than the sum of four independent optima. The early and late samples also differ in their full-region calibrated order (Table~\ref{tab:detectors}). A fit transfer fixes the physical coefficients while refitting the target nuisance subset and incurs a likelihood penalty. The convergence and observational controls address different uncertainties, each of which can affect inference on a fitted diffusion model.
+
+\subsection{Repeatable residuals and model-level generalization}
+
+The finest-bank refits recover coherent structure in disjoint epochs. In 3.16--10\,GeV the joint gas graph cross-powers are 0.344 and 0.347 in the conventional and radial calibrated fits, and the angular graph gives 0.448 and 0.449. The maximum over the enumerated graph and energy scan has empirical upper-tail rank $1/129$ for both calibrated generating models, using the observed value plus 128 independently evaluated reference draws. The local map in Fig.~\ref{fig:graphs} recovers the same integrated cross-power, with contributions over multiple sky regions. An angular graph can give greater observed coherence than a gas graph. The finite ranks assess repeatability against these two fitted reference families. Its cause can only be investigated through additional physical and response controls.
+
+\researchfig{fig05_graphs.pdf}{graphs}{Graph edges and independent epoch residuals. (a,b) Upper 32 per cent of within-patch angular and joint-gas weights, over the atomic and CO tracers, respectively. The edges come from the computational graphs. (c,d) Independently refitted standardized 3.16--10\,GeV residuals for the conventional calibrated model. (e) Symmetric local decomposition that sums to the gas-graph cross-power. (f) Intermediate-scale residual from the third minus twelfth filter iterates on the mean field.}
+
+Known-class graph features improve balanced accuracy by 8.63 percentage points when combined with conventional features, with a paired 95 per cent interval of 7.14--10.06 points in that simulation experiment. This improvement conditions on known template mechanisms and modeled photon variation. The physically grouped experiment has ten forward-folded configurations divided into four provenance groups. The conventional bank and graph both reach 0.50 balanced accuracy on the released and regenerated holdouts. Normalizing matched features to unit length recovers close to 99 per cent on the released holdout while the regenerated holdout stays at 0.50. Source and injection differences inside a transport class can move a held-out point across the training centroid geometry (Supplementary Fig.~S1). The first two principal components summarize projected templates. The inference about generalization comes from independent held-out counts.
+
+The stricter distance threshold rejects all 160 draws from the alternate foreground in the graph challenges, with held-out known coverage between about 47 and 97 per cent across groups. This result concerns one injected alternative, whose distance from the training templates varies by group. The binomial uncertainty is finite, including for the observed zero false acceptances. Foreground absence or physical validity cannot be inferred from the threshold alone.
+
+\begin{table}
+\centering
+\caption{Physically grouped holdouts. The first two numerical columns are balanced accuracy. Coverage uses the strict graph threshold.}
+\label{tab:holdout}
+\begin{tabular}{lrrr}
+\toprule
+Held-out origin & Graph & Unit matched & Coverage\\
+\midrule
+Released & 0.500 & 0.991 & 0.472\\
+Regenerated & 0.500 & 0.500 & 0.781\\
+Transport variants & 0.981 & 1.000 & 0.972\\
+Source variants & 0.997 & 1.000 & 0.922\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\input{multimessenger}

@@ -1,0 +1,86 @@
+{
+  "calibrated_density_sha256": "112d907225bf3469ca9df43bf061ac60a6f387cce1be381bebff0ec8188525aa",
+  "propagation": "Matched calibrated conventional DRAGON2 grid. Conventional electron and positron densities supply the common diagnostic lepton prescription.",
+  "use_in_likelihood": "The existing shared and alternate archived LAT lepton templates and fits are unchanged.",
+  "hermes_base_commit": "6ef9144308d189bf76c44ea5bf98e4f62be06c16",
+  "hermes_version": "1.1.0-no-git",
+  "configured_reader_patch_sha256": {
+    "hermes_dragon2d_grid_origin.patch": "f41aaf4fefa61b21ab83befa9099946c9e4f1ef78999cf20b7c25e462587d640",
+    "hermes_dragon2d_radial_bound.patch": "458e90a5eb77e87bc935b3932ee21e65aaa83097b9167f117bc8b2bcbbd6b495",
+    "hermes_dragon2d_validated_anchor.patch": "98a30754e8cc56c52af8712de834fb196c067af82fd192013632e468a44c11d1"
+  },
+  "observer_galactocentric_radius_kpc": 8.3,
+  "emission_cache_shape": [
+    48,
+    48,
+    24
+  ],
+  "attenuated": false,
+  "pion_cross_section": "AAfrag",
+  "nuclear_projectiles": [
+    "proton",
+    "helium"
+  ],
+  "gas_ring_model": [
+    "H I",
+    "H2"
+  ],
+  "co_profile": [
+    1.8,
+    1.8,
+    1.8,
+    3.5,
+    3.5,
+    4.0,
+    4.5,
+    7.5,
+    7.5,
+    7.5,
+    8.0,
+    8.0
+  ],
+  "lepton_kernel": "Klein-Nishina using native CMB and HERMES Vernetto16 ISRF",
+  "isrf_input_sha256": "45bd531ced150c60615e7d4420eb18f7ae18829d56401863793591152f52b6cf",
+  "pion_los_integration_steps": 360,
+  "ic_los_integration_steps_setter": false,
+  "units": "E^2 I_gamma [TeV cm^-2 s^-1 sr^-1]",
+  "native_energy_TeV": 0.9999999082498168,
+  "native_angle": {
+    "ordering": "RING",
+    "frame": "Galactic",
+    "nside": 128
+  },
+  "original_fits_sha256": {
+    "hadronic_hi": "f4c338b77f58501c6df5349562eb79ed1d7885cd8c0341da146543148764652a",
+    "hadronic_h2": "a04f8dfcf7b310666d535b770f28c48ea1b393657db2be48a0c18b2325f8ce22",
+    "inverse_compton_cmb": "6b81a673587aee818bdd26696bcfafc39cc0796a0fec9ca2dd7e6025df244203",
+    "inverse_compton_isrf": "deb529b45594963fb93995afe8ca758236e503ee184492a316ba1d3f56d1e380"
+  },
+  "second_resolution": {
+    "hadronic_hi": {
+      "nside64_sha256": "5e1c4c8fb28e721199dce3de0b86d3e06c6b861fcb2fccb507fced9109244b02",
+      "nside64_total": 2.690190254112871e-10,
+      "selected_total": 2.6922374956219117e-10,
+      "ratio_selected_to_nside64": 1.0007610025000688
+    },
+    "hadronic_h2": {
+      "nside64_sha256": "ce3e017db337f02a5420af74c818451fa486e74ac1bf1617b702d87972bd2af6",
+      "nside64_total": 3.3649096921176235e-10,
+      "selected_total": 3.403142158656362e-10,
+      "ratio_selected_to_nside64": 1.0113621077642287
+    },
+    "inverse_compton_cmb": {
+      "nside64_sha256": "ae07c7a1ef1b6ea2ab59f0c1470b106d97addae70106f90f26c68ec1c69041d1",
+      "nside64_total": 7.409113700459752e-13,
+      "selected_total": 7.409345523131232e-13,
+      "ratio_selected_to_nside64": 1.000031288853276
+    },
+    "inverse_compton_isrf": {
+      "nside64_sha256": "18cc5031873ed5770abb17dd31efa70a67b376a31e52da52462e409bea10f8bf",
+      "nside64_total": 3.770098208477193e-12,
+      "selected_total": 3.7701550999910046e-12,
+      "ratio_selected_to_nside64": 1.0000150901941185
+    }
+  },
+  "portable_components_sha256": "145cb94613dabf334fac7cf906ebd25a380d6ed6ddf340878ada48ccaecf4c27"
+}

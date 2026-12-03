@@ -8,7 +8,7 @@ Rihaan Shah · Unaffiliated · [ORCID 0009-0001-4672-5483](https://orcid.org/000
 
 This project tests whether Galactic diffuse emission distinguishes cosmic-ray transport models after foregrounds and detector response are accounted for. It uses DRAGON2 and HERMES particle and radiation models, forward-folded Fermi-LAT photons, graph diagnostics over independently observed epochs, and comparisons with LHAASO and public IceCube track products.
 
-[![Tied and four-band Galactic likelihood maps and additive longitude profile](submission/revision/figures/fig03_profile.png)](docs/figures.md)
+[![Native 1 TeV Galactic pion-decay and inverse-Compton intensity](submission/publication/figures/fig06_emission.png)](docs/figures.md)
 
 ## Findings
 
@@ -21,10 +21,10 @@ This project tests whether Galactic diffuse emission distinguishes cosmic-ray tr
 
 | Artifact | Links |
 |---|---|
-| Paper | [Manuscript](submission/revision/editorial/MNRAS_Manuscript_RihaanShah.pdf) · [Supplement](submission/revision/editorial/MNRAS_Supplementary_Material.pdf) · [LaTeX source](submission/revision/editorial/MNRAS_LaTeX_Source.zip) |
-| Figures | [Gallery](docs/figures.md) · [Review PDF](submission/revision/review/MNRAS_Figure_Review.pdf) · [Figures ZIP](submission/revision/review/MNRAS_Figures.zip) |
-| Reproduce | [Reviewer package](submission/revision/review/MNRAS_Reviewer_Reproducibility.zip) · [Instructions](docs/revision-reproduction.md) · [Numerical validation](submission/revision/review/Numerical_Validation_Report.md) |
-| Review | [Methodology](docs/methodology.md) · [Evidence audit](submission/revision/review/Scientific_Claim_Audit.md) · [Scientific limits](docs/limitations.md) · [Release audit](submission/revision/review/Remaining_Blockers.md) |
+| Paper | [Manuscript](submission/publication/editorial/MNRAS_Manuscript_RihaanShah.pdf) · [Supplement](submission/publication/editorial/MNRAS_Supplementary_Material.pdf) · [LaTeX source](submission/publication/editorial/MNRAS_LaTeX_Source.zip) |
+| Figures | [Gallery](docs/figures.md) · [Review PDF](submission/publication/review/MNRAS_Figure_Review.pdf) · [Figures ZIP](submission/publication/review/MNRAS_Figures.zip) |
+| Reproduce | [Reviewer package](submission/publication/review/MNRAS_Reviewer_Reproducibility.zip) · [Instructions](docs/publication-reproduction.md) · [Numerical validation](submission/publication/review/Numerical_Validation_Report.md) |
+| Review | [Methodology](docs/methodology.md) · [Evidence audit](submission/publication/review/Scientific_Claim_Audit.md) · [Scientific limits](docs/limitations.md) · [Release audit](submission/publication/review/Remaining_Blockers.md) |
 
 ## Quick start
 
@@ -33,10 +33,10 @@ With Python 3.12, run these commands from this checkout or from a clean extracti
 ~~~sh
 python -m pip install -r requirements-lock.txt -e .
 OPENBLAS_NUM_THREADS=1 python scripts/verify_release_profiles.py --refit
-python scripts/plot_release_figures.py --only 3 --out reproduced
+python scripts/plot_publication_figures.py --only 3 4 6 --out reproduced
 ~~~
 
-The commands independently optimize both epochs in the full and retained domains at both original tiers, and reconstruct Figure 3 from archived detector arrays. The badge covers the lightweight GitHub workflow. [Native regeneration](docs/revision-reproduction.md) lists the separate steps for DRAGON2, HERMES, Fermitools and the other figures.
+The commands independently optimize both epochs in the full and retained domains at both original tiers, and reconstruct the regional atlas, response figure and TeV morphology maps from archived numerical arrays. The badge covers the lightweight GitHub workflow. [Native regeneration](docs/publication-reproduction.md) lists the separate steps for DRAGON2, HERMES, Fermitools and the other figures.
 
 ## Repository organization
 
@@ -48,6 +48,6 @@ The commands independently optimize both epochs in the full and retained domains
 
 ## Citation and data
 
-Cite Rihaan Shah, *Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference*, research manuscript and software v0.4.0, and cite the instrument and software sources used by the result. [Citation metadata](CITATION.cff) · [Data availability](DATA_AVAILABILITY.md) · [Third-party terms](THIRD_PARTY_NOTICES.md)
+Cite Rihaan Shah, *Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference*, research manuscript and software v0.5.0, and cite the instrument and software sources used by the result. [Citation metadata](CITATION.cff) · [Data availability](DATA_AVAILABILITY.md) · [Third-party terms](THIRD_PARTY_NOTICES.md)
 
-The [v0.4.0 research package](https://github.com/qntmspark/residual-sky-tomography/releases/tag/v0.4.0) is a private author-review draft. The [public-release audit](submission/revision/review/Remaining_Blockers.md) records the remaining permission and history requirements.
+The [v0.5.0 research package](https://github.com/qntmspark/residual-sky-tomography/releases/tag/v0.5.0) is a private author-review draft. The [public-release audit](submission/publication/review/Remaining_Blockers.md) records the remaining permission and history requirements.

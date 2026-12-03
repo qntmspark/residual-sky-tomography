@@ -1,0 +1,229 @@
+\documentclass[11pt]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,booktabs,graphicx,hyperref,placeins}
+\graphicspath{{figures/}}
+\title{Supplementary material\\[3pt]\large Residual-sky tomography of the Milky Way}
+\author{Rihaan Shah}
+\date{}
+\newcommand{\dd}{\mathrm{d}}
+\renewcommand{\floatpagefraction}{.76}
+\begin{document}
+\maketitle
+\input{values}
+\input{validation_values}
+\newcommand{\HI}{\mbox{H\,\textsc{i}}}
+\newcommand{\Htwo}{\mbox{H$_2$}}
+\section{Numerical definitions and independent rows}
+
+The principal comparison operates on a $16\times24\times180$ reconstructed count cube. Full and source-retained comparisons use the same photons and model support in their intersection, with independently optimized coefficients. A band always contains four fine reconstructed energy bins. The test contrasts two free amplitude optima, so the individual deviance minima and the pair contrast have different notions of numerical stability. The archived paired fit records both quantities, including the maximum scaled projected gradient, the active coefficients and the conditional covariance diagonal.
+
+For these calculations the conventional and radial members share their non-hadronic columns. Gaussian position matching never enters the count likelihood. Synthetic residual test skies are generated from model means and refitted, rather than treated as independent Gaussian draws of plotted residual values. Likewise the source-retained mask is fixed during an experiment. Its vertices are deleted before the graph diagonal is recomputed. The geographic control for a gas graph applies longitude shifts to both tracer fields, recomputes the affinities, and balances their degree and distance-bin distributions before assembling the Laplacian.
+
+\subsection{Additivity of the local comparison}
+
+Subtracting the saturated-model deviance of the two fits cancels the terms depending on observations alone. In each reported domain the map therefore adds to the independently computed global deviance difference. The longitude regions partition the count domain before subsetting in energy. The tabulated numbers are rounded after the closure tests. Unrounded fields and all paired profile comparisons, including alternate IC versus molecular mixture, are in the portable analysis archive.
+
+\begin{center}
+\small
+\begin{tabular}{lllrrrr}
+\toprule
+Sample & Domain & Sector & 3.16--10 & 10--31.6 & 31.6--100 & 100--316 \\
+\midrule
+\FinalBandPartitionRows
+\bottomrule
+\end{tabular}
+\end{center}
+
+The columns are reconstructed GeV ranges. Each entry gives the change in the deviance contrast between the nominal and the broadest foreground profile. These model-conditioned sums describe the same counts under both fits. A spatial feature may contribute because its count prediction changes when nuisance amplitudes are adjusted elsewhere in the region.
+
+\subsection{Uncertainty at fixed fitted predictions}
+
+At fixed means, the observed Poisson count supplies the only random part of the local contrast. If stage $A$ uses ratio $q_A=\mu_{A,r}/\mu_{A,c}$ and stage $B$ uses $q_B$, their paired difference has variance $4\sum_i\bar\mu_i[\ln(q_B/q_A)]^2$. The plug-in mean uses the average of all four fitted means. This formula accounts for the shared observation in the two contrast fields. It omits model misspecification, changes to the active face under resampling and profile-selection error. The archive also gives the conditional active-face amplitude variances for each fit, and leaves inactive coefficient variances undefined.
+
+\section{Forward-model resolution and likelihood criteria}
+
+The adaptive radiation comparison substitutes the highest-resolution layer in the plane. Its molecular grids have $N_{\rm side}$ 512 and 1024 and the atomic grids have 128 and 256. The thinner plane at the higher level joins an intermediate shoulder by selecting the corresponding rays in the cylindrical quadrature. Both levels retain the same coarse exterior. For stage-specific radiative alternatives the same sampling and detector procedures are applied. Angular refinement mostly changes the molecular foreground where the true-sky brightness varies steeply. In reconstructed count space broadening partly suppresses that structure. The two numerical gates state separate scientific requirements.
+
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.94\linewidth]{fig11_refinement.pdf}
+\caption{Angular refinement of the nominal hadronic bank. (a) Local fine-minus-coarse change of the calibrated conventional molecular count template. (b,c) Reconstructed per-band relative shape changes for six grid cases and their corresponding transport pairs. The dotted line marks the frozen two per cent count-level tolerance. Darker curves correspond to the more recent provenance groups in each class. (d) Calibrated deviance contrasts at coarse and fine adaptive levels. Open points denote the coarse values. The chart intentionally uses a different scale and statistic from the component comparison.}
+\end{figure}
+
+\subsection{Calibration-specific convergence}
+
+The frozen pair criterion is unchanged sign, absolute change at most 25 deviance units, and relative change at most 10 per cent of the final absolute contrast. The following applies it to the calibrated member of the final sensitivity study. It does not overwrite the original nominal gate inventory.
+
+\begin{center}
+\footnotesize
+\begin{tabular}{lllrrl}
+\toprule
+Sample & Domain & Profile & $512$ & $1024$ & Pass \\
+\midrule
+\FinalGateRows
+\bottomrule
+\end{tabular}
+\end{center}
+
+The fractional result is sensitive for a near-zero deviance difference. A negative result says the absolute scale, relative scale or sign needs care at the available resolutions. It can coexist with a strong fit preference elsewhere or with the much tighter component-level shape test.
+
+\subsection{Implementation controls and reproduction}
+
+The HERMES reader regression verifies coordinate lookup, cylindrical interpolation, and zero outside the stored radial and height boundaries. Analytic constant and linear fields check normalization and the sign of offsets. The independent manufactured nonlinear grid with a displaced lower radius catches origin mistakes that a constant fixture cannot expose. The runtime proton anchor compares an accepted input at the native energy node with an external evaluation of the same FITS array. These tests establish the behavior of the pinned implementation. The archived publication models are validated by their released data products and their documented generation history.
+
+For independent reanalysis, the portable response archives carry the detector grid, mask, counts and original template names. The public observation and native-radiation recipes carry provenance and content digests. Using the native FITS products adds access to responses, energy-dispersion and source-map intermediate checks. The portable refit uses double precision for calculations after loading the stored detector templates. A second reader can reconstruct all three regional partitions directly from the local likelihood archive. No evaluated null draw or final observation is used to tune a threshold that is subsequently described as independent.
+
+\section{Local nuclear validation and high-energy boundaries}
+
+Rigidity spectra near the Sun constrain the low-energy transport and injection choices. For high-energy comparisons we harmonize characteristic energies and fluxes to kinetic energy per particle. CREAM helium reported per nucleon is converted to per particle by changing both energy and flux density. The DAMPE-trained alternatives use two out of every three eligible bins, with held-out points and independent instruments kept separate. The low-energy anchor and transport configurations remain fixed in these additional runs. The fields fed to the photon and flavor calculations are the propagated outputs of these alternative source prescriptions.
+
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.89\linewidth]{fig10_nuclei.pdf}
+\caption{Independent high-energy nuclear checks. (a,b) Direct proton and helium data with archived statistical and systematic information as tabulated for the comparison. Open DAMPE points indicate held-out bins where the stored mask has matching support. Continuous pieces show per-experiment evaluations within its energy support. (c,d) Baseline model-to-measurement ratios and the envelope spanned by the respective repropagated high-energy injection variants. (e) Calculated all-nuclei flux divided by the released all-particle fitted curve after normalizing both at 1\,PeV. (f) Calculated mean log mass, with the interval shaded over which the release reports a 24 per cent decline. The propagated models omit some nuclear species outside the tested chain. Colors indicate conventional (blue) and radial (orange) transport.}
+\end{figure}
+
+\section{Conditional calibration, masks and scope}
+
+\subsection{Graph reference experiments}
+
+For quadratic residual tests the use of a fitted mean changes the covariance through the nuisance directions and positive bounds. The same positivity-constrained fit is applied to observed and simulated counts. The tangent-cone linearization is a numerical comparison. It approximates the nuisance amplitudes using free variation on positive columns and one-sided variation on columns that are zero. It is not used to determine the final empirical rank for the independent-epoch statistic. In the epoch scan a separately simulated reference centers and scales each statistic within the scan. Its maximum across operators and energy bands fixes the test, and a different set of 128 independent maxima measures the observed rank. Angular response, data processing and model family are common to the two independently observed samples, so a shared deficiency can contribute to both epochs. The detector mask and the graph edge set are recorded for both fits.
+
+\subsection{Track pooling and foreground weight}
+
+The public track response uses repeated draws from response tables rather than a reconstructed collaboration likelihood. The season-specific exposure multiplies the Earth muon-neutrino plus antineutrino flux in three true energy decades. Effective area is charge combined, so different source charge spectra affect the Earth yield but cannot be assigned distinct detector acceptance in these calculations. Signal cells combine the sampled angle displacement, reconstructed proxy energy and angular uncertainty. For the primary condition the archived pooling aggregates neighboring declination and RA bins and combines angular-error strata. The simulation uses the observed event count in each retained stratum, but redraws the RA cells according to the specified conditional probabilities. Four background conditions test sensitivity to the plug-in background level and small fixed-phase harmonics. The conservative cut is evaluated at declared strengths. Fine and coarse pooling supply stability checks for predicted shape separation, rather than a source of additional observations.
+
+The point-source likelihood check and released cascade-map sums validate access to particular published data products, with limitations from foreground template provenance and conditioning. They do not validate every collaboration diffuse-emission likelihood term. In particular, an RA-average Galactic signal is removed at first order within each conditional stratum. A reliable measurement of the absolute all-sky Galactic track component would require further background and exposure information.
+
+\subsection{TeV footprint and spectral-fit cases}
+
+Both survey masks are projected as spherical circles in the coordinates specified by their releases. The retained-area rule is 80 per cent in the main result. A 50 per cent rule tests coarser boundary inclusion. A latitude cut at five degrees and the selected longitudes define the nominal total solid angle. The fraction of that angle retained changes with the instrument and its source catalog. At this stage the public tabulated fluxes are inputs. Perturbing their assumed within-survey systematic correlation or including a separately generated positive source population changes the fitted multiplier and cannot be interpreted as a likelihood using the survey's own counts. No inference in the manuscript treats a nearby row of figures as an independent trial if it uses overlapping exposures or overlapping measured events.
+
+\section{Retrieved inputs and output checks}
+
+The submission's reviewer reproduction package contains a relative-path file checksum inventory. The underlying research repository documents public instrument inputs, HERMES runtime data, tagged software and the exact paths to regenerate the heavy native products. The primary fit sequence reads two count archives. Scripts create the paired local fields, tabulate regional and energy sums, and regenerate the numbers inserted in the manuscript. The scientific figures are computed from those arrays and additional derived research products. Native response metadata and exact input hashes distinguish a local re-fit from a new instrument-processing rerun.
+
+
+\section{Epoch and graph reference details}
+\begin{center}\small
+\begin{tabular}{lllrr}
+\toprule
+Calibrated model & Graph & Reconstructed GeV & Observed & Central 95 per cent \\
+\midrule
+Conventional & Angular & 3.16--10 & $+0.448$ & $-0.031,\ +0.029$ \\
+Conventional & Angular & 10--31.6 & $+0.109$ & $-0.040,\ +0.040$ \\
+Conventional & Angular & 31.6--100 & $+0.049$ & $-0.034,\ +0.035$ \\
+Conventional & Angular & 100--316 & $-0.004$ & $-0.032,\ +0.024$ \\
+Conventional & Joint gas & 3.16--10 & $+0.344$ & $-0.034,\ +0.032$ \\
+Conventional & Joint gas & 10--31.6 & $+0.082$ & $-0.041,\ +0.038$ \\
+Conventional & Joint gas & 31.6--100 & $+0.038$ & $-0.033,\ +0.035$ \\
+Conventional & Joint gas & 100--316 & $-0.016$ & $-0.037,\ +0.023$ \\
+Radial & Angular & 3.16--10 & $+0.449$ & $-0.027,\ +0.037$ \\
+Radial & Angular & 10--31.6 & $+0.113$ & $-0.031,\ +0.027$ \\
+Radial & Angular & 31.6--100 & $+0.049$ & $-0.032,\ +0.030$ \\
+Radial & Angular & 100--316 & $-0.001$ & $-0.032,\ +0.040$ \\
+Radial & Joint gas & 3.16--10 & $+0.347$ & $-0.029,\ +0.037$ \\
+Radial & Joint gas & 10--31.6 & $+0.083$ & $-0.031,\ +0.026$ \\
+Radial & Joint gas & 31.6--100 & $+0.037$ & $-0.032,\ +0.030$ \\
+Radial & Joint gas & 100--316 & $-0.012$ & $-0.031,\ +0.038$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The envelope is an empirical conditional reference from separate early and late Poisson fits generated from each indicated calibrated model. It is specific to the graph, energy band and nuisance design. The maximum statistic is evaluated across the enumerated graphs and energy bands in each of 128 independently generated evaluation pairs. Both observed maxima outrank every evaluation pair, with finite rank $1/129$ per generating model. Coverage across arbitrary foregrounds remains uncalibrated.
+
+\FloatBarrier
+\renewcommand{\thefigure}{S\arabic{figure}}
+\setcounter{figure}{0}
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.95\textwidth]{s01_holdout.pdf}
+\caption{Physical provenance holdouts. The projected model pairs, their feature correlations, balanced accuracy by group, and strict and broad foreground rejection summarize the numerical evaluation. Circle/triangle markers separate conventional/radial physical members.}
+\end{figure}
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.95\textwidth]{s02_lat_atlas.pdf}
+\caption{Full five-year conventional calibrated LAT fit. The four reconstructed bands show observed and fitted counts, signed Poisson deviance residuals, and the source-exclusion boundary.}
+\end{figure}
+\FloatBarrier
+
+\section{Additional paired-fit and instrument results}
+\renewcommand{\thetable}{S\arabic{table}}
+\setcounter{table}{0}
+
+\begin{table}[!htbp]\small\setlength{\tabcolsep}{4.5pt}
+\centering
+\caption{Finest-bank radial-minus-conventional Poisson deviance. Each entry comes from independently optimizing both transport prescriptions on the stated domain. A negative entry favors the radial prescription for that pair. IC + four bands omits the constant-CO column and isolates the effect of allowing independent gas bands. The last two columns include the physical constant-CO alternative.}
+\label{tab:primary}
+\begin{tabular}{lllrrrrr}
+\toprule
+Photons & Provenance & Domain & Nominal & Alt. IC & IC + 4 bands & Mixture & Mixture + 4 bands \\
+\midrule
+\FinalProfileRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\centering
+\caption{Disjoint late SOURCE photons. The columns give $\Delta D$ at the two adaptive levels and the frozen pair gate at the fine value. Full and retained fits include 556\,607 and 505\,654 photons, respectively.}
+\label{tab:epochs}
+\begin{tabular}{llrrl}
+\toprule
+Domain & Profile & 512 & 1024 & Gate\\
+\midrule
+Full & Nominal & $+30.73$ & $+18.58$ & Fail\\
+ & Tied & $+56.04$ & $+39.25$ & Fail\\
+ & Four bands & $+535.72$ & $+517.58$ & Pass\\
+Retained & Nominal & $-211.42$ & $-226.04$ & Pass\\
+ & Tied & $-164.46$ & $-184.29$ & Fail\\
+ & Four bands & $+276.03$ & $+258.60$ & Pass\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\centering
+\caption{Hadronic multipliers with matching region and mask. LAT and TeV entries use their distinct inference procedures. The TeV benchmark uses half-correlated spectral systematics.}
+\label{tab:matched}
+\begin{tabular}{llrr}
+\toprule
+Region & Response or survey & Conventional & Radial \\
+\midrule
+\FinalMatchedRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Additional late-epoch angular tier}
+\ValidationLateSupplement{}
+
+\FloatBarrier
+\section{Allocation of gas spectral freedom}
+We fit every subset of independently varying gas amplitudes in the calibrated source-retained likelihood. A gas component contributes its deviance improvement when added to each possible subset, weighted by the fraction of orders in which that subset precedes it. Subtracting radial from conventional contributions reconstructs the four-band-minus-tied radial-minus-conventional deviance shift. All remaining coefficients are reoptimized in every fit.
+For conditional counting uncertainty, differentiating the minimized deviance difference for two coalitions yields twice the log ratio of their fitted means per cell. The first-order covariance sums outer products of the resulting paired attribution gradients weighted by the mean of the four endpoint predictions. This calculation conditions on the specified templates and captures first-order variation near the fitted optimum. The archive provides individual coalition minima, active boundaries, normalized singular values and molecular-column correlations. We also refit all 16 late central-tier coalitions. For differential allocations $\phi_i$ with total $T=\sum_i\phi_i$, the fractional covariance uses the Jacobian $J_{ij}=(\delta_{ij}-\phi_i/T)/T$. This retains the covariance introduced by the shared denominator and the correlations between the original allocations. The fractions describe conditional improvements for the tested likelihoods.
+
+\section{Joint unresolved-source scenario}
+Each source realization adds the four class contributions through the published inner WCDA aperture before forming the energy-wise 10th, 50th and 90th percentiles. The resulting median spectrum summarizes separate marginal quantiles, and an individual realization can lie on different sides of that curve at different energies. PWN and halo luminosities are rescaled using the same realization-specific total. The aggregate therefore preserves their coupling and the within-realization covariance across energy. It is calculated under approximate source visibility thresholds and population priors. The TeV measurements were not used to tune the displayed population priors.
+
+
+\section{Regional atlas and spectral checks}
+\input{publication_values}
+
+\begin{table}[!htbp]
+\centering
+\caption{Retained-sky energy contributions to the four-band minus tied radial-minus-conventional deviance contrast. Band edges are in GeV. The values sum over the full retained footprint. The numerical archive gives the exact signed sums in every $10^\circ$ longitude sector.}
+\label{tab:regional_bands}
+\begin{tabular}{lrrrrr}
+\toprule
+Sample & 3.16--10 & 10--31.6 & 31.6--100 & 100--316 & Total \\
+\midrule
+\PublicationEnergyRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+The regional atlas draws each native CAR cell in a Galactic tangent-plane projection. Edge tessellation controls the drawing of cell boundaries, while the values remain constant within each cell. The solid contour interpolates the display coordinates of the CO tracer at the stated level. The color keys saturate at $\pm 7$ for the signed residual and $\pm 5$ for the likelihood change. The numerical archive retains the native values. The late source-retained calculation uses the same native grid, footprints and reconstructed-energy partition.
+
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.95\textwidth]{s03_spectra.pdf}
+\caption{Survey-specific sky masks and spectra. (a,b) WCDA and KM2A sky support, shown on the same true 10\,GeV radial hadronic intensity in photons cm$^{-2}$ s$^{-1}$ sr$^{-1}$ MeV$^{-1}$. Gray shows source exclusions inside the aperture. White is outside the stated latitude and longitude ranges. (c,d) Points show the published TeV fluxes. Dark bars are statistical errors and pale bars are systematic errors. Colored curves give the hadronic predictions scaled by the Fermi-LAT fit performed on each corresponding survey aperture. Solid and dashed curves use the WCDA and KM2A apertures. Diamonds distinguish the radial model curves. GeV shading shows the conditional LAT normalization range. The purple curve and band show the pointwise median and central 80 per cent range of the inner WCDA unresolved-source scenarios added to the conventional prediction.}
+\label{fig:supp_spectra}
+\end{figure}
+
+\end{document}

@@ -1,0 +1,151 @@
+{
+  "pdfs": {
+    "MNRAS_Manuscript_RihaanShah.pdf": {
+      "pages": 17,
+      "embedded_font_resources": 60,
+      "bytes": 871667,
+      "figures": 8,
+      "tables": 7,
+      "alt_text_blocks": 8,
+      "abstract_words": 179
+    },
+    "MNRAS_Supplementary_Material.pdf": {
+      "pages": 12,
+      "embedded_font_resources": 31,
+      "bytes": 391959
+    },
+    "MNRAS_Figure_Review.pdf": {
+      "pages": 13,
+      "embedded_font_resources": 51,
+      "bytes": 999819
+    },
+    "Cover_Letter.pdf": {
+      "pages": 1,
+      "embedded_font_resources": 2,
+      "bytes": 11661
+    },
+    "Before_After_Figure_Comparison.pdf": {
+      "pages": 2,
+      "bytes": 272735
+    },
+    "Enlarged_Figure_Previews.pdf": {
+      "pages": 2,
+      "bytes": 151074
+    }
+  },
+  "references": 71,
+  "figures": {
+    "fig01_atlas.pdf": {
+      "points": [
+        507.6000061035156,
+        313.20001220703125
+      ],
+      "embedded_fonts": 4
+    },
+    "fig02_transport.pdf": {
+      "points": [
+        507.6000061035156,
+        291.6000061035156
+      ],
+      "embedded_fonts": 3
+    },
+    "fig03_regions.pdf": {
+      "points": [
+        507.6000061035156,
+        385.20001220703125
+      ],
+      "embedded_fonts": 3
+    },
+    "fig04_response.pdf": {
+      "points": [
+        507.6000061035156,
+        378.0
+      ],
+      "embedded_fonts": 3
+    },
+    "fig05_graphs.pdf": {
+      "points": [
+        507.6000061035156,
+        327.6000061035156
+      ],
+      "embedded_fonts": 3
+    },
+    "fig06_emission.pdf": {
+      "points": [
+        507.6000061035156,
+        203.0399932861328
+      ],
+      "embedded_fonts": 4
+    },
+    "fig07_tracks.pdf": {
+      "points": [
+        507.6000061035156,
+        332.6400146484375
+      ],
+      "embedded_fonts": 4
+    },
+    "fig08_worlds.pdf": {
+      "points": [
+        522.0,
+        399.6000061035156
+      ],
+      "embedded_fonts": 3
+    },
+    "fig10_nuclei.pdf": {
+      "points": [
+        522.0,
+        514.7999877929688
+      ],
+      "embedded_fonts": 3
+    },
+    "fig11_refinement.pdf": {
+      "points": [
+        522.0,
+        396.0
+      ],
+      "embedded_fonts": 3
+    },
+    "s01_holdout.pdf": {
+      "points": [
+        522.0,
+        399.6000061035156
+      ],
+      "embedded_fonts": 2
+    },
+    "s02_lat_atlas.pdf": {
+      "points": [
+        507.6000061035156,
+        385.20001220703125
+      ],
+      "embedded_fonts": 3
+    },
+    "s03_spectra.pdf": {
+      "points": [
+        507.6000061035156,
+        362.1600036621094
+      ],
+      "embedded_fonts": 4
+    }
+  },
+  "archives": {
+    "MNRAS_LaTeX_Source.zip": {
+      "members": 32,
+      "size_bytes": 946821
+    },
+    "MNRAS_Figures.zip": {
+      "members": 30,
+      "size_bytes": 8294376
+    },
+    "MNRAS_Reviewer_Reproducibility.zip": {
+      "members": 240,
+      "size_bytes": 53426813
+    }
+  },
+  "submission_directory_bytes": 76662483,
+  "checksummed_files": 45,
+  "archives_sha256": {
+    "MNRAS_LaTeX_Source.zip": "48523d7e3bc1dfdd45381386448a0d0697a714da235ff8f0c5465952f77ac428",
+    "MNRAS_Figures.zip": "cd703e5108dc09cf6180ce5ef9e8a91e6cc5b0ec04fc900006e91931d8f4cfda",
+    "MNRAS_Reviewer_Reproducibility.zip": "201de519c5155fc94b9aca7920e425fc3fe153a19389cc904af42e6011d99fd4"
+  }
+}

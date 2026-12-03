@@ -1,5 +1,11 @@
 # Research history
 
+## 0.5.0 scientific figure and manuscript revision
+
+- Reconstructs conventional fitted residuals and paired transport-preference shifts in three physically selected Galactic fields. Archives the full early and late decompositions.
+- Computes native 1 TeV pion-decay and inverse-Compton maps on the calibrated conventional grid. Moves the exact earlier GeV and TeV spectral figure to Supplementary Figure S3.
+- Keeps accepted figures byte-identical and refines the Figure 4 contrast labels. Rebuilds the private editorial and reviewer archives.
+
 ## 0.4.0 manuscript and figure revision
 
 - Replaces the rectangular track maps with matched, native-cell equatorial Mollweide projections and a signed residual comparison.
