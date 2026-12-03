@@ -1,5 +1,12 @@
 # Research history
 
+## 0.4.0 manuscript and figure revision
+
+- Replaces the rectangular track maps with matched, native-cell equatorial Mollweide projections and a signed residual comparison.
+- Displays all four likelihood-energy contributions and isolates the LAT response differences in paired aperture profiles.
+- Refits all 16 late central-tier gas coalitions and propagates the correlated fractional allocations.
+- Separates editorial files from figure comparisons, scientific receipts and reviewer materials.
+
 ## 0.3.0 scientific validation
 
 - Adds a central native angular tier with the original late SOURCE counts, nuisance space and frozen convergence rules.

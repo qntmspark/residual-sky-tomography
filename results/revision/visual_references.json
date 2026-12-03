@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Table of Isotopes (1999)",
+    "sha256": "19a947b3ee194efa97eeb53325ecbeb28993ff399b113a8b0b6c190670a02dad",
+    "visual_role": "Separate species columns and discrete observational identities in the supplement."
+  },
+  {
+    "title": "Diffuse gamma-ray background energy spectrum",
+    "sha256": "ec79dc6050a273c05835081ac18990afb9d5eb6adf63041d7c026822bf4fb6e5",
+    "visual_role": "Inward logarithmic ticks, layered error bars and a shared spectrum legend."
+  },
+  {
+    "title": "Point + Extended Fit Residual",
+    "sha256": "4132a5405ccc0eff6f9a778ccdd41015e16371511c470c00ad4cb7a998141bab",
+    "visual_role": "Exterior coordinate labels, subtle graticule, contrast and a horizontal residual colorbar."
+  },
+  {
+    "title": "Paired pion-decay and inverse-Compton all-sky emission",
+    "sha256": "915c1605655a3d317bd37158454712e027833a61286a3a06e260ecb32a3c1e85",
+    "visual_role": "Matched sky projection and weak graticule through the physical field."
+  }
+]

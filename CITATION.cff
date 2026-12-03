@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference"
 message: Cite this version of the software and the instrument and software sources documented in the publication.
 type: software
-version: 0.3.0
+version: 0.4.0
 date-released: 2026-12-02
 authors:
   - given-names: Rihaan

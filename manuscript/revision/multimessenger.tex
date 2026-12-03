@@ -1,0 +1,56 @@
+\subsection{GeV--TeV comparisons in matched sky regions}
+\label{sec:multimessenger}
+
+The WCDA and KM2A results are published flux estimates rather than our own measurements of air-shower events \citep{LHAASOWC,LHAASOKM}. For each publication we use its own exclusion circles and the stated sectors $15^\circ<l<125^\circ$ and $125^\circ<l<235^\circ$, each extending to $|b|<5^\circ$. Equal-area subpixels estimate the retained solid angle of each LAT cell. The primary LAT fits keep cells at least 80 per cent unmasked. They use the appropriate all-longitude LAT exposure and catalog convolution. For this comparison a single multiplier scales the sum of \HI{} and \Htwo{} in each fit, so an absolute scale has the same meaning across the two components. The TeV calculation averages the predicted intensity over the instrument geometry and evaluates it at the released effective energies. Alternative energy weighting and a family of assumed systematic correlations probe bin treatment. These comparisons use the published statistical and systematic bars. They do not recreate the instruments' internal event selections, backgrounds or data likelihoods.
+
+
+
+In the inner WCDA geometry the conventional and radial LAT multipliers are 0.252 and 0.224, and the WCDA benchmarks are 2.024 and 1.688. In the outer KM2A geometry the LAT multipliers are 0.338 and 0.317, while KM2A gives 2.405 and 2.736 (Supplementary Table~S3). Changing the older angular foreground to the fine bank materially increases some GeV amplitudes, especially in the outer region. The discrepancy persists over the mask and energy-weighting checks. In Fig.~\ref{fig:photons} the GeV intensity curves are the hadronic part of a count-space fit. The points at TeV energies are the published survey estimates. The GeV shading propagates the conditional profile range of the fitted amplitude. The inner WCDA population band is a prior sensitivity calculation.
+
+A common hadronic factor for all these disjoint fits requires a common cosmic-ray spectrum and population scale across decades in energy. The imperfect nuclear knee model makes that extrapolation uncertain. Leptonic additions, unresolved sources and a hadronic-yield variation rising to 20 per cent above 10\,TeV change the TeV amplitude. The population curve adds the median joint intensity from 180 realizations to the LAT-scaled conventional prediction. The intensity is summed across classes within each realization. The PWN and halo classes share a draw-specific luminosity normalization. Their aggregate 10th--90th percentile range is a scenario envelope. A separate example changes the weights assigned to each TeV bin and moves the best normalization again. The sensitivity of the inference to these choices does not identify a single source of the GeV--TeV gap. Source leakage, unresolved populations and foreground spectra would need to be represented in a shared response-aware model to apportion it reliably.
+
+\researchfig{fig06_photons.pdf}{photons}{Survey-specific sky masks and spectra. (a,b) WCDA and KM2A sky support, shown on the same true 10\,GeV radial hadronic intensity in photons cm$^{-2}$ s$^{-1}$ sr$^{-1}$ MeV$^{-1}$. Gray shows source exclusions inside the aperture. White is outside the stated latitude and longitude ranges. (c,d) Points show the published TeV fluxes. Dark bars are statistical errors and pale bars are systematic errors. Colored curves give the hadronic predictions scaled by the Fermi-LAT fit performed on each corresponding survey aperture. Solid and dashed curves use the WCDA and KM2A apertures. Diamonds distinguish the radial model curves. GeV shading shows the conditional LAT normalization range. The purple curve and band show the pointwise median and central 80 per cent range of the inner WCDA unresolved-source scenarios added to the conventional prediction.}
+
+\subsection{Neutrino morphology after a public track response}
+
+The 2023 public IceCube product includes maps of contributions to the collaboration's Galactic-plane test statistic. Summing those maps recovers released integrals. The public maps give limited access to the collaboration's fit because smoothing, event-level backgrounds and model coefficients enter the statistic \citep{IceCubePlane}. We use a different observable for a prospective transport comparison: reconstructed tracks from public exposure and joint smearing tables, with observed data totals within response strata used for conditioning \citep{IceCubeTracks,IceTracksData}.
+
+For stratum $g$ and $m$ right-ascension cells, the conditional model for a signal of preconditioning strength $s$ is
+\begin{equation}
+  p_{gj}(s)=\frac{n_g/m+s f_{gj}}{n_g+s\sum_j f_{gj}},
+  \qquad \sum_{gj} f_{gj}=1 ,
+\label{eq:tracks}
+\end{equation}
+where $n_g$ is the observed group total and $f$ is the normalized signal. Empty observed rows are excluded after pooling and the retained weights preserve the original normalization convention for signal strength. The derivative at zero is proportional to $f_{gj}-\sum_j f_{gj}/m$, so each stratum's uniform-RA mode disappears. The visual RA map applies that projection to a collapsed angular view. The fit and Asimov forecast use the full retained strata. Pooling compares independent integrations while reducing sensitivity to sparse response cells. It also discards real directional or resolution information. Further information is lost as true and reconstructed energies and directions are mixed (Fig.~\ref{fig:tracks}).
+
+The reference public-input shape pair gives conditional Asimov distance 0.422 at 250 preconditioning events after pooling, and requires about 1870 events to reach distance three in that benchmark (Table~\ref{tab:tracks}). The latter is an expected log-likelihood distance, without a calibrated discovery interpretation. Propagating the Earth $\nu_\mu+\bar{\nu}_\mu$ hadronic intensities with the earlier tied LAT hadronic multipliers gives 209.3 expected events for the calibrated conventional root and 158.7 for the radial root in 1--1000\,TeV over the public sample. These use a different photon normalization from the geometrically matched TeV fit. Profiling an alternate root shape in the comparison yields distances around 0.11--0.12. The high-energy nuclear ensemble gives 265.8--276.0 and 223.2--232.0 events respectively, with profiled separations still around 0.21--0.24. Two independent integrations provide a response stability check. The modeled track counts are expectations under the stated normalizations, with no event-by-event assignment.
+
+\begin{table}
+\centering
+\caption{Conditional public track calculations. Event numbers are predicted before RA conditioning. The input-shape comparison at a fixed strength and the photon-normalized, alternative-profiled comparisons answer different questions.}
+\label{tab:tracks}
+\begin{tabular}{lrr}
+\toprule
+Calculation & Tracks & Distance \\
+\midrule
+Public-input fixed shapes & 250 & 0.422 \\
+Public-input fixed shapes & $\sim1870$ & 3.000 \\
+Calibrated conventional root & 209.3 & 0.121 \\
+Calibrated radial root & 158.7 & 0.109 \\
+Conventional nuclear ensemble & 265.8--276.0 & $\sim0.21$--0.24 \\
+Radial nuclear ensemble & 223.2--232.0 & $\sim0.21$--0.24 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For calibration of a conditional profile limit, we simulate multinomial observations at fixed stratum totals. The conservative order-statistic cut is drawn from the maximum of threshold estimates under the uniform background, a decontaminated-total stress case, and a 0.3 per cent RA harmonic in two phases. Independent draws at each strength and scenario test coverage. The resulting coverage statements apply to the finite strength grid and specified backgrounds. They do not follow from the count forecast or from the Gaussian approximation to its KL measure.
+
+\researchfig{fig07_tracks.pdf}{tracks}{Intrinsic intensity and public-track response. (a) Radial HERMES Earth $\nu_\mu+\bar\nu_\mu$ intensity times $E^2$ in Galactic coordinates, using the native 10\,TeV slice at HEALPix $N_{\rm side}=32$. (b) Released IC86 effective area. Gray denotes valid zero response. (c) Radial expected tracks per native equatorial cell for unit physical normalization, summed over the energy, season and angular-error axes. (d) Radial minus conventional angular probability per cell after separate normalization and subtraction of the RA mean in each declination row. Each native row sums to zero. The symmetric logarithmic color scale is linear within $|\Delta p|\le 10^{-4}$ and shows the full range. Both equatorial maps show the dashed Galactic plane and are centered at $\alpha=270^\circ$. The conditional likelihood uses the full reconstructed strata.}
+
+\subsection{Foreground scenario coverage}
+
+Eight two-year count experiments combine two generating banks with four sets of shape perturbations. The molecular test mixes a separately folded CO map with the baseline and modulates both gas phases with smooth correlated fields. The lepton and source case varies the IC mix, bright-source leakage and a finite unresolved population. The response case applies an energy-dependent scale and latitude smoothing to the fitted mean. The combined case retains all of these mechanisms. For each condition we refit 96 independent Poisson skies. Fig.~\ref{fig:worlds} shows actual example perturbations and the fitted shift distributions. The changes are relative to a specified reference count model. The scenarios test plausible directions of misspecification within fixed bounds.
+
+The two-year historical recalibration shift of $-2035.11$ lies outside all eight central 95 per cent intervals. Two of 96 draws from the broad released combined case shift at least that far. Some generating assumptions thus produce long tails. The observed change is more extreme than the bulk of every tested ensemble. This establishes that the tested perturbation scales are incomplete as a central uncertainty description for the historical comparison. It neither establishes the cause of the mismatch nor supplies an observational probability of selecting the wrong transport law.
+
+\researchfig{fig08_worlds.pdf}{worlds}{Foreground perturbations and fitted responses. (a)--(d) Changes in reconstructed 3.16--10\,GeV counts for example draws from the four foreground scenario families. Panel (c) subtracts the example's sky median, shown in the title. (e) Median and central 95 per cent of the refitted shift in 96 simulated worlds per scenario and generating bank. The vertical reference is the likelihood-contrast change from the regenerated to the recalibrated grid on the same observed photons. The interval describes draws from each specified scenario generator.}

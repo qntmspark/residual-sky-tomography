@@ -41,7 +41,7 @@ def graph(a):
         species=positions[np.column_stack((edges.row[selected],edges.col[selected]))]
         strong=weights>=np.quantile(weights,.68)
         ax.add_collection(LineCollection(species[strong], colors="white",
-                          lw=.28+1.05*weights[strong]/weights.max(),alpha=.72))
+                          lw=.24+.82*weights[strong]/weights.max(),alpha=.69))
         ax.set(xlim=(27,14),ylim=(-3,6),xticks=[15,20,25],yticks=[-2,2,5],
                xlabel="$l$ [deg]",ylabel="$b$ [deg]")
         ax.tick_params(labelbottom=True,labelleft=True)
@@ -68,7 +68,14 @@ def graph(a):
         if i%2==0: ax.set_ylabel("$b$ [deg]")
         if i>=2: ax.set_xlabel("$l$ [deg]")
         panel(ax,"cdef"[i],name)
-        if i>=1: fig.colorbar(im,ax=axes[1] if i==1 else ax,pad=.015,shrink=.85)
+        for meridian in (-60, 0, 60):
+            ax.axvline(meridian, color="#536780", ls=":", lw=.5, alpha=.37)
+        ax.axhline(0, color="#536780", ls=":", lw=.5, alpha=.37)
+        if i == 1:
+            fig.colorbar(im, ax=axes[1], orientation="horizontal", pad=.065, shrink=.46,
+                         label="Standardized residual")
+        elif i > 1:
+            fig.colorbar(im, ax=ax, pad=.015, shrink=.85)
     return fig
 
 

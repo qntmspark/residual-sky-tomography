@@ -1,0 +1,18 @@
+# Figure revision report
+
+The baseline is private v0.3.0 at commit 96b8e45c858a2ed9c9e03e7b134252410b82a0ed. All 12 figures and all article and supplementary pages were rendered from the baseline PDFs. The revised PDFs were reviewed as independent figures and as placed in the article. Serif labeling, matched mathematical text, inward ticks, compact colorbars and consistent line identities are used across the new exports.
+
+| Figure | Review outcome |
+|---|---|
+| 1 | The revised typography preserves the real counts, coordinate orientation and source boundary. Valid zero-count cells stay on the count scale. |
+| 2 | Matched color limits, axes and proton-density units preserve the native transport comparison. |
+| 3 | The three native likelihood maps and explicit clipping extensions preserve the original quantities. Three versions of 3d were rendered with the actual cells. The selected total step and aligned four-energy strip supply numerical decomposition without overlapping traces. Signed stacks showed cancellation but crowded the colors and legend. The all-line version was harder to read at manuscript size. |
+| 4 | Paired true-profile and difference panels make the detector shifts visible in both apertures. A shared signed scale on the lower strips supports direct comparison. True intensity is weighted by solid angle. PSF0 and PSF3 are independently folded expected counts. |
+| 5 | Thinner measured graph edges and fine coordinate guides reduce clutter. The early and late residuals share a horizontal scale. The residual appearance follows the supplied example's grid and labeling approach. |
+| 6 | The supplied DGRB example informed compact log axes, inward minor ticks, distinct markers and visible uncertainty envelopes. The matched apertures, independent measurements, and jointly summed source realizations are preserved. The central 80 per cent band is pointwise. |
+| 7 | Layout A placed three small projections alongside each other, then made the instrument panel disproportionately dominant. Layout C enlarged the sky panels but stacked the two equatorial observables away from the direct horizontal comparison. Layout B gives the expected tracks and conditioned probability the largest matched sky areas. The two arcs show the transformed Galactic plane. The signed map uses a full-range symmetric logarithmic scale with a linear transition at 0.0001. |
+| 8 | The observed grid-change legend distinguishes the measured-data reference from the scenario intervals. The underlying synthetic draws and interval definitions are preserved. |
+| Nuclear | The isotope reference informed compact species organization and discrete observational keys. The panels compare only the calculated proton, helium and composition results. |
+| Refinement and holdouts | The full-region tied numerical limit appears in the supplement and numerical report. The two 0.50 physical holdouts are still visible. |
+
+The four supplied images were inspected directly. The paired all-sky example informed the matching sky geometry and the residual example informed the restraining of grid and annotation weights, exterior coordinates, and compact horizontal signed scale in Figure 7. A full-range linear trial made most signed structure difficult to see. Geometry tessellation subsequently removed visible gaps at the Mollweide boundary while preserving native-cell values and integral. The reference images supplied visual guidance only. [Exact reference inventory](../../../results/revision/visual_references.json) · [Before and after](Before_After_Figure_Comparison.pdf) · [Enlarged panels](Enlarged_Panel_Review.pdf) · [Figure provenance](Figure_Provenance.json)

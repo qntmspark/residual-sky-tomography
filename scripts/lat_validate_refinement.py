@@ -14,7 +14,7 @@ from scipy.special import xlogy
 from lat_cycle4_fold import fold
 from lat_cycle4_production import component_metrics, contrast_gate, counts_template, supported_fit
 from lat_cycle4_schedule import observations
-from lat_final_profile import design, local_contrast
+from lat_final_profile import design, local_contrast, refined_templates
 from lat_release_attribution import validate_domain
 from verify_final_profiles import digest
 
@@ -84,11 +84,10 @@ def verify(baseline, extra, config):
     out = {"scope": "Native central-tier check on the same late SOURCE likelihood cells.",
            "baseline_level": 1024, "new_level": 2048,
            "additional_bank_sha256": digest(extra), "components": {}, "domains": {}}
+    refined_templates(bank, additional)
     for member in MEMBERS:
         stem = f"calibrated_{member}"
         added = [additional[model_name(c, member)] for c in COMPONENTS]
-        bank[stem+"_2048"] = np.stack(added[:2], axis=-1)
-        bank[stem+"_2048_constant_co"] = added[2]
         old = [*np.moveaxis(bank[stem+"_1024"], -1, 0), bank[stem+"_1024_constant_co"]]
         for component, previous, refined in zip(COMPONENTS, old, added):
             result = component_metrics(previous.astype(float), refined.astype(float))

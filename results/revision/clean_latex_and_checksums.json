@@ -1,0 +1,33 @@
+{
+  "compiled": {
+    "MNRAS_Manuscript_RihaanShah.pdf": {
+      "pages": 17,
+      "exact_text": true,
+      "exact_rendered_pixels": true
+    },
+    "MNRAS_Supplementary_Material.pdf": {
+      "pages": 11,
+      "exact_text": true,
+      "exact_rendered_pixels": true
+    },
+    "Cover_Letter.pdf": {
+      "pages": 1,
+      "exact_text": true,
+      "exact_rendered_pixels": true
+    }
+  },
+  "archives": {
+    "tex": {
+      "members_with_verified_checksum": 29,
+      "sha256": "e21dd6a2070c8b1ea707dcb119b7be323c9ab4474a80851ddf20a72b624b1d82"
+    },
+    "figures": {
+      "members_with_verified_checksum": 27,
+      "sha256": "c58a7a8409cabf17c560e89b6fdf20a66297809af2bd50586e0498c54daedb7b"
+    },
+    "reviewer": {
+      "members_with_verified_checksum": 219,
+      "sha256": "77021218f19d4e5bdbe366188015b73f4c6d252530af43bac744fbe514443cea"
+    }
+  }
+}

@@ -9,7 +9,8 @@ from pathlib import Path
 
 import numpy as np
 from lat_cycle4_production import supported_fit
-from lat_final_profile import design
+from lat_final_profile import design, refined_templates
+from verify_final_profiles import digest
 
 from residual_sky.identifiability import nuisance_basis, perpendicular
 
@@ -170,13 +171,46 @@ def analyze(bank, member, keep, recorded, workers, level):
     }, gradients, (predictions[()], predictions[GASES])
 
 
-def analyze_epoch(folder, epoch, workers=4, level=1024):
+def fractions(values, covariance):
+    """Propagate correlated allocations through division by their common sum."""
+    total = fsum(values)
+    if total == 0:
+        raise ValueError("Fractional allocation requires a nonzero net change")
+    shares = np.asarray(values) / total
+    jacobian = (np.eye(len(shares)) - shares[:, None]) / total
+    propagated = jacobian @ covariance @ jacobian.T
+    return {"values": dict(zip(GASES, shares.tolist())),
+            "covariance": propagated.tolist(),
+            "marginal_sigma": np.sqrt(np.maximum(np.diag(propagated), 0)).tolist()}
+
+
+def analyze_epoch(folder, epoch, workers=4, level=1024, refined=None, refinement_receipt=None):
     with np.load(folder/"response_bank.npz") as src:
         bank = dict(src)
     profile = json.loads((folder/"profile.json").read_text(encoding="utf-8"))
     domain = profile["results"]["calibrated"]["retained"]
     keep = validate_domain(bank, "retained", domain["counts"], domain["bins"])
-    profiles = domain["levels"][str(level)]["profiles"]
+    if (refined is None) != (refinement_receipt is None):
+        raise ValueError("Supply both the refined detector arrays and their endpoint receipt")
+    if refined is None:
+        profiles = domain["levels"][str(level)]["profiles"]
+    else:
+        if epoch != "late" or level != 2048:
+            raise ValueError("The additional tier applies to the late sample at level 2048")
+        check = json.loads(refinement_receipt.read_text(encoding="utf-8"))
+        if digest(refined) != check["additional_bank_sha256"]:
+            raise ValueError("Refined array checksum differs from the endpoint receipt")
+        retained = check["domains"]["retained"]
+        if retained["photons"] != domain["counts"]:
+            raise ValueError("The refined endpoint receipt has a different observation")
+        with np.load(refined) as extra:
+            refined_templates(bank, extra)
+        profiles = {
+            key: {"delta_deviance": row["contrast"]["refined"],
+                  "models": {name: {"deviance": model["deviance_refined"]}
+                             for name, model in row["models"].items()}}
+            for key, row in retained["profiles"].items()
+        }
     output = {
         "epoch": epoch, "domain": "source-retained", "photons": domain["counts"],
         "bins": domain["bins"], "level": level,
@@ -218,6 +252,9 @@ def analyze_epoch(folder, epoch, workers=4, level=1024):
         "order": list(GASES), "covariance": covariance.tolist(), "marginal_sigma": sigma.tolist(),
         "total_sigma": total_sigma,
     }
+    output["fractional_differential_shapley"] = fractions(list(differential.values()), covariance)
+    if refined is not None:
+        output["additional_bank_sha256"] = check["additional_bank_sha256"]
     return output
 
 
@@ -230,8 +267,11 @@ def main():
     parser.add_argument("--level", type=int, default=1024)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--refined-components", type=Path)
+    parser.add_argument("--refinement-receipt", type=Path)
     args = parser.parse_args()
-    output = analyze_epoch(args.early or args.sample, args.epoch, args.workers, args.level)
+    output = analyze_epoch(args.early or args.sample, args.epoch, args.workers, args.level,
+                           args.refined_components, args.refinement_receipt)
     args.out.parent.mkdir(exist_ok=True, parents=True)
     args.out.write_text(json.dumps(output, indent=2, allow_nan=False)+"\n", encoding="utf-8")
 

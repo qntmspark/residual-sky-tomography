@@ -65,6 +65,19 @@ def capture(cache, sample, out, with_co, kinds=KINDS):
     np.savez_compressed(out, **arrays)
 
 
+def refined_templates(bank, additional):
+    """Insert the six additional late angular templates without changing the observation."""
+    shape = bank["counts"].shape
+    for member in ("base", "radial"):
+        stem = f"calibrated_{member}_2048"
+        hi, h2, co = [additional[f"{key}_{stem}"] for key in ("hi", "h2", "constant_co")]
+        if any(x.shape != shape or not np.all(np.isfinite(x)) or np.any(x < 0)
+               for x in (hi, h2, co)):
+            raise ValueError("Invalid additional detector template")
+        bank[stem] = np.stack((hi, h2), axis=-1)
+        bank[stem + "_constant_co"] = co
+
+
 def design(bank, tag, profile):
     shared = bank["nuisance"].reshape(-1, len(bank["names"]) - 2)
     gas = bank[tag].reshape(-1, 2)

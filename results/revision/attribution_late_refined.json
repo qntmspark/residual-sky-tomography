@@ -1,0 +1,1459 @@
+{
+  "epoch": "late",
+  "domain": "source-retained",
+  "photons": 505654,
+  "bins": 65312,
+  "level": 2048,
+  "scope": "Conditional allocation of the fitted objective across reconstructed-energy gas freedoms.",
+  "tolerances": {
+    "endpoint_deviance_absolute": 2e-05,
+    "shapley_efficiency_absolute": 1e-08,
+    "scaled_projected_gradient": 2e-06
+  },
+  "models": {
+    "conventional": {
+      "deviance_by_coalition": {
+        "tied": 65490.50619669616,
+        "hadronic_hi": 64088.942474319454,
+        "hadronic_h2": 64397.21530999327,
+        "constant_co": 64543.24292964774,
+        "hadronic_hi+hadronic_h2": 63899.86935035459,
+        "hadronic_hi+constant_co": 63897.35775127926,
+        "hadronic_h2+constant_co": 64392.88216806361,
+        "hadronic_hi+hadronic_h2+constant_co": 63890.837085620304
+      },
+      "improvement": 1599.6691110758547,
+      "shapley_improvement": {
+        "hadronic_hi": 825.0747912745306,
+        "hadronic_h2": 423.1761650454488,
+        "constant_co": 351.4181547558752
+      },
+      "fitted_components": {
+        "hadronic_hi_band1": {
+          "amplitude": 2.363017144014376,
+          "counts_by_band": [
+            221784.63495199065,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_hi_band2": {
+          "amplitude": 2.732377099436524,
+          "counts_by_band": [
+            0.0,
+            39463.33214108824,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_hi_band3": {
+          "amplitude": 3.641499371325364,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            7356.429674462897,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_hi_band4": {
+          "amplitude": 4.207811572772924,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            1241.15140847072
+          ],
+          "active": true
+        },
+        "hadronic_h2_band1": {
+          "amplitude": 0.2017646164931353,
+          "counts_by_band": [
+            36840.35241460007,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_h2_band2": {
+          "amplitude": 0.24207502835166475,
+          "counts_by_band": [
+            0.0,
+            6792.341544870618,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_h2_band3": {
+          "amplitude": 0.33894397292001804,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            1332.1078819360002,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_h2_band4": {
+          "amplitude": 0.5368314429559672,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            307.9906188578687
+          ],
+          "active": true
+        },
+        "constant_co_band1": {
+          "amplitude": 0.4891841623691511,
+          "counts_by_band": [
+            20162.346785589816,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "constant_co_band2": {
+          "amplitude": 0.5837743438231122,
+          "counts_by_band": [
+            0.0,
+            3696.4090418729843,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "constant_co_band3": {
+          "amplitude": 1.1043185938981903,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            978.9368074815868,
+            0.0
+          ],
+          "active": true
+        },
+        "constant_co_band4": {
+          "amplitude": 2.2306681002549427,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            288.5628768333057
+          ],
+          "active": true
+        },
+        "inverse_compton": {
+          "amplitude": 1.5920184281292742,
+          "counts_by_band": [
+            44363.849012116996,
+            6670.591580450914,
+            790.9477221966915,
+            62.918224535638956
+          ],
+          "active": true
+        },
+        "bremsstrahlung": {
+          "amplitude": 2.2563339785141325,
+          "counts_by_band": [
+            40390.319519210694,
+            2880.7897888428233,
+            162.19262869718187,
+            7.219971686089919
+          ],
+          "active": true
+        },
+        "isotropic": {
+          "amplitude": 0.36981114626321754,
+          "counts_by_band": [
+            4719.2148185266615,
+            1237.3730186254832,
+            271.63064728613006,
+            54.32409245500272
+          ],
+          "active": true
+        },
+        "bipolar_basis": {
+          "amplitude": 1.646975888762712,
+          "counts_by_band": [
+            4060.576601760723,
+            1226.884807381762,
+            374.9161075975639,
+            109.96387936271897
+          ],
+          "active": true
+        },
+        "catalog_point_remainder": {
+          "amplitude": 1.2189343077320192,
+          "counts_by_band": [
+            39261.358372488845,
+            4042.932265133431,
+            525.6510293629985,
+            108.96589252436605
+          ],
+          "active": true
+        },
+        "catalog_extended": {
+          "amplitude": 0.8667137808825436,
+          "counts_by_band": [
+            9416.558145613391,
+            2738.319100057585,
+            795.5453490707965,
+            222.72067689317606
+          ],
+          "active": true
+        },
+        "source_00_hard": {
+          "amplitude": 2.2796512605180177,
+          "counts_by_band": [
+            216.52731336939695,
+            6.721659373547128,
+            0.08562057229123705,
+            0.0001264419171519031
+          ],
+          "active": true
+        },
+        "source_00_soft": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_01_hard": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_01_soft": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_02_hard": {
+          "amplitude": 1.9864928557856112,
+          "counts_by_band": [
+            189.24804692409032,
+            5.354819225984507,
+            0.05262804862503376,
+            7.739535730499366e-05
+          ],
+          "active": true
+        },
+        "source_02_soft": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_03_hard": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_03_soft": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_04": {
+          "amplitude": 1.2821614440480986,
+          "counts_by_band": [
+            93.83832293196798,
+            2.8096389746340984,
+            0.029808394297925384,
+            4.639263708273041e-05
+          ],
+          "active": true
+        },
+        "source_05": {
+          "amplitude": 3.865895172582859,
+          "counts_by_band": [
+            14.751103006018068,
+            0.885175561017365,
+            0.07374480449677344,
+            0.005061107645820166
+          ],
+          "active": true
+        },
+        "source_06": {
+          "amplitude": 3.3736514202153804,
+          "counts_by_band": [
+            48.955427525235166,
+            1.5959954960586524,
+            0.026821257069754117,
+            0.00013126205363920345
+          ],
+          "active": true
+        },
+        "source_07": {
+          "amplitude": 13.672885055396899,
+          "counts_by_band": [
+            329.641496787061,
+            3.0207245783045233,
+            0.006343711085659659,
+            7.246572161949524e-07
+          ],
+          "active": true
+        },
+        "alternate_ic": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        }
+      },
+      "coalition_optimizer": {
+        "tied": {
+          "kkt": 1.868535201692032e-13,
+          "active": [
+            "hadronic_hi",
+            "hadronic_h2",
+            "constant_co",
+            "inverse_compton",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "bremsstrahlung",
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_hi": {
+          "kkt": 1.3600003375459954e-07,
+          "active": [
+            "hadronic_hi_band1",
+            "hadronic_hi_band2",
+            "hadronic_hi_band3",
+            "hadronic_hi_band4",
+            "hadronic_h2",
+            "constant_co",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_01_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_h2": {
+          "kkt": 7.066777347987345e-08,
+          "active": [
+            "hadronic_hi",
+            "hadronic_h2_band1",
+            "hadronic_h2_band2",
+            "hadronic_h2_band3",
+            "hadronic_h2_band4",
+            "constant_co",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "constant_co": {
+          "kkt": 6.495545099037388e-08,
+          "active": [
+            "hadronic_hi",
+            "hadronic_h2",
+            "constant_co_band1",
+            "constant_co_band2",
+            "constant_co_band3",
+            "constant_co_band4",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_hi+hadronic_h2": {
+          "kkt": 1.0227754437732578e-07,
+          "active": [
+            "hadronic_hi_band1",
+            "hadronic_hi_band2",
+            "hadronic_hi_band3",
+            "hadronic_hi_band4",
+            "hadronic_h2_band1",
+            "hadronic_h2_band2",
+            "hadronic_h2_band3",
+            "hadronic_h2_band4",
+            "constant_co",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_hi+constant_co": {
+          "kkt": 2.8975307430497463e-13,
+          "active": [
+            "hadronic_hi_band1",
+            "hadronic_hi_band2",
+            "hadronic_hi_band3",
+            "hadronic_hi_band4",
+            "hadronic_h2",
+            "constant_co_band1",
+            "constant_co_band2",
+            "constant_co_band3",
+            "constant_co_band4",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_h2+constant_co": {
+          "kkt": 8.694373648701452e-08,
+          "active": [
+            "hadronic_hi",
+            "hadronic_h2_band1",
+            "hadronic_h2_band2",
+            "hadronic_h2_band3",
+            "hadronic_h2_band4",
+            "constant_co_band1",
+            "constant_co_band2",
+            "constant_co_band4",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "constant_co_band3",
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_hi+hadronic_h2+constant_co": {
+          "kkt": 1.8139691317937095e-07,
+          "active": [
+            "hadronic_hi_band1",
+            "hadronic_hi_band2",
+            "hadronic_hi_band3",
+            "hadronic_hi_band4",
+            "hadronic_h2_band1",
+            "hadronic_h2_band2",
+            "hadronic_h2_band3",
+            "hadronic_h2_band4",
+            "constant_co_band1",
+            "constant_co_band2",
+            "constant_co_band3",
+            "constant_co_band4",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        }
+      },
+      "molecular_geometry": {
+        "active_face_normalized_jacobian_condition_number": 16.481725957064842,
+        "active_face_normalized_singular_values": [
+          2.122527838316621,
+          1.5876809649994468,
+          1.5628935208141848,
+          1.5581577557956419,
+          1.2916651775397934,
+          1.0477111093834002,
+          1.003979175521699,
+          1.0033085978167833,
+          1.0006456225240634,
+          0.9929138435961264,
+          0.9833492273802142,
+          0.9027027143871363,
+          0.869226850670661,
+          0.7951886361195544,
+          0.7325674080482889,
+          0.7186431339576185,
+          0.710515049031383,
+          0.4282953937281422,
+          0.4201791084384514,
+          0.2737171817586851,
+          0.23004168119119317,
+          0.22915606935617971,
+          0.22626566261232633,
+          0.12878067769394053
+        ],
+        "bands": [
+          {
+            "band": 1,
+            "whitened_cosine": 0.9388181505356035,
+            "cosine_after_other_active_nuisances": 0.8832459172836139,
+            "active_face_coefficient_correlation": -0.8832459172836136,
+            "fraction_molecular_direction_after_other_nuisances": [
+              0.3694662677473601,
+              0.5829996667772684
+            ],
+            "molecular_columns_active": [
+              true,
+              true
+            ]
+          },
+          {
+            "band": 2,
+            "whitened_cosine": 0.9378122783288411,
+            "cosine_after_other_active_nuisances": 0.9045071877741528,
+            "active_face_coefficient_correlation": -0.9045071877741533,
+            "fraction_molecular_direction_after_other_nuisances": [
+              0.6831825250557806,
+              0.7807986245456356
+            ],
+            "molecular_columns_active": [
+              true,
+              true
+            ]
+          },
+          {
+            "band": 3,
+            "whitened_cosine": 0.9377907020127617,
+            "cosine_after_other_active_nuisances": 0.9128354842200981,
+            "active_face_coefficient_correlation": -0.912835484220098,
+            "fraction_molecular_direction_after_other_nuisances": [
+              0.7447697730374261,
+              0.8250264463514748
+            ],
+            "molecular_columns_active": [
+              true,
+              true
+            ]
+          },
+          {
+            "band": 4,
+            "whitened_cosine": 0.9384361689938582,
+            "cosine_after_other_active_nuisances": 0.9161940237140873,
+            "active_face_coefficient_correlation": -0.9161940237140872,
+            "fraction_molecular_direction_after_other_nuisances": [
+              0.7659516956367309,
+              0.8393739054318713
+            ],
+            "molecular_columns_active": [
+              true,
+              true
+            ]
+          }
+        ]
+      }
+    },
+    "radial": {
+      "deviance_by_coalition": {
+        "tied": 65289.7462753779,
+        "hadronic_hi": 64243.5023460192,
+        "hadronic_h2": 64596.38969779828,
+        "constant_co": 64896.0684895373,
+        "hadronic_hi+hadronic_h2": 64171.36594076543,
+        "hadronic_hi+constant_co": 64220.31749349047,
+        "hadronic_h2+constant_co": 64556.111965988,
+        "hadronic_hi+hadronic_h2+constant_co": 64133.3164425428
+      },
+      "improvement": 1156.4298328350997,
+      "shapley_improvement": {
+        "hadronic_hi": 673.1422764479126,
+        "hadronic_h2": 328.80136430960795,
+        "constant_co": 154.48619207757898
+      },
+      "fitted_components": {
+        "hadronic_hi_band1": {
+          "amplitude": 2.104284288204999,
+          "counts_by_band": [
+            216011.12166749523,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_hi_band2": {
+          "amplitude": 2.3819543102109058,
+          "counts_by_band": [
+            0.0,
+            39531.16520287819,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_hi_band3": {
+          "amplitude": 3.097245037884689,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            7635.997904266749,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_hi_band4": {
+          "amplitude": 3.502515593727506,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            1339.1052308648023
+          ],
+          "active": true
+        },
+        "hadronic_h2_band1": {
+          "amplitude": 0.10059250046448678,
+          "counts_by_band": [
+            21332.030255567493,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_h2_band2": {
+          "amplitude": 0.2173504873558361,
+          "counts_by_band": [
+            0.0,
+            7660.810204376839,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_h2_band3": {
+          "amplitude": 0.3065696331636553,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            1667.4198969668107,
+            0.0
+          ],
+          "active": true
+        },
+        "hadronic_h2_band4": {
+          "amplitude": 0.49446712479115523,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            433.63899500629236
+          ],
+          "active": true
+        },
+        "constant_co_band1": {
+          "amplitude": 0.24351614571039853,
+          "counts_by_band": [
+            12332.489458417915,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": true
+        },
+        "constant_co_band2": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "constant_co_band3": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "constant_co_band4": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "inverse_compton": {
+          "amplitude": 1.3036678725924389,
+          "counts_by_band": [
+            36328.55225777683,
+            5462.396528184806,
+            647.6891951179491,
+            51.52231059539544
+          ],
+          "active": true
+        },
+        "bremsstrahlung": {
+          "amplitude": 3.9045665704414305,
+          "counts_by_band": [
+            69895.10102046745,
+            4985.181986840428,
+            280.67295090776963,
+            12.494098991322694
+          ],
+          "active": true
+        },
+        "isotropic": {
+          "amplitude": 0.9252979494537391,
+          "counts_by_band": [
+            11807.864199707978,
+            3096.0092155486864,
+            679.6422538431392,
+            135.9233540212764
+          ],
+          "active": true
+        },
+        "bipolar_basis": {
+          "amplitude": 1.692194498934233,
+          "counts_by_band": [
+            4172.061919596528,
+            1260.569590631406,
+            385.2096312806648,
+            112.98299690279875
+          ],
+          "active": true
+        },
+        "catalog_point_remainder": {
+          "amplitude": 1.2237848786334653,
+          "counts_by_band": [
+            39417.59320915268,
+            4059.0205231120276,
+            527.7427807979764,
+            109.3995063657155
+          ],
+          "active": true
+        },
+        "catalog_extended": {
+          "amplitude": 0.8739329785872695,
+          "counts_by_band": [
+            9494.992337443215,
+            2761.1276296990236,
+            802.1717571015618,
+            224.57580442765024
+          ],
+          "active": true
+        },
+        "source_00_hard": {
+          "amplitude": 2.3905492395457273,
+          "counts_by_band": [
+            227.06069708156537,
+            7.048647300669663,
+            0.08978574816473316,
+            0.00013259292512377504
+          ],
+          "active": true
+        },
+        "source_00_soft": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_01_hard": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_01_soft": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_02_hard": {
+          "amplitude": 2.2643614222621293,
+          "counts_by_band": [
+            215.71986803037933,
+            6.103845802008458,
+            0.059989605645137445,
+            8.822133985189437e-05
+          ],
+          "active": true
+        },
+        "source_02_soft": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_03_hard": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_03_soft": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        },
+        "source_04": {
+          "amplitude": 1.426309944045424,
+          "counts_by_band": [
+            104.38820614339967,
+            3.1255159225859903,
+            0.03315963789156261,
+            5.160838356882176e-05
+          ],
+          "active": true
+        },
+        "source_05": {
+          "amplitude": 4.612078430588421,
+          "counts_by_band": [
+            17.59831577533181,
+            1.056029439495802,
+            0.0879788010289716,
+            0.00603798715850277
+          ],
+          "active": true
+        },
+        "source_06": {
+          "amplitude": 3.859201754296434,
+          "counts_by_band": [
+            56.001301929307886,
+            1.82569799041227,
+            0.030681487042731482,
+            0.00015015384951792883
+          ],
+          "active": true
+        },
+        "source_07": {
+          "amplitude": 14.775365367970704,
+          "counts_by_band": [
+            356.221348730719,
+            3.2642934640075447,
+            0.006855221023193713,
+            7.830882138214598e-07
+          ],
+          "active": true
+        },
+        "alternate_ic": {
+          "amplitude": 0.0,
+          "counts_by_band": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "active": false
+        }
+      },
+      "coalition_optimizer": {
+        "tied": {
+          "kkt": 5.074792051813331e-08,
+          "active": [
+            "hadronic_hi",
+            "hadronic_h2",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "constant_co",
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_hi": {
+          "kkt": 5.981442032063251e-08,
+          "active": [
+            "hadronic_hi_band1",
+            "hadronic_hi_band2",
+            "hadronic_hi_band3",
+            "hadronic_hi_band4",
+            "hadronic_h2",
+            "constant_co",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_01_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_h2": {
+          "kkt": 8.485124528999008e-08,
+          "active": [
+            "hadronic_hi",
+            "hadronic_h2_band1",
+            "hadronic_h2_band2",
+            "hadronic_h2_band3",
+            "hadronic_h2_band4",
+            "constant_co",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "constant_co": {
+          "kkt": 6.324239692045023e-08,
+          "active": [
+            "hadronic_hi",
+            "hadronic_h2",
+            "constant_co_band2",
+            "constant_co_band3",
+            "constant_co_band4",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "constant_co_band1",
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_hi+hadronic_h2": {
+          "kkt": 1.6401373263556353e-07,
+          "active": [
+            "hadronic_hi_band1",
+            "hadronic_hi_band2",
+            "hadronic_hi_band3",
+            "hadronic_hi_band4",
+            "hadronic_h2_band1",
+            "hadronic_h2_band2",
+            "hadronic_h2_band3",
+            "hadronic_h2_band4",
+            "constant_co",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_hi+constant_co": {
+          "kkt": 1.5078609430926963e-07,
+          "active": [
+            "hadronic_hi_band1",
+            "hadronic_hi_band2",
+            "hadronic_hi_band3",
+            "hadronic_hi_band4",
+            "hadronic_h2",
+            "constant_co_band1",
+            "constant_co_band2",
+            "constant_co_band3",
+            "constant_co_band4",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_01_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "source_00_soft",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_h2+constant_co": {
+          "kkt": 4.1158263193471495e-08,
+          "active": [
+            "hadronic_hi",
+            "hadronic_h2_band1",
+            "hadronic_h2_band2",
+            "hadronic_h2_band3",
+            "hadronic_h2_band4",
+            "constant_co_band1",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "constant_co_band2",
+            "constant_co_band3",
+            "constant_co_band4",
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        },
+        "hadronic_hi+hadronic_h2+constant_co": {
+          "kkt": 1.1907619080175692e-07,
+          "active": [
+            "hadronic_hi_band1",
+            "hadronic_hi_band2",
+            "hadronic_hi_band3",
+            "hadronic_hi_band4",
+            "hadronic_h2_band1",
+            "hadronic_h2_band2",
+            "hadronic_h2_band3",
+            "hadronic_h2_band4",
+            "constant_co_band1",
+            "inverse_compton",
+            "bremsstrahlung",
+            "isotropic",
+            "bipolar_basis",
+            "catalog_point_remainder",
+            "catalog_extended",
+            "source_00_hard",
+            "source_02_hard",
+            "source_04",
+            "source_05",
+            "source_06",
+            "source_07"
+          ],
+          "inactive": [
+            "constant_co_band2",
+            "constant_co_band3",
+            "constant_co_band4",
+            "source_00_soft",
+            "source_01_hard",
+            "source_01_soft",
+            "source_02_soft",
+            "source_03_hard",
+            "source_03_soft",
+            "alternate_ic"
+          ]
+        }
+      },
+      "molecular_geometry": {
+        "active_face_normalized_jacobian_condition_number": 15.88791899320959,
+        "active_face_normalized_singular_values": [
+          2.1010252902681246,
+          1.4122311373722425,
+          1.2924732433517347,
+          1.2887919682778441,
+          1.2112428026337707,
+          1.045847961079259,
+          1.0038184478586833,
+          1.0028711683549432,
+          1.0006195981823598,
+          0.9929150349873649,
+          0.9822222610845479,
+          0.898439835571102,
+          0.8640507125090594,
+          0.7880000084429739,
+          0.6441155335173723,
+          0.5846677584574216,
+          0.5792653094886211,
+          0.44569208105043107,
+          0.4167769735158749,
+          0.27714844834694435,
+          0.13224043319745596
+        ],
+        "bands": [
+          {
+            "band": 1,
+            "whitened_cosine": 0.9343513828424537,
+            "cosine_after_other_active_nuisances": 0.9196811406378653,
+            "active_face_coefficient_correlation": -0.9196811406378624,
+            "fraction_molecular_direction_after_other_nuisances": [
+              0.44365605198137276,
+              0.6627700746990747
+            ],
+            "molecular_columns_active": [
+              true,
+              true
+            ]
+          },
+          {
+            "band": 2,
+            "whitened_cosine": 0.931720967175312,
+            "cosine_after_other_active_nuisances": 0.9106928986925628,
+            "active_face_coefficient_correlation": null,
+            "fraction_molecular_direction_after_other_nuisances": [
+              0.6901604512553486,
+              0.8119421861482382
+            ],
+            "molecular_columns_active": [
+              true,
+              false
+            ]
+          },
+          {
+            "band": 3,
+            "whitened_cosine": 0.9306779256122114,
+            "cosine_after_other_active_nuisances": 0.9152704684691013,
+            "active_face_coefficient_correlation": null,
+            "fraction_molecular_direction_after_other_nuisances": [
+              0.7343646399598592,
+              0.8451831645027198
+            ],
+            "molecular_columns_active": [
+              true,
+              false
+            ]
+          },
+          {
+            "band": 4,
+            "whitened_cosine": 0.9306289676442265,
+            "cosine_after_other_active_nuisances": 0.9184433299404697,
+            "active_face_coefficient_correlation": null,
+            "fraction_molecular_direction_after_other_nuisances": [
+              0.7487768563617805,
+              0.8576209324610979
+            ],
+            "molecular_columns_active": [
+              true,
+              false
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "differential_shapley_improvement": {
+    "hadronic_hi": 151.932514826618,
+    "hadronic_h2": 94.37480073584084,
+    "constant_co": 196.93196267829623
+  },
+  "paired_closure": {
+    "archived_tied": -200.75992131826206,
+    "archived_four_band": 242.47935692249303,
+    "archived_change": 443.2392782407551,
+    "refitted_change": 443.2392782407551,
+    "shapley_sum": 443.2392782407551
+  },
+  "conditional_poisson": {
+    "method": "First-order envelope gradient with independent Poisson cells and a fixed midpoint mean. Conditional on the response/template family and local optimum. Omits foreground systematics and changes of the active boundary under finite resampling.",
+    "order": [
+      "hadronic_hi",
+      "hadronic_h2",
+      "constant_co"
+    ],
+    "covariance": [
+      [
+        160.1303866467023,
+        26.897703896970427,
+        24.648615237543925
+      ],
+      [
+        26.897703896970427,
+        50.57779251848655,
+        24.647551334752134
+      ],
+      [
+        24.648615237543925,
+        24.647551334752134,
+        147.97393275747248
+      ]
+    ],
+    "marginal_sigma": [
+      12.654263575834918,
+      7.111806558005255,
+      12.164453656349409
+    ],
+    "total_sigma": 22.606854112441084
+  },
+  "fractional_differential_shapley": {
+    "values": {
+      "hadronic_hi": 0.3427776424274667,
+      "hadronic_h2": 0.21292066242509108,
+      "constant_co": 0.4443016951474421
+    },
+    "covariance": [
+      [
+        0.00038207687743784755,
+        -8.082003556442692e-05,
+        -0.00030125684187342066
+      ],
+      [
+        -8.082003556442693e-05,
+        0.00015402053333415702,
+        -7.320049776973012e-05
+      ],
+      [
+        -0.00030125684187342066,
+        -7.32004977697301e-05,
+        0.0003744573396431507
+      ]
+    ],
+    "marginal_sigma": [
+      0.01954678688270396,
+      0.012410500930025227,
+      0.01935090022823617
+    ]
+  },
+  "additional_bank_sha256": "d86dd7e1179aa0fb9ba7d213ccc9935e55ec3deb781fd36045dd24822cc90ad2"
+}

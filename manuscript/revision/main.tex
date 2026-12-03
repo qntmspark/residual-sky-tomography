@@ -1,0 +1,54 @@
+\documentclass[fleqn,usenatbib]{mnras}
+\usepackage{amsmath,amssymb,graphicx,booktabs,flushend}
+\hypersetup{hypertexnames=false}
+\graphicspath{{figures/}{../../submission/revision/figures/}}
+\title[Foreground dependence of Galactic transport inference]{Residual-sky tomography of the Milky Way: foreground dependence and the limits of cosmic-ray transport inference}
+\author[R. Shah]{Rihaan Shah\thanks{E-mail: \href{mailto:rihaan2901@gmail.com}{rihaan2901@gmail.com}. ORCID \href{https://orcid.org/0009-0001-4672-5483}{0009-0001-4672-5483}.}\\Unaffiliated}
+\date{}
+\pubyear{2026}
+\newcommand{\HI}{\mbox{H\,\textsc{i}}}
+\newcommand{\Htwo}{\mbox{H$_2$}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\R}{\mathcal{R}}
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\researchfig}[3]{\begin{figure*}
+\centering\includegraphics[width=.96\textwidth]{#1}
+\caption{#3}\label{fig:#2}
+\par\smallskip\begin{minipage}{\linewidth}\small\raggedright
+\textit{Alt text:} \csname alt@#2\endcsname\end{minipage}
+\end{figure*}}
+\input{figure_alt}
+\begin{document}
+\raggedbottom
+\maketitle
+\input{values}
+\input{validation_values}
+\input{revision_values}
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\begin{keywords}
+cosmic rays -- gamma-rays: diffuse background -- neutrinos -- Galaxy: general -- methods: statistical
+\end{keywords}
+
+\input{theory}
+\input{methods}
+\input{results}
+\input{discussion}
+
+\section*{Acknowledgements}
+The author acknowledges the public observations, archive services and response products provided by the Fermi-LAT, IceCube and LHAASO Collaborations, the Fermi Science Support Center and Harvard Dataverse. The analysis also uses data from AMS-02, Voyager, CALET, DAMPE, CREAM, HI4PI, the CfA CO survey and Planck \citep{PlanckMaps}. The author acknowledges the developers and maintainers of DRAGON2, HERMES, AAfrag, Fermitools, HEALPix, Astropy, NumPy, SciPy and Matplotlib \citep{Evoli,DragonNuclear,Hermes,AAfrag,Fermitools,Healpix,Astropy,Harris,Virtanen,Hunter}.
+
+\section*{Funding and competing interests}
+This research received no specific external funding. The author declares no competing interests.
+
+\section*{Data availability}
+The public Fermi-LAT weekly, spacecraft and response products are available through the Fermi Science Support Center \citep{FermiArchive,Fermitools}. The photon catalogs, WCDA and KM2A masks and flux tables, IceCube cascade products and IceTracks tables are described in their releases \citep{FermiCatalog,LHAASOWC,LHAASOKM,IceCubePlane,IceTracksData}. Published nuclear and gas inputs are cited in the text. Acquisition and derived-product manifests carry URLs, versions and checksums. Code, tabulated fit results, detector-space inputs used in the paired refits, and supplementary figure data are maintained in a \href{https://github.com/qntmspark/residual-sky-tomography}{private repository}. The archived reviewer package includes the code and portable products for the principal calculations. The corresponding author can provide the package and other derived materials to the editorial office or readers on request.
+
+\begingroup\raggedright
+\input{references}
+\endgroup
+\bsp
+\label{lastpage}
+\end{document}

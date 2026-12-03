@@ -1,0 +1,47 @@
+\newcommand{\ValidationLateAbstract}{%
+Both source-retained endpoints pass the next central refinement.
+}
+\newcommand{\ValidationLateResults}{%
+The additional native central tier gives $-200.76$ and $+242.48$. Their absolute and relative shifts from the 1024 tier are 16.47 (8.21\%) and 16.12 (6.65\%), respectively. Both pass the unchanged gate. The full-region tied fit misses the gate with 81.05\% relative drift.
+}
+\newcommand{\ValidationLateDiscussion}{%
+The additional adjacent-level comparison meets the unchanged gate at both endpoints.
+}
+\newcommand{\ValidationLateSupplement}{%
+The additional tier uses native HEALPix $N_{\rm side}=2048$ for both molecular fields and 512 for \HI{} in $|b|<2^\circ$. The radiation is recomputed with the same propagated densities, AAfrag and gas conversion prescriptions. Existing level-1024 intensity is kept outside the strip. We forward-fold all six changed maps independently with the late SOURCE response and use identical nuisance columns, cuts, positivity constraints and counts. The largest relative detector-space template shape and band-total differences are 0.4376\% and 0.1279\%.
+
+\begin{table}[!htbp]\small
+\centering
+\caption{Additional angular step. The same absolute, relative and sign criteria apply to both profiles.}
+\begin{tabular}{llrrrrc}
+\toprule
+Domain & Profile & Tier 1024 & New & Abs. drift & Rel. drift & Gate\\
+\midrule
+Full & Tied & +39.25 & +21.68 & 17.57 & 81.05\% & Fail \\
+Full & Four bands & +517.58 & +500.01 & 17.58 & 3.52\% & Pass \\
+Retained & Tied & -184.29 & -200.76 & 16.47 & 8.21\% & Pass \\
+Retained & Four bands & +258.60 & +242.48 & 16.12 & 6.65\% & Pass \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[!htbp]\small
+\centering
+\caption{Individual minimized deviances at the original and additionally refined tiers. The last column gives the directly reconstructed maximum scaled projected gradient.}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lllrrrr}
+\toprule
+Domain & Profile & Model & Original & Refined & Shift & Gradient\\
+\midrule
+Full & Tied & Conventional & 72564.19 & 72536.39 & -27.80 & 5e-13 \\
+Full & Tied & Radial & 72603.44 & 72558.07 & -45.37 & 2.8e-13 \\
+Full & Four bands & Conventional & 70585.08 & 70559.92 & -25.16 & 2.3e-10 \\
+Full & Four bands & Radial & 71102.66 & 71059.93 & -42.74 & 5.1e-12 \\
+Retained & Tied & Conventional & 65516.76 & 65490.51 & -26.26 & 1.9e-13 \\
+Retained & Tied & Radial & 65332.48 & 65289.75 & -42.73 & 5.1e-08 \\
+Retained & Four bands & Conventional & 63913.50 & 63890.84 & -22.67 & 1.8e-07 \\
+Retained & Four bands & Radial & 64172.11 & 64133.32 & -38.79 & 1.2e-07 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+}

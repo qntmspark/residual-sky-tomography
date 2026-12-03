@@ -38,7 +38,7 @@ def ratio(c, r):
     return np.divide(r - c, r + c, out=np.zeros_like(r, dtype=float), where=(r+c) > 0)
 
 
-def response(a, profiles_file=None):
+def response_arrays(a):
     lon = np.arange(-89.875, 90., .25)
     lat = np.arange(-11.875, 12., .25)
     field = []
@@ -60,6 +60,11 @@ def response(a, profiles_file=None):
             np.testing.assert_allclose(wcs_bounds, [90,-90,-12,12], atol=1e-5)
         # The instrument CAR has descending longitude, so align it with the true sky.
         recipes.append((f"{event_type} expected counts", [x[:, ::-1] for x in values]))
+    return recipes
+
+
+def response(a, profiles_file=None):
+    recipes = response_arrays(a)
     fig = plt.figure(figsize=(7.05, 4.7), layout="constrained")
     grid = fig.add_gridspec(4, 2, height_ratios=(1., 1., 1., 1.52))
     axes = [fig.add_subplot(grid[i, :]) for i in range(3)]
@@ -146,8 +151,8 @@ def photons(a):
     matched = read(a.current/"matched/matched_photons.json")["geometric_coverage_and_profiles"]
     tev = read(a.current/"tev_ensemble/tev_nuclear_scenarios.json")
     population_energy, population_interval = wcda_mask_curve(a)
-    fig = plt.figure(figsize=(7.05,4.7),layout="constrained")
-    grid = fig.add_gridspec(3,2,height_ratios=(.75,.75,3.45))
+    fig = plt.figure(figsize=(7.05, 5.03), layout="constrained")
+    grid = fig.add_gridspec(3, 2, height_ratios=(.61, .61, 3.52))
     axes = [fig.add_subplot(grid[i,:]) for i in range(2)]
     scale = LogNorm(1.4e-12,6e-10)
     for j,(ax,survey,path,entry) in enumerate(zip(axes,("WCDA","KM2A"),
@@ -168,10 +173,10 @@ def photons(a):
             stat = e**2*np.asarray([pts["stat_error_lower"],pts["stat_error_upper"]])
             syst = e**2*np.asarray(pts["systematic_error"])
             hi = np.asarray(pts.get("is_upper_limit",np.zeros(len(e),bool)),bool)
-            ax.errorbar(e[~hi],y[~hi],yerr=syst[~hi],fmt="none",capsize=2,lw=1.65,color="#b2bcc8",zorder=1)
+            ax.errorbar(e[~hi],y[~hi],yerr=syst[~hi],fmt="none",capsize=2.25,lw=1.4,color="#aab8c7",zorder=2)
             if np.any(hi):
-                ax.errorbar(e[hi],y[hi],yerr=.2*y[hi],uplims=True,fmt=marker,color=DARK,ms=3,zorder=5)
-            ax.errorbar(e[~hi],y[~hi],yerr=stat[:,~hi],fmt=marker,ms=3.25,capsize=1.1,lw=.65,
+                ax.errorbar(e[hi],y[hi],yerr=.27*y[hi],uplims=True,fmt=marker,color=DARK,ms=3.3,zorder=5)
+            ax.errorbar(e[~hi],y[~hi],yerr=stat[:,~hi],fmt=marker,ms=3.5,capsize=1.65,lw=.72,
                         color=DARK,mfc=DARK if instrument=="WCDA" else "white",zorder=5,label=instrument)
             for name,member,color in (("conventional","base",BLUE),("radial","radial",RED)):
                 m = matched[region][instrument]["0.8"]["models"][f"calibrated_{member}"]
@@ -181,7 +186,7 @@ def photons(a):
                 x = np.asarray(lat["energy_TeV"])
                 show = (x>=.00316227766)&(x<=.3162277661)
                 x, z = x[show],np.asarray(lat["total_hadronic_per_TeV_cm2_s_sr"])[show]*x[show]**2
-                ax.fill_between(x,lo*z,hi*z,color=color,alpha=.12,lw=0)
+                ax.fill_between(x,lo*z,hi*z,color=color,alpha=.22,lw=0,zorder=2)
                 marks = (dict(marker="D", markersize=2.2, markerfacecolor="white",
                               markeredgewidth=.65, markevery=(1, 3)) if name == "radial" else {})
                 ax.plot(x,norm*z,color=color,ls=style,lw=1.04,**marks)
@@ -192,18 +197,24 @@ def photons(a):
                 if region=="inner" and instrument=="WCDA" and member=="base":
                     np.testing.assert_allclose(t,population_energy)
                     band = t**2*(norm*template[None,:]+population_interval)
-                    ax.fill_between(t,band[0],band[2],color=alert,alpha=.17,lw=0,zorder=2)
+                    ax.fill_between(t,band[0],band[2],color=alert,alpha=.25,lw=0,zorder=2)
                     ax.plot(t,band[1],color=alert,lw=1.1,zorder=3,ls="-.",label="+ joint source scenario")
         ax.axvspan(.003162,.316228,color="#708397",alpha=.065,lw=0,zorder=0)
-        ax.text(.075,.955,"LAT fit band",ha="left",va="top",transform=ax.transAxes,fontsize=6.5,color=DARK)
+        ax.text(.075,.949,"LAT fit energies",ha="left",va="top",transform=ax.transAxes,fontsize=7.1,color=DARK)
         ax.set(xscale="log",yscale="log",xlim=(.0025,1100),ylim=(4e-14,5e-9),xlabel="Photon energy [TeV]")
         panel(ax,"cd"[j],f"{region.title()} Galaxy  |  "+("15°–125°","125°–235°")[j])
-        ax.grid(axis="y",which="major",alpha=.17,lw=.55)
-        obs, _ = ax.get_legend_handles_labels()
-        handles = [Line2D([0],[0],color=BLUE,lw=1,label="Conventional"),
-                   Line2D([0],[0],color=RED,lw=1,marker="D",markersize=2.2,
-                          markerfacecolor="white",markeredgewidth=.65,label="Radial"),*obs]
-        ax.legend(handles=handles,loc="lower left",frameon=False,ncols=2,fontsize=6.15)
+        ax.tick_params(axis="both", which="both", direction="in", top=True, right=True)
+        ax.tick_params(which="minor", length=2.1, width=.49)
+        ax.tick_params(which="major", length=3.7, width=.6)
+        ax.grid(axis="y", which="major", alpha=.14, lw=.5)
+    legend_objects, legend_labels = plots[0].get_legend_handles_labels()
+    found = dict(zip(legend_labels, legend_objects))
+    handles = [Line2D([0],[0],color=BLUE,lw=1,label="Conventional"),
+               Line2D([0],[0],color=RED,lw=1,marker="D",markersize=2.35,
+                      markerfacecolor="white",markeredgewidth=.65,label="Radial"),
+               found["WCDA"], found["KM2A"], found["+ joint source scenario"]]
+    fig.legend(handles=handles, loc="outside lower center", ncols=5, frameon=False,
+               handlelength=2.25, columnspacing=1.55, fontsize=7.2)
     plots[0].set_ylabel(r"$E^2 I_\gamma$ [TeV cm$^{-2}$ s$^{-1}$ sr$^{-1}$]")
     plots[1].tick_params(labelleft=False)
     return fig

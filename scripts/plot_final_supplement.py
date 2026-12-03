@@ -12,7 +12,8 @@ def nuclear(a):
     fig, axes = plt.subplots(3, 2, figsize=(7.25, 7.15), layout="constrained")
     baseline = data["baseline"]
     alternatives = data["repropagated_ensemble"]
-    colors = {"calet": DARK, "dampe": "#787398", "cream3": "#747e3d", "lhaaso": RED}
+    colors = {"calet": DARK, "dampe": "#71639c", "cream3": "#70773d", "lhaaso": RED}
+    markers = {"calet": "o", "dampe": "s", "cream3": "v", "lhaaso": "D"}
     for q, species in enumerate(("proton", "helium")):
         top, ratio = axes[0, q], axes[1, q]
         for key, row in baseline["conventional"]["comparisons"].items():
@@ -28,7 +29,7 @@ def nuclear(a):
                 energy**2.7 * measured,
                 yerr=energy**2.7 * error,
                 color=c,
-                fmt="o",
+                fmt=markers[source],
                 ms=3,
                 lw=0.6,
                 label=source.upper(),

@@ -1,0 +1,91 @@
+{
+  "earth": {
+    "energy_TeV": 9.999999082498167,
+    "NSIDE": 32,
+    "ordering": "RING",
+    "frame": "Galactic",
+    "unit": "TeV cm^-2 s^-1 sr^-1",
+    "source_sha256": {
+      "neutrino_hi_energy_cube.fits": "26b601b313cc91bc48c213b0c42379dfb81aae24858557b99b344fe1c4f192da",
+      "neutrino_h2_energy_cube.fits": "b678a8d3db81cadcdf9edda5e430d0e02d51ddf773ffae863a95158feb4c6f2f"
+    }
+  },
+  "effective_area": {
+    "sha256": "d4eb0489931f0644889a9c16bd6fcd8d7789d778b813940b5972a9c0bdb8fd0a",
+    "shape": [
+      34,
+      50
+    ],
+    "valid_zero_cells": 235,
+    "missing_cells": 0,
+    "energy_TeV": [
+      0.1,
+      501187.2336272715
+    ],
+    "declination_deg": [
+      -90.0,
+      90.0
+    ]
+  },
+  "tracks": {
+    "response_sha256": "2de0d4303456d00ab3c20a7ebcaf69274ebb371d35142e0bd332631ba4638e44",
+    "native_tensor_shape": [
+      3,
+      14,
+      24,
+      3,
+      3,
+      72
+    ],
+    "native_tensor_axes": [
+      "true_energy_stratum",
+      "season",
+      "sin_dec",
+      "reconstructed_energy",
+      "angular_error",
+      "ra"
+    ],
+    "components_by_true_energy": {
+      "conventional_hi": [
+        90.37244963184781,
+        27.415944704119845,
+        2.2763634528668586
+      ],
+      "conventional_h2": [
+        95.30982361942051,
+        29.08885631608322,
+        2.5003079249254414
+      ],
+      "radial_hi": [
+        95.70210624072533,
+        30.59811351742763,
+        2.9339302912438487
+      ],
+      "radial_h2": [
+        108.5988120258748,
+        36.72571805339342,
+        4.347799267188666
+      ]
+    },
+    "unit_amplitude_totals": [
+      246.96374564926367,
+      278.9064793958537
+    ],
+    "native_cell_sr": 0.00727220521664304,
+    "Mollweide_center_RA_deg": 270.0,
+    "RA_conditioned_max_row_sum": 3.3068166260807885e-18,
+    "native_difference_bounds": [
+      -0.0019119129358253642,
+      0.02052596309676325
+    ],
+    "signed_color_limits": [
+      -0.02052596309676325,
+      0.02052596309676325
+    ],
+    "signed_color_scale": "symmetric logarithmic",
+    "transition": 0.0001,
+    "clipped_cells": 0,
+    "angular_interpolation": "none for reconstructed fields",
+    "native_rendering": "Boundary tessellation repeats each native value and preserves the solid-angle integral."
+  }
+}
